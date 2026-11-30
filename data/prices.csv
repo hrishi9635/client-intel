@@ -366,9 +366,9 @@ date,company,close
 2026-05-13,WBD / Skydance,10.3721
 2026-05-14,WBD / Skydance,10.0154
 2026-05-15,WBD / Skydance,9.7975
-2026-05-18,WBD / Skydance,9.7281
+2026-05-18,WBD / Skydance,9.7282
 2026-05-19,WBD / Skydance,9.8074
-2026-05-20,WBD / Skydance,10.0353
+2026-05-20,WBD / Skydance,10.0352
 2026-05-21,WBD / Skydance,10.1838
 2026-05-22,WBD / Skydance,10.3622
 2026-05-26,WBD / Skydance,10.273
@@ -531,7 +531,7 @@ date,company,close
 2026-01-26,Versant,32.0303
 2026-01-27,Versant,32.1077
 2026-01-28,Versant,32.5143
-2026-01-29,Versant,31.7979
+2026-01-29,Versant,31.798
 2026-01-30,Versant,31.5366
 2026-02-02,Versant,31.4495
 2026-02-03,Versant,29.9298
@@ -1496,7 +1496,7 @@ date,company,close
 2026-11-25,Light & Wonder,121.78
 2026-11-26,Light & Wonder,117.18
 2026-11-27,Light & Wonder,120.49
-2026-11-30,Light & Wonder,121.76
+2026-11-30,Light & Wonder,121.61
 2025-11-28,Brightstar (IGT),14.3706
 2025-12-01,Brightstar (IGT),14.3798
 2025-12-02,Brightstar (IGT),14.0857
@@ -1748,8 +1748,6 @@ date,company,close
 2026-11-24,Brightstar (IGT),8.76
 2026-11-25,Brightstar (IGT),8.87
 2026-11-27,Brightstar (IGT),9.28
-2025-11-27,Wolters Kluwer,87.4398
-2025-11-28,Wolters Kluwer,87.9969
 2025-12-01,Wolters Kluwer,87.0747
 2025-12-02,Wolters Kluwer,85.6529
 2025-12-03,Wolters Kluwer,86.8826
@@ -1812,7 +1810,7 @@ date,company,close
 2026-02-25,Wolters Kluwer,61.2328
 2026-02-26,Wolters Kluwer,63.5
 2026-02-27,Wolters Kluwer,65.4213
-2026-03-02,Wolters Kluwer,65.4789
+2026-03-02,Wolters Kluwer,65.479
 2026-03-03,Wolters Kluwer,65.3829
 2026-03-04,Wolters Kluwer,65.0563
 2026-03-05,Wolters Kluwer,65.7287
@@ -2004,6 +2002,7 @@ date,company,close
 2026-11-25,Wolters Kluwer,86.54
 2026-11-26,Wolters Kluwer,88.2
 2026-11-27,Wolters Kluwer,88.66
+2026-11-30,Wolters Kluwer,87.48
 2025-11-28,Scholastic,28.8552
 2025-12-01,Scholastic,29.0212
 2025-12-02,Scholastic,29.3826
@@ -2046,7 +2045,7 @@ date,company,close
 2026-01-27,Scholastic,33.2606
 2026-01-28,Scholastic,34.0909
 2026-01-29,Scholastic,34.7258
-2026-01-30,Scholastic,34.3526
+2026-01-30,Scholastic,34.3525
 2026-02-02,Scholastic,34.2248
 2026-02-03,Scholastic,34.5687
 2026-02-04,Scholastic,34.1266
@@ -2095,7 +2094,7 @@ date,company,close
 2026-04-08,Scholastic,38.6945
 2026-04-09,Scholastic,38.7436
 2026-04-10,Scholastic,38.8713
-2026-04-13,Scholastic,38.8812
+2026-04-13,Scholastic,38.8811
 2026-04-14,Scholastic,39.1955
 2026-04-15,Scholastic,38.8124
 2026-04-16,Scholastic,39.058
@@ -2146,7 +2145,7 @@ date,company,close
 2026-06-22,Scholastic,41.9878
 2026-06-23,Scholastic,41.9286
 2026-06-24,Scholastic,42.3432
-2026-06-25,Scholastic,43.37
+2026-06-25,Scholastic,43.3699
 2026-06-26,Scholastic,45.4234
 2026-06-29,Scholastic,45.5123
 2026-06-30,Scholastic,45.4136
@@ -2255,8 +2254,6 @@ date,company,close
 2026-11-24,Scholastic,37.55
 2026-11-25,Scholastic,37.95
 2026-11-27,Scholastic,38.63
-2025-11-27,Pearson,9.9156
-2025-11-28,Pearson,9.9736
 2025-12-01,Pearson,9.9536
 2025-12-02,Pearson,9.9296
 2025-12-03,Pearson,9.8976
@@ -2509,6 +2506,7 @@ date,company,close
 2026-11-25,Pearson,13.145
 2026-11-26,Pearson,13.275
 2026-11-27,Pearson,13.23
+2026-11-30,Pearson,13.1348
 2025-11-28,S&P 500,6849.09
 2025-12-01,S&P 500,6812.63
 2025-12-02,S&P 500,6829.37
@@ -2760,8 +2758,6 @@ date,company,close
 2026-11-24,S&P 500,7201.09
 2026-11-25,S&P 500,7182.78
 2026-11-27,S&P 500,7297.49
-2025-11-27,STOXX Europe 600,575.0
-2025-11-28,STOXX Europe 600,576.43
 2025-12-01,STOXX Europe 600,575.27
 2025-12-02,STOXX Europe 600,575.65
 2025-12-03,STOXX Europe 600,576.22
@@ -3011,3 +3007,4 @@ date,company,close
 2026-11-25,STOXX Europe 600,626.03
 2026-11-26,STOXX Europe 600,636.98
 2026-11-27,STOXX Europe 600,643.85
+2026-11-30,STOXX Europe 600,646.46
