@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T05:37:31+00:00",
+ "updated": "2026-12-04T06:23:10+00:00",
  "titles": [
   {
    "key": "tv-84773",
@@ -20,9 +20,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
    "overview": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the ",
-   "popularity": 1584.2,
-   "tmdb_vote": 7.2,
-   "tmdb_votes": 4182,
+   "popularity": 1839.6,
+   "tmdb_vote": 7.224,
+   "tmdb_votes": 4185,
    "imdb_id": "tt7631058",
    "tmdb_url": "https://www.themoviedb.org/tv/84773",
    "tmdb_reviews": [
@@ -57,7 +57,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "559720a0c0cc",
+   "input_hash": "9f536385ad2b",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
@@ -66,19 +66,256 @@
     "gap_note": null,
     "praises": [
      "visually impressive",
-     "good world‑building"
+     "great world building",
+     "strong cast"
     ],
     "complaints": [
-     "hollow adaptation",
-     "woke criticism"
+     "hollow facsimile",
+     "woke and horrible",
+     "deviates from Tolkien"
     ],
     "buzz": "Medium",
     "box_office_verdict": "not stated",
-    "summary": "Visually praised but many see it as a hollow, controversial take on Tolkien.",
+    "summary": "Divisive reactions praise visuals and world‑building while many find it hollow and off‑book.",
     "unverified_dropped": [
      "key"
     ],
-    "analysed_at": "2026-12-02T00:23:23+00:00"
+    "analysed_at": "2026-12-04T06:22:18+00:00"
+   }
+  },
+  {
+   "key": "tv-81723",
+   "kind": "tv",
+   "tmdb_id": 81723,
+   "title": "The Gilded Age",
+   "studio": "HBO",
+   "parent": "WBD / Skydance",
+   "group": "Tracked companies",
+   "companies": [
+    "HBO",
+    "Universal Television",
+    "HBO",
+    "Neamo Film and Television"
+   ],
+   "release_date": "2026-11-29",
+   "first_air_date": "2022-01-24",
+   "upcoming": false,
+   "poster": "https://image.tmdb.org/t/p/w342/tdsuFe0JVLqjxfptElRA9YFJcUE.jpg",
+   "overview": "It's 1882 and the Gilded Age is in full swing when Marian Brook moves in with her rigidly conventional aunts in New York City. With the help of Peggy Scott, an African-American woman masquerading as her maid, Marian gets caught up in the dazzling lives of her rich neighbors as she struggles to decid",
+   "popularity": 1525.6,
+   "tmdb_vote": 7.7,
+   "tmdb_votes": 310,
+   "imdb_id": "tt4406178",
+   "tmdb_url": "https://www.themoviedb.org/tv/81723",
+   "tmdb_reviews": [
+    {
+     "author": "Martin Oaks",
+     "rating": null,
+     "text": "**Aristocratic sobriety** This sensational period drama is set in New York City during the 1880s, an era of profound economic and technological change, as well as massive social conflict. Against this backdrop, we meet Marian Brook (Louisa Jacobson), a young woman with aristocratic but impoverished roots who moves in with her old-money New York aunts (the amazing Christine Baranski totally steals the show here). She immediately finds herself caught in a fierce social war between the traditional ",
+     "url": "https://www.themoviedb.org/review/6ad3b7acfc6413a6b91d3aa4"
+    }
+   ],
+   "imdb_rating": 8.1,
+   "imdb_votes": 54903.0,
+   "rt": null,
+   "metascore": null,
+   "box_office_usd": null,
+   "trade": [],
+   "input_hash": "3f7a6accccfe",
+   "ai": {
+    "key": null,
+    "audience_sentiment": "Mixed",
+    "audience_score": 70,
+    "critics_vs_audience": "Unclear",
+    "gap_note": null,
+    "praises": [
+     "sensational period drama",
+     "aristocratic sobriety"
+    ],
+    "complaints": [
+     "limited representation"
+    ],
+    "buzz": "Medium",
+    "box_office_verdict": "not stated",
+    "summary": "A period drama praised for its setting but noted for potential inclusivity gaps.",
+    "unverified_dropped": [
+     "key"
+    ],
+    "analysed_at": "2026-12-03T05:37:05+00:00"
+   }
+  },
+  {
+   "key": "tv-1416",
+   "kind": "tv",
+   "tmdb_id": 1416,
+   "title": "Grey's Anatomy",
+   "studio": "ABC",
+   "parent": "Disney",
+   "group": "Tracked companies",
+   "companies": [
+    "ABC",
+    "The Mark Gordon Company",
+    "shondaland",
+    "ABC Studios",
+    "Touchstone Television"
+   ],
+   "release_date": "2026-11-19",
+   "first_air_date": "2005-03-27",
+   "upcoming": false,
+   "poster": "https://image.tmdb.org/t/p/w342/gO8Fo47KV1opiutRDdBS5jclTQB.jpg",
+   "overview": "Follows the personal and professional lives of a group of doctors at Seattle's Grey Sloan Memorial Hospital.",
+   "popularity": 1512.7,
+   "tmdb_vote": 8.2,
+   "tmdb_votes": 11156,
+   "imdb_id": "tt0413573",
+   "tmdb_url": "https://www.themoviedb.org/tv/1416",
+   "tmdb_reviews": [
+    {
+     "author": "Heloisa",
+     "rating": 1.0,
+     "text": "Worst show ever. Shonda needs to stop right NOW.",
+     "url": "https://www.themoviedb.org/review/5e1d27a012b10e0014947f4d"
+    },
+    {
+     "author": "GenerationofSwine",
+     "rating": 1.0,
+     "text": "Yeah, it's like ER meets China Beach, and, as my dad classically said about China Beach \"I don't remember Vietnam being anything like that.\" It's really who is dating who in a hospital setting and we have seen both before in a myriad of different settings. Unfortunately, sexual tension is really all the tension here, it's the only source of actual drama. And after a season, it gets too much.",
+     "url": "https://www.themoviedb.org/review/63bf77e98efe7300a0e9f748"
+    },
+    {
+     "author": "neal1414",
+     "rating": null,
+     "text": "I agree it was good for like the first 10 season but it started going down hill after that",
+     "url": "https://www.themoviedb.org/review/67a008190d19f30ac19581ab"
+    }
+   ],
+   "imdb_rating": 7.6,
+   "imdb_votes": 378600.0,
+   "rt": null,
+   "metascore": null,
+   "box_office_usd": null,
+   "trade": [],
+   "input_hash": "e24b995e9f8e",
+   "ai": {
+    "key": null,
+    "audience_sentiment": "Negative",
+    "audience_score": -80,
+    "critics_vs_audience": "Unclear",
+    "gap_note": null,
+    "praises": [],
+    "complaints": [
+     "Worst show ever",
+     "Sexual tension is the only drama",
+     "Decline after first seasons"
+    ],
+    "buzz": "Low",
+    "box_office_verdict": "not stated",
+    "summary": "Audience backlash focuses on poor writing and over‑reliance on romance.",
+    "unverified_dropped": [
+     "key"
+    ],
+    "analysed_at": "2026-12-03T05:37:31+00:00"
+   }
+  },
+  {
+   "key": "tv-2710",
+   "kind": "tv",
+   "tmdb_id": 2710,
+   "title": "It's Always Sunny in Philadelphia",
+   "studio": "FX",
+   "parent": "Disney",
+   "group": "Tracked companies",
+   "companies": [
+    "FX",
+    "FXX",
+    "3 Arts Entertainment",
+    "Bluebush Productions",
+    "FX Productions"
+   ],
+   "release_date": "2026-10-12",
+   "first_air_date": "2005-08-04",
+   "upcoming": false,
+   "poster": "https://image.tmdb.org/t/p/w342/o0tMMK33JqmtpcWw0H41cEr9xQB.jpg",
+   "overview": "Four egocentric friends run a neighborhood Irish pub in Philadelphia and try to find their way through the adult world of work and relationships. Unfortunately, their warped views and precarious judgments often lead them to trouble, creating a myriad of uncomfortable situations that usually only get",
+   "popularity": 1494.8,
+   "tmdb_vote": 8.249,
+   "tmdb_votes": 1484,
+   "imdb_id": "tt0472954",
+   "tmdb_url": "https://www.themoviedb.org/tv/2710",
+   "tmdb_reviews": [],
+   "imdb_rating": 8.8,
+   "imdb_votes": 286191.0,
+   "rt": null,
+   "metascore": null,
+   "box_office_usd": null,
+   "trade": [],
+   "input_hash": "92c2f27afc3d"
+  },
+  {
+   "key": "tv-1413",
+   "kind": "tv",
+   "tmdb_id": 1413,
+   "title": "American Horror Story",
+   "studio": "FX",
+   "parent": "Disney",
+   "group": "Tracked companies",
+   "companies": [
+    "FX",
+    "Ryan Murphy Television",
+    "Brad Falchuk Teley-vision",
+    "20th Century Fox Television",
+    "20th Television"
+   ],
+   "release_date": "2026-10-29",
+   "first_air_date": "2011-10-05",
+   "upcoming": false,
+   "poster": "https://image.tmdb.org/t/p/w342/yCkPLQ10qKIUgRBXmQVVMF1h96d.jpg",
+   "overview": "An anthology horror drama series centering on different characters and locations, including a house with a murderous past, an asylum, a witch coven, a freak show, a hotel, a farmhouse in Roanoke, a cult, the apocalypse and a summer camp.",
+   "popularity": 1398.2,
+   "tmdb_vote": 8.1,
+   "tmdb_votes": 6328,
+   "imdb_id": "tt1844624",
+   "tmdb_url": "https://www.themoviedb.org/tv/1413",
+   "tmdb_reviews": [
+    {
+     "author": "Stephen Campbell",
+     "rating": 8.0,
+     "text": "**_Thoughts on Apocalypse_** > _In our new age of terrifying, lethal gadgets, which supplanted so swiftly the old one, the first great aggressive war, if it should come, will be launched by suicidal little madmen pressing an electronic button. Such a war will not last long and none will ever follow it. There will be no conquerors and no conquests, but only the charred bones of the dead on an uninhabited planet._ - William L. Shirer; _The Rise and Fall of the Third Reich: A History of Nazi German",
+     "url": "https://www.themoviedb.org/review/5d210f8815c6363acbf3cf72"
+    },
+    {
+     "author": "Stephen Campbell",
+     "rating": 8.0,
+     "text": "**_Thoughts on 1984_** >They Live _was a primal scream against Reaganism of the '80s. And the '80s never went away. They're still with us. That's what makes_ They Live _look so fresh – it's a document of greed and insanity. It's about life in the United States then and now. If anything, things have gotten worse._ - John Carpenter; \"_They Live_: John Carpenter talks about his sci-fi classic\" (Chris Nashawaty); _Entertainment Weekly_ (November 5, 2012) >_What you don't want is for violence and gor",
+     "url": "https://www.themoviedb.org/review/5f1296bbd46537003761a415"
+    }
+   ],
+   "imdb_rating": 7.9,
+   "imdb_votes": 366749.0,
+   "rt": null,
+   "metascore": null,
+   "box_office_usd": null,
+   "trade": [],
+   "input_hash": "5cca3e269162",
+   "ai": {
+    "key": null,
+    "audience_sentiment": "Positive",
+    "audience_score": 30,
+    "critics_vs_audience": "Unclear",
+    "gap_note": null,
+    "praises": [
+     "thought‑provoking themes",
+     "fresh commentary on past eras",
+     "strong atmospheric tone"
+    ],
+    "complaints": [],
+    "buzz": "Medium",
+    "box_office_verdict": "not stated",
+    "summary": "Viewers appreciate its thematic depth and nostalgic relevance.",
+    "unverified_dropped": [
+     "key"
+    ],
+    "analysed_at": "2026-12-04T06:22:18+00:00"
    }
   },
   {
@@ -101,9 +338,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/70kTz0OmjjZe7zHvIDrq2iKW7PJ.jpg",
    "overview": "Starting over isn't easy, especially for small-town guy John Nolan who, after a life-altering incident, is pursuing his dream of being an LAPD officer. As the force's oldest rookie, he's met with skepticism from some higher-ups who see him as just a walking midlife crisis.",
-   "popularity": 1156.1,
-   "tmdb_vote": 8.53,
-   "tmdb_votes": 3647,
+   "popularity": 1376.6,
+   "tmdb_vote": 8.531,
+   "tmdb_votes": 3648,
    "imdb_id": "tt7587890",
    "tmdb_url": "https://www.themoviedb.org/tv/79744",
    "tmdb_reviews": [
@@ -138,7 +375,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "6c5aedf9d6e6",
+   "input_hash": "a63d7ceae68f",
    "ai": {
     "key": null,
     "audience_sentiment": "Positive",
@@ -163,108 +400,6 @@
    }
   },
   {
-   "key": "tv-1413",
-   "kind": "tv",
-   "tmdb_id": 1413,
-   "title": "American Horror Story",
-   "studio": "FX",
-   "parent": "Disney",
-   "group": "Tracked companies",
-   "companies": [
-    "FX",
-    "Ryan Murphy Television",
-    "Brad Falchuk Teley-vision",
-    "20th Century Fox Television",
-    "20th Television"
-   ],
-   "release_date": "2026-10-29",
-   "first_air_date": "2011-10-05",
-   "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/yCkPLQ10qKIUgRBXmQVVMF1h96d.jpg",
-   "overview": "An anthology horror drama series centering on different characters and locations, including a house with a murderous past, an asylum, a witch coven, a freak show, a hotel, a farmhouse in Roanoke, a cult, the apocalypse and a summer camp.",
-   "popularity": 1103.0,
-   "tmdb_vote": 8.076,
-   "tmdb_votes": 6326,
-   "imdb_id": "tt1844624",
-   "tmdb_url": "https://www.themoviedb.org/tv/1413",
-   "tmdb_reviews": [
-    {
-     "author": "Stephen Campbell",
-     "rating": 8.0,
-     "text": "**_Thoughts on Apocalypse_** > _In our new age of terrifying, lethal gadgets, which supplanted so swiftly the old one, the first great aggressive war, if it should come, will be launched by suicidal little madmen pressing an electronic button. Such a war will not last long and none will ever follow it. There will be no conquerors and no conquests, but only the charred bones of the dead on an uninhabited planet._ - William L. Shirer; _The Rise and Fall of the Third Reich: A History of Nazi German",
-     "url": "https://www.themoviedb.org/review/5d210f8815c6363acbf3cf72"
-    },
-    {
-     "author": "Stephen Campbell",
-     "rating": 8.0,
-     "text": "**_Thoughts on 1984_** >They Live _was a primal scream against Reaganism of the '80s. And the '80s never went away. They're still with us. That's what makes_ They Live _look so fresh – it's a document of greed and insanity. It's about life in the United States then and now. If anything, things have gotten worse._ - John Carpenter; \"_They Live_: John Carpenter talks about his sci-fi classic\" (Chris Nashawaty); _Entertainment Weekly_ (November 5, 2012) >_What you don't want is for violence and gor",
-     "url": "https://www.themoviedb.org/review/5f1296bbd46537003761a415"
-    }
-   ],
-   "imdb_rating": 7.9,
-   "imdb_votes": 366749.0,
-   "rt": null,
-   "metascore": null,
-   "box_office_usd": null,
-   "trade": [],
-   "input_hash": "93d66535669a",
-   "ai": {
-    "key": null,
-    "audience_sentiment": "Mixed",
-    "audience_score": 0,
-    "critics_vs_audience": "Unclear",
-    "gap_note": null,
-    "praises": [
-     "thought‑provoking themes"
-    ],
-    "complaints": [
-     "obscure review content",
-     "lack of clear relevance"
-    ],
-    "buzz": "Low",
-    "box_office_verdict": "not stated",
-    "summary": "Reviews focus on thematic commentary rather than the show itself, yielding mixed impressions.",
-    "unverified_dropped": [
-     "key"
-    ],
-    "analysed_at": "2026-12-02T00:23:23+00:00"
-   }
-  },
-  {
-   "key": "tv-2710",
-   "kind": "tv",
-   "tmdb_id": 2710,
-   "title": "It's Always Sunny in Philadelphia",
-   "studio": "FX",
-   "parent": "Disney",
-   "group": "Tracked companies",
-   "companies": [
-    "FX",
-    "FXX",
-    "3 Arts Entertainment",
-    "Bluebush Productions",
-    "FX Productions"
-   ],
-   "release_date": "2026-10-12",
-   "first_air_date": "2005-08-04",
-   "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/o0tMMK33JqmtpcWw0H41cEr9xQB.jpg",
-   "overview": "Four egocentric friends run a neighborhood Irish pub in Philadelphia and try to find their way through the adult world of work and relationships. Unfortunately, their warped views and precarious judgments often lead them to trouble, creating a myriad of uncomfortable situations that usually only get",
-   "popularity": 1089.1,
-   "tmdb_vote": 8.248,
-   "tmdb_votes": 1483,
-   "imdb_id": "tt0472954",
-   "tmdb_url": "https://www.themoviedb.org/tv/2710",
-   "tmdb_reviews": [],
-   "imdb_rating": 8.8,
-   "imdb_votes": 286191.0,
-   "rt": null,
-   "metascore": null,
-   "box_office_usd": null,
-   "trade": [],
-   "input_hash": "dba14ce84e3a"
-  },
-  {
    "key": "tv-456",
    "kind": "tv",
    "tmdb_id": 456,
@@ -284,9 +419,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
    "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to",
-   "popularity": 854.3,
+   "popularity": 972.3,
    "tmdb_vote": 8.03,
-   "tmdb_votes": 11213,
+   "tmdb_votes": 11217,
    "imdb_id": "tt0096697",
    "tmdb_url": "https://www.themoviedb.org/tv/456",
    "tmdb_reviews": [
@@ -321,160 +456,30 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "6a574842f01e",
+   "input_hash": "69089911577e",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
-    "audience_score": 20,
+    "audience_score": 10,
     "critics_vs_audience": "Unclear",
     "gap_note": null,
     "praises": [
-     "fun",
-     "right amount of heart",
-     "relatable family"
+     "heartful storytelling",
+     "relatable characters",
+     "still beloved"
     ],
     "complaints": [
-     "humor feels stale",
-     "use‑by date",
-     "not best episode"
+     "stale humor",
+     "past its prime",
+     "inconsistent quality"
     ],
-    "buzz": "Medium",
-    "box_office_verdict": "not stated",
-    "summary": "Fans are split, noting nostalgic charm but criticizing dated jokes",
-    "unverified_dropped": [
-     "key"
-    ],
-    "analysed_at": "2026-12-02T00:23:49+00:00"
-   }
-  },
-  {
-   "key": "tv-81723",
-   "kind": "tv",
-   "tmdb_id": 81723,
-   "title": "The Gilded Age",
-   "studio": "HBO",
-   "parent": "WBD / Skydance",
-   "group": "Tracked companies",
-   "companies": [
-    "HBO",
-    "Universal Television",
-    "HBO",
-    "Neamo Film and Television"
-   ],
-   "release_date": "2026-11-29",
-   "first_air_date": "2022-01-24",
-   "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/tdsuFe0JVLqjxfptElRA9YFJcUE.jpg",
-   "overview": "It's 1882 and the Gilded Age is in full swing when Marian Brook moves in with her rigidly conventional aunts in New York City. With the help of Peggy Scott, an African-American woman masquerading as her maid, Marian gets caught up in the dazzling lives of her rich neighbors as she struggles to decid",
-   "popularity": 683.5,
-   "tmdb_vote": 7.7,
-   "tmdb_votes": 310,
-   "imdb_id": "tt4406178",
-   "tmdb_url": "https://www.themoviedb.org/tv/81723",
-   "tmdb_reviews": [
-    {
-     "author": "Martin Oaks",
-     "rating": null,
-     "text": "**Aristocratic sobriety** This sensational period drama is set in New York City during the 1880s, an era of profound economic and technological change, as well as massive social conflict. Against this backdrop, we meet Marian Brook (Louisa Jacobson), a young woman with aristocratic but impoverished roots who moves in with her old-money New York aunts (the amazing Christine Baranski totally steals the show here). She immediately finds herself caught in a fierce social war between the traditional ",
-     "url": "https://www.themoviedb.org/review/6ad3b7acfc6413a6b91d3aa4"
-    }
-   ],
-   "imdb_rating": 8.1,
-   "imdb_votes": 54903.0,
-   "rt": null,
-   "metascore": null,
-   "box_office_usd": null,
-   "trade": [
-    {
-     "title": "‘The Gilded Age’s Denée Benton Is “Lobbying” The Writers’ Room To Include U.S. History’s First Black Drag Queen",
-     "link": "https://deadline.com/2026/12/the-gilded-age-denee-benton-lobbying-first-black-drag-queen-1237238890/",
-     "source": "Deadline",
-     "published": "2026-12-02",
-     "snippet": "As The Gilded Age takes viewers back in time to 1880s New York City, Denée Benton hopes to include some LGBTQ history in future seasons. The actress, who plays writer Peggy Kirkland in the HBO series, noted that she’s campaigning the writers’ room to include William Dorsey Swann, who is “considered the first Black drag […]"
-    }
-   ],
-   "input_hash": "c997d118ce4e",
-   "ai": {
-    "key": null,
-    "audience_sentiment": "Mixed",
-    "audience_score": 70,
-    "critics_vs_audience": "Unclear",
-    "gap_note": null,
-    "praises": [
-     "sensational period drama",
-     "aristocratic sobriety"
-    ],
-    "complaints": [
-     "limited representation"
-    ],
-    "buzz": "Medium",
-    "box_office_verdict": "not stated",
-    "summary": "A period drama praised for its setting but noted for potential inclusivity gaps.",
-    "unverified_dropped": [
-     "key"
-    ],
-    "analysed_at": "2026-12-03T05:37:05+00:00"
-   }
-  },
-  {
-   "key": "tv-279246",
-   "kind": "tv",
-   "tmdb_id": 279246,
-   "title": "The Remarried Empress",
-   "studio": "Disney+ originals",
-   "parent": "Disney",
-   "group": "Tracked companies",
-   "companies": [
-    "Disney+",
-    "Studio N",
-    "Beyond Story",
-    "Heavyweight",
-    "Disney Channel"
-   ],
-   "release_date": "2026-11-25",
-   "first_air_date": "2026-11-03",
-   "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/3x6c9ybt0762idyzIifUZeTD5MZ.jpg",
-   "overview": "Beloved Empress Navier rules the Eastern Empire alongside Emperor Sovieshu. But when Sovieshu falls for a runaway slave and demands a divorce, Navier will agree on one condition: that she's given approval to remarry rival Prince Heinrey of the Western Kingdom.",
-   "popularity": 508.6,
-   "tmdb_vote": 8.83,
-   "tmdb_votes": 192,
-   "imdb_id": "tt39325975",
-   "tmdb_url": "https://www.themoviedb.org/tv/279246",
-   "tmdb_reviews": [
-    {
-     "author": "Muhammad AYAZ",
-     "rating": 10.0,
-     "text": "The Remarried Empress (2026) – A Royal Tale of Betrayal, Revenge, and Love The Remarried Empress is a beautifully crafted Korean fantasy-romance drama that combines royal politics, emotional betrayal, romance, and palace intrigue into an engaging story. What makes this series particularly interesting is its strong female lead, Navier, whose dignity, intelligence, and determination make her a truly compelling character. The storyline becomes increasingly fascinating as love, jealousy, ambition, a",
-     "url": "https://www.themoviedb.org/review/6aefa16a929707bc6f57dbbf"
-    }
-   ],
-   "imdb_rating": null,
-   "imdb_votes": null,
-   "rt": null,
-   "metascore": null,
-   "box_office_usd": null,
-   "trade": [],
-   "input_hash": "28aad562f5ad",
-   "ai": {
-    "key": null,
-    "audience_sentiment": "Positive",
-    "audience_score": 90,
-    "critics_vs_audience": "Aligned",
-    "gap_note": null,
-    "praises": [
-     "beautifully crafted",
-     "strong female lead",
-     "engaging story"
-    ],
-    "complaints": [],
     "buzz": "High",
     "box_office_verdict": "not stated",
-    "summary": "A richly produced Korean fantasy‑romance praised for its lead and intrigue.",
+    "summary": "The Simpsons remains beloved but shows signs of aging, sparking mixed fan reactions.",
     "unverified_dropped": [
      "key"
     ],
-    "analysed_at": "2026-12-03T05:37:05+00:00"
+    "analysed_at": "2026-12-04T06:22:18+00:00"
    }
   },
   {
@@ -497,7 +502,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/ixcfyK7it6FjRM36Te4OdblAq4X.jpg",
    "overview": "The World's Fakest News Team tackle the biggest stories in news, politics and pop culture.",
-   "popularity": 436.2,
+   "popularity": 451.4,
    "tmdb_vote": 6.434,
    "tmdb_votes": 685,
    "imdb_id": "tt0115147",
@@ -512,152 +517,64 @@
    "input_hash": "17e87ca65d5e"
   },
   {
-   "key": "tv-1416",
+   "key": "tv-279246",
    "kind": "tv",
-   "tmdb_id": 1416,
-   "title": "Grey's Anatomy",
-   "studio": "ABC",
+   "tmdb_id": 279246,
+   "title": "The Remarried Empress",
+   "studio": "Disney+ originals",
    "parent": "Disney",
    "group": "Tracked companies",
    "companies": [
-    "ABC",
-    "The Mark Gordon Company",
-    "shondaland",
-    "ABC Studios",
-    "Touchstone Television"
+    "Disney+",
+    "Studio N",
+    "Beyond Story",
+    "Heavyweight",
+    "Disney Channel"
    ],
-   "release_date": "2026-11-19",
-   "first_air_date": "2005-03-27",
+   "release_date": "2026-11-25",
+   "first_air_date": "2026-11-03",
    "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/gO8Fo47KV1opiutRDdBS5jclTQB.jpg",
-   "overview": "Follows the personal and professional lives of a group of doctors at Seattle's Grey Sloan Memorial Hospital.",
-   "popularity": 418.5,
-   "tmdb_vote": 8.2,
-   "tmdb_votes": 11154,
-   "imdb_id": "tt0413573",
-   "tmdb_url": "https://www.themoviedb.org/tv/1416",
+   "poster": "https://image.tmdb.org/t/p/w342/3x6c9ybt0762idyzIifUZeTD5MZ.jpg",
+   "overview": "Beloved Empress Navier rules the Eastern Empire alongside Emperor Sovieshu. But when Sovieshu falls for a runaway slave and demands a divorce, Navier will agree on one condition: that she's given approval to remarry rival Prince Heinrey of the Western Kingdom.",
+   "popularity": 385.7,
+   "tmdb_vote": 8.831,
+   "tmdb_votes": 195,
+   "imdb_id": "tt39325975",
+   "tmdb_url": "https://www.themoviedb.org/tv/279246",
    "tmdb_reviews": [
     {
-     "author": "Heloisa",
-     "rating": 1.0,
-     "text": "Worst show ever. Shonda needs to stop right NOW.",
-     "url": "https://www.themoviedb.org/review/5e1d27a012b10e0014947f4d"
-    },
-    {
-     "author": "GenerationofSwine",
-     "rating": 1.0,
-     "text": "Yeah, it's like ER meets China Beach, and, as my dad classically said about China Beach \"I don't remember Vietnam being anything like that.\" It's really who is dating who in a hospital setting and we have seen both before in a myriad of different settings. Unfortunately, sexual tension is really all the tension here, it's the only source of actual drama. And after a season, it gets too much.",
-     "url": "https://www.themoviedb.org/review/63bf77e98efe7300a0e9f748"
-    },
-    {
-     "author": "neal1414",
-     "rating": null,
-     "text": "I agree it was good for like the first 10 season but it started going down hill after that",
-     "url": "https://www.themoviedb.org/review/67a008190d19f30ac19581ab"
-    }
-   ],
-   "imdb_rating": 7.6,
-   "imdb_votes": 378600.0,
-   "rt": null,
-   "metascore": null,
-   "box_office_usd": null,
-   "trade": [],
-   "input_hash": "cc8690ef8091",
-   "ai": {
-    "key": null,
-    "audience_sentiment": "Negative",
-    "audience_score": -80,
-    "critics_vs_audience": "Unclear",
-    "gap_note": null,
-    "praises": [],
-    "complaints": [
-     "Worst show ever",
-     "Sexual tension is the only drama",
-     "Decline after first seasons"
-    ],
-    "buzz": "Low",
-    "box_office_verdict": "not stated",
-    "summary": "Audience backlash focuses on poor writing and over‑reliance on romance.",
-    "unverified_dropped": [
-     "key"
-    ],
-    "analysed_at": "2026-12-03T05:37:31+00:00"
-   }
-  },
-  {
-   "key": "tv-247718",
-   "kind": "tv",
-   "tmdb_id": 247718,
-   "title": "MobLand",
-   "studio": "Paramount+ originals",
-   "parent": "WBD / Skydance",
-   "group": "Tracked companies",
-   "companies": [
-    "Paramount+",
-    "Paramount+",
-    "MTV Entertainment Studios",
-    "101 Studios",
-    "Toff Guy Films"
-   ],
-   "release_date": "2026-11-20",
-   "first_air_date": "2025-03-30",
-   "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/5Xc7WpWsgflfgEMoBlf9TmWhfbH.jpg",
-   "overview": "Two mob families clash in a war that threatens to topple empires and lives.",
-   "popularity": 346.2,
-   "tmdb_vote": 8.682,
-   "tmdb_votes": 1344,
-   "imdb_id": "tt31510819",
-   "tmdb_url": "https://www.themoviedb.org/tv/247718",
-   "tmdb_reviews": [
-    {
-     "author": "MovieGuys",
-     "rating": 7.0,
-     "text": "\"Mobland\" is a larger than life but nonetheless watchable, Brit crime drama. This series feels somewhat like a satire, of your British organised crime, figures.Its loud tones, predictable stereotypes and at times implausible plot twists, do tend to rob it, of certain, credibility. Tom Hardy is as brilliant as ever, in the role of the chief family enforcer, fixer, whilst Pierce Brosnan hands in a competent performance, as the family's patriarch. Helen Mirren, who, to be honest, has never much imp",
-     "url": "https://www.themoviedb.org/review/67eb2502b0a9ac74158bdda3"
-    },
-    {
-     "author": "mukundala",
-     "rating": 7.0,
-     "text": "Mobland is an entertaining gangster story. That's it. Nothing spectacular and nothing mediocre. With Guy Ritchie involved in the series there is indeed that classic many plots intermingling in the overall story treatment. One thing that stands out in this series is Pierce Brosnan's performance. Definitely not Tom Hardy's. Don't get fooled by the praise showered on Tom Hardy by his fanboys. Any third rate actor can do what Tom Hardy did in this series. He is a talented actor no doubt, but his per",
-     "url": "https://www.themoviedb.org/review/685cc44a4777e6c0c54951b3"
-    },
-    {
-     "author": "PeaceMeal",
+     "author": "Muhammad AYAZ",
      "rating": 10.0,
-     "text": "I'm not a fan of high violence or gang movies. Dexter, Breaking Bad, etc., aren't my thing. The trailer didn't motivate me either; it actually discouraged me. I gave it 15 minutes, but I couldn't stop watching. It's somewhat of a modern day Godfather and again the dynamic of the family and all the players pulls you in. I figured that it must be pretty good given the three A-list actors: Tom Hardy as Harry Da Souza, Pierce Brosnan as Conrad Harrigan and Helen Mirren as Maeve Harrigan. I burned th",
-     "url": "https://www.themoviedb.org/review/6af12ca3b0599317cdc70d43"
+     "text": "The Remarried Empress (2026) – A Royal Tale of Betrayal, Revenge, and Love The Remarried Empress is a beautifully crafted Korean fantasy-romance drama that combines royal politics, emotional betrayal, romance, and palace intrigue into an engaging story. What makes this series particularly interesting is its strong female lead, Navier, whose dignity, intelligence, and determination make her a truly compelling character. The storyline becomes increasingly fascinating as love, jealousy, ambition, a",
+     "url": "https://www.themoviedb.org/review/6aefa16a929707bc6f57dbbf"
     }
    ],
-   "imdb_rating": 8.3,
-   "imdb_votes": 147224.0,
+   "imdb_rating": null,
+   "imdb_votes": null,
    "rt": null,
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "c21a4bad2188",
+   "input_hash": "ae151ed87208",
    "ai": {
     "key": null,
     "audience_sentiment": "Positive",
-    "audience_score": 70,
+    "audience_score": 90,
     "critics_vs_audience": "Aligned",
     "gap_note": null,
     "praises": [
-     "strong performances",
-     "entertaining gangster story",
-     "Guy Ritchie style"
+     "beautifully crafted",
+     "strong female lead",
+     "engaging story"
     ],
-    "complaints": [
-     "predictable stereotypes",
-     "implausible twists"
-    ],
+    "complaints": [],
     "buzz": "High",
     "box_office_verdict": "not stated",
-    "summary": "Generally enjoyed for its cast and crime‑drama flair despite some cliché elements.",
+    "summary": "A richly produced Korean fantasy‑romance praised for its lead and intrigue.",
     "unverified_dropped": [
      "key"
     ],
-    "analysed_at": "2026-12-02T00:23:23+00:00"
+    "analysed_at": "2026-12-03T05:37:05+00:00"
    }
   },
   {
@@ -679,9 +596,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/y4fGncqELtnvRQuwSpuH8LncZqU.jpg",
    "overview": "From murder and espionage to terrorism and stolen submarines, a team of special agents investigates any crime that has any connection to Navy and Marine Corps personnel, regardless of rank or position.",
-   "popularity": 322.5,
-   "tmdb_vote": 7.603,
-   "tmdb_votes": 2633,
+   "popularity": 318.0,
+   "tmdb_vote": 7.604,
+   "tmdb_votes": 2634,
    "imdb_id": "tt0364845",
    "tmdb_url": "https://www.themoviedb.org/tv/4614",
    "tmdb_reviews": [
@@ -698,7 +615,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "6c05f2ca0770",
+   "input_hash": "48ede92b06a1",
    "ai": {
     "key": null,
     "audience_sentiment": "Negative",
@@ -713,11 +630,11 @@
     ],
     "buzz": "Low",
     "box_office_verdict": "not stated",
-    "summary": "Viewers find the new NCIS season overly bleak and formulaic.",
+    "summary": "Audience finds the show overly bleak and formulaic.",
     "unverified_dropped": [
      "key"
     ],
-    "analysed_at": "2026-11-30T17:27:37+00:00"
+    "analysed_at": "2026-12-04T06:22:44+00:00"
    }
   },
   {
@@ -755,6 +672,40 @@
    "input_hash": "afb53e9551f9"
   },
   {
+   "key": "tv-1433",
+   "kind": "tv",
+   "tmdb_id": 1433,
+   "title": "American Dad!",
+   "studio": "20th Century Studios",
+   "parent": "Disney",
+   "group": "Tracked companies",
+   "companies": [
+    "FOX",
+    "TBS",
+    "20th Century Fox Television",
+    "Underdog Productions",
+    "Fuzzy Door Productions"
+   ],
+   "release_date": "2026-09-13",
+   "first_air_date": "2005-02-06",
+   "upcoming": false,
+   "poster": "https://image.tmdb.org/t/p/w342/eb9sH2am9IUSQ8GhXTNAVoujk8W.jpg",
+   "overview": "The series focuses on an eccentric motley crew that is the Smith family and their three housemates: Father, husband, and breadwinner Stan Smith; his better half housewife, Francine Smith; their college-aged daughter, Hayley Smith; and their high-school-aged son, Steve Smith. Outside of the Smith fam",
+   "popularity": 248.4,
+   "tmdb_vote": 7.0,
+   "tmdb_votes": 2510,
+   "imdb_id": "tt0397306",
+   "tmdb_url": "https://www.themoviedb.org/tv/1433",
+   "tmdb_reviews": [],
+   "imdb_rating": 7.4,
+   "imdb_votes": 145904.0,
+   "rt": null,
+   "metascore": null,
+   "box_office_usd": null,
+   "trade": [],
+   "input_hash": "fcc165998959"
+  },
+  {
    "key": "movie-1003596",
    "kind": "movie",
    "tmdb_id": 1003596,
@@ -770,16 +721,24 @@
    "release_date": "2026-12-16",
    "first_air_date": null,
    "upcoming": true,
-   "poster": "https://image.tmdb.org/t/p/w342/sLYCyO58UvBuBtbHTQjPCCgJ4dG.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
    "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-   "popularity": 260.4,
+   "popularity": 271.5,
    "tmdb_vote": null,
    "tmdb_votes": 0,
    "imdb_id": "tt21357150",
    "tmdb_url": "https://www.themoviedb.org/movie/1003596",
    "tmdb_reviews": [],
-   "trade": [],
-   "input_hash": "1d253905c51f",
+   "trade": [
+    {
+     "title": "‘Avengers: Doomsday’: Robert Downey Jr. and Cast Amp Up Crowd With New Footage at Brazil Event",
+     "link": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-robert-downey-jr-new-footage-marvel-ccxp-1236769147/",
+     "source": "The Hollywood Reporter",
+     "published": "2026-12-03",
+     "snippet": "\"It's fun playing a bad guy,\" Downey told the raucous audience from the CCXP stage ahead of the Marvel film hitting theaters Dec. 18."
+    }
+   ],
+   "input_hash": "b021615785c8",
    "ai": {
     "key": null,
     "audience_sentiment": "Positive",
@@ -787,18 +746,17 @@
     "critics_vs_audience": "Unclear",
     "gap_note": null,
     "praises": [
-     "major X‑Men moment",
-     "Fantastic Four involvement",
-     "Captain America’s son revealed"
+     "new footage excitement",
+     "cast enthusiasm"
     ],
     "complaints": [],
     "buzz": "High",
     "box_office_verdict": "not stated",
-    "summary": "Anticipation is high as trailers tease major Marvel team‑ups and new characters.",
+    "summary": "Hype builds around the upcoming film with enthusiastic audience response.",
     "unverified_dropped": [
      "key"
     ],
-    "analysed_at": "2026-11-23T16:30:44+00:00"
+    "analysed_at": "2026-12-04T06:22:44+00:00"
    }
   },
   {
@@ -821,8 +779,8 @@
    "poster": "https://image.tmdb.org/t/p/w342/AdYr4DjOgXvDUMwu6vEhZy1Rnxk.jpg",
    "overview": "Follow a dysfunctional team of MI5 agents—and their obnoxious boss, the notorious Jackson Lamb—as they navigate the espionage world's smoke and mirrors to defend England from sinister forces.",
    "popularity": 982.4,
-   "tmdb_vote": 8.1,
-   "tmdb_votes": 1169,
+   "tmdb_vote": 8.092,
+   "tmdb_votes": 1170,
    "imdb_id": "tt5875444",
    "tmdb_url": "https://www.themoviedb.org/tv/95480",
    "tmdb_reviews": [
@@ -851,26 +809,26 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "664158308f8f",
+   "input_hash": "2f352b56ff28",
    "ai": {
     "key": null,
     "audience_sentiment": "Positive",
-    "audience_score": 80,
+    "audience_score": 85,
     "critics_vs_audience": "Aligned",
     "gap_note": null,
     "praises": [
      "great source material",
      "wonderful cast",
-     "gloriously grubby spycraft"
+     "twisty spy craft"
     ],
     "complaints": [],
     "buzz": "High",
     "box_office_verdict": "not stated",
-    "summary": "Widely praised as a smart, gritty spy thriller",
+    "summary": "Critics and viewers alike praise the show’s writing, cast and spy‑craft.",
     "unverified_dropped": [
      "key"
     ],
-    "analysed_at": "2026-12-02T00:23:49+00:00"
+    "analysed_at": "2026-12-04T06:22:44+00:00"
    }
   },
   {
@@ -891,7 +849,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/onSD9UXfJwrMXWhq7UY7hGF2S1h.jpg",
    "overview": "Bravo network executive Andy Cohen discusses pop culture topics with celebrities and reality show personalities.",
-   "popularity": 768.3,
+   "popularity": 768.5,
    "tmdb_vote": 4.942,
    "tmdb_votes": 103,
    "imdb_id": "tt2057880",
@@ -925,9 +883,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/7ah1WExcMkzbq7sARCTmcC23tBr.jpg",
    "overview": "The strongest vocalists from across the United states compete in a blockbusters vocal competition, the winner becomes “The Voice.” The show's innovative format features four stages of competition: the blind auditions, the battle rounds, the knockouts and, finally, the live performance shows.",
-   "popularity": 761.1,
-   "tmdb_vote": 5.9,
-   "tmdb_votes": 236,
+   "popularity": 634.3,
+   "tmdb_vote": 5.85,
+   "tmdb_votes": 237,
    "imdb_id": "tt1839337",
    "tmdb_url": "https://www.themoviedb.org/tv/37678",
    "tmdb_reviews": [],
@@ -937,7 +895,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "a67f97c43fdb"
+   "input_hash": "3125d18bf1b5"
   },
   {
    "key": "tv-59941",
@@ -953,13 +911,13 @@
     "Universal Television",
     "Electric Hot Dog"
    ],
-   "release_date": "2026-11-11",
+   "release_date": "2026-12-02",
    "first_air_date": "2014-02-17",
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/1N4o5PmmqhlVDrcdJ2RlCFWbLGX.jpg",
    "overview": "After Jay Leno's second retirement from the program, Jimmy Fallon stepped in as his permanent replacement. After 42 years in Los Angeles the program was brought back to New York.",
-   "popularity": 530.9,
-   "tmdb_vote": 5.792,
+   "popularity": 534.4,
+   "tmdb_vote": 5.8,
    "tmdb_votes": 407,
    "imdb_id": "tt3444938",
    "tmdb_url": "https://www.themoviedb.org/tv/59941",
@@ -977,7 +935,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "3caaca1e92f2",
+   "input_hash": "c2c00f769fa8",
    "ai": {
     "key": null,
     "audience_sentiment": "Negative",
@@ -1000,6 +958,66 @@
    }
   },
   {
+   "key": "tv-61818",
+   "kind": "tv",
+   "tmdb_id": 61818,
+   "title": "Late Night with Seth Meyers",
+   "studio": "NBC & Peacock",
+   "parent": "Comcast (NBCUniversal)",
+   "group": "Rest of industry",
+   "companies": [
+    "NBC",
+    "Universal Television",
+    "Sethmaker Shoemeyers Productions",
+    "Broadway Video"
+   ],
+   "release_date": "2026-11-23",
+   "first_air_date": "2014-02-25",
+   "upcoming": false,
+   "poster": "https://image.tmdb.org/t/p/w342/hZYQjSo7mHZ06w52mzfN8izFTwZ.jpg",
+   "overview": "Seth Meyers, who is \"Saturday Night Live's\" longest serving anchor on the show's wildly popular \"Weekend Update,\" takes over as host of NBC's \"Late Night\" — home to A-list celebrity guests, memorable comedy and the best in musical talent. As the Emmy Award-winning head writer for \"SNL,\" Meyers has e",
+   "popularity": 429.4,
+   "tmdb_vote": 5.113,
+   "tmdb_votes": 141,
+   "imdb_id": "tt3513388",
+   "tmdb_url": "https://www.themoviedb.org/tv/61818",
+   "tmdb_reviews": [
+    {
+     "author": "AshenArcanist",
+     "rating": 1.0,
+     "text": "From Letterman to Seth, Late Night has lost it's way. Seth is boring, predictable and just not funny or entertaining. Moreover, he's a poor interviewer who seems to do little to no research into his guests. It's all self-aggrandizement where he is the focus.",
+     "url": "https://www.themoviedb.org/review/65b10e78a3144001515a9088"
+    }
+   ],
+   "imdb_rating": 6.4,
+   "imdb_votes": 8773.0,
+   "rt": null,
+   "metascore": null,
+   "box_office_usd": null,
+   "trade": [],
+   "input_hash": "382a92aeadc9",
+   "ai": {
+    "key": null,
+    "audience_sentiment": "Negative",
+    "audience_score": -60,
+    "critics_vs_audience": "Unclear",
+    "gap_note": null,
+    "praises": [],
+    "complaints": [
+     "boring",
+     "predictable",
+     "poor interviewer"
+    ],
+    "buzz": "Low",
+    "box_office_verdict": "not stated",
+    "summary": "Viewers find the show unfunny and unfocused",
+    "unverified_dropped": [
+     "key"
+    ],
+    "analysed_at": "2026-12-04T06:23:10+00:00"
+   }
+  },
+  {
    "key": "tv-2734",
    "kind": "tv",
    "tmdb_id": 2734,
@@ -1014,12 +1032,12 @@
     "Studios USA",
     "Universal Media Studios"
    ],
-   "release_date": "2026-11-12",
+   "release_date": "2026-12-03",
    "first_air_date": "1999-09-20",
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg",
    "overview": "In the criminal justice system, sexually-based offenses are considered especially heinous. In New York City, the dedicated detectives who investigate these vicious felonies are members of an elite squad known as the Special Victims Unit. These are their stories.",
-   "popularity": 442.2,
+   "popularity": 399.9,
    "tmdb_vote": 8.0,
    "tmdb_votes": 4433,
    "imdb_id": "tt0203259",
@@ -1070,66 +1088,6 @@
    }
   },
   {
-   "key": "tv-61818",
-   "kind": "tv",
-   "tmdb_id": 61818,
-   "title": "Late Night with Seth Meyers",
-   "studio": "NBC & Peacock",
-   "parent": "Comcast (NBCUniversal)",
-   "group": "Rest of industry",
-   "companies": [
-    "NBC",
-    "Universal Television",
-    "Sethmaker Shoemeyers Productions",
-    "Broadway Video"
-   ],
-   "release_date": "2026-11-23",
-   "first_air_date": "2014-02-25",
-   "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/hZYQjSo7mHZ06w52mzfN8izFTwZ.jpg",
-   "overview": "Seth Meyers, who is \"Saturday Night Live's\" longest serving anchor on the show's wildly popular \"Weekend Update,\" takes over as host of NBC's \"Late Night\" — home to A-list celebrity guests, memorable comedy and the best in musical talent. As the Emmy Award-winning head writer for \"SNL,\" Meyers has e",
-   "popularity": 405.2,
-   "tmdb_vote": 5.1,
-   "tmdb_votes": 140,
-   "imdb_id": "tt3513388",
-   "tmdb_url": "https://www.themoviedb.org/tv/61818",
-   "tmdb_reviews": [
-    {
-     "author": "AshenArcanist",
-     "rating": 1.0,
-     "text": "From Letterman to Seth, Late Night has lost it's way. Seth is boring, predictable and just not funny or entertaining. Moreover, he's a poor interviewer who seems to do little to no research into his guests. It's all self-aggrandizement where he is the focus.",
-     "url": "https://www.themoviedb.org/review/65b10e78a3144001515a9088"
-    }
-   ],
-   "imdb_rating": 6.4,
-   "imdb_votes": 8773.0,
-   "rt": null,
-   "metascore": null,
-   "box_office_usd": null,
-   "trade": [],
-   "input_hash": "70a3174b782d",
-   "ai": {
-    "key": null,
-    "audience_sentiment": "Negative",
-    "audience_score": -60,
-    "critics_vs_audience": "Unclear",
-    "gap_note": null,
-    "praises": [],
-    "complaints": [
-     "boring",
-     "predictable",
-     "poor interviewer"
-    ],
-    "buzz": "Low",
-    "box_office_verdict": "not stated",
-    "summary": "Viewers find the show dull and unfocused, with weak interview style.",
-    "unverified_dropped": [
-     "key"
-    ],
-    "analysed_at": "2026-11-22T13:36:55+00:00"
-   }
-  },
-  {
    "key": "tv-549",
    "kind": "tv",
    "tmdb_id": 549,
@@ -1149,7 +1107,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/hmd2tEtjolLWpNLCTvXS2PO5VCi.jpg",
    "overview": "In cases ripped from the headlines, police investigate serious and often deadly crimes, weighing the evidence and questioning the suspects until someone is taken into custody. The district attorney's office then builds a case to convict the perpetrator by proving the person guilty beyond a reasonabl",
-   "popularity": 372.5,
+   "popularity": 379.8,
    "tmdb_vote": 7.3,
    "tmdb_votes": 744,
    "imdb_id": "tt0098844",
@@ -1222,6 +1180,37 @@
    }
   },
   {
+   "key": "tv-1871",
+   "kind": "tv",
+   "tmdb_id": 1871,
+   "title": "EastEnders",
+   "studio": "BBC One",
+   "parent": "BBC One",
+   "group": "Rest of industry",
+   "companies": [
+    "BBC One",
+    "BBC Studios Drama Productions"
+   ],
+   "release_date": "2026-11-30",
+   "first_air_date": "1985-02-19",
+   "upcoming": false,
+   "poster": "https://image.tmdb.org/t/p/w342/ETFWCToRFx45vNAsNexh31ufSE.jpg",
+   "overview": "The everyday lives of working-class residents of Albert Square, a traditional Victorian square of terrace houses surrounding a park in the East End of London's Walford borough.",
+   "popularity": 275.2,
+   "tmdb_vote": 4.4,
+   "tmdb_votes": 235,
+   "imdb_id": "tt0088512",
+   "tmdb_url": "https://www.themoviedb.org/tv/1871",
+   "tmdb_reviews": [],
+   "imdb_rating": 4.8,
+   "imdb_votes": 9375.0,
+   "rt": null,
+   "metascore": null,
+   "box_office_usd": null,
+   "trade": [],
+   "input_hash": "5267e8dc43d5"
+  },
+  {
    "key": "movie-1300968",
    "kind": "movie",
    "tmdb_id": 1300968,
@@ -1240,9 +1229,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
    "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-   "popularity": 264.3,
-   "tmdb_vote": 7.649,
-   "tmdb_votes": 537,
+   "popularity": 259.5,
+   "tmdb_vote": 7.659,
+   "tmdb_votes": 554,
    "imdb_id": "tt32558705",
    "tmdb_url": "https://www.themoviedb.org/movie/1300968",
    "tmdb_reviews": [
@@ -1277,93 +1266,29 @@
    "metascore": 56.0,
    "box_office_usd": 120000000.0,
    "trade": [],
-   "input_hash": "76383365cb43",
+   "input_hash": "907fbd9eaba2",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
-    "audience_score": 30,
+    "audience_score": 40,
     "critics_vs_audience": "Unclear",
     "gap_note": null,
     "praises": [
-     "good movie",
      "compelling lead",
-     "better than expected"
+     "better casting",
+     "haiku review"
     ],
     "complaints": [
-     "anniversary edition feels forced",
-     "some scenes stale"
+     "anniversary edition confusion"
     ],
     "buzz": "Medium",
     "box_office_verdict": "hit",
-    "summary": "Mixed reactions but solid box‑office performance",
+    "summary": "Audience enjoys the lead and casting, though some note uneven elements",
     "unverified_dropped": [
      "key"
     ],
-    "analysed_at": "2026-12-02T00:23:49+00:00"
+    "analysed_at": "2026-12-04T06:23:10+00:00"
    }
-  },
-  {
-   "key": "tv-1871",
-   "kind": "tv",
-   "tmdb_id": 1871,
-   "title": "EastEnders",
-   "studio": "BBC One",
-   "parent": "BBC One",
-   "group": "Rest of industry",
-   "companies": [
-    "BBC One",
-    "BBC Studios Drama Productions"
-   ],
-   "release_date": "2026-11-30",
-   "first_air_date": "1985-02-19",
-   "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/ETFWCToRFx45vNAsNexh31ufSE.jpg",
-   "overview": "The everyday lives of working-class residents of Albert Square, a traditional Victorian square of terrace houses surrounding a park in the East End of London's Walford borough.",
-   "popularity": 254.6,
-   "tmdb_vote": 4.4,
-   "tmdb_votes": 235,
-   "imdb_id": "tt0088512",
-   "tmdb_url": "https://www.themoviedb.org/tv/1871",
-   "tmdb_reviews": [],
-   "imdb_rating": 4.8,
-   "imdb_votes": 9375.0,
-   "rt": null,
-   "metascore": null,
-   "box_office_usd": null,
-   "trade": [],
-   "input_hash": "5267e8dc43d5"
-  },
-  {
-   "key": "tv-1877",
-   "kind": "tv",
-   "tmdb_id": 1877,
-   "title": "Phineas and Ferb",
-   "studio": "Disney XD",
-   "parent": "Disney XD",
-   "group": "Rest of industry",
-   "companies": [
-    "Disney XD",
-    "Disney Channel",
-    "Disney Television Animation"
-   ],
-   "release_date": "2026-10-06",
-   "first_air_date": "2007-08-17",
-   "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/g6TidT7be954rrzPPBTIXkSmfXj.jpg",
-   "overview": "Each day, two kindhearted suburban stepbrothers on summer vacation embark on some grand new project, which annoys their controlling sister, Candace, who tries to bust them. Meanwhile, their pet platypus plots against evil Dr. Doofenshmirtz.",
-   "popularity": 225.6,
-   "tmdb_vote": 7.888,
-   "tmdb_votes": 1103,
-   "imdb_id": "tt0852863",
-   "tmdb_url": "https://www.themoviedb.org/tv/1877",
-   "tmdb_reviews": [],
-   "imdb_rating": 8.1,
-   "imdb_votes": 69718.0,
-   "rt": null,
-   "metascore": null,
-   "box_office_usd": null,
-   "trade": [],
-   "input_hash": "7c0c3ec9d555"
   },
   {
    "key": "tv-65701",
@@ -1384,7 +1309,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/jMpBQr2aNOFAI6wsC47zsOG6qOh.jpg",
    "overview": "Two \"Internetainers\" (Rhett & Link) go far out and do the weirdest things, giving you a daily dose of casual comedy every Monday-Friday.",
-   "popularity": 222.9,
+   "popularity": 229.5,
    "tmdb_vote": 6.865,
    "tmdb_votes": 100,
    "imdb_id": "tt4087032",
@@ -1397,6 +1322,38 @@
    "box_office_usd": null,
    "trade": [],
    "input_hash": "c2439f5ef8b3"
+  },
+  {
+   "key": "tv-1877",
+   "kind": "tv",
+   "tmdb_id": 1877,
+   "title": "Phineas and Ferb",
+   "studio": "Disney XD",
+   "parent": "Disney XD",
+   "group": "Rest of industry",
+   "companies": [
+    "Disney XD",
+    "Disney Channel",
+    "Disney Television Animation"
+   ],
+   "release_date": "2026-10-06",
+   "first_air_date": "2007-08-17",
+   "upcoming": false,
+   "poster": "https://image.tmdb.org/t/p/w342/g6TidT7be954rrzPPBTIXkSmfXj.jpg",
+   "overview": "Each day, two kindhearted suburban stepbrothers on summer vacation embark on some grand new project, which annoys their controlling sister, Candace, who tries to bust them. Meanwhile, their pet platypus plots against evil Dr. Doofenshmirtz.",
+   "popularity": 225.6,
+   "tmdb_vote": 7.883,
+   "tmdb_votes": 1104,
+   "imdb_id": "tt0852863",
+   "tmdb_url": "https://www.themoviedb.org/tv/1877",
+   "tmdb_reviews": [],
+   "imdb_rating": 8.1,
+   "imdb_votes": 69718.0,
+   "rt": null,
+   "metascore": null,
+   "box_office_usd": null,
+   "trade": [],
+   "input_hash": "ca7cb4942bec"
   },
   {
    "key": "movie-1170608",
@@ -1415,7 +1372,7 @@
    "upcoming": true,
    "poster": "https://image.tmdb.org/t/p/w342/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
    "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of hi",
-   "popularity": 77.2,
+   "popularity": 88.2,
    "tmdb_vote": null,
    "tmdb_votes": 0,
    "imdb_id": "tt31378509",
@@ -1423,21 +1380,14 @@
    "tmdb_reviews": [],
    "trade": [
     {
-     "title": "‘Dune: Part Three’: First Reactions From the Premiere",
-     "link": "https://www.hollywoodreporter.com/movies/movie-news/dune-3-first-reactions-1236768321/",
-     "source": "The Hollywood Reporter",
+     "title": "AFI Awards: ‘Dune: Part Three,’ ‘Disclosure Day,’ ‘Cliff Booth,’ ‘Obsession’ Among Year’s Best Films",
+     "link": "https://www.indiewire.com/awards/results/afi-awards-2026-dune-cliff-booth-1235232878/",
+     "source": "IndieWire",
      "published": "2026-12-03",
-     "snippet": "The final chapter in Denis Villeneuve's epic 'Dune' trilogy opens in theaters Dec. 18."
-    },
-    {
-     "title": "‘Dune: Part Three’ World Premiere Photos: Zendaya, Timothée Chalamet, Florence Pugh and More Stun and Bid Franchise Goodbye",
-     "link": "https://variety.com/gallery/dune-three-premiere-photos-zendaya-timothee-chalamet/",
-     "source": "Variety",
-     "published": "2026-12-03",
-     "snippet": "Timothée Chalamet, Zendaya and the rest of the team behind “Dune: Part Three” stepped out Wednesday night at the TCL Chinese Theatre in Hollywood to debut the final chapter of the sprawling sci-fi franchise. Stars Chalamet and Zendaya were joined on the red carpet by director Denis Villeneuve and fellow cast members Jason Momoa, Florence […]"
+     "snippet": "AFI Special Awards went to \"La Bola Negra\" and \"You Can See Everything,\" while TV honorees include \"DTF St. Louis,\" \"East of Eden,\" and \"Widow's Bay.\""
     }
    ],
-   "input_hash": "b98df800d3a7",
+   "input_hash": "224795ac7839",
    "ai": {
     "key": null,
     "audience_sentiment": "Positive",
