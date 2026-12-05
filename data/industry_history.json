@@ -203,6 +203,10 @@
   {
    "date": "2026-12-04",
    "mood": "Mixed"
+  },
+  {
+   "date": "2026-12-05",
+   "mood": "Mixed"
   }
  ],
  "Publishing": [
@@ -408,6 +412,10 @@
   },
   {
    "date": "2026-12-04",
+   "mood": "Negative"
+  },
+  {
+   "date": "2026-12-05",
    "mood": "Negative"
   }
  ],
@@ -615,6 +623,10 @@
   {
    "date": "2026-12-04",
    "mood": "Mixed"
+  },
+  {
+   "date": "2026-12-05",
+   "mood": "Mixed"
   }
  ],
  "Gaming": [
@@ -820,6 +832,10 @@
   },
   {
    "date": "2026-12-04",
+   "mood": "Mixed"
+  },
+  {
+   "date": "2026-12-05",
    "mood": "Mixed"
   }
  ]
