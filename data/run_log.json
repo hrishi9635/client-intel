@@ -1,5 +1,17 @@
 [
  {
+  "started": "2026-12-06T14:42:31+00:00",
+  "part": "daily",
+  "steps": [
+   "audience pulse: 26 titles, 17 with AI notes",
+   "industry news: 478 stories"
+  ],
+  "errors": [],
+  "finished": "2026-12-06T14:45:53+00:00",
+  "ai_calls": 8,
+  "ai_tokens": 15068
+ },
+ {
   "started": "2026-12-06T07:58:28+00:00",
   "part": "results",
   "steps": [
@@ -656,24 +668,6 @@
    "yahoo Bally's: a period seems missing between 2025-09-30 and 2026-03-31"
   ],
   "finished": "2026-11-27T22:51:46+00:00",
-  "ai_calls": 0,
-  "ai_tokens": 0
- },
- {
-  "started": "2026-11-27T20:11:54+00:00",
-  "part": "results",
-  "steps": [
-   "market data for 10 listed companies",
-   "news updated",
-   "AI analysed: none",
-   "Wolters Kluwer: 0 documents from the company's results page",
-   "account updates written: none"
-  ],
-  "errors": [
-   "yahoo WBD / Skydance: a period seems missing between 2025-06-30 and 2026-03-31",
-   "yahoo Bally's: a period seems missing between 2025-09-30 and 2026-03-31"
-  ],
-  "finished": "2026-11-27T20:13:55+00:00",
   "ai_calls": 0,
   "ai_tokens": 0
  }
