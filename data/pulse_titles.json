@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T17:34:33+00:00",
+ "updated": "2026-12-08T17:13:01+00:00",
  "titles": [
   {
    "key": "tv-456",
@@ -21,9 +21,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
    "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to",
-   "popularity": 1349.5,
+   "popularity": 1280.6,
    "tmdb_vote": 8.03,
-   "tmdb_votes": 11227,
+   "tmdb_votes": 11231,
    "imdb_id": "tt0096697",
    "tmdb_url": "https://www.themoviedb.org/tv/456",
    "tmdb_reviews": [
@@ -57,46 +57,31 @@
    "rt": null,
    "metascore": null,
    "box_office_usd": null,
-   "trade": [
-    {
-     "title": "‘The Simpsons’ Sequel Movie Teaser Trailer Trolls ‘Avengers: Doomsday’",
-     "link": "https://www.hollywoodreporter.com/movies/movie-news/the-simpsons-movie-teaser-trailer-the-avengers-1236770895/",
-     "source": "The Hollywood Reporter",
-     "published": "2026-12-07",
-     "snippet": "The first footage from the first new 'Simpsons' movie in 20 years parodies 'The Avengers.'"
-    },
-    {
-     "title": "‘The Simpsons Movie 2’ Trailer Parodies ‘Avengers: Doomsday’ With Homer as Captain America, Reveals Title ‘The Simpsons vs. The Future’",
-     "link": "https://variety.com/2026/tv/news/simpsons-movie-2-trailer-avengers-doomsday-1236825406/",
-     "source": "Variety",
-     "published": "2026-12-07",
-     "snippet": "Simpsons, assemble! Homer and Bart Simpson spoof “Avengers: Doomsday” with the first trailer for “The Simpsons vs. The Future: The Movie,” releasing in theaters on Sept. 3 from Disney. Created by Matt Groening, “The Simpsons” holds the title of longest-running animated series and sitcom on television. Thirty-seven seasons of the show have aired on Fox, […]"
-    }
-   ],
-   "input_hash": "2b3423677866",
+   "trade": [],
+   "input_hash": "1c556afcf07e",
    "ai": {
     "key": null,
-    "audience_sentiment": "Positive",
-    "audience_score": 60,
+    "audience_sentiment": "Mixed",
+    "audience_score": 20,
     "critics_vs_audience": "Unclear",
     "gap_note": null,
     "praises": [
-     "fun family dynamics",
-     "nostalgic humor",
-     "relatable characters"
+     "fun",
+     "right amount of heart",
+     "relatable"
     ],
     "complaints": [
      "stale humor",
-     "not best season",
-     "occasional promo feel"
+     "past its use‑by date",
+     "forgotten"
     ],
-    "buzz": "High",
+    "buzz": "Medium",
     "box_office_verdict": "not stated",
-    "summary": "Fans enjoy the familiar humor and heart, though some find it past its prime.",
+    "summary": "Fans are split, noting both nostalgic charm and dated jokes.",
     "unverified_dropped": [
      "key"
     ],
-    "analysed_at": "2026-12-06T14:42:49+00:00"
+    "analysed_at": "2026-12-08T17:12:08+00:00"
    }
   },
   {
@@ -118,9 +103,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
    "overview": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the ",
-   "popularity": 1065.6,
-   "tmdb_vote": 7.224,
-   "tmdb_votes": 4202,
+   "popularity": 939.1,
+   "tmdb_vote": 7.222,
+   "tmdb_votes": 4205,
    "imdb_id": "tt7631058",
    "tmdb_url": "https://www.themoviedb.org/tv/84773",
    "tmdb_reviews": [
@@ -155,30 +140,30 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "174f26fd8a88",
+   "input_hash": "d7dc0e30837f",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
-    "audience_score": -10,
+    "audience_score": 0,
     "critics_vs_audience": "Unclear",
     "gap_note": null,
     "praises": [
-     "impressive visuals",
-     "great world building",
-     "talented cast"
+     "visually impressive",
+     "great HDR colors",
+     "rich world‑building"
     ],
     "complaints": [
-     "hollow adaptation",
-     "woke criticism",
-     "deviates from Tolkien"
+     "heinous abomination",
+     "hollow facsimile",
+     "woke"
     ],
     "buzz": "Medium",
     "box_office_verdict": "not stated",
-    "summary": "The show dazzles visually but divides fans over its faithfulness to Tolkien.",
+    "summary": "Viewers praise the visuals but criticize the adaptation’s fidelity.",
     "unverified_dropped": [
      "key"
     ],
-    "analysed_at": "2026-12-06T14:42:49+00:00"
+    "analysed_at": "2026-12-08T17:12:08+00:00"
    }
   },
   {
@@ -201,9 +186,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/70kTz0OmjjZe7zHvIDrq2iKW7PJ.jpg",
    "overview": "Starting over isn't easy, especially for small-town guy John Nolan who, after a life-altering incident, is pursuing his dream of being an LAPD officer. As the force's oldest rookie, he's met with skepticism from some higher-ups who see him as just a walking midlife crisis.",
-   "popularity": 905.1,
+   "popularity": 826.4,
    "tmdb_vote": 8.529,
-   "tmdb_votes": 3660,
+   "tmdb_votes": 3661,
    "imdb_id": "tt7587890",
    "tmdb_url": "https://www.themoviedb.org/tv/79744",
    "tmdb_reviews": [
@@ -238,7 +223,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "b6858f5ba9ee",
+   "input_hash": "2abaa1497eb1",
    "ai": {
     "key": null,
     "audience_sentiment": "Positive",
@@ -280,9 +265,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/gO8Fo47KV1opiutRDdBS5jclTQB.jpg",
    "overview": "Follows the personal and professional lives of a group of doctors at Seattle's Grey Sloan Memorial Hospital.",
-   "popularity": 884.0,
-   "tmdb_vote": 8.198,
-   "tmdb_votes": 11162,
+   "popularity": 805.9,
+   "tmdb_vote": 8.2,
+   "tmdb_votes": 11163,
    "imdb_id": "tt0413573",
    "tmdb_url": "https://www.themoviedb.org/tv/1416",
    "tmdb_reviews": [
@@ -311,28 +296,26 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "a3c50a02df70",
+   "input_hash": "79969c8625bd",
    "ai": {
     "key": null,
     "audience_sentiment": "Negative",
     "audience_score": -40,
     "critics_vs_audience": "Unclear",
     "gap_note": null,
-    "praises": [
-     "initial strong seasons"
-    ],
+    "praises": [],
     "complaints": [
-     "repetitive hospital drama",
-     "overused sexual tension",
-     "declining quality"
+     "worst show ever",
+     "sexual tension only",
+     "going downhill"
     ],
-    "buzz": "Medium",
+    "buzz": "Low",
     "box_office_verdict": "not stated",
-    "summary": "Longtime viewers feel the series has lost its edge after early success.",
+    "summary": "Audience reaction is largely negative, citing poor drama and decline.",
     "unverified_dropped": [
      "key"
     ],
-    "analysed_at": "2026-12-06T14:42:49+00:00"
+    "analysed_at": "2026-12-08T17:12:08+00:00"
    }
   },
   {
@@ -355,9 +338,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/yCkPLQ10qKIUgRBXmQVVMF1h96d.jpg",
    "overview": "An anthology horror drama series centering on different characters and locations, including a house with a murderous past, an asylum, a witch coven, a freak show, a hotel, a farmhouse in Roanoke, a cult, the apocalypse and a summer camp.",
-   "popularity": 793.2,
-   "tmdb_vote": 8.073,
-   "tmdb_votes": 6333,
+   "popularity": 717.9,
+   "tmdb_vote": 8.072,
+   "tmdb_votes": 6335,
    "imdb_id": "tt1844624",
    "tmdb_url": "https://www.themoviedb.org/tv/1413",
    "tmdb_reviews": [
@@ -380,25 +363,26 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "dd922888583a",
+   "input_hash": "c2e28105e5e9",
    "ai": {
     "key": null,
-    "audience_sentiment": "Positive",
-    "audience_score": 70,
+    "audience_sentiment": "Mixed",
+    "audience_score": 0,
     "critics_vs_audience": "Unclear",
     "gap_note": null,
     "praises": [
-     "thoughtful apocalyptic themes",
-     "fresh commentary on greed"
+     "thought‑provoking themes"
     ],
-    "complaints": [],
+    "complaints": [
+     "dark, bleak tone"
+    ],
     "buzz": "Medium",
     "box_office_verdict": "not stated",
-    "summary": "Viewers appreciate the show's thematic depth and timely social commentary.",
+    "summary": "The show elicits mixed reactions, praised for its ideas but noted for its grim atmosphere.",
     "unverified_dropped": [
      "key"
     ],
-    "analysed_at": "2026-12-06T14:43:15+00:00"
+    "analysed_at": "2026-12-08T17:12:35+00:00"
    }
   },
   {
@@ -421,9 +405,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/o0tMMK33JqmtpcWw0H41cEr9xQB.jpg",
    "overview": "Four egocentric friends run a neighborhood Irish pub in Philadelphia and try to find their way through the adult world of work and relationships. Unfortunately, their warped views and precarious judgments often lead them to trouble, creating a myriad of uncomfortable situations that usually only get",
-   "popularity": 654.5,
-   "tmdb_vote": 8.245,
-   "tmdb_votes": 1488,
+   "popularity": 585.2,
+   "tmdb_vote": 8.246,
+   "tmdb_votes": 1489,
    "imdb_id": "tt0472954",
    "tmdb_url": "https://www.themoviedb.org/tv/2710",
    "tmdb_reviews": [],
@@ -433,7 +417,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "ba12ae3df051"
+   "input_hash": "5a19bcfeca80"
   },
   {
    "key": "tv-81723",
@@ -449,13 +433,13 @@
     "HBO",
     "Neamo Film and Television"
    ],
-   "release_date": "2026-11-29",
+   "release_date": "2026-12-06",
    "first_air_date": "2022-01-24",
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/tdsuFe0JVLqjxfptElRA9YFJcUE.jpg",
    "overview": "It's 1882 and the Gilded Age is in full swing when Marian Brook moves in with her rigidly conventional aunts in New York City. With the help of Peggy Scott, an African-American woman masquerading as her maid, Marian gets caught up in the dazzling lives of her rich neighbors as she struggles to decid",
-   "popularity": 642.8,
-   "tmdb_vote": 7.732,
+   "popularity": 584.2,
+   "tmdb_vote": 7.7,
    "tmdb_votes": 315,
    "imdb_id": "tt4406178",
    "tmdb_url": "https://www.themoviedb.org/tv/81723",
@@ -473,7 +457,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "50ceaecf4310",
+   "input_hash": "fd9884041c0d",
    "ai": {
     "key": null,
     "audience_sentiment": "Positive",
@@ -515,7 +499,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/ixcfyK7it6FjRM36Te4OdblAq4X.jpg",
    "overview": "The World's Fakest News Team tackle the biggest stories in news, politics and pop culture.",
-   "popularity": 488.3,
+   "popularity": 513.0,
    "tmdb_vote": 6.428,
    "tmdb_votes": 686,
    "imdb_id": "tt0115147",
@@ -548,7 +532,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/y4fGncqELtnvRQuwSpuH8LncZqU.jpg",
    "overview": "From murder and espionage to terrorism and stolen submarines, a team of special agents investigates any crime that has any connection to Navy and Marine Corps personnel, regardless of rank or position.",
-   "popularity": 348.4,
+   "popularity": 369.5,
    "tmdb_vote": 7.605,
    "tmdb_votes": 2636,
    "imdb_id": "tt0364845",
@@ -609,7 +593,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/fstEe6RsyNyPUnMwNcL20iNl0nE.jpg",
    "overview": "A regularly scheduled, live, year-round program featuring some of the biggest WWE Superstars.",
-   "popularity": 315.0,
+   "popularity": 327.3,
    "tmdb_vote": 6.7,
    "tmdb_votes": 390,
    "imdb_id": "tt0185103",
@@ -643,7 +627,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/eb9sH2am9IUSQ8GhXTNAVoujk8W.jpg",
    "overview": "The series focuses on an eccentric motley crew that is the Smith family and their three housemates: Father, husband, and breadwinner Stan Smith; his better half housewife, Francine Smith; their college-aged daughter, Hayley Smith; and their high-school-aged son, Steve Smith. Outside of the Smith fam",
-   "popularity": 279.3,
+   "popularity": 288.0,
    "tmdb_vote": 7.026,
    "tmdb_votes": 2511,
    "imdb_id": "tt0397306",
@@ -675,7 +659,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/pEUNIxCMh2jFjUj7u09f4O5CcR4.jpg",
    "overview": "ABC Daytime's morning chatfest, currently featuring Whoopi Goldberg, Joy Behar, Sunny Hostin, Sara Haines, Alyssa Farah Griffin, and Ana Navarro discussing the most exciting events of the day. Hot topics in the news, the best experts in their field, celebrity interviews and general entertainment are",
-   "popularity": 245.5,
+   "popularity": 251.8,
    "tmdb_vote": 4.275,
    "tmdb_votes": 120,
    "imdb_id": "tt0123366",
@@ -734,48 +718,100 @@
    "upcoming": true,
    "poster": "https://image.tmdb.org/t/p/w342/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
    "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-   "popularity": 314.6,
+   "popularity": 332.1,
    "tmdb_vote": null,
    "tmdb_votes": 0,
    "imdb_id": "tt21357150",
    "tmdb_url": "https://www.themoviedb.org/movie/1003596",
    "tmdb_reviews": [],
-   "trade": [
-    {
-     "title": "‘The Simpsons’ Sequel Movie Teaser Trailer Trolls ‘Avengers: Doomsday’",
-     "link": "https://www.hollywoodreporter.com/movies/movie-news/the-simpsons-movie-teaser-trailer-the-avengers-1236770895/",
-     "source": "The Hollywood Reporter",
-     "published": "2026-12-07",
-     "snippet": "The first footage from the first new 'Simpsons' movie in 20 years parodies 'The Avengers.'"
-    },
-    {
-     "title": "‘The Simpsons Movie 2’ Trailer Parodies ‘Avengers: Doomsday’ With Homer as Captain America, Reveals Title ‘The Simpsons vs. The Future’",
-     "link": "https://variety.com/2026/tv/news/simpsons-movie-2-trailer-avengers-doomsday-1236825406/",
-     "source": "Variety",
-     "published": "2026-12-07",
-     "snippet": "Simpsons, assemble! Homer and Bart Simpson spoof “Avengers: Doomsday” with the first trailer for “The Simpsons vs. The Future: The Movie,” releasing in theaters on Sept. 3 from Disney. Created by Matt Groening, “The Simpsons” holds the title of longest-running animated series and sitcom on television. Thirty-seven seasons of the show have aired on Fox, […]"
-    }
-   ],
-   "input_hash": "6bf9556b1fb8",
+   "trade": [],
+   "input_hash": "1d253905c51f",
    "ai": {
     "key": null,
     "audience_sentiment": "Positive",
-    "audience_score": 80,
+    "audience_score": 50,
     "critics_vs_audience": "Unclear",
     "gap_note": null,
     "praises": [
-     "high franchise expectations",
-     "big‑scale action",
-     "star‑studded cast"
+     "high anticipation"
     ],
     "complaints": [],
-    "buzz": "High",
+    "buzz": "Medium",
     "box_office_verdict": "not stated",
-    "summary": "Anticipation is strong for the next Marvel blockbuster.",
+    "summary": "Fans look forward to the Marvel entry, expecting strong interest despite no reviews yet.",
     "unverified_dropped": [
      "key"
     ],
-    "analysed_at": "2026-12-06T14:43:15+00:00"
+    "analysed_at": "2026-12-08T17:12:35+00:00"
+   }
+  },
+  {
+   "key": "tv-2734",
+   "kind": "tv",
+   "tmdb_id": 2734,
+   "title": "Law & Order: Special Victims Unit",
+   "studio": "NBC & Peacock",
+   "parent": "Comcast (NBCUniversal)",
+   "group": "Rest of industry",
+   "companies": [
+    "NBC",
+    "Wolf Entertainment",
+    "Universal Television",
+    "Studios USA",
+    "Universal Media Studios"
+   ],
+   "release_date": "2026-12-03",
+   "first_air_date": "1999-09-20",
+   "upcoming": false,
+   "poster": "https://image.tmdb.org/t/p/w342/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg",
+   "overview": "In the criminal justice system, sexually-based offenses are considered especially heinous. In New York City, the dedicated detectives who investigate these vicious felonies are members of an elite squad known as the Special Victims Unit. These are their stories.",
+   "popularity": 6038.5,
+   "tmdb_vote": 7.96,
+   "tmdb_votes": 4439,
+   "imdb_id": "tt0203259",
+   "tmdb_url": "https://www.themoviedb.org/tv/2734",
+   "tmdb_reviews": [
+    {
+     "author": "MovieGuys",
+     "rating": 3.0,
+     "text": "This series is a poster child for the way the US wants the world, to perceive its justice system. Hard working, earnest police, backed by an imperfect but mostly well meaning, justice system. Of course, if you look behind the veil nothing could be further from the truth. The justice system and not just in the US, mind you is abusive and broken. More often than not failing victims and on a certain level, criminals, who often started out as victims of its indifference and outright cruelty. I find ",
+     "url": "https://www.themoviedb.org/review/66c1325eecbb1915cc898af9"
+    },
+    {
+     "author": "Nicki",
+     "rating": 9.0,
+     "text": "**26 SEASONS** there's a reason SVU is the longest-running primetime live-action series on American television. Every year this show is a must watch. The storylines are compelling and the actors are usually current, former or up-and-coming stars. Some \"fans\" have complained about the changing of cast members but I think it's what keeps the show fresh. Hoping for many more seasons with Benson to come.",
+     "url": "https://www.themoviedb.org/review/6708dd1b8d487f6541286af6"
+    }
+   ],
+   "imdb_rating": 8.1,
+   "imdb_votes": 147907.0,
+   "rt": null,
+   "metascore": null,
+   "box_office_usd": null,
+   "trade": [],
+   "input_hash": "b389101cd56a",
+   "ai": {
+    "key": null,
+    "audience_sentiment": "Mixed",
+    "audience_score": 0,
+    "critics_vs_audience": "Unclear",
+    "gap_note": null,
+    "praises": [
+     "compelling storylines",
+     "fresh cast changes"
+    ],
+    "complaints": [
+     "portrayal of justice system",
+     "cast turnover concerns"
+    ],
+    "buzz": "High",
+    "box_office_verdict": "not stated",
+    "summary": "Fans are divided, praising longevity and story while noting concerns about tone and cast shifts.",
+    "unverified_dropped": [
+     "key"
+    ],
+    "analysed_at": "2026-12-07T17:34:33+00:00"
    }
   },
   {
@@ -796,7 +832,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/onSD9UXfJwrMXWhq7UY7hGF2S1h.jpg",
    "overview": "Bravo network executive Andy Cohen discusses pop culture topics with celebrities and reality show personalities.",
-   "popularity": 802.5,
+   "popularity": 853.8,
    "tmdb_vote": 4.913,
    "tmdb_votes": 104,
    "imdb_id": "tt2057880",
@@ -829,9 +865,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/AdYr4DjOgXvDUMwu6vEhZy1Rnxk.jpg",
    "overview": "Follow a dysfunctional team of MI5 agents—and their obnoxious boss, the notorious Jackson Lamb—as they navigate the espionage world's smoke and mirrors to defend England from sinister forces.",
-   "popularity": 696.6,
-   "tmdb_vote": 8.093,
-   "tmdb_votes": 1179,
+   "popularity": 627.7,
+   "tmdb_vote": 8.096,
+   "tmdb_votes": 1183,
    "imdb_id": "tt5875444",
    "tmdb_url": "https://www.themoviedb.org/tv/95480",
    "tmdb_reviews": [
@@ -860,26 +896,26 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "a11c4845c2ff",
+   "input_hash": "396e86591076",
    "ai": {
     "key": null,
     "audience_sentiment": "Positive",
-    "audience_score": 85,
-    "critics_vs_audience": "Unclear",
+    "audience_score": 80,
+    "critics_vs_audience": "Aligned",
     "gap_note": null,
     "praises": [
-     "great source material",
-     "wonderful cast",
-     "smart writing"
+     "sharp spycraft",
+     "strong cast",
+     "witty writing"
     ],
     "complaints": [],
-    "buzz": "Medium",
+    "buzz": "High",
     "box_office_verdict": "not stated",
-    "summary": "Widely praised as a smart, gritty spy thriller",
+    "summary": "Critics and audiences alike praise the series for its clever storytelling and standout performances.",
     "unverified_dropped": [
      "key"
     ],
-    "analysed_at": "2026-12-06T14:43:41+00:00"
+    "analysed_at": "2026-12-08T17:12:35+00:00"
    }
   },
   {
@@ -901,7 +937,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/1N4o5PmmqhlVDrcdJ2RlCFWbLGX.jpg",
    "overview": "After Jay Leno's second retirement from the program, Jimmy Fallon stepped in as his permanent replacement. After 42 years in Los Angeles the program was brought back to New York.",
-   "popularity": 589.4,
+   "popularity": 606.2,
    "tmdb_vote": 5.786,
    "tmdb_votes": 409,
    "imdb_id": "tt3444938",
@@ -961,7 +997,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/hZYQjSo7mHZ06w52mzfN8izFTwZ.jpg",
    "overview": "Seth Meyers, who is \"Saturday Night Live's\" longest serving anchor on the show's wildly popular \"Weekend Update,\" takes over as host of NBC's \"Late Night\" — home to A-list celebrity guests, memorable comedy and the best in musical talent. As the Emmy Award-winning head writer for \"SNL,\" Meyers has e",
-   "popularity": 471.8,
+   "popularity": 493.3,
    "tmdb_vote": 5.092,
    "tmdb_votes": 142,
    "imdb_id": "tt3513388",
@@ -1022,9 +1058,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/hmd2tEtjolLWpNLCTvXS2PO5VCi.jpg",
    "overview": "In cases ripped from the headlines, police investigate serious and often deadly crimes, weighing the evidence and questioning the suspects until someone is taken into custody. The district attorney's office then builds a case to convict the perpetrator by proving the person guilty beyond a reasonabl",
-   "popularity": 437.2,
-   "tmdb_vote": 7.273,
-   "tmdb_votes": 747,
+   "popularity": 456.8,
+   "tmdb_vote": 7.275,
+   "tmdb_votes": 748,
    "imdb_id": "tt0098844",
    "tmdb_url": "https://www.themoviedb.org/tv/549",
    "tmdb_reviews": [],
@@ -1034,7 +1070,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "7b9901dfa42a",
+   "input_hash": "05b60f4442f0",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
@@ -1053,72 +1089,83 @@
    }
   },
   {
-   "key": "tv-2734",
-   "kind": "tv",
-   "tmdb_id": 2734,
-   "title": "Law & Order: Special Victims Unit",
-   "studio": "NBC & Peacock",
+   "key": "movie-1368337",
+   "kind": "movie",
+   "tmdb_id": 1368337,
+   "title": "The Odyssey",
+   "studio": "Universal Pictures",
    "parent": "Comcast (NBCUniversal)",
    "group": "Rest of industry",
    "companies": [
-    "NBC",
-    "Wolf Entertainment",
-    "Universal Television",
-    "Studios USA",
-    "Universal Media Studios"
+    "Universal Pictures",
+    "Syncopy"
    ],
-   "release_date": "2026-12-03",
-   "first_air_date": "1999-09-20",
+   "release_date": "2026-07-15",
+   "first_air_date": null,
    "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg",
-   "overview": "In the criminal justice system, sexually-based offenses are considered especially heinous. In New York City, the dedicated detectives who investigate these vicious felonies are members of an elite squad known as the Special Victims Unit. These are their stories.",
-   "popularity": 434.5,
-   "tmdb_vote": 7.961,
-   "tmdb_votes": 4436,
-   "imdb_id": "tt0203259",
-   "tmdb_url": "https://www.themoviedb.org/tv/2734",
+   "poster": "https://image.tmdb.org/t/p/w342/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+   "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
+   "popularity": 419.9,
+   "tmdb_vote": 8.043,
+   "tmdb_votes": 5911,
+   "imdb_id": "tt33764258",
+   "tmdb_url": "https://www.themoviedb.org/movie/1368337",
    "tmdb_reviews": [
     {
      "author": "MovieGuys",
-     "rating": 3.0,
-     "text": "This series is a poster child for the way the US wants the world, to perceive its justice system. Hard working, earnest police, backed by an imperfect but mostly well meaning, justice system. Of course, if you look behind the veil nothing could be further from the truth. The justice system and not just in the US, mind you is abusive and broken. More often than not failing victims and on a certain level, criminals, who often started out as victims of its indifference and outright cruelty. I find ",
-     "url": "https://www.themoviedb.org/review/66c1325eecbb1915cc898af9"
+     "rating": 4.0,
+     "text": "Monty Python couldn't improve on this. Suffice to say, someone doesn't know their classical Greek history/mythology too well. They have excavated remains from the site of Troy and undertaken facial recreations. Would it surprise anyone to know they look Greek? Would it surprise anyone, too, to know the main figures of Homer's work, are described clearly, as Greek? Upsides include reasonable if at times miscast acting, great sets, okay action and top locations. In summary, I wonder what actual Gr",
+     "url": "https://www.themoviedb.org/review/6a55abb707cf27ca7fcf26ba"
     },
     {
-     "author": "Nicki",
-     "rating": 9.0,
-     "text": "**26 SEASONS** there's a reason SVU is the longest-running primetime live-action series on American television. Every year this show is a must watch. The storylines are compelling and the actors are usually current, former or up-and-coming stars. Some \"fans\" have complained about the changing of cast members but I think it's what keeps the show fresh. Hoping for many more seasons with Benson to come.",
-     "url": "https://www.themoviedb.org/review/6708dd1b8d487f6541286af6"
+     "author": "Manuel São Bento",
+     "rating": 10.0,
+     "text": "Check out my full review @ https://www.manuelsbento.com/the-odyssey-2026-christopher-nolans-most-faithful-epic-is-also-his-most-ambitious-one/ Rating: A+ (updated after second viewing) THE ODYSSEY is a maximalist, deeply faithful adaptation of Homer's poem that somehow ends on a quiet, contemplative note despite everything it throws at you along the way. Completely unafraid of its own scale and scope, it's ten years of war, myth, and horror (!) woven into the story so tightly that the whole thin",
+     "url": "https://www.themoviedb.org/review/6a57bb188acab94fa30511d1"
+    },
+    {
+     "author": "AlphaLucifer",
+     "rating": 1.0,
+     "text": "The hype was massive, the crowd was packed, but the boredom in the theatre at the end credits said it all. A 172-minute film felt like it was a 6+ hour watch. This isn’t a respectful adaptation of Homer’s epic; it’s a bloated, self-important disaster that butchers the source material, erases Greek identity, and rams woke DEI nonsense down your throat while delivering some of the worst big-name acting I’ve seen in years. Right from the opener, it was clear Nolan had zero interest in Homer’s actua",
+     "url": "https://www.themoviedb.org/review/6a5a45359163f0f6e3b855d8"
+    },
+    {
+     "author": "jwtx",
+     "rating": null,
+     "text": "This has to be the best movie theater experience I’ve ever had. I unfortunately couldn’t see it in 70MM IMAX as Houston doesn’t have one and didn’t want to drive to San Antonio. I watched it in standard IMAX at Regal Lonestar 12 minutes from home. I’m a Nolan fan but not everything he’s done has been great. The passing in this movie is amazing. I was waiting for a slow part in the movie to go the bathroom but it just kept going and kept you hooked. I’ve seen all the negative reactions of this fi",
+     "url": "https://www.themoviedb.org/review/6a5b38243e980640f259175c"
     }
    ],
-   "imdb_rating": 8.1,
-   "imdb_votes": 147907.0,
-   "rt": null,
-   "metascore": null,
-   "box_office_usd": null,
+   "imdb_rating": 8.4,
+   "imdb_votes": 544815.0,
+   "rt": 94.0,
+   "metascore": 88.0,
+   "box_office_usd": 625595435.0,
    "trade": [],
-   "input_hash": "94dab35b4067",
+   "input_hash": "4441700e6d90",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
-    "audience_score": 0,
+    "audience_score": -20,
     "critics_vs_audience": "Unclear",
-    "gap_note": null,
+    "gap_note": "",
     "praises": [
-     "compelling storylines",
-     "fresh cast changes"
+     "faithful adaptation",
+     "maximalist epic",
+     "amazing visual passing"
     ],
     "complaints": [
-     "portrayal of justice system",
-     "cast turnover concerns"
+     "bloated runtime",
+     "woke DEI nonsense",
+     "boredom at end"
     ],
     "buzz": "High",
-    "box_office_verdict": "not stated",
-    "summary": "Fans are divided, praising longevity and story while noting concerns about tone and cast shifts.",
+    "box_office_verdict": "hit",
+    "summary": "Audience reaction is split despite strong box‑office performance.",
     "unverified_dropped": [
      "key"
     ],
-    "analysed_at": "2026-12-07T17:34:33+00:00"
+    "analysed_at": "2026-12-08T17:13:01+00:00"
    }
   },
   {
@@ -1133,13 +1180,13 @@
     "ITV1",
     "ITV Studios"
    ],
-   "release_date": "2026-10-30",
+   "release_date": "2026-12-07",
    "first_air_date": "1960-12-09",
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/5x1HXqYqPyYw7oc7Isu1lvVmwRP.jpg",
    "overview": "The residents of Coronation Street are ordinary, working-class people, and the show follows them through regular social and family interactions at home, in the workplace, and in their local pub, the Rovers Return Inn. Britain's longest-running soap.",
-   "popularity": 330.0,
-   "tmdb_vote": 5.303,
+   "popularity": 328.6,
+   "tmdb_vote": 5.3,
    "tmdb_votes": 122,
    "imdb_id": "tt0053494",
    "tmdb_url": "https://www.themoviedb.org/tv/291",
@@ -1157,27 +1204,29 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "b90b452236aa",
+   "input_hash": "fd12ab2dfcde",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
-    "audience_score": 20,
+    "audience_score": -30,
     "critics_vs_audience": "Unclear",
-    "gap_note": null,
+    "gap_note": "",
     "praises": [
-     "realistic drama",
-     "liked cast"
+     "realistic tone",
+     "balanced humor and drama",
+     "well‑liked cast"
     ],
     "complaints": [
-     "decline in recent decades"
+     "decline over recent decades",
+     "lower current ratings"
     ],
     "buzz": "Medium",
     "box_office_verdict": "not stated",
-    "summary": "A classic soap praised for realism and cast but noted to have lost some spark in recent years.",
+    "summary": "Viewers recall classic strengths but note a drop in recent quality.",
     "unverified_dropped": [
      "key"
     ],
-    "analysed_at": "2026-12-06T14:44:07+00:00"
+    "analysed_at": "2026-12-08T17:13:01+00:00"
    }
   },
   {
@@ -1200,7 +1249,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/7ah1WExcMkzbq7sARCTmcC23tBr.jpg",
    "overview": "The strongest vocalists from across the United states compete in a blockbusters vocal competition, the winner becomes “The Voice.” The show's innovative format features four stages of competition: the blind auditions, the battle rounds, the knockouts and, finally, the live performance shows.",
-   "popularity": 323.1,
+   "popularity": 294.3,
    "tmdb_vote": 5.85,
    "tmdb_votes": 237,
    "imdb_id": "tt1839337",
@@ -1231,7 +1280,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/ETFWCToRFx45vNAsNexh31ufSE.jpg",
    "overview": "The everyday lives of working-class residents of Albert Square, a traditional Victorian square of terrace houses surrounding a park in the East End of London's Walford borough.",
-   "popularity": 275.5,
+   "popularity": 277.0,
    "tmdb_vote": 4.357,
    "tmdb_votes": 235,
    "imdb_id": "tt0088512",
@@ -1264,7 +1313,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/jMpBQr2aNOFAI6wsC47zsOG6qOh.jpg",
    "overview": "Two \"Internetainers\" (Rhett & Link) go far out and do the weirdest things, giving you a daily dose of casual comedy every Monday-Friday.",
-   "popularity": 254.1,
+   "popularity": 260.1,
    "tmdb_vote": 6.865,
    "tmdb_votes": 100,
    "imdb_id": "tt4087032",
@@ -1298,7 +1347,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/11rWvQOEZBouD7wet0sWHwu7NDs.jpg",
    "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
-   "popularity": 243.3,
+   "popularity": 257.9,
    "tmdb_vote": 6.9,
    "tmdb_votes": 171,
    "imdb_id": "tt0159881",
@@ -1311,87 +1360,6 @@
    "box_office_usd": null,
    "trade": [],
    "input_hash": "89fdbc24ed25"
-  },
-  {
-   "key": "movie-1300968",
-   "kind": "movie",
-   "tmdb_id": 1300968,
-   "title": "The Hunger Games: Sunrise on the Reaping",
-   "studio": "Lionsgate",
-   "parent": "Lionsgate",
-   "group": "Rest of industry",
-   "companies": [
-    "Lionsgate",
-    "Color Force",
-    "about:blank",
-    "Studio Babelsberg"
-   ],
-   "release_date": "2026-11-18",
-   "first_air_date": null,
-   "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-   "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-   "popularity": 237.7,
-   "tmdb_vote": 7.6,
-   "tmdb_votes": 625,
-   "imdb_id": "tt32558705",
-   "tmdb_url": "https://www.themoviedb.org/movie/1300968",
-   "tmdb_reviews": [
-    {
-     "author": "Manuel São Bento",
-     "rating": 7.0,
-     "text": "Check out my full review @ https://movieswetextedabout.com/the-hunger-games-sunrise-on-the-reaping-movie-review-joseph-zada-gives-haymitch-the-story-he-deserved/ Rating: B+ THE HUNGER GAMES: SUNRISE ON THE REAPING is my second favorite film in the franchise. Joseph Zada is extremely compelling in his first big lead, and the story finally turns Haymitch from a familiar archetype into a complex, tragic, oddly inspiring character. Mckenna Grace, Glenn Close, Jesse Plemons, and Kieran Culkin lead a ",
-     "url": "https://www.themoviedb.org/review/6afc5e34b26d578ceab68f4c"
-    },
-    {
-     "author": "phuccuongnguyen",
-     "rating": 10.0,
-     "text": "Good movie! Good movie! Good movie! Good movie! Good movie! Good movie!Good movie!Good movie!Good movie!",
-     "url": "https://www.themoviedb.org/review/6afea561c3e648bd1ec568b3"
-    },
-    {
-     "author": "CinemaSerf",
-     "rating": 6.0,
-     "text": "You know that old saying about no good deed going unpunished, well rarely can that be more applicable than to poor old \"Haymitch\" (Joseph Zada) whose intervention at the selection for the 50th Hunger games sees him on that train en route to the Capitol arena and, we assume, certain death! This is one of those anniversary editions so there are two couples from each district taking place and so there's even more scope for murder and mayhem. Surprisingly, he finds that there is much more cohesion a",
-     "url": "https://www.themoviedb.org/review/6b005da1b14149a8cfeb3ec0"
-    },
-    {
-     "author": "ianrathbone",
-     "rating": 8.0,
-     "text": "Film Review Haiku Ending known, still held / Good casting, all round / A better one, if honest #filmreviewhaiku",
-     "url": "https://www.themoviedb.org/review/6b056ac06f6559ec30c6e5fc"
-    }
-   ],
-   "imdb_rating": 7.6,
-   "imdb_votes": 22802.0,
-   "rt": 67.0,
-   "metascore": 56.0,
-   "box_office_usd": 120000000.0,
-   "trade": [],
-   "input_hash": "1969725701a7",
-   "ai": {
-    "key": null,
-    "audience_sentiment": "Positive",
-    "audience_score": 40,
-    "critics_vs_audience": "Audience higher",
-    "gap_note": "Metascore moderate",
-    "praises": [
-     "compelling lead",
-     "good casting",
-     "anniversary feel"
-    ],
-    "complaints": [
-     "risk of death plot",
-     "mixed reviews"
-    ],
-    "buzz": "High",
-    "box_office_verdict": "hit",
-    "summary": "Fans enjoy the compelling lead and nostalgic elements, despite mixed critical scores, and the film performed strongly at the box office.",
-    "unverified_dropped": [
-     "key"
-    ],
-    "analysed_at": "2026-12-06T14:44:07+00:00"
-   }
   },
   {
    "key": "movie-1170608",
@@ -1410,22 +1378,14 @@
    "upcoming": true,
    "poster": "https://image.tmdb.org/t/p/w342/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
    "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of hi",
-   "popularity": 106.5,
+   "popularity": 111.0,
    "tmdb_vote": null,
    "tmdb_votes": 0,
    "imdb_id": "tt31378509",
    "tmdb_url": "https://www.themoviedb.org/movie/1170608",
    "tmdb_reviews": [],
-   "trade": [
-    {
-     "title": "How the Golden Globe Nominations Will Impact the Oscars: ‘The Odyssey’ Dominates with Nine, ‘Dune: Part Three’ Scores One",
-     "link": "https://www.indiewire.com/awards/consider-this/golden-globes-nominations-impact-oscars-1235233623/",
-     "source": "IndieWire",
-     "published": "2026-12-07",
-     "snippet": "452 voters worldwide made their choices, from Comedy actors Julianne Moore (\"The Debut\") and John Malkovich (\"Wild Horse Nine\") to surprise Comedy contender Yura Borisov (\"Artificial\")."
-    }
-   ],
-   "input_hash": "1722018e8d93",
+   "trade": [],
+   "input_hash": "1d253905c51f",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
