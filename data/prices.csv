@@ -1,6 +1,4 @@
 date,company,close
-2025-12-04,Disney,103.9646
-2025-12-05,Disney,103.797
 2025-12-08,Disney,106.0937
 2025-12-09,Disney,105.4924
 2025-12-10,Disney,107.2766
@@ -251,8 +249,7 @@ date,company,close
 2026-12-02,Disney,131.35
 2026-12-03,Disney,129.95
 2026-12-04,Disney,130.03
-2025-12-04,WBD / Skydance,14.5501
-2025-12-05,WBD / Skydance,13.1265
+2026-12-07,Disney,132.94
 2025-12-08,WBD / Skydance,14.3047
 2025-12-09,WBD / Skydance,14.3734
 2025-12-10,WBD / Skydance,14.4519
@@ -363,9 +360,9 @@ date,company,close
 2026-05-13,WBD / Skydance,10.3721
 2026-05-14,WBD / Skydance,10.0154
 2026-05-15,WBD / Skydance,9.7975
-2026-05-18,WBD / Skydance,9.7281
+2026-05-18,WBD / Skydance,9.7282
 2026-05-19,WBD / Skydance,9.8074
-2026-05-20,WBD / Skydance,10.0353
+2026-05-20,WBD / Skydance,10.0352
 2026-05-21,WBD / Skydance,10.1838
 2026-05-22,WBD / Skydance,10.3622
 2026-05-26,WBD / Skydance,10.273
@@ -503,6 +500,7 @@ date,company,close
 2026-12-02,WBD / Skydance,6.43
 2026-12-03,WBD / Skydance,6.38
 2026-12-04,WBD / Skydance,6.41
+2026-12-07,WBD / Skydance,6.44
 2025-12-15,Versant,44.188
 2025-12-16,Versant,45.9304
 2025-12-17,Versant,45.7465
@@ -748,8 +746,7 @@ date,company,close
 2026-12-02,Versant,35.39
 2026-12-03,Versant,34.68
 2026-12-04,Versant,35.19
-2025-12-04,Caesars,22.94
-2025-12-05,Caesars,23.24
+2026-12-07,Versant,35.84
 2025-12-08,Caesars,23.76
 2025-12-09,Caesars,23.29
 2025-12-10,Caesars,23.48
@@ -1000,8 +997,7 @@ date,company,close
 2026-12-02,Caesars,29.27
 2026-12-03,Caesars,29.25
 2026-12-04,Caesars,29.37
-2025-12-04,Bally's,17.61
-2025-12-05,Bally's,17.19
+2026-12-07,Caesars,29.45
 2025-12-08,Bally's,15.98
 2025-12-09,Bally's,15.17
 2025-12-10,Bally's,15.36
@@ -1252,6 +1248,7 @@ date,company,close
 2026-12-02,Bally's,9.02
 2026-12-03,Bally's,9.41
 2026-12-04,Bally's,9.72
+2026-12-07,Bally's,8.92
 2025-12-08,Light & Wonder,150.95
 2025-12-09,Light & Wonder,150.94
 2025-12-10,Light & Wonder,152.5
@@ -1506,8 +1503,7 @@ date,company,close
 2026-12-03,Light & Wonder,123.4
 2026-12-04,Light & Wonder,124.1
 2026-12-07,Light & Wonder,125.12
-2025-12-04,Brightstar (IGT),13.8744
-2025-12-05,Brightstar (IGT),13.7641
+2026-12-08,Light & Wonder,126.88
 2025-12-08,Brightstar (IGT),13.6906
 2025-12-09,Brightstar (IGT),14.0582
 2025-12-10,Brightstar (IGT),14.2603
@@ -1758,6 +1754,9 @@ date,company,close
 2026-12-02,Brightstar (IGT),8.46
 2026-12-03,Brightstar (IGT),8.6
 2026-12-04,Brightstar (IGT),8.81
+2026-12-07,Brightstar (IGT),8.7
+2025-12-04,Wolters Kluwer,86.4022
+2025-12-05,Wolters Kluwer,86.7289
 2025-12-08,Wolters Kluwer,83.8853
 2025-12-09,Wolters Kluwer,85.211
 2025-12-10,Wolters Kluwer,84.6154
@@ -1815,7 +1814,7 @@ date,company,close
 2026-02-25,Wolters Kluwer,61.2328
 2026-02-26,Wolters Kluwer,63.5
 2026-02-27,Wolters Kluwer,65.4213
-2026-03-02,Wolters Kluwer,65.4789
+2026-03-02,Wolters Kluwer,65.479
 2026-03-03,Wolters Kluwer,65.3829
 2026-03-04,Wolters Kluwer,65.0563
 2026-03-05,Wolters Kluwer,65.7287
@@ -2012,9 +2011,6 @@ date,company,close
 2026-12-02,Wolters Kluwer,89.56
 2026-12-03,Wolters Kluwer,88.3
 2026-12-04,Wolters Kluwer,91.94
-2026-12-07,Wolters Kluwer,92.98
-2025-12-04,Scholastic,27.5755
-2025-12-05,Scholastic,27.7514
 2025-12-08,Scholastic,27.1946
 2025-12-09,Scholastic,26.9308
 2025-12-10,Scholastic,27.4192
@@ -2051,7 +2047,7 @@ date,company,close
 2026-01-27,Scholastic,33.2606
 2026-01-28,Scholastic,34.0909
 2026-01-29,Scholastic,34.7258
-2026-01-30,Scholastic,34.3526
+2026-01-30,Scholastic,34.3525
 2026-02-02,Scholastic,34.2248
 2026-02-03,Scholastic,34.5687
 2026-02-04,Scholastic,34.1266
@@ -2093,7 +2089,7 @@ date,company,close
 2026-03-27,Scholastic,38.056
 2026-03-30,Scholastic,38.1444
 2026-03-31,Scholastic,38.3703
-2026-04-01,Scholastic,38.0854
+2026-04-01,Scholastic,38.0855
 2026-04-02,Scholastic,38.5079
 2026-04-06,Scholastic,38.223
 2026-04-07,Scholastic,38.3703
@@ -2265,6 +2261,9 @@ date,company,close
 2026-12-02,Scholastic,37.73
 2026-12-03,Scholastic,37.94
 2026-12-04,Scholastic,38.8
+2026-12-07,Scholastic,37.62
+2025-12-04,Pearson,9.9836
+2025-12-05,Pearson,9.9196
 2025-12-08,Pearson,9.8436
 2025-12-09,Pearson,10.0426
 2025-12-10,Pearson,10.2425
@@ -2517,8 +2516,6 @@ date,company,close
 2026-12-02,Pearson,12.73
 2026-12-03,Pearson,12.62
 2026-12-04,Pearson,12.93
-2026-12-07,Pearson,12.96
-2025-12-05,S&P 500,6870.4
 2025-12-08,S&P 500,6846.51
 2025-12-09,S&P 500,6840.51
 2025-12-10,S&P 500,6886.68
@@ -2769,6 +2766,7 @@ date,company,close
 2026-12-02,S&P 500,7401.26
 2026-12-03,S&P 500,7405.98
 2026-12-04,S&P 500,7297.07
+2026-12-07,S&P 500,7222.54
 2025-12-08,STOXX Europe 600,578.36
 2025-12-09,STOXX Europe 600,577.77
 2025-12-10,STOXX Europe 600,578.17
@@ -3018,4 +3016,3 @@ date,company,close
 2026-12-02,STOXX Europe 600,656.02
 2026-12-03,STOXX Europe 600,656.67
 2026-12-04,STOXX Europe 600,656.6
-2026-12-07,STOXX Europe 600,655.64
