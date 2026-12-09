@@ -562,7 +562,7 @@
    "rt": null,
    "metascore": null,
    "box_office_usd": null,
-   "_at": "2026-12-05"
+   "_at": "2026-12-09"
   },
   "tt0123366": {
    "imdb_rating": 2.4,
@@ -571,6 +571,14 @@
    "metascore": null,
    "box_office_usd": null,
    "_at": "2026-12-07"
+  },
+  "tt0072562": {
+   "imdb_rating": 8.0,
+   "imdb_votes": 58364.0,
+   "rt": null,
+   "metascore": null,
+   "box_office_usd": null,
+   "_at": "2026-12-09"
   }
  }
 }
