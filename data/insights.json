@@ -50,27 +50,35 @@
   "it_signals": [
    {
     "type": "AI & tech investment",
-    "detail": "Adobe and Disney partnership to embed generative AI in content workflows",
-    "source_id": 40,
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9abGd2Qi1RckRNQjBJa0c0REVPX3l3M3gwNjdMZllSYXJOSXlnc01tc1JsMFZVV3dBVFJXVWpaMW9jMzJmVDRQWTJTQjZrWFpoOVppRmN6cFNPOXdJZzdXQ0l5Z2NaR3VPUUdjVGlIWi1JeVBNY2hQRUU0N0JJUQ?oc=5",
-    "source": "NeoTeo",
-    "published": "2026-12-01"
+    "detail": "Locked in a permanent AI license for $20 million",
+    "source_id": 32,
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeFhyTmxUNWpDRF9kWE1TSWZJRUxYZnVqSm5CQXZrcjczeG00SXFfSTBXQVY5Z3E0cFZkLVR0UmhfeGFlZGRkWmQ3TUlKbVFqeEVPekVQWlBQY3N2RWZPUVlOU3VzVHZrNWFETG90QUF3aGVwTmU0aFpnOUtlTUpGckVha0ZnSno4OWROWkUweF9mbXpzN1hNNlBDQ1Y?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-06"
    },
    {
     "type": "Other",
-    "detail": "Streaming engineering teams being reshuffled to accelerate development",
-    "source_id": 32,
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUXg4cmhWVW82cGowaEdja3VlLWs5cHI4R01Xd2YyOVY5OTlsems4ZnFUa2d6STlhTWs2YmxrWG5IVXN0NTY3QVhGUElvb3dhc1NERFpKVlJiX2M0QTN1dTk5dVppVVdDbzNIQm4zNnoxYmpGOUFubGJuaGhKWWhJeFhUcUh3UEpsMXZlUkZJOUMyMmh1TkhudVdzcTYxM1lic3hBS0JRZUE?oc=5",
-    "source": "Business Insider",
-    "published": "2026-12-01"
+    "detail": "ESPN executive shuffle could signal new sports‑tech initiatives",
+    "source_id": 28,
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWWR4OFZlSUIyMGtLbVR5RnNUUHNNNmZzQ3RkTWJuQnhOSTlfc2RocmJyd1huc19OWHhva0NWSmpvT3hqb0dvNkxXU2Z1WFEzaV8wWHVSTTU5OWlqYkl2aEhJbTV5dE02TUJkWjNGemU1Sk1Qak9OSFRKTDRlLXJOX1lCSzlLVGlVUEk1NGV4dTFydw?oc=5",
+    "source": "Variety",
+    "published": "2026-12-07"
+   },
+   {
+    "type": "Other",
+    "detail": "Disney parks announced eight major updates for guests in 2027",
+    "source_id": 33,
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWk9qb2VsajJtbzMxYjVpQ1dGRkQ5b0ktYUJ1Y3JZM0I5bXhjcTJ3UlhjTG0tTVdYVnEyZ1ZaazVoRHMwRE9LY0FaQ0w0N2xQRTNBWnF5elRHT3diWW5MQ3V4d3NEOW82amlnYW5NV2FlaHQ0NUh4YmNxbEs3WVhITHBBOWdacGRRZGc?oc=5",
+    "source": "Yahoo",
+    "published": "2026-12-06"
    }
   ],
   "it_spend_outlook": "Expanding",
-  "it_spend_reason": "AI partnership and engineering reorg indicate increased tech spending",
+  "it_spend_reason": "AI license and park technology upgrades indicate increased tech spending",
   "talking_points": [
-   "How can Adobe’s AI tools be leveraged for Disney’s content pipelines?",
-   "What support does Disney need to ensure a smooth transition for its streaming engineering teams?",
-   "Opportunities for third‑party vendors to assist with cloud and data scaling for new streaming features"
+   "Discuss how Disney's $20 M AI license could create opportunities for AI‑enabled services",
+   "Explore partnership possibilities around ESPN's upcoming sports‑tech initiatives",
+   "Offer solutions to support the 2027 park technology upgrades"
   ],
   "unverified_dropped": [],
   "sources": [
@@ -117,20 +125,27 @@
    "published": "2026-11-17"
   },
   "release_key": "0001744489-26-000065",
-  "signals_at": "2026-12-02T09:21:52+00:00",
+  "signals_at": "2026-12-09T11:52:22+00:00",
   "signal_sources": [
    {
-    "title": "Disney is shaking up key streaming engineering teams. Read the memo outlining the changes.",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUXg4cmhWVW82cGowaEdja3VlLWs5cHI4R01Xd2YyOVY5OTlsems4ZnFUa2d6STlhTWs2YmxrWG5IVXN0NTY3QVhGUElvb3dhc1NERFpKVlJiX2M0QTN1dTk5dVppVVdDbzNIQm4zNnoxYmpGOUFubGJuaGhKWWhJeFhUcUh3UEpsMXZlUkZJOUMyMmh1TkhudVdzcTYxM1lic3hBS0JRZUE?oc=5",
-    "source": "Business Insider",
-    "published": "2026-12-01T19:00:00+00:00",
+    "title": "Walt Disney (DIS) Locked In A Permanent AI License For $20 Million",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeFhyTmxUNWpDRF9kWE1TSWZJRUxYZnVqSm5CQXZrcjczeG00SXFfSTBXQVY5Z3E0cFZkLVR0UmhfeGFlZGRkWmQ3TUlKbVFqeEVPekVQWlBQY3N2RWZPUVlOU3VzVHZrNWFETG90QUF3aGVwTmU0aFpnOUtlTUpGckVha0ZnSno4OWROWkUweF9mbXpzN1hNNlBDQ1Y?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-06T23:14:26+00:00",
     "official": false
    },
    {
-    "title": "Adobe and Disney’s AI partnership: what’s underway",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9abGd2Qi1RckRNQjBJa0c0REVPX3l3M3gwNjdMZllSYXJOSXlnc01tc1JsMFZVV3dBVFJXVWpaMW9jMzJmVDRQWTJTQjZrWFpoOVppRmN6cFNPOXdJZzdXQ0l5Z2NaR3VPUUdjVGlIWi1JeVBNY2hQRUU0N0JJUQ?oc=5",
-    "source": "NeoTeo",
-    "published": "2026-12-01T17:05:55+00:00",
+    "title": "ESPN Executive Shuffle Could Signal Era of ‘Sportsmaxxing’ at Disney",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWWR4OFZlSUIyMGtLbVR5RnNUUHNNNmZzQ3RkTWJuQnhOSTlfc2RocmJyd1huc19OWHhva0NWSmpvT3hqb0dvNkxXU2Z1WFEzaV8wWHVSTTU5OWlqYkl2aEhJbTV5dE02TUJkWjNGemU1Sk1Qak9OSFRKTDRlLXJOX1lCSzlLVGlVUEk1NGV4dTFydw?oc=5",
+    "source": "Variety",
+    "published": "2026-12-07T15:50:00+00:00",
+    "official": false
+   },
+   {
+    "title": "Disney World Is Changing in 2027 With 8 Major Updates for Guests",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWk9qb2VsajJtbzMxYjVpQ1dGRkQ5b0ktYUJ1Y3JZM0I5bXhjcTJ3UlhjTG0tTVdYVnEyZ1ZaazVoRHMwRE9LY0FaQ0w0N2xQRTNBWnF5elRHT3diWW5MQ3V4d3NEOW82amlnYW5NV2FlaHQ0NUh4YmNxbEs3WVhITHBBOWdacGRRZGc?oc=5",
+    "source": "Yahoo",
+    "published": "2026-12-06T19:46:54+00:00",
     "official": false
    }
   ]
@@ -361,36 +376,20 @@
   "sentiment_reason": "Revenue beat estimates and guidance reaffirmed despite profit decline.",
   "it_signals": [
    {
-    "type": "Digital / platform rebuild",
-    "detail": "Digital platforms drove growth and were highlighted in the earnings call",
-    "source_id": 31,
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1SdUo5Y2otRmRZdHFkNkhYR1ZiSkVuRk1VU1pwUFotQkhEcmRnSkdKaHhMaUM2a2ZDYWtZZFJtanFDSHE2LTVVTHdJMlpGNmVtYV9nVm51eXhBeVduS0FvTDBGdWdRVDJUVmZaek9CUDMyRGNH0gF6QVVfeXFMTWtyNGhPOEtNejNmOTdPam01UFZlV1BBTDgwSTVNZzVSMHNWTmN5QTVjM3otYUhEcDZoUlpDSmRPNGtjMVpUcmlDNTV3cVdFWTRSUEtCaUQ1TkRlU3dZZWMyb1hNdUJIRzJKakFYMTYxV180SDJhb0RWQ1E?oc=5",
-    "source": "CNBC",
-    "published": "2026-11-03"
-   },
-   {
-    "type": "M&A / spin-off",
-    "detail": "Acquired Bundesliga rights to expand sports portfolio",
-    "source_id": 11,
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1TT3Nxam5CdXNmV1pRRFhPMmxFZHlWZjN0MEoxYWY1QUtqMG5nRGp4UzMyM05RZnNKLVRpVmVCbURoa1dEalVnalBxeHpwRjRIVWNkX29VRjBnRHBQRXE1MEd0dzhLdVZaMmNtSkdKRTdlMjhGdUhFdEpMV00?oc=5",
-    "source": "Sports Media Watch",
-    "published": "2026-12-01"
-   },
-   {
     "type": "Cost-cutting / restructuring",
-    "detail": "Board changes following chairman resignation",
-    "source_id": 1,
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3cXpxZ2thRFUxUW5WRnc2TDdPMEItcmcyZXY2aXctSWY3bGRjQl9BYnJib2JONU5nZ25aVG5QYzM4YnhCZ0tpZUR3OFpaeHBSQmk3WWV2NEZpcmtLTXlkVGVuZWxEQQ?oc=5",
-    "source": "IMDb",
-    "published": "2026-12-02"
+    "detail": "Versant plans a 7% share‑count reduction to improve per‑share metrics",
+    "source_id": 7,
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOakl4dW04b3lqdWozd3NxN3JNTWJndjIwNG5mRWdiWm5TRlF3RnZUZk1UeFVJYjJ6THlld3Yzb043TlVCU2ZVakY0X0lKM2RxN0NQemd0M0N0YTFtTUJOVWJVZUxHN1Q4MzRabTBQVXhyVUtsWXo1clVDYVVpS3JYWUhabXZVU0JJcWFpWWxfQ2tCeXBnYy01bjJaXy1Fb0tRMkxaRnNKcm1oZXAtdndDUw?oc=5",
+    "source": "GuruFocus",
+    "published": "2026-12-07"
    }
   ],
-  "it_spend_outlook": "Stable",
-  "it_spend_reason": "Digital growth is emphasized but overall revenue is down, suggesting no major new spend",
+  "it_spend_outlook": "Tightening",
+  "it_spend_reason": "Share‑count cut and cost‑focus initiatives indicate tighter IT budgeting",
   "talking_points": [
-   "Discuss how Versant’s digital platform investments could benefit a technology partner’s services",
-   "Explore opportunities to support the new sports‑rights integration with data and streaming solutions",
-   "Address potential IT needs arising from the recent leadership transition"
+   "How might Versant’s share‑count reduction affect its technology spend and vendor contracts?",
+   "Can digital ad‑tech investments help offset cable‑network revenue declines?",
+   "What opportunities exist to support Versant’s cost‑efficiency goals through cloud or automation solutions?"
   ],
   "unverified_dropped": [],
   "sources": [
@@ -416,27 +415,41 @@
    "published": "2026-11-03"
   },
   "release_key": "0002067876-26-000050",
-  "signals_at": "2026-12-02T09:22:18+00:00",
+  "signals_at": "2026-12-09T11:52:49+00:00",
   "signal_sources": [
    {
-    "title": "Versant Chairman David Novak Resigns for ‘Personal Health Reasons’",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3cXpxZ2thRFUxUW5WRnc2TDdPMEItcmcyZXY2aXctSWY3bGRjQl9BYnJib2JONU5nZ25aVG5QYzM4YnhCZ0tpZUR3OFpaeHBSQmk3WWV2NEZpcmtLTXlkVGVuZWxEQQ?oc=5",
-    "source": "IMDb",
-    "published": "2026-12-02T01:23:45+00:00",
+    "title": "Versant Media at raymond james tmt and consumer conference: cash and content",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOU3RxQWFfa0VuYnYtNHp0bHE0c09LbnVJUlZ3cTNCV3JlRC1YVHZaalRXY0tfWkJiV0VyV0tKNnNhM1VhcVg4TXBfTUtlR1pzcUYtc1ZRVU40WnhZS1laNzJfZEc4WHBfaFp5eDNObTkzTkRjYWNIRmtNYzREaFJ0M0loOFRUWG5rUjhKRE5UdEZJazZGZnNmR0o2RzdKNXJaekRTbTdCTGZYbGk2M0hWVTQtSkk4emVzTGpVejM0V0ZYQlltWW1pU3RZc0lqNjk0d2c?oc=5",
+    "source": "Investing.com Canada",
+    "published": "2026-12-08T19:34:13+00:00",
     "official": false
    },
    {
-    "title": "Versant acquires Bundesliga in latest sign of change in media rights market",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1TT3Nxam5CdXNmV1pRRFhPMmxFZHlWZjN0MEoxYWY1QUtqMG5nRGp4UzMyM05RZnNKLVRpVmVCbURoa1dEalVnalBxeHpwRjRIVWNkX29VRjBnRHBQRXE1MEd0dzhLdVZaMmNtSkdKRTdlMjhGdUhFdEpMV00?oc=5",
-    "source": "Sports Media Watch",
-    "published": "2026-12-01T08:02:52+00:00",
+    "title": "Versant (VSNT) Targets 7% Share Count Cut and Free Cash Flow Above Guidance",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOakl4dW04b3lqdWozd3NxN3JNTWJndjIwNG5mRWdiWm5TRlF3RnZUZk1UeFVJYjJ6THlld3Yzb043TlVCU2ZVakY0X0lKM2RxN0NQemd0M0N0YTFtTUJOVWJVZUxHN1Q4MzRabTBQVXhyVUtsWXo1clVDYVVpS3JYWUhabXZVU0JJcWFpWWxfQ2tCeXBnYy01bjJaXy1Fb0tRMkxaRnNKcm1oZXAtdndDUw?oc=5",
+    "source": "GuruFocus",
+    "published": "2026-12-07T20:10:38+00:00",
     "official": false
    },
    {
-    "title": "Versant earnings beat expectations as digital platforms drive growth",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1SdUo5Y2otRmRZdHFkNkhYR1ZiSkVuRk1VU1pwUFotQkhEcmRnSkdKaHhMaUM2a2ZDYWtZZFJtanFDSHE2LTVVTHdJMlpGNmVtYV9nVm51eXhBeVduS0FvTDBGdWdRVDJUVmZaek9CUDMyRGNH0gF6QVVfeXFMTWtyNGhPOEtNejNmOTdPam01UFZlV1BBTDgwSTVNZzVSMHNWTmN5QTVjM3otYUhEcDZoUlpDSmRPNGtjMVpUcmlDNTV3cVdFWTRSUEtCaUQ1TkRlU3dZZWMyb1hNdUJIRzJKakFYMTYxV180SDJhb0RWQ1E?oc=5",
-    "source": "CNBC",
-    "published": "2026-11-03T08:00:00+00:00",
+    "title": "Versant Media sees ad demand, digital growth as cable industry faces cord-cutting",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZDJOblVBZ3JqcVVGOVY1N25pYmRvdjJsLV8teDdsR1VHa29BemtLNjN4c2t4WEtqRVUwUExEZ3hJRWd4Q1MyUjRXZ2VHWTNuMTZXd2NaZV9aelVBVmZSU1lJTmFaeFNSZVRwVFpVYkYwbnNINGVNRXVIMHFQMDl1dWQzRGxBRExac0NyZXVTZlNfRzZxOHQ2cFpiSXhHQzVJMUliMzJmVDJiYTN6T0FFazFQWkdMdnpEU1lBQWtFbjc5RFE1UHI1WXJJcGJoRVpKb1VXZDgya1BKbFU?oc=5",
+    "source": "TradingView",
+    "published": "2026-12-07T19:42:18+00:00",
+    "official": false
+   },
+   {
+    "title": "David Novak resigns as Versant Media chairman - Louisville Business First",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbEcyeHF4QWlMSVctd0dEd2NWVkNVc0xMb1l2OEdRLTQ1OVJidEU5WVF2QVRkY1FMV2lValZLajFKRHR1UlZ4b3ZTUUkxdWdNSlhQSlhjdS12dmV6OWFXZzRCY1VaNUkzRzJhWXFkVUZUcVZqbUE2RnVsQ1lNU25QV3U0QVNtVWZ2alJoMzdPMHRXa3dib25YWA?oc=5",
+    "source": "The Business Journals",
+    "published": "2026-12-04T19:01:00+00:00",
+    "official": false
+   },
+   {
+    "title": "Versant at UBS media conference: growth bets, cash returns",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYmJudG9QUGk2NUlodWFkemI1Z01ZY0J1OVlISHcxMV9ZZWI1aHVjYl8yci1NeGt0VjYwQ2tvRndialMtOUxLRTBIOWFHY29jTXFVWkZpd3BzblA2Nlh2S1F3anJyR3AyaE1tbXBCeHhYa3Z5a0swbUVMdWxBZndnOTFQbkhXQy0tU1hMNUVUUHRKb0xvR1lyRXpHWV83bkVmdW5DNkU1VlNuM3dkYjRzbzNR?oc=5",
+    "source": "Investing.com",
+    "published": "2026-12-07T19:42:36+00:00",
     "official": false
    }
   ]
@@ -631,20 +644,36 @@
   "sentiment_reason": "Loss widened and margins slipped despite modest revenue growth.",
   "it_signals": [
    {
-    "type": "Digital / platform rebuild",
-    "detail": "Caesars Sportsbook app guide highlights new state roll‑outs and feature updates",
-    "source_id": 28,
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdUxjWjc3RFUxc2lIcUNZM0FfOU5wb29paDFUd3dibC1PN1VmS2VuMmhZNjhLTjdzVDNJNWdPMkJjdHE5U2NnWUlhZldnY2R1OEE5MXIxbWVwekNZVkc0N1JTYlItUDF0bmJNdnhaY25EQndzYzlYcU8zVXNwd243RUtyQXhBOHNZQzktdFJ0ODVmY2o1SnRNbkhpNEk1QlVsQk5XQlB5a0dEcDlWZVREcUZzZTFsU1EzQVhmbDdFX1pyQQ?oc=5",
-    "source": "Sporting News AU",
-    "published": "2026-11-23"
+    "type": "Vendor / outsourcing",
+    "detail": "Lyft named official rideshare partner for Caesars Strip Resorts",
+    "source_id": 7,
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYUhUbHhKM2kzZWlSRkdZOWFjZmJmdWpkUFU0LXlISHBlNXJJRnB1Smhpemt1TUJNMlBWdnlmYXVhSVZ5d1A2OXBaX0E0N1FLNmRBVzIwSzl3eWdWRElxZENUQ05TY2ZBSldsaUpWcUVpWXhWZ2Y2SkpsaDFTRHFuQ3BYcE91Y19NX2thcmVGRVV2SGtSaXZ2bmRZa2ZtVmR6TXRhUU03LXpEZHc2TDBhTGVUWGhRX3l4ZnFzZzVzcw?oc=5",
+    "source": "102.7 Coyote Country",
+    "published": "2026-12-07"
+   },
+   {
+    "type": "Other",
+    "detail": "Playtika launches rebranded Caesars Slots with new features and sweepstakes",
+    "source_id": 9,
+    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPWXRfTklpeGNRczkyUkdNcHdFdkdNck9lQ0Zib0ZpbVN5cUlOa1FJeXR2eXZmQW5tczhnTjQtRnlZcWdIbUExVXQxNkJ6RWVlSHJndnA2OE0tVHlwVUhJallnRnYyYlY2emkzeENjUF8tVHh5TUxsUzhBYTJlSlFhN2lTZThFQjFLZndSckN1cjY1SnQxN3FaWG1maVFYTzczeVFlU2hUNW9ob2I4YW5ualBTakF1V25JTTI5R2RzZGNER29qb293RG0xM0R2akw0TktNcUItVm1Oa1lXSHhhZ1hrdGFlZVh5MHFyN01xeTZwek0?oc=5",
+    "source": "Quiver Quantitative",
+    "published": "2026-12-07"
+   },
+   {
+    "type": "Other",
+    "detail": "Caesars Virginia plans 2027 casino floor expansion and adds slots",
+    "source_id": 10,
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYWdEUFZnWi1YcFd1d19Id3pjckg5amRybGlJS21YWjlBaWtjbnhQUUFRc0RhaC0tMldiMWVMTzA5cUJQUTRKX2l2aE1JYlJfNVZlck9nVFcwLTJaREdlbU9YWTUxRTBKb2YxcE9naTZBdVc0SUFYcWJRR2VIRmluclBmMjBidlE?oc=5",
+    "source": "Action Network",
+    "published": "2026-12-07"
    }
   ],
   "it_spend_outlook": "Unclear",
-  "it_spend_reason": "Capital is directed to both property renovations and digital expansion, making overall spend direction ambiguous",
+  "it_spend_reason": "No specific IT investment amounts disclosed, only operational partnerships and casino floor projects",
   "talking_points": [
-   "How can your solutions support Caesars’ rapid sportsbook app roll‑outs across new jurisdictions?",
-   "Opportunities to modernize backend systems for the upcoming Bacchanal Buffet renovation and related guest experiences",
-   "Assessing cost‑efficiency in balancing physical property upgrades with digital platform investments"
+   "Discuss how the Lyft partnership could integrate with Caesars' mobile app and data platforms",
+   "Explore opportunities to support the Virginia floor expansion with digital signage or IoT solutions",
+   "Assess potential for enhancing the rebranded Caesars Slots platform with cloud or AI features"
   ],
   "unverified_dropped": [],
   "sources": [
@@ -670,41 +699,27 @@
    "published": "2026-10-27"
   },
   "release_key": "0001590895-26-000032",
-  "signals_at": "2026-12-02T09:22:45+00:00",
+  "signals_at": "2026-12-09T11:53:15+00:00",
   "signal_sources": [
    {
-    "title": "Caesars continued operating Rio Las Vegas for 4 years after selling it as the resort's reputation continued to decline",
-    "link": "https://www.msn.com/en-us/travel/general/caesars-continued-operating-rio-las-vegas-for-4-years-after-selling-it-as-the-resort-s-reputation-continued-to-decline/vi-AA1XrV9y",
-    "source": "msn.com",
-    "published": "2026-11-30T07:00:31+00:00",
+    "title": "Caesars Entertainment Names Lyft Official Rideshare Partner at Eight Strip Resorts",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYUhUbHhKM2kzZWlSRkdZOWFjZmJmdWpkUFU0LXlISHBlNXJJRnB1Smhpemt1TUJNMlBWdnlmYXVhSVZ5d1A2OXBaX0E0N1FLNmRBVzIwSzl3eWdWRElxZENUQ05TY2ZBSldsaUpWcUVpWXhWZ2Y2SkpsaDFTRHFuQ3BYcE91Y19NX2thcmVGRVV2SGtSaXZ2bmRZa2ZtVmR6TXRhUU03LXpEZHc2TDBhTGVUWGhRX3l4ZnFzZzVzcw?oc=5",
+    "source": "102.7 Coyote Country",
+    "published": "2026-12-07T19:30:27+00:00",
     "official": false
    },
    {
-    "title": "Caxton Associates LLP Makes New $44.26 Million Investment in Caesars Entertainment, Inc. $CZR",
-    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQYUhscno1ZXZ1ZVRuaFVsZU5SV3RhN2FzQnZxNDd4aWJ5al9VSWFwU0t3OXI1WVVpOV9TVWxWNHQ4LW5zMi1xTm8zME1ZSGZmNEppcmFiMGRJeW9ZRjV2SmVyYURBWVVsZHUyOVdpYlNEV3Z3VVhNSjE2b1dkZ0cwU1A1c1BKYnk2MTlxcVR4Sm5GbW1zV2hZeVh2X3RLcVhyNFBIT3RyZ2ZybnlHVThGTVZldl9oNWJfXzZKVDN5ZXhISXhtWWpaVURWX2VjNHgtTXpYbFZNeXczbWRpNXMtd3A3Yw?oc=5",
-    "source": "MarketBeat",
-    "published": "2026-11-24T09:46:25+00:00",
+    "title": "Playtika Launches Fortune’s Ultimate Slots, Rebranding Caesars Slots With New Features, Storytelling and Sweepstakes",
+    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPWXRfTklpeGNRczkyUkdNcHdFdkdNck9lQ0Zib0ZpbVN5cUlOa1FJeXR2eXZmQW5tczhnTjQtRnlZcWdIbUExVXQxNkJ6RWVlSHJndnA2OE0tVHlwVUhJallnRnYyYlY2emkzeENjUF8tVHh5TUxsUzhBYTJlSlFhN2lTZThFQjFLZndSckN1cjY1SnQxN3FaWG1maVFYTzczeVFlU2hUNW9ob2I4YW5ualBTakF1V25JTTI5R2RzZGNER29qb293RG0xM0R2akw0TktNcUItVm1Oa1lXSHhhZ1hrdGFlZVh5MHFyN01xeTZwek0?oc=5",
+    "source": "Quiver Quantitative",
+    "published": "2026-12-07T16:40:00+00:00",
     "official": false
    },
    {
-    "title": "How to bet on the Caesars Sportsbook app: Complete guide, promos, referrals, legal states and more",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdUxjWjc3RFUxc2lIcUNZM0FfOU5wb29paDFUd3dibC1PN1VmS2VuMmhZNjhLTjdzVDNJNWdPMkJjdHE5U2NnWUlhZldnY2R1OEE5MXIxbWVwekNZVkc0N1JTYlItUDF0bmJNdnhaY25EQndzYzlYcU8zVXNwd243RUtyQXhBOHNZQzktdFJ0ODVmY2o1SnRNbkhpNEk1QlVsQk5XQlB5a0dEcDlWZVREcUZzZTFsU1EzQVhmbDdFX1pyQQ?oc=5",
-    "source": "Sporting News AU",
-    "published": "2026-11-23T09:00:00+00:00",
-    "official": false
-   },
-   {
-    "title": "Caesars Palace reveals redesign plans for Bacchanal Buffet ahead of 2027 closure",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQV0RwTTJDSVR3R3R2cUEwME9FblZWSUtTTXMwb1F4WDNzaG92WHpNMXVZdGJoRGoyMjJqb0JNTldmajcteWViNndTbW94bXUyTzN0eVVxNEpaX0dHbGQ1RmN5UmRUdUZkYUl5dVR2OW5sTlgtSG92c3RXY1poeDJET1hmTHlrQXI0SmloZ1lfeThEMjlRTnhr?oc=5",
-    "source": "Las Vegas Sun",
-    "published": "2026-11-19T08:00:00+00:00",
-    "official": false
-   },
-   {
-    "title": "Caesars Palace Launches Second Major Renovation of Bacchanal Buffet, Reimagining Its Global Kitchens",
-    "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNQUZTNlVmTWNjN2dxc1Z4bDdWdk82aGNDcFZOTU5SeVpVMlF5VTNnZEhUTVprc2JZR01PMDVVd2VBMFZrR1RwS3hvQ1czSFlDcHU4TTMtaFA2dXR3TGlSRWd3WE16b1Rwd3JSTExIdGlNc0VMVnNTZElWOFhmTGtVaElOU3ppazhYVks5YVV5SlFxMGJoTXhRXzNKRDNVUHpaQWxvaDVOUFRkbkdOUmFmOWtEazBrN21XLXh0MUJGX2ZOcXBkRS15YkowWUNMQzdQM3Qyb182XzZMcF9HR3B2TkdnS0ZFaDZiLU9ybjFobm56NHdhNmdSY0J6SnhNSHZIN2JHOWh6LWVQU1pCRkRqVQ?oc=5",
-    "source": "Caesars Entertainment",
-    "published": "2026-11-18T08:00:00+00:00",
+    "title": "Caesars Virginia Plans 2027 Casino Floor Expansion in Danville",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYWdEUFZnWi1YcFd1d19Id3pjckg5amRybGlJS21YWjlBaWtjbnhQUUFRc0RhaC0tMldiMWVMTzA5cUJQUTRKX2l2aE1JYlJfNVZlck9nVFcwLTJaREdlbU9YWTUxRTBKb2YxcE9naTZBdVc0SUFYcWJRR2VIRmluclBmMjBidlE?oc=5",
+    "source": "Action Network",
+    "published": "2026-12-07T15:13:00+00:00",
     "official": false
    }
   ]
@@ -1048,27 +1063,35 @@
   "it_signals": [
    {
     "type": "Cost-cutting / restructuring",
-    "detail": "New CEO appointed as debt and cash demands rise, indicating tighter cost discipline",
-    "source_id": 13,
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZVlDZlVaa3dQOE9EcW4xWHhHRTRrbi1veWswWExYLWsxdEVPM2tPZ05MOHpWUGhJUTZPcXRaSm0xSlQ3WC1Pd0VPWWJ0ekphVEpyQUJIOE50TFZKb1l2WDZOWmxMV20yTzd6MTdNMEhCZGJRdWR5R3JsSmt5aVBoQXd2bnc2U0lMS1drbGNOY0JDM01ZOGZPWW1ucm54NHpObkR3WUxtaWFPVHJ4Rm82cjBYSWJQT3UzcFZlQWZwU09aSnNZbzhr?oc=5",
-    "source": "finchannel",
-    "published": "2026-11-20"
+    "detail": "Capex outlook cut, prompting analyst price‑target reductions",
+    "source_id": 7,
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQX0w3SkVJMmtQdF9QVHFZcjJOUVkzRklKRXM4MHNVTzUwNkQ2Q1U0ZWY4Q0VnLVFWanFEOFRsR3JDQ2xlMjBxdDY2YXFsOUVuYjBXeHJKQWV3RkkxTVZ2QkJmSlhJcUR6RnNfai1rVGRDSFFEaHE5UkNzeHVsOGg0blBta0thTkp2SmNMM3YwZGFLLU9hYXFYQk82QktpY1p5MlRDbHJaeXVuM01rcjhQOHRxTHFIQ0FQUWMwVThxejBMX3d3R001SmF2WmI?oc=5",
+    "source": "Investing.com Canada",
+    "published": "2026-11-24"
    },
    {
     "type": "Other",
-    "detail": "Guidance cut reflects lower expected spend on technology projects",
+    "detail": "Full‑year revenue guidance reduced, indicating tighter IT spend",
     "source_id": 36,
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44NFNSUGxma2c4YS01REFPVWF2cm9SSUNyYnhqUDhnTW9hV1ZyUjNldjFxTWN3bVJEMUVnNFZLcTVnaW1pbVA2UUx4TzhUU1BZQUVxRjl3NlpTZXA3TnE3S1Y3SzN3eXV3ZzA3cUFUaDRmTVVEYUE?oc=5",
-    "source": "BigGo Finance",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObmVLSXlNYmc2bzRKOHBrZWJCRU1OWUFObnE2OGY1VFFKclJiSUZ4eXJYb25YTUhZbTZBLVlvQ3N4Sjh3WF9faEV5NUdjUUY5ckNvNFd0YjZtUGcwZkdFcmRVVEI5NGlicUZ0MXN0UGdjaTZrYXdwUVczUU1WcVhGUkZ3WXpmVWNuczFhZFZn?oc=5",
+    "source": "NEXT.io",
     "published": "2026-11-10"
+   },
+   {
+    "type": "Other",
+    "detail": "New CEO Thomas Warsop appointed, likely to review technology roadmap",
+    "source_id": 4,
+    "link": "https://www.ad-hoc-news.de/boerse/news/nebenwerte/brightstar-lottery-stock-warsop-to-become-ceo-on-january-1/70574180",
+    "source": "ad-hoc-news.de",
+    "published": "2026-12-01"
    }
   ],
   "it_spend_outlook": "Tightening",
-  "it_spend_reason": "Guidance reduction and cash‑driven leadership change suggest reduced technology spend",
+  "it_spend_reason": "Guidance cut and explicit capex outlook reduction suggest lower IT investment this year",
   "talking_points": [
-   "How are you prioritising technology investments amid tighter cash constraints?",
-   "Can Brightstar benefit from external expertise to optimise legacy lottery platforms?",
-   "What cost‑efficiency initiatives are planned under the new CEO’s agenda?"
+   "How can we help Brightstar prioritize high‑impact digital initiatives under tighter capex?",
+   "What cost‑effective cloud or data solutions could support the new CEO’s strategy?",
+   "Are there opportunities to partner on AI‑driven lottery platforms to offset revenue pressure?"
   ],
   "unverified_dropped": [],
   "sources": [
@@ -1115,40 +1138,26 @@
    "published": "2026-11-10"
   },
   "release_key": "0001628280-26-072492",
-  "signals_at": "2026-12-02T09:23:12+00:00",
+  "signals_at": "2026-12-09T11:53:42+00:00",
   "signal_sources": [
    {
-    "title": "Brightstar names Thomas Warsop CEO as debt and cash demands rise",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZVlDZlVaa3dQOE9EcW4xWHhHRTRrbi1veWswWExYLWsxdEVPM2tPZ05MOHpWUGhJUTZPcXRaSm0xSlQ3WC1Pd0VPWWJ0ekphVEpyQUJIOE50TFZKb1l2WDZOWmxMV20yTzd6MTdNMEhCZGJRdWR5R3JsSmt5aVBoQXd2bnc2U0lMS1drbGNOY0JDM01ZOGZPWW1ucm54NHpObkR3WUxtaWFPVHJ4Rm82cjBYSWJQT3UzcFZlQWZwU09aSnNZbzhr?oc=5",
-    "source": "finchannel",
-    "published": "2026-11-20T08:00:00+00:00",
+    "title": "Brightstar Lottery stock: Warsop to become CEO on January 1",
+    "link": "https://www.ad-hoc-news.de/boerse/news/nebenwerte/brightstar-lottery-stock-warsop-to-become-ceo-on-january-1/70574180",
+    "source": "ad-hoc-news.de",
+    "published": "2026-12-01T19:57:00+00:00",
     "official": false
    },
    {
-    "title": "Brightstar Cuts 2026 Forecast as Jackpot Shortfall and Euro Drag Hit Outlook, Shares Slide 11%",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44NFNSUGxma2c4YS01REFPVWF2cm9SSUNyYnhqUDhnTW9hV1ZyUjNldjFxTWN3bVJEMUVnNFZLcTVnaW1pbVA2UUx4TzhUU1BZQUVxRjl3NlpTZXA3TnE3S1Y3SzN3eXV3ZzA3cUFUaDRmTVVEYUE?oc=5",
-    "source": "BigGo Finance",
-    "published": "2026-11-10T20:59:45+00:00",
+    "title": "Susquehanna cuts Brightstar Lottery stock price target on capex outlook By Investing.com",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQX0w3SkVJMmtQdF9QVHFZcjJOUVkzRklKRXM4MHNVTzUwNkQ2Q1U0ZWY4Q0VnLVFWanFEOFRsR3JDQ2xlMjBxdDY2YXFsOUVuYjBXeHJKQWV3RkkxTVZ2QkJmSlhJcUR6RnNfai1rVGRDSFFEaHE5UkNzeHVsOGg0blBta0thTkp2SmNMM3YwZGFLLU9hYXFYQk82QktpY1p5MlRDbHJaeXVuM01rcjhQOHRxTHFIQ0FQUWMwVThxejBMX3d3R001SmF2WmI?oc=5",
+    "source": "Investing.com Canada",
+    "published": "2026-11-24T13:40:44+00:00",
     "official": false
    },
    {
-    "title": "Brightstar Lottery Shares Fall Nearly 11% as FY2026 Revenue Guidance Cut Despite Q3 Earnings Beat",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ0JGRjJQbWpWMXhPakxJT1BPYlN1OEdHOTU4d1d0a21Ya2EwZHR0US1sX1RhQkVTeG0wQ3I4a2ZJb0sxazFUS0VEaVhENldhZEttbFI2YzBDd1R3MW5uVUllM2RrbjR4WXFCMHBUUWx3bHRDalhQY1hqMGkyT0VuaDJKY2p4QnluWG50MlBGZUJwZVBRcU1jMVBuTURoWWRGNzRqLQ?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-11-10T08:00:00+00:00",
-    "official": false
-   },
-   {
-    "title": "Brightstar Lottery Q3 2026: Revenue Down 4%, Guidance Cut",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTWJUTUlhYkJPR0FWZVNkME43eGhpNGNYbXdxa2s2c3NUNlVpQ3gyMW9PQmo1djA3cFF3UHR6VVRSM0hYOUlWNkpEcEJjWksxU0Zlc2kyeDJrUHpLSTRkQnAyQ0xYZmNkR2VvSV9FWmxqRmduX3R4TXIzRE9sY3VWUHJ3dk1BVmZJUVc4dWp4bFp1V3BxOGJhMXVOZ1hSTVJ1MlBZMExFQ2k1Ti1xeFlCZ0dJYUM?oc=5",
-    "source": "RG.org",
-    "published": "2026-11-10T08:00:00+00:00",
-    "official": false
-   },
-   {
-    "title": "BRIGHTSTAR LOTTERY PLC REPORTS THIRD QUARTER 2026 RESULTS",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaVJGZXhQMFFGSER1RjdOMUtVdW1IQjFGOXV3U001eGNsUVMtWFQ3bWJIS3lPU2xDb2ViQjJHQUViZTN3NHp2eE90RzliaS1ITkkzelJGT3MwSjJVSVVBODRWNU9wOFpRUEVSSi1fbWhOakNQemJyaDNVSEsyZkhuSU1fdm1YSWNWTGd1LTVLUUkxOWpQdVdiSUN0R2IyYXZyUjJvaE5JLXA2bzRDNXk5Y1NFbw?oc=5",
-    "source": "PR Newswire",
+    "title": "Brightstar reduces full-year 2026 guidance",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObmVLSXlNYmc2bzRKOHBrZWJCRU1OWUFObnE2OGY1VFFKclJiSUZ4eXJYb25YTUhZbTZBLVlvQ3N4Sjh3WF9faEV5NUdjUUY5ckNvNFd0YjZtUGcwZkdFcmRVVEI5NGlicUZ0MXN0UGdjaTZrYXdwUVczUU1WcVhGUkZ3WXpmVWNuczFhZFZn?oc=5",
+    "source": "NEXT.io",
     "published": "2026-11-10T08:00:00+00:00",
     "official": false
    }

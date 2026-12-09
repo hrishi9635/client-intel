@@ -1761,7 +1761,6 @@ date,company,close
 2026-12-04,Brightstar (IGT),8.81
 2026-12-07,Brightstar (IGT),8.7
 2026-12-08,Brightstar (IGT),8.71
-2025-12-08,Wolters Kluwer,83.8853
 2025-12-09,Wolters Kluwer,85.211
 2025-12-10,Wolters Kluwer,84.6154
 2025-12-11,Wolters Kluwer,85.1534
@@ -1818,7 +1817,7 @@ date,company,close
 2026-02-25,Wolters Kluwer,61.2328
 2026-02-26,Wolters Kluwer,63.5
 2026-02-27,Wolters Kluwer,65.4213
-2026-03-02,Wolters Kluwer,65.4789
+2026-03-02,Wolters Kluwer,65.479
 2026-03-03,Wolters Kluwer,65.3829
 2026-03-04,Wolters Kluwer,65.0563
 2026-03-05,Wolters Kluwer,65.7287
@@ -2016,6 +2015,8 @@ date,company,close
 2026-12-03,Wolters Kluwer,88.3
 2026-12-04,Wolters Kluwer,91.94
 2026-12-07,Wolters Kluwer,92.5
+2026-12-08,Wolters Kluwer,93.3
+2026-12-09,Wolters Kluwer,94.04
 2025-12-08,Scholastic,27.1946
 2025-12-09,Scholastic,26.9308
 2025-12-10,Scholastic,27.4192
@@ -2029,7 +2030,7 @@ date,company,close
 2025-12-22,Scholastic,26.9601
 2025-12-23,Scholastic,28.1909
 2025-12-24,Scholastic,28.3765
-2025-12-26,Scholastic,28.738
+2025-12-26,Scholastic,28.7379
 2025-12-29,Scholastic,30.1055
 2025-12-30,Scholastic,28.8454
 2025-12-31,Scholastic,28.9431
@@ -2268,7 +2269,6 @@ date,company,close
 2026-12-04,Scholastic,38.8
 2026-12-07,Scholastic,37.62
 2026-12-08,Scholastic,37.69
-2025-12-08,Pearson,9.8436
 2025-12-09,Pearson,10.0426
 2025-12-10,Pearson,10.2425
 2025-12-11,Pearson,10.4475
@@ -2318,7 +2318,7 @@ date,company,close
 2026-02-16,Pearson,9.0378
 2026-02-17,Pearson,9.2957
 2026-02-18,Pearson,9.2757
-2026-02-19,Pearson,9.2317
+2026-02-19,Pearson,9.2318
 2026-02-20,Pearson,9.2777
 2026-02-23,Pearson,9.2817
 2026-02-24,Pearson,9.3337
@@ -2521,7 +2521,8 @@ date,company,close
 2026-12-03,Pearson,12.62
 2026-12-04,Pearson,12.93
 2026-12-07,Pearson,13.09
-2025-12-08,STOXX Europe 600,578.36
+2026-12-08,Pearson,13.06
+2026-12-09,Pearson,13.155
 2025-12-09,STOXX Europe 600,577.77
 2025-12-10,STOXX Europe 600,578.17
 2025-12-11,STOXX Europe 600,581.34
@@ -2772,6 +2773,7 @@ date,company,close
 2026-12-04,STOXX Europe 600,656.6
 2026-12-07,STOXX Europe 600,654.99
 2026-12-08,STOXX Europe 600,653.23
+2026-12-09,STOXX Europe 600,654.32
 2025-12-09,S&P 500,6840.51
 2025-12-10,S&P 500,6886.68
 2025-12-11,S&P 500,6901.0
