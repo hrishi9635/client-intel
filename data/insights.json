@@ -455,92 +455,97 @@
   ]
  },
  "Cox": {
-  "headline": "Cox Automotive rolls out a mobile‑first Xtime consumer scheduler while Cox Enterprises expands its cleantech leadership",
+  "headline": "Cox Enterprises sees leadership changes at Cox Media, steady automotive sales and new cleantech investment leadership",
   "highlights": [
-   "Cox Automotive launched an enhanced Xtime consumer scheduler with a mobile‑first booking experience",
-   "Bill Nussey named senior vice president of Cleantech at Cox Enterprises",
-   "Matt Perkins appointed senior vice president of Cleantech investment",
-   "Trenton Spindler appointed managing director of the Cox Cleantech Accelerator"
+   "Ex‑Tegna executive appointed to lead Cox Media Group (1)",
+   "Tom Cox named President & CEO of Cox Media Group (2)",
+   "Cox Automotive forecasts steady November new‑vehicle sales (3)",
+   "Cox Enterprises appoints Bill Nussey and Matt Perkins to drive cleantech growth, building on $3 billion invested (5)",
+   "Spanish prosecutor moves to extradite Cox Enterprises heir (4)"
   ],
   "risks": [
-   "Spanish prosecutor supports U.S. extradition request for Cox heir James Cox Chambers Jr., creating potential reputational risk"
+   "Potential legal/ reputational risk from heir extradition case (4)",
+   "Leadership transition at Cox Media may affect strategy execution (1,2)"
   ],
   "sentiment": "Neutral",
-  "sentiment_reason": "Mixed operational announcements amid legal controversy",
+  "sentiment_reason": "Mixed developments without clear performance impact",
   "segments": [
-   {
-    "name": "Cox Automotive",
-    "trend": "Up",
-    "note": "New digital scheduling platform"
-   },
    {
     "name": "Cox Communications",
     "trend": "Flat",
-    "note": "No new updates"
+    "note": "No specific news on broadband segment"
+   },
+   {
+    "name": "Cox Automotive",
+    "trend": "Flat",
+    "note": "Forecast indicates steady sales despite fewer selling days"
+   },
+   {
+    "name": "Cox Media",
+    "trend": "Mixed",
+    "note": "Leadership change could alter direction"
    }
   ],
   "it_signals": [
    {
-    "type": "Digital / platform rebuild",
-    "detail": "Enhanced Xtime consumer scheduler with mobile‑first service booking",
-    "source_id": 7,
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU3FrRlVubTNabEdrTko4VkI4Y0F2b0V4SnhFSVhTSUdzeUNVUzd6LUFVWkNMM1IyQ2kzdXhmTE5XelMwdUd1UHBwZXZTLWVXUXJFdTFRY3hMX3E0cWRDRmlNNTNXTjYydEU4T05NeUQ0MGxpaTkxelpTelV4dFFsZlBiX21FSEoxTWFkQTY1UFdrbnp2bHZjSVd2bVBobkRL?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-11-09"
-   },
-   {
-    "type": "AI & tech investment",
-    "detail": "Bill Nussey joins as senior VP of Cleantech, indicating tech‑focused investment",
-    "source_id": 6,
+    "type": "Other",
+    "detail": "Appointment of cleantech growth leaders to scale sustainability businesses, building on $3 billion invested to date",
+    "source_id": 5,
     "link": "https://www.prnewswire.com/news-releases/cox-enterprises-names-bill-nussey-and-matt-perkins-to-lead-cleantech-growth-and-investment-302935173.html",
     "source": "prnewswire.com",
     "published": "2026-11-10"
-   },
-   {
-    "type": "Other",
-    "detail": "Trenton Spindler named MD of Cox Cleantech Accelerator and Residency",
-    "source_id": 8,
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOd1U1UFFTakw4YkNfakE3WFlYbUZVWnBlTWRkWGtmeXVYeVVLSkdnYTN2anNQY3R1TDNSOTRPa0dINXBhVUc5Z1loZ05TZWozYWFBZGRBT2pvYm14NlBYMlQ1WGM0N0FQWklTT0lDcUVKWDV6OWg1QWtRNkhtWUVrVDk1TzNvWWE5Q1VJRFktMzhLWTQ2LXhJNkktWTR3VW1URXNGY3NSMUlkRzRndUNYZTY5UlYxU2JGNk43NGFNVUhWV1FWeXNsRjlzUm83OC1kYmc?oc=5",
-    "source": "Cox Enterprises",
-    "published": "2026-11-02"
    }
   ],
-  "it_spend_outlook": "Expanding",
-  "it_spend_reason": "Recent appointments and product launches signal increased technology investment",
+  "it_spend_outlook": "Unclear",
+  "it_spend_reason": "No explicit information on future IT spending in the sources",
   "talking_points": [
-   "How can our solutions support Cox Automotive’s mobile‑first scheduling platform?",
-   "What opportunities exist to partner on Cox’s growing cleantech initiatives?",
-   "Are there ways to help mitigate any reputational impact from the heir’s legal issues?"
+   "How will the new cleantech leadership influence technology partnerships for sustainability initiatives?",
+   "What opportunities arise from Cox Media’s leadership change for digital transformation projects?",
+   "Can steady automotive sales translate into increased demand for data and cloud services in Cox Automotive?"
   ],
   "unverified_dropped": [],
   "sources": [
+   {
+    "title": "Ex-Tegna executive to lead WSB-TV owner Cox Media Group",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5VdmdJUmhiblpOV3dsekdVTXJjcTJ5YWJvb0l6ODVEUHp1T1gtQy0xR29ZNWtIZWtKQS1DOWRoc1dxcGVFdHhyd2tVNlVLeWpWWmVrNm9WbW9wUlpNMmxFTmwzS3RvSXJ1NFZNUVNDaHdPZw?oc=5",
+    "source": "The Atlanta Journal-Constitution",
+    "published": "2026-12-09T22:13:57+00:00",
+    "official": false
+   },
+   {
+    "title": "Tom Cox Named Cox Media Group’s Next President & CEO",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdlhkeU12aV9iSndRbnRIaDNEU0NUMjFuSzVrZkNxRXN0MTVIVDZ4U09NY3dSamxHOUEtek9jTHA5blR4WDZ5ZEl0OWZRWFZTUUQwRWtsYlJ0YlpRZENSeWlBUzZzQTVoWDVUalNoZDdPVlM2NjRzUEc2NGtxeFdob2ZpcjVrTDZPNHR3NmJ0dk5JSnNwT0E?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-09T17:30:00+00:00",
+    "official": false
+   },
+   {
+    "title": "Cox Automotive Forecast: November New-Vehicle Sales Pace Steadies as Fewer Selling Days Pull Volume Lower",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUVVTUmFUdENXNnBsWG1LZDlRb2FSQWh1UDFvckg3SFVaamtXQkhla29hQkxSR1BMV3IyWG5ZMHpEZlQzWDlDQUpuazJ2enpaMEZ0YWtRR3VvM25jdHJFclBhQU9leFZWNjFQRE82ZXROQmtsNFQ4ZFVJVFZyWFdhelozOTJwbzNfUDV0bkZXYlpRM1dEUXE0MXdCOGw3dkdRWWRWNw?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-11-24T08:00:00+00:00",
+    "official": false
+   },
+   {
+    "title": "Spanish prosecutor favours extraditing pro-Palestinian US Cox Enterprises heir",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbzR3aVAxd1EtSVQtUHg5UURZZkZhcjFQVFh0SkhGOW5FWFZIRDRkWFI5UGNkNWlJc2c0QlhqcHMxMEx1YzlnN0h2SDZuZnhYaFpSai1DZXZNd1ZKOUtxc1JNb29LaGJ3ZWw2bEFBbk9jTElhT2JLampCbkVQdm8wcVliXy1fNDZHbEJoRWNZemFpSFIwbEVvNm1PRTUzU2pwRThlZnRQLXpfbXp6NTktV0tHcw?oc=5",
+    "source": "Cyprus Mail",
+    "published": "2026-11-13T08:00:00+00:00",
+    "official": false
+   },
    {
     "title": "Cox Enterprises Names Bill Nussey and Matt Perkins to Lead Cleantech Growth and Investment",
     "link": "https://www.prnewswire.com/news-releases/cox-enterprises-names-bill-nussey-and-matt-perkins-to-lead-cleantech-growth-and-investment-302935173.html",
     "source": "prnewswire.com",
     "published": "2026-11-10T08:10:00+00:00",
     "official": false
-   },
-   {
-    "title": "Cox Automotive Launches an Enhanced Xtime Consumer Scheduler with a Streamlined, Mobile-First Service Booking Experience",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU3FrRlVubTNabEdrTko4VkI4Y0F2b0V4SnhFSVhTSUdzeUNVUzd6LUFVWkNMM1IyQ2kzdXhmTE5XelMwdUd1UHBwZXZTLWVXUXJFdTFRY3hMX3E0cWRDRmlNNTNXTjYydEU4T05NeUQ0MGxpaTkxelpTelV4dFFsZlBiX21FSEoxTWFkQTY1UFdrbnp2bHZjSVd2bVBobkRL?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-11-09T08:00:00+00:00",
-    "official": false
-   },
-   {
-    "title": "Cox Enterprises Names Trenton Spindler Managing Director of Cox Cleantech Accelerator and Residency",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOd1U1UFFTakw4YkNfakE3WFlYbUZVWnBlTWRkWGtmeXVYeVVLSkdnYTN2anNQY3R1TDNSOTRPa0dINXBhVUc5Z1loZ05TZWozYWFBZGRBT2pvYm14NlBYMlQ1WGM0N0FQWklTT0lDcUVKWDV6OWg1QWtRNkhtWUVrVDk1TzNvWWE5Q1VJRFktMzhLWTQ2LXhJNkktWTR3VW1URXNGY3NSMUlkRzRndUNYZTY5UlYxU2JGNk43NGFNVUhWV1FWeXNsRjlzUm83OC1kYmc?oc=5",
-    "source": "Cox Enterprises",
-    "published": "2026-11-02T08:00:00+00:00",
-    "official": false
    }
   ],
   "company": "Cox",
   "mode": "signals",
-  "analysed_at": "2026-11-20T19:15:51+00:00",
+  "analysed_at": "2026-12-10T01:43:28+00:00",
   "guidance_change": null,
-  "signals_at": "2026-11-20T19:15:51+00:00"
+  "signals_at": "2026-12-10T01:43:28+00:00"
  },
  "LA Times": {
   "headline": "Apple strikes deals with news outlets to power Siri AI, including LA Times",
@@ -1192,36 +1197,44 @@
   "sentiment_reason": "No performance numbers disclosed in the sources.",
   "it_signals": [
    {
-    "type": "M&A / spin-off",
-    "detail": "Acquires AgileMD for up to 100 to embed AI decision support",
-    "source_id": 32,
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRlM2bEJreVRhbTZiVXBpaXdReEh6TFRtY3ktUFR6MENSLVlVR2h4ZXdrb0IyU1BPOXpqbzJyYjRYdWxhUHB5bXVvR0JDTHl5S1hOeThUSzNEdXRZZnQwczBEcnk4VDAxZUY3WWhZUlNUVmowM0ZRaF9aN0VLQmxyTktqbFktUnE0ZjNLZTdVUkFpYUd6U3hpZHM0X1F3dUlNLVFQRzJGN2xJQ1prM1dpUDgyalVyZm5pVHVsOTYzby1YUQ?oc=5",
-    "source": "HLTH",
-    "published": "2026-11-16"
+    "type": "AI & tech investment",
+    "detail": "Libra legal AI rollout across 13 European markets",
+    "source_id": 1,
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMkNzelVYMEJNTWMweUk5WDRuaHphRXJ5QkxET3kyRDRoRjZoOGE2d3VpeDk0MUZnNkFvZGYxcElHVl9sajVCQmhOQVF6cFBMVzZvQVd6eko3eVZnaU4zRElPNHhoZ2Q5T2FNTlRJNDV4QXcwaTVGRWI0RmNxOWJsNkhFczF4VXVwVW5meXNtZmwwLWY0LTRrWDdiSXc4NzRkT2p5T1VSbVBZX1RWblo2dU5YaklSZkE2ZmV5aUZpVHFnLXpXYURCRGQyaGQ3UQ?oc=5",
+    "source": "VZ VermögensZentrum",
+    "published": "2026-12-09"
    },
    {
     "type": "AI & tech investment",
-    "detail": "Viz.ai partnership to integrate UpToDate AI into care workflows",
-    "source_id": 24,
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVnlZeXM1dlN4ZE8zVWo0dEJjVFRTRWR5VzFPSVRfY0h1RDNQYjZYTE9SXzVqeUxBZWl4TlF4QklYY1laOGhId0xfTFJtd0staTBwZXpWMk9HSzNUeUg5QWc4OUw2TFpJSS1xYk1tNGU1aWZVTFhkOUpaN3M4R1NVM3R6RGsyLVpHbHA4THFLYVJ6dmtSVmM0OUFyVGptZ3lUR3Fsd1p6RzVZWGNRTDZIVkV2ZThVdw?oc=5",
-    "source": "Digital Health News",
-    "published": "2026-11-18"
+    "detail": "AgileMD acquisition for up to 100 million to expand AI‑powered clinical decision support",
+    "source_id": 34,
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQenlISUlrbncySldOV2xjME55elRwUGktMHd6dFR4cWc1VTBMR0s5czBQQmx1RnFnZ1FsRGlVWThWUTJBaHBycHo5MlNxMjAtZUZ5UnRnVXBiRWI0QXJma1FVdHd1SUVEODVLcjRBbkZwWHpCVFJOYzZRTTRXRzBsTXQ1UUp1VElSNnBLcA?oc=5",
+    "source": "Wisevoter",
+    "published": "2026-11-17"
+   },
+   {
+    "type": "Vendor / outsourcing",
+    "detail": "Viz.ai partners with Wolters Kluwer Health to integrate UpToDate AI clinical evidence",
+    "source_id": 32,
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMHVfRjJXOG84Z3dRZWRfVGJOWWxhVHVlNThWTzNIYUo2OGQxd0lqUkxMM2pYNHFtS2MxMVdGdzRicl9zWHZGeWxLVmVZYnBqajhRQldmUXNEa24xNjA1Tl9oRV9KdFNxS2FPY1Z3T0RnNUtDczVmSXhSVHFEeEE3QjQ0VTYtQzhJM0J3S3V4REhWLVRpdEQzOTM2Z0xjYWUyTkJRdVFFdlNFSVRTZG9DcjNpQ0FyS1U?oc=5",
+    "source": "MedCity News",
+    "published": "2026-11-17"
    },
    {
     "type": "Other",
-    "detail": "Investigating potential cyber incident after ransomware claim",
-    "source_id": 2,
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVmNUQWY0ZWU4eVJtTXgtZnJWbG9ib1JGdGlfZ0gzUW1OUG9xOXp5VDBmUXZlY0kyakhNTHBqNWY4SXU3N3B2aF9RbXE0REYwLUhFdy1ac2ZhS2dCNXo5TTVZWHh1S0JWS2VjeWN4WXFWQU1Sa05QZTM2dGxkR2c1VG84MnF6Q1UteW85aGRsWFBPcENoeGtwbkR3T0ZzZXhEOVJac0k5TlZYTnZoaVpzZHZleDk1TkJvN0ow?oc=5",
-    "source": "teiss",
-    "published": "2026-12-02"
+    "detail": "Investigating possible data breach after ransomware claim",
+    "source_id": 17,
+    "link": "https://www.teiss.co.uk/news/wolters-kluwer-investigates-possible-data-breach-after-ransomware-group-claims-theft-18562",
+    "source": "teiss.co.uk",
+    "published": "2026-12-01"
    }
   ],
   "it_spend_outlook": "Expanding",
-  "it_spend_reason": "Significant AI‑focused acquisition and partnership activity",
+  "it_spend_reason": "Multiple AI‑focused acquisitions and product launches signal higher technology spend",
   "talking_points": [
-   "Discuss how Wolters Kluwer’s AgileMD deal could create opportunities for joint AI platform integration services",
-   "Explore support needs for securing and hardening systems amid the current cyber‑incident investigation",
-   "Assess potential demand for cloud and data analytics services to scale the new AI health solutions"
+   "How can Wolters Kluwer’s Libra AI be leveraged across our own legal‑tech solutions?",
+   "What integration opportunities exist with the newly acquired AgileMD platform?",
+   "What cybersecurity safeguards are being added after the ransomware investigation?"
   ],
   "unverified_dropped": [],
   "sources": [
@@ -1280,8 +1293,36 @@
    "published": "2026-08-05T07:00:00+00:00"
   },
   "release_key": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRkRYUkEzSzRaMktpcmpiNEh5WlZQU2RMcjFBNUN2OXk1Z2Z4S1dJclk2TDFnbm9VS3lUVmFiRm9ic0tqa3FlSlhRQjViYl9zcjJpLXlrcjhleXkzRnFBSjJLLXRuekQybi00eE93V2RBV0J1MUl6MEF5a2ZlVTBlN2J5UDBEeVZkNkhUUmkzR2dHX0E5V1BKVUR0VnVHWmJsSktuM2ZnaFZfVm1ybEJLYjFCZjI3Z2VSU0hvUkstNnByMXl1Y0NHWkRneUkxYkpfQ3p0Ml80T1U?oc=5",
-  "signals_at": "2026-12-02T21:54:13+00:00",
+  "signals_at": "2026-12-10T01:43:55+00:00",
   "signal_sources": [
+   {
+    "title": "Wolters Kluwer presents Libra legal AI rollout across 13 European markets",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMkNzelVYMEJNTWMweUk5WDRuaHphRXJ5QkxET3kyRDRoRjZoOGE2d3VpeDk0MUZnNkFvZGYxcElHVl9sajVCQmhOQVF6cFBMVzZvQVd6eko3eVZnaU4zRElPNHhoZ2Q5T2FNTlRJNDV4QXcwaTVGRWI0RmNxOWJsNkhFczF4VXVwVW5meXNtZmwwLWY0LTRrWDdiSXc4NzRkT2p5T1VSbVBZX1RWblo2dU5YaklSZkE2ZmV5aUZpVHFnLXpXYURCRGQyaGQ3UQ?oc=5",
+    "source": "VZ VermögensZentrum",
+    "published": "2026-12-09T15:56:57+00:00",
+    "official": false
+   },
+   {
+    "title": "Wolters Kluwer (ENXTAM:WKL) Expands Libra Across Europe",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPV2ZWemUyRzhjX0cyLUw5S1R5RnVYVjBLa0FfSW5LV0VjVkI3RjRPaGhKeHB6SEV1RXJSWl9wbGY5STZUWVUzU0FiZDlYeXo1UkFfeG5WREJmeG90cTdGYjlGcDE5SXdLZUsybGx6Rm9lWGtscU8xRmRkRVVoM3FrODV3SEJsemVPV2E5YkNhZ2trSF9HVEc5Si1pOUd4OTF6Q1lYbUFZQzBtTGNybEFRR0VoZEU1aUNVVzA3QWd2M2gxVU1sNXFkWUpkSmY1ZElUSGdMUTR30gHbAUFVX3lxTFBYaTFEbHlTc1RaUGFJb3luMVhxaGxjdjk0Y1N2UFE3dUVFcmZKTGlZT3g0dGlKZnNReEQ4YktHbklmcXd6cGJSa1RoQTJPOHlla0NOZ3NqcElZWUdZbmtGbXp6ZHhmUTAyU3ExcWdFNFAyZzdvUDQ1QmVTRG44LV9iUVhRd09jY1hGV1pBMGJBTmlLRlZMMUlhX0dsaXBtNVRGRWJPMXc5dkxGcWZWei1PREhMb1laQWdXQjRZLUNIYkJTekpZc2ZDWVM5X0I1ZVFlQkc0bDRheFJfdw?oc=5",
+    "source": "Simply Wall St",
+    "published": "2026-12-05T11:11:56+00:00",
+    "official": false
+   },
+   {
+    "title": "Wolters Kluwer takes Libra into France and Spain, wired into Kleos",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNc0REOHh1YWpXMUU5YTlIWC15V0J5MEVFVGR4YVQ0ZTNfVTNCdWV3VU1kdlBqbmFRT3VGbFNuMzZUS2U2cmFhUG5ZRzF1SEZHQnIybHBNUDlHMERlM1IyNkhBeFJFQWl2a1I4WGtjTk9lZkg2V3R4cTNtY1hIZk5LdThwWFNhRF9aekkzeG5kRDNhSjlhTDZJSG0zUkdjZw?oc=5",
+    "source": "RuntimeWire",
+    "published": "2026-12-03T05:39:00+00:00",
+    "official": false
+   },
+   {
+    "title": "Wolters Kluwer to Acquire AgileMD for $100 Million",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQenlISUlrbncySldOV2xjME55elRwUGktMHd6dFR4cWc1VTBMR0s5czBQQmx1RnFnZ1FsRGlVWThWUTJBaHBycHo5MlNxMjAtZUZ5UnRnVXBiRWI0QXJma1FVdHd1SUVEODVLcjRBbkZwWHpCVFJOYzZRTTRXRzBsTXQ1UUp1VElSNnBLcA?oc=5",
+    "source": "Wisevoter",
+    "published": "2026-11-17T08:00:00+00:00",
+    "official": false
+   },
    {
     "title": "Wolters Kluwer Acquires AgileMD for Up to $100M to Expand AI-Powered Clinical Decision Support",
     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRlM2bEJreVRhbTZiVXBpaXdReEh6TFRtY3ktUFR6MENSLVlVR2h4ZXdrb0IyU1BPOXpqbzJyYjRYdWxhUHB5bXVvR0JDTHl5S1hOeThUSzNEdXRZZnQwczBEcnk4VDAxZUY3WWhZUlNUVmowM0ZRaF9aN0VLQmxyTktqbFktUnE0ZjNLZTdVUkFpYUd6U3hpZHM0X1F3dUlNLVFQRzJGN2xJQ1prM1dpUDgyalVyZm5pVHVsOTYzby1YUQ?oc=5",
@@ -1290,17 +1331,52 @@
     "official": false
    },
    {
-    "title": "Viz.ai, Wolters Kluwer Partner to Integrate UpToDate Into AI-Driven Care Workflows",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVnlZeXM1dlN4ZE8zVWo0dEJjVFRTRWR5VzFPSVRfY0h1RDNQYjZYTE9SXzVqeUxBZWl4TlF4QklYY1laOGhId0xfTFJtd0staTBwZXpWMk9HSzNUeUg5QWc4OUw2TFpJSS1xYk1tNGU1aWZVTFhkOUpaN3M4R1NVM3R6RGsyLVpHbHA4THFLYVJ6dmtSVmM0OUFyVGptZ3lUR3Fsd1p6RzVZWGNRTDZIVkV2ZThVdw?oc=5",
-    "source": "Digital Health News",
-    "published": "2026-11-18T10:54:00+00:00",
+    "title": "Wolters Kluwer to acquire AI-powered clinical decision support platform AgileMD",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQS2sxQ0ZMOFhCNHF2b25XaTJfaFE5MGQzYTZsNnREZlExQWZFbFBKa0s4Nm54cS1TVm1QMTNxTW5ueGJYTkhaUFJwczluRlY0S1pTUm1jSXZzVVZVZjRnZVJfTkFTTGF0VkZ2blZidUpmYkdvX2ZFbWxEdFFzX0tUZVQ1VU1oRThoMGc?oc=5",
+    "source": "Yahoo Finance UK",
+    "published": "2026-11-13T08:00:00+00:00",
     "official": false
    },
    {
-    "title": "News - Wolters Kluwer investigates possible data breach after ransomware group claims theft",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVmNUQWY0ZWU4eVJtTXgtZnJWbG9ib1JGdGlfZ0gzUW1OUG9xOXp5VDBmUXZlY0kyakhNTHBqNWY4SXU3N3B2aF9RbXE0REYwLUhFdy1ac2ZhS2dCNXo5TTVZWHh1S0JWS2VjeWN4WXFWQU1Sa05QZTM2dGxkR2c1VG84MnF6Q1UteW85aGRsWFBPcENoeGtwbkR3T0ZzZXhEOVJac0k5TlZYTnZoaVpzZHZleDk1TkJvN0ow?oc=5",
-    "source": "teiss",
-    "published": "2026-12-02T08:57:17+00:00",
+    "title": "Wolters Kluwer Agrees to Buy Clinical AI Company AgileMD",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWW1ZUVdVRjZLWmNkQlltUDVNc29kZXBiQlJ4NmdBUm1KdTdSN3dmempUYkY5cUxyeEt0cVl0aHV5T3FkVGhyek0tRkNWbk5TdXBuSjdmYkhkcGR1a3V6Nmx4NTFVRjdhUHhrdGRwUlRkeDFRWk5MblhVY3lyM1ZDeFJrUkw?oc=5",
+    "source": "Unite.AI",
+    "published": "2026-11-13T08:00:00+00:00",
+    "official": false
+   },
+   {
+    "title": "Viz.ai Partners with Wolters Kluwer Health to Add UpToDate Resource to its Platform",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMHVfRjJXOG84Z3dRZWRfVGJOWWxhVHVlNThWTzNIYUo2OGQxd0lqUkxMM2pYNHFtS2MxMVdGdzRicl9zWHZGeWxLVmVZYnBqajhRQldmUXNEa24xNjA1Tl9oRV9KdFNxS2FPY1Z3T0RnNUtDczVmSXhSVHFEeEE3QjQ0VTYtQzhJM0J3S3V4REhWLVRpdEQzOTM2Z0xjYWUyTkJRdVFFdlNFSVRTZG9DcjNpQ0FyS1U?oc=5",
+    "source": "MedCity News",
+    "published": "2026-11-17T08:00:00+00:00",
+    "official": false
+   },
+   {
+    "title": "Viz.ai and Wolters Kluwer Partner to Integrate AI-Powered Care Coordination With UpToDate Clinical Evidence",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQTN2UmszQUFERm1kZkl0RU1oUWdCSTR0OGhVcnVuSWlhZWV6RHpqWXNUYTNuRHdSa3V0dFhhN2dwSjZpbzJYbGluUlBfWkVnV1kxUHl1cXYwSm5ub1d2ZFlvRmk1OV9ITHlGSV9IQVVPYTZkNHUxTFdocEQzSmNPamNBc20wSHQ3SHBVYWpJYmNxbUpqM2FiZTVyVnpScGJJNHFTSjAtUU1lMGNyUmVaU0pnY0VBLWxCUUJaSGdHM1pDSDNQNko3NURVSUJPQXB4ZHI3MA?oc=5",
+    "source": "HLTH",
+    "published": "2026-11-17T08:00:00+00:00",
+    "official": false
+   },
+   {
+    "title": "HLTH 2026: Viz.ai, Wolters Kluwer partner on platform integration",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTmJISEo0eExQZDJGazVYVEt0SnlsdW5raXlwcTdWVU9QQ0tEbng4OGgtNU1fU3NlMlpKZDNPLUFBeGpfZXhiMDdPVEhJMWp3MlkzOVlwZ3VqN3BCbTdENmFoZFlJT1VVQTk1ZzhiR0Q1SEM1amh3UmZLU2dJS2dmRHQtQ2RJalJHRmhILUVOc1U1TkozX043RHZzQ2YzYTBKT1JJcm5hS014UQ?oc=5",
+    "source": "Fierce Healthcare",
+    "published": "2026-11-16T08:00:00+00:00",
+    "official": false
+   },
+   {
+    "title": "Viz.ai and Wolters Kluwer Partner to Unite Patient Identification, Care Coordination and UpToDate Clinical Evidence on a Single Platform",
+    "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOSm9SXzd2d2RndG9hQkhlZlcyTW1senNnTWwyVk5uYXIzT1R1TEkyNmVYZ1EzQnhUXzJ1WlA0U2Jrbzg3SEMzdTdzNmFOWUdyejZvSTVWbEtkVDB3T01jb1V3NW9xOXJ5VEE1bDB1OC1ra29LSzdiTnVfbHhaXy0xbXdkbmFUdXRNOXZVb01XWlMzazd4c1dFdGN0aFp3eFFhbDdMYld5ZGRQc0hBbE15YWNVLU9oRTVwNWx1NFctc0xNWS1HQklXZFJ0ZWExZjg5ZTFxRjJ6UGRMTGloR3hzNzJOR19Cd3ctamk2S2l4VFVfaEdmQ3dNTUlGc1hfd0hlcjNzWTJKSUgycDk1cUNuUmFPS3lFNUxWWU54Yw?oc=5",
+    "source": "Business Wire",
+    "published": "2026-11-16T08:00:00+00:00",
+    "official": false
+   },
+   {
+    "title": "Wolters Kluwer investigates possible data breach after ransomware group claims theft",
+    "link": "https://www.teiss.co.uk/news/wolters-kluwer-investigates-possible-data-breach-after-ransomware-group-claims-theft-18562",
+    "source": "teiss.co.uk",
+    "published": "2026-12-01T16:00:00+00:00",
     "official": false
    }
   ]
@@ -1341,9 +1417,9 @@
   "it_spend_outlook": "Unclear",
   "it_spend_reason": "No specific IT investment or cost‑cutting information disclosed",
   "talking_points": [
-   "Discuss how the new price target reflects market expectations for Scholastic’s growth",
-   "Address any concerns about the ongoing investigation and its possible impact",
-   "Explore opportunities to support Scholastic’s education solutions with technology services"
+   "Discuss how any upcoming legal matters might affect technology budgeting",
+   "Ask if Scholastic plans any digital platform upgrades to support its education solutions",
+   "Explore opportunities to assist with data security amid the investor alert"
   ],
   "unverified_dropped": [
    "metrics.revenue_growth_yoy_pct",
@@ -1380,20 +1456,20 @@
    "published": "2026-09-24"
   },
   "release_key": "0000866729-26-000022",
-  "signals_at": "2026-12-02T21:54:40+00:00",
+  "signals_at": "2026-12-10T01:44:21+00:00",
   "signal_sources": [
    {
-    "title": "Scholastic (NASDAQ:SCHL) Given New $39.00 Price Target at B. Riley Financial",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUzVOMzRxTEJHdk5VZDJtWWJzdmJTamxZUndaSTNJS09IRGZvNUJ4OXhLWV9FbmphUE5SY2VFOXlVRGtzbUp6R1I1MFpzaDh0aDlKSFdBdUtzS2FsWDlvOVU4MGg1Uy1fOU9Obm1QSEthbkd0VV9HMlowUDBCSlA2LVR2RjA2dXBqMlM5eE1PU25lV1lreWszeS01bENhczZVUlk4ZXRyWGs1NDNXaGJQNTZyZ1dDZWpMM3B0QUpuTkFJTV9tQ05DWUIyZ25yZw?oc=5",
-    "source": "MarketBeat",
-    "published": "2026-12-02T15:23:25+00:00",
+    "title": "Weekly Recap: B. Riley raises target and Scholastic schedules Q2 results",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMWRXNE5wTnpYcGZwRmhKOW1HLUFobUlPRjZfcHUtSDRZSlpUNXBuWTJiWk11MzJZVVJjdVdXSFA5VnRxV2l6SkJNbVY4dFVBSWFRZ3ZzTU9QODNUZ3BUWTQxODJjUU9ROFdTRTdYMVoxRkdxazNwUWRLSXhKMjIxUnYwa3hqTEd6TlhXNTk5ZFNHUUtGYjl5X3A1dzU3Yi1Udm1YSTF6dVZkYjRzdkVtcl9MN19rd24wcFRkNU5Fa3hhdXpnaHQtVFBUbEo?oc=5",
+    "source": "TradingView",
+    "published": "2026-12-07T11:00:00+00:00",
     "official": false
    },
    {
-    "title": "B. Riley Raises Price Target on Scholastic to $39 From $35, Keeps Neutral Rating",
-    "link": "https://www.marketscreener.com/news/b-riley-raises-price-target-on-scholastic-to-39-from-35-keeps-neutral-rating-ce7851dcdd80ff2c",
-    "source": "marketscreener.com",
-    "published": "2026-12-02T04:38:00+00:00",
+    "title": "Scholastic Corporation Announces Date for Second Quarter Fiscal 2027 Earnings Release and Conference Call",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONmU1SkJaRVBKYVVfRVgxeUNDc2lrdGZIdGl2a0ExWWpEWDdXNWppZHM0NzlCN3NESmQ3VnVRUFB4akoyLXZpbUdOU2s0THlrTGRfQjZvYUNhRFFkRUhibkpDN3BuVmNINHdhU2RhOFJCRE5rREtGWW9idExqMzdfVnM0QzVCZmlwNm1nYlRHN0NETFJnTHpFNDF0Rm1XcE9wazRMcmhvMmFGUVd2c2c?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-03T21:01:00+00:00",
     "official": false
    },
    {
@@ -1603,64 +1679,79 @@
   "signals_at": "2026-12-03T13:45:43+00:00"
  },
  "SLU": {
-  "headline": "Saint Louis University reverses gender and African American department cuts after protests while announcing custodial staff layoffs",
+  "headline": "Saint Louis University announced layoffs of all main‑campus custodial staff as it outsources services",
   "highlights": [
-   "Reversed planned cuts to African American and women’s & gender studies departments",
-   "Student and faculty protests prompted reversal",
-   "University laid off custodial staff a day before a scheduled raise",
-   "Petition and backlash highlighted governance concerns"
+   "All 67 main‑campus custodians will be laid off",
+   "Custodial staff face pay cuts under outsourcing plan",
+   "Layoffs announced a day before a scheduled raise",
+   "University reversed earlier cuts to African American and Gender Studies departments"
   ],
   "risks": [
-   "Reputational damage from program cut controversy",
-   "Staff morale issues due to sudden layoffs",
-   "Potential financial strain impacting future investments"
+   "Employee morale and labor relations may deteriorate",
+   "Potential disruption to campus operations during transition"
   ],
   "sentiment": "Negative",
-  "sentiment_reason": "Multiple controversies and layoffs create a negative outlook",
+  "sentiment_reason": "Layoffs and outsourcing create negative perception",
   "segments": [
    {
-    "name": "Academic Programs",
+    "name": "Finances",
     "trend": "Down",
-    "note": "Cuts were proposed then reversed, indicating instability"
+    "note": "Cost‑cutting measures indicate pressure on budget"
    },
    {
-    "name": "Operations/Facilities",
-    "trend": "Down",
-    "note": "Custodial staff layoffs signal cost pressures"
+    "name": "Academic Programs",
+    "trend": "Flat",
+    "note": "Reversal of department cuts shows stability"
    }
   ],
   "it_signals": [
    {
     "type": "Layoffs",
-    "detail": "University laid off custodial staff a day before a raise was to kick in",
-    "source_id": 17,
+    "detail": "SLU laying off all 67 main campus custodians",
+    "source_id": 25,
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5PTFUxZW55cVlGU1lpWHdzYjVlOFROVmkxVnFWWjVCTHhjVUdPQUp6cFhZTGN3eWZFb3dpX1JpTXhsMURVTmxBcHpIeFU3dW9UZHp2R2VuNzRzRnhLSVFRalhSblByR0VUZl8xcmc0Q1VvUlgtN1ppN3B3?oc=5",
+    "source": "The Labor Tribune",
+    "published": "2026-11-19"
+   },
+   {
+    "type": "Cost-cutting / restructuring",
+    "detail": "Custodians face pay cuts under SLU outsourcing",
+    "source_id": 20,
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSGZMOWJIU2dpeGVzSlBQWUFFSXRwZ0owWU1qVktCbHI3SUMzMGZmQzJXLTBZV3k4bndEYVVpVDhST04xdmhOMFFMZGpxb3Z1TVl5WGZWTVJBRkVRdVZoRlg1bzdOTzJzSU5sUUNWN1c0cXRDSHAtY1BHeVNjQnB2ektZdHY2djg5SUVoNG1rR2lteVpESVF2Nm9aZ2ZNakk?oc=5",
+    "source": "St. Louis American",
+    "published": "2026-11-20"
+   },
+   {
+    "type": "Cost-cutting / restructuring",
+    "detail": "St. Louis University to lay off custodial staff a day before raise was to kick in",
+    "source_id": 21,
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNG1hbHdZb2lSbFN5NWtvNW9BU0FQTzlLNVlkMHZuYWVIdFZ3azh5N2NuMFJCWDE2ZHFlME5vZllLaE9udFZBaFhHZ2Uyc0p5cUxNSU83aWxTUExGaVFFR3NfQkhyZF9reWE0am1MRDBzMXlxN0ZxQjgtUWxqLU5YdU9pZjNxX000eUlPVWcxVDBUZkZrRnVRYlB2WQ?oc=5",
     "source": "STLtoday.com",
     "published": "2026-11-20"
    },
    {
-    "type": "Layoffs",
-    "detail": "Custodial staff layoffs described as a ‘slap in the face’ for employees",
-    "source_id": 21,
+    "type": "Vendor / outsourcing",
+    "detail": "Outsourcing of custodial services leading to staff cuts",
+    "source_id": 33,
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaTVKUnQ4dS13VmNBWENTU2VnS2plOERLNDBlMlVkQURhNVpZeW1wazVrakk0MkxZdFFkZlljTm5vY0xhak1RVVJDTEF4WXFrYzA2c044V2NwNkNIVjc5UEdoa3daMldaN25XOU5CN2pkU1ZtazBsODZLVjBrTExoZ0laZS1yempiTE0tU2FwSGJiMzktdkR6bzNfZG5iZTdiSnVYY0FsUlk1QWhOREE?oc=5",
     "source": "STLPR",
     "published": "2026-11-16"
    }
   ],
-  "it_spend_outlook": "Unclear",
-  "it_spend_reason": "No specific information on technology budgeting, only general cost‑cutting actions",
+  "it_spend_outlook": "Tightening",
+  "it_spend_reason": "Outsourcing and staff reductions suggest reduced internal IT and facilities spend",
   "talking_points": [
-   "How might recent cost‑cutting measures affect SLU’s willingness to invest in new IT infrastructure?",
-   "Are there opportunities to support SLU’s digital transformation as they restructure operational services?",
-   "What risks do the recent program reversals and staff layoffs pose for long‑term technology partnership stability?"
+   "Discuss how SLU’s outsourcing strategy may affect their technology vendor needs",
+   "Explore opportunities to support transition with cloud‑based facilities management tools",
+   "Assess risk of service disruption and how IT solutions could mitigate it"
   ],
   "unverified_dropped": [],
   "sources": [
    {
-    "title": "St. Louis University reverses cuts to gender, African American departments after protests",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTVgxS190a2dzY0pYa2tlSjhRLWZkamtadzFyQkFoNHg5LVZha3VfMDFLeG5pMTN5elF0aWdKNG1uck1SUlZtQU44OGlLYTd2cEhGMkluTmVXczZHeGdpcS1tY2hsUEVsTWJLYjFXbk9YeEtjeUdadk5TWGRZS3ZlcXlBR2JUazRKdWY4bHN6cUY5SmFnaDdTYlh5aEtLMVNnTVQ3NzVBVUtxZTVHYmJhc2VORkpYdnJ0RXc?oc=5",
-    "source": "The College Fix",
-    "published": "2026-12-02T19:14:57+00:00",
+    "title": "Custodians face pay cuts under SLU outsourcing",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSGZMOWJIU2dpeGVzSlBQWUFFSXRwZ0owWU1qVktCbHI3SUMzMGZmQzJXLTBZV3k4bndEYVVpVDhST04xdmhOMFFMZGpxb3Z1TVl5WGZWTVJBRkVRdVZoRlg1bzdOTzJzSU5sUUNWN1c0cXRDSHAtY1BHeVNjQnB2ektZdHY2djg5SUVoNG1rR2lteVpESVF2Nm9aZ2ZNakk?oc=5",
+    "source": "St. Louis American",
+    "published": "2026-11-20T08:00:00+00:00",
     "official": false
    },
    {
@@ -1668,6 +1759,13 @@
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNG1hbHdZb2lSbFN5NWtvNW9BU0FQTzlLNVlkMHZuYWVIdFZ3azh5N2NuMFJCWDE2ZHFlME5vZllLaE9udFZBaFhHZ2Uyc0p5cUxNSU83aWxTUExGaVFFR3NfQkhyZF9reWE0am1MRDBzMXlxN0ZxQjgtUWxqLU5YdU9pZjNxX000eUlPVWcxVDBUZkZrRnVRYlB2WQ?oc=5",
     "source": "STLtoday.com",
     "published": "2026-11-20T08:00:00+00:00",
+    "official": false
+   },
+   {
+    "title": "SLU laying off all 67 main campus custodians",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5PTFUxZW55cVlGU1lpWHdzYjVlOFROVmkxVnFWWjVCTHhjVUdPQUp6cFhZTGN3eWZFb3dpX1JpTXhsMURVTmxBcHpIeFU3dW9UZHp2R2VuNzRzRnhLSVFRalhSblByR0VUZl8xcmc0Q1VvUlgtN1ppN3B3?oc=5",
+    "source": "The Labor Tribune",
+    "published": "2026-11-19T08:00:00+00:00",
     "official": false
    },
    {
@@ -1680,9 +1778,9 @@
   ],
   "company": "SLU",
   "mode": "signals",
-  "analysed_at": "2026-12-02T21:55:06+00:00",
+  "analysed_at": "2026-12-10T01:44:47+00:00",
   "guidance_change": null,
-  "signals_at": "2026-12-02T21:55:06+00:00"
+  "signals_at": "2026-12-10T01:44:47+00:00"
  },
  "ACT": {
   "headline": "Kentucky will resume ACT testing in 2027 after a year with the SAT",
