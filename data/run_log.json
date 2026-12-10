@@ -1,5 +1,23 @@
 [
  {
+  "started": "2026-12-10T14:43:18+00:00",
+  "part": "results",
+  "steps": [
+   "market data for 10 listed companies",
+   "news updated",
+   "AI analysed: Light & Wonder, NYU, ACT",
+   "Wolters Kluwer: 0 documents from the company's results page",
+   "account updates written: none"
+  ],
+  "errors": [
+   "yahoo WBD / Skydance: a period seems missing between 2025-06-30 and 2026-03-31",
+   "yahoo Bally's: a period seems missing between 2025-09-30 and 2026-03-31"
+  ],
+  "finished": "2026-12-10T14:46:48+00:00",
+  "ai_calls": 4,
+  "ai_tokens": 10632
+ },
+ {
   "started": "2026-12-10T09:52:27+00:00",
   "part": "results",
   "steps": [
@@ -658,17 +676,5 @@
   "finished": "2026-12-02T09:23:41+00:00",
   "ai_calls": 5,
   "ai_tokens": 15011
- },
- {
-  "started": "2026-12-02T00:23:12+00:00",
-  "part": "daily",
-  "steps": [
-   "audience pulse: 26 titles, 17 with AI notes",
-   "industry news: 430 stories"
-  ],
-  "errors": [],
-  "finished": "2026-12-02T00:26:01+00:00",
-  "ai_calls": 7,
-  "ai_tokens": 13757
  }
 ]

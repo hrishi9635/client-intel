@@ -919,13 +919,38 @@
   ],
   "sentiment": "Neutral",
   "sentiment_reason": "Results in line with expectations, modest revenue decline.",
-  "it_signals": [],
-  "it_spend_outlook": "Unclear",
-  "it_spend_reason": "No explicit technology investment or cost‑cutting details were disclosed",
+  "it_signals": [
+   {
+    "type": "Cost-cutting / restructuring",
+    "detail": "Prioritising debt reduction over buy‑backs after Q3 results",
+    "source_id": 29,
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNkJWVFdPVU1qYWItVWZvbWNXNFU5WGszS1NfOTV6SW50eE05LWdHRlpKZVREQWVlMzZ4ZXBDMFplUmVwclhURW12cnUtS2pNV0lvT2VYMVJSdDlqRFlpekxpR0NFdEtEM0NqVk85RWNWaWFnU291N1VVcnhzNlZxckVjTGRmNTNiQmNLcXhYckh5cVRTdTFGMk9Lb24zWFZnd25PdktLOGNwc3B6eDFGbzVfWnZMaHJEdWhEQ3prRHVsYmMwS3doQmQ0cGNrTUZDdEtJ?oc=5",
+    "source": "Kalkine",
+    "published": "2026-11-11"
+   },
+   {
+    "type": "Other",
+    "detail": "Testing in‑game video content for SciPlay to boost engagement",
+    "source_id": 3,
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZ3pWUjlYOEVOb1ZfV09kZmhsUV84dlBoaXpoRVk4cWNjblBSV1BPS3B1RHhsUVc2ZGR1ZnkzWklGdGNoWk1nLTZWSWg3Y1ZQa3VMYjNkVXdtQXMzOTY4cEhVUG44dUdVRDU1WGJ0ODBOdFVVbkRBV1Y5QjM0dTVqaUZ4TlFRakYyd01NdzBwSklaYlVNakE0V2lIejZXMF9zN1V1VFJsWVlveF93T2VPaXgySDgyU3RvTHN2Uw?oc=5",
+    "source": "Kalkine",
+    "published": "2026-12-09"
+   },
+   {
+    "type": "Other",
+    "detail": "Launching new premium game ‘Kong: Skull Island Unchained’ indicating platform investment",
+    "source_id": 21,
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPM0pfeHFLTG01U3hQdC1Gc0xoY2laZlZlUTRIRUUtdW5aODV4bkZjWUNoV1pOOVBYQWh5WlZCV3I5Vmt3aVhmT18yTUNRUTJ1dXM5T1lXR3hWX0puM3QtV0xISEx0aUdVU0xua1BKVVR3UndWQ2VSc2k0MWlubUJmcDY2Q2Nud0hMeURhY0hsSXdpT2sxUkVCbHc5UXQ?oc=5",
+    "source": "IAG – Inside Asian Gaming",
+    "published": "2026-11-19"
+   }
+  ],
+  "it_spend_outlook": "Tightening",
+  "it_spend_reason": "Focus on debt reduction limits discretionary technology spend",
   "talking_points": [
-   "Discuss how iGaming growth could drive demand for scalable cloud and data platforms",
-   "Explore opportunities to support SciPlay’s turnaround with digital/AI enhancements",
-   "Assess how Light & Wonder’s debt‑reduction focus might free capital for technology upgrades"
+   "How can we help optimise your debt‑reduction initiatives with cost‑effective cloud solutions?",
+   "Opportunities to enhance SciPlay’s digital experience through AI‑driven content?",
+   "Supporting the rollout of new premium games with scalable infrastructure."
   ],
   "unverified_dropped": [
    "metrics.operating_margin_pct",
@@ -990,41 +1015,48 @@
    "published": "2026-11-04"
   },
   "release_key": "0000750004-26-000045",
-  "signals_at": "2026-12-03T13:45:17+00:00",
+  "signals_at": "2026-12-10T14:45:27+00:00",
   "signal_sources": [
    {
-    "title": "Light & Wonder Reports Q3 FY2026 Results with Net Income Up 17% to $133 Million",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNEw0X1hDWXVJYWFtdHlmMkhZODI4TDVTVmNOY08zM0FFOVJVRC1qMjJJc3lQMFNUTFhESFFGbjdnQVFsTGNoZXFrMDNlazZka1Z6TkI5Y3dHaUtya1UycTIyYnVITFJaRTRpTlhxUVZpWE1RRVhkU293SUh4MkM3ZjROby1Bc3RoMlNQOC1BaV9DcThUYUVqX1ZWRkUyZElob2xmeEd4YndiNVk4clJHQ3VPVUJXTUlV?oc=5",
+    "title": "Light and Wonder (ASX:LNW): ASX Listed Gaming Group Chart Shifts on Its Debt Focus",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWnlDcnNmd2c1NVpBbVBEMWxMb1QzOFVQdk9lMTAydFFEal8wMGJZMHllZ1RUR2FTSlFDODVlN2E3Qk1SbHhHdVY0TXhFN21wdUhOOExiMHJERWFrT0dYZXRIV0RQV01admk2d0hxaVVqTTJ0Ym5WMzdrUFVEWHQ1aEhGNFMySFQySVJ0eHhDT2h3YUJTOGM5RnJnM0hkR3E2NnNOd1FJcERCbUIzc21XMklsRWFkMXFnaXJHZUtMTkFNMXdLRkllVUFMV28?oc=5",
+    "source": "Kalkine Media",
+    "published": "2026-12-10T06:43:00+00:00",
+    "official": false
+   },
+   {
+    "title": "Light & Wonder (ASX:LNW) Tests In-Game Video Content as SciPlay Faces Revenue Pressure",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZ3pWUjlYOEVOb1ZfV09kZmhsUV84dlBoaXpoRVk4cWNjblBSV1BPS3B1RHhsUVc2ZGR1ZnkzWklGdGNoWk1nLTZWSWg3Y1ZQa3VMYjNkVXdtQXMzOTY4cEhVUG44dUdVRDU1WGJ0ODBOdFVVbkRBV1Y5QjM0dTVqaUZ4TlFRakYyd01NdzBwSklaYlVNakE0V2lIejZXMF9zN1V1VFJsWVlveF93T2VPaXgySDgyU3RvTHN2Uw?oc=5",
     "source": "Kalkine",
-    "published": "2026-11-05T08:00:00+00:00",
+    "published": "2026-12-09T09:37:00+00:00",
     "official": false
    },
    {
-    "title": "Q3 2026: Light & Wonder revenue dip driven by social casino softness",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5aM3pud0tIRlN0OXA5Q0lCVjZrNGR1S1Z2ZlkxTVFsbTQtZlphYTRoU3VMLV9BQ0sxSDJBNmdmLWk5dXlQTGYzTWxackZOZi1uOFBscGdlS3dGRi04d3BDd0pacUVrVnFwXzZKZlRRREFmVDlnZ0NfZ3U2bklnZw?oc=5",
-    "source": "NEXT.io",
-    "published": "2026-11-05T08:00:00+00:00",
+    "title": "Light & Wonder (ASX:LNW) Grows Quarterly Profit and Cash Flow as iGaming Revenue Rises",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdGdFVWV6cHRsTmlzWDVaSmk2ZWRRY250SnNnclJacldYc3pqZTF5Um9nYlJXTG53NlpQNkR6MFB4d0NsUGVnTFppOUVWaXVHRnN5NzFvV19GUmp5dXN2VktySElQVGFBMlQySWc0cFVlRXJwSHJVM3p3ZUVhMHRpWnlQR2lLcXE1OXk0QW9DYi1jNGFHRzBBWHZISll3dTJIaG95X3dpcVljdXV2SUZyLWgyY2FfREJsVHc?oc=5",
+    "source": "Kalkine",
+    "published": "2026-12-09T04:57:00+00:00",
     "official": false
    },
    {
-    "title": "Light & Wonder Q3: iGaming Up 13%, SciPlay Down 12%",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNzRiX045bUtkUjQ0bGZqTzZqZ3ZGS0REY3lKNWxXSzNiN3gxekpoNEFESlVZb1RGRW1KLTE2em1UVWc0NDRPbWd0UVJncFpCTkhxdDdHdC1ZakJ6anItbHZKX01yR1I3UHNCY3F3TXBtM3R0eWx6ZHBxb0xrWTY2ck02LU9qY0VHMlE?oc=5",
-    "source": "Gambling.com",
-    "published": "2026-11-05T08:00:00+00:00",
+    "title": "Light & Wonder (ASX:LNW): Debt Reduction and a New Chapter for SciPlay",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRjdjNVZraGU4cHMxelBOOFU5UDRib1dNV24zbzRTenFYU051N3d2TG5nUGE0b2xhNWFVVDJjc1pWT3I3a0NrejFsSG1fWHNnYXo3b1poZ1pSY190R2dyQlFJako3TGZPcDlKVW04bHFGVnhzRzFBQkg4RkI5RkVHbHNTdE05UUJ0QXhZMENPbk1QQU1KWVBtNXZQZ0dmX1FjdkpDVFNR?oc=5",
+    "source": "Kalkine",
+    "published": "2026-12-04T10:46:00+00:00",
     "official": false
    },
    {
-    "title": "Light & Wonder executives prioritize debt reduction in third-quarter earnings call",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZHlEWUNMc0daaWN0ZWRqZmxrdW5wOFU2NjBkT2FHZ2hoWmxxZS1LZ2lRNURCbHA5cFJSZ1JwY3ZQS3NnOW9fbE1Kd2FHR0ZQRkNIcmZSMGI2SVZmUFNQRlUwaDM4T1NPV19neldzMTFEaFFzRXF2TmFmOHJZVmdIcFZfTTFjLWRFU2lWa3MtT19mUVgxZXhnZkE2QUlYcURMWC05d3FB?oc=5",
-    "source": "CDC Gaming",
-    "published": "2026-11-04T08:00:00+00:00",
+    "title": "Why Light & Wonder (ASX:LNW) Is Prioritising Debt Reduction Over Buy-Backs After Its Third-Quarter Result",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNkJWVFdPVU1qYWItVWZvbWNXNFU5WGszS1NfOTV6SW50eE05LWdHRlpKZVREQWVlMzZ4ZXBDMFplUmVwclhURW12cnUtS2pNV0lvT2VYMVJSdDlqRFlpekxpR0NFdEtEM0NqVk85RWNWaWFnU291N1VVcnhzNlZxckVjTGRmNTNiQmNLcXhYckh5cVRTdTFGMk9Lb24zWFZnd25PdktLOGNwc3B6eDFGbzVfWnZMaHJEdWhEQ3prRHVsYmMwS3doQmQ0cGNrTUZDdEtJ?oc=5",
+    "source": "Kalkine",
+    "published": "2026-11-11T08:00:00+00:00",
     "official": false
    },
    {
-    "title": "Light & Wonder names Matthieu Labbat as SciPlay CEO",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbDhCTEpYWmt5WjZfWnpjQTJ0RnJfVGNuU2ljdXVtWmxoSUNRdFcycUNfMTNFSDEzMnE5Y3RXdmFSNkxvUmZOOUQ0TzV3SlJ4VE96eW9sQzFWdEI5TGhjOGVFanI2NGdjcnh1ZXlTa0lLTVNlUmwtR2p3dENKV0RDbkVrLVAzWUhlQ2w2UHh6R0htVVd5TzJzTHpxREl0MVlJ?oc=5",
-    "source": "Gaming Intelligence",
-    "published": "2026-11-05T08:00:00+00:00",
+    "title": "Light & Wonder announces global debut of “Kong: Skull Island Unchained”",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPM0pfeHFLTG01U3hQdC1Gc0xoY2laZlZlUTRIRUUtdW5aODV4bkZjWUNoV1pOOVBYQWh5WlZCV3I5Vmt3aVhmT18yTUNRUTJ1dXM5T1lXR3hWX0puM3QtV0xISEx0aUdVU0xua1BKVVR3UndWQ2VSc2k0MWlubUJmcDY2Q2Nud0hMeURhY0hsSXdpT2sxUkVCbHc5UXQ?oc=5",
+    "source": "IAG – Inside Asian Gaming",
+    "published": "2026-11-19T08:00:00+00:00",
     "official": false
    }
   ]
@@ -1632,51 +1664,95 @@
   ]
  },
  "NYU": {
-  "headline": "NYU launched a faculty‑led Artificial Intelligence Institute to accelerate research and development",
+  "headline": "NYU launches a faculty‑led Artificial Intelligence Institute and partners with an AI tool, signaling a major push in AI research and technology adoption",
   "highlights": [
-   "NYU created an AI Institute led by faculty to boost AI research and development",
-   "NYU announced a new Ukrainian Studies Initiative",
-   "Multiple news items reported ongoing investigations of sexual assault incidents on campus"
+   "NYU created an AI Institute to accelerate research and development (source 12)",
+   "NYU Langone partnered with an external AI tool, though performance concerns were noted (source 13)",
+   "A professor warned that current AI valuations are unsustainable and AGI is unlikely before 2027 (source 5)",
+   "The Kellar Family Foundation made a major gift to NYU (source 6)"
   ],
   "risks": [
-   "Continued sexual assault investigations could affect campus reputation",
-   "Potential funding pressures for new initiatives amid broader university budget constraints"
+   "AI tool partnership flagged as underperforming, indicating possible integration challenges (source 13)",
+   "Financial caution expressed about AI market valuations (source 5)"
   ],
   "sentiment": "Neutral",
-  "sentiment_reason": "Announcement of AI Institute is positive but offset by negative campus safety news",
-  "segments": [],
+  "sentiment_reason": "Mixed signals of strong AI investment but concerns over tool performance and market hype",
+  "segments": [
+   {
+    "name": "Research & Innovation",
+    "trend": "Up",
+    "note": "New AI Institute and increased AI‑related activity"
+   }
+  ],
   "it_signals": [
    {
     "type": "AI & tech investment",
-    "detail": "NYU launched a faculty‑led Artificial Intelligence Institute to accelerate research and lead in AI development",
-    "source_id": 6,
+    "detail": "Launch of faculty‑led Artificial Intelligence Institute to accelerate research and development",
+    "source_id": 12,
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ1A5ZmtUNkdiTlNEVEZtUmNGb29EMDU1S1oyN29hSjV0OGhyZl9HUk9USjVOeElJaUg2aWxLd1NxeTlpV0NlQy1HQnc1TlVOQ05UOGdLZ1dXa3RXMnVveDJXb1Ixa2YydGNDV0tOeGlEd25sbFd1dGpwUmNFNjRVdEstWTEwUTdOaG42bGloRzU2ZWJEaDdLYkZKYnk3ZEtocmpsOGFaZWdiaTVya0dqdGFrOTFsSk9hQzQxQmVpeTM2bVFnOUZ5MUNLOWc?oc=5",
     "source": "New York University",
     "published": "2026-12-01"
+   },
+   {
+    "type": "Vendor / outsourcing",
+    "detail": "NYU Langone partnered with an AI tool, but researchers said the technology was not up to par",
+    "source_id": 13,
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRmRUZFZvSm9BQzI2UjJSMHdvX2NMNHdFM1luZkhwTFRVa00yWEF2WUx5emJyeTlKd1gxa2hlYUhMbUxSeEQ2SHBPSUc1bDV1d1VDcFNHbkdYYlRlWjZYNEJaTm9aRHFNU1BoYi13Y2x2dnJjU1lUXzdyVXh3cjNzaHNsRWlhVE1acVE?oc=5",
+    "source": "Washington Square News",
+    "published": "2026-11-24"
+   },
+   {
+    "type": "Other",
+    "detail": "Professor warned AI valuations are unsustainable and AGI unlikely before 2027",
+    "source_id": 5,
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOam5Tb3RNdHlJTDgyVEM4MU9sb3hsWE4xRFA5WmhpdF9KUjMzZE1hOFg3NGFNTkNnYUpnQU1MTTZMUng2NTd5cHdxc1I0TDFRSm5DcW9TQzU2WmRDU05ma0RfdDg0TEhVWUZxUXZVRWpjYU9jY2Q0bG1SRk4tUG1FWk9GZ2JXS0VXREZFbl9UQ0xEUktwRmpPMUI2eVI0bml6aFFEMnR1TVFwc0NVZHc?oc=5",
+    "source": "Anadolu Ajansı",
+    "published": "2026-12-07"
    }
   ],
-  "it_spend_outlook": "Unclear",
-  "it_spend_reason": "No specific financial figures were disclosed for IT spending in the sources",
+  "it_spend_outlook": "Stable",
+  "it_spend_reason": "New AI institute suggests continued investment, while concerns about tool performance may temper spending",
   "talking_points": [
-   "Discuss how NYU’s new AI Institute may create partnership opportunities for cloud and data services",
-   "Explore support needs for the institute’s research infrastructure and potential vendor collaborations",
-   "Address how campus safety issues might influence university budgeting priorities"
+   "Discuss how NYU’s AI Institute could create opportunities for cloud and data platform collaborations",
+   "Explore ways to address the performance gaps identified in NYU Langone’s AI tool partnership",
+   "Consider supporting NYU’s AI research with scalable infrastructure or consulting services"
   ],
   "unverified_dropped": [],
   "sources": [
    {
+    "title": "NYU professor warns AI valuations unsustainable, predicts no AGI in 2027",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOam5Tb3RNdHlJTDgyVEM4MU9sb3hsWE4xRFA5WmhpdF9KUjMzZE1hOFg3NGFNTkNnYUpnQU1MTTZMUng2NTd5cHdxc1I0TDFRSm5DcW9TQzU2WmRDU05ma0RfdDg0TEhVWUZxUXZVRWpjYU9jY2Q0bG1SRk4tUG1FWk9GZ2JXS0VXREZFbl9UQ0xEUktwRmpPMUI2eVI0bml6aFFEMnR1TVFwc0NVZHc?oc=5",
+    "source": "Anadolu Ajansı",
+    "published": "2026-12-07T20:58:10+00:00",
+    "official": false
+   },
+   {
     "title": "NYU Launches Faculty-led Artificial Intelligence Institute to Accelerate Research and Lead in Development of AI",
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ1A5ZmtUNkdiTlNEVEZtUmNGb29EMDU1S1oyN29hSjV0OGhyZl9HUk9USjVOeElJaUg2aWxLd1NxeTlpV0NlQy1HQnc1TlVOQ05UOGdLZ1dXa3RXMnVveDJXb1Ixa2YydGNDV0tOeGlEd25sbFd1dGpwUmNFNjRVdEstWTEwUTdOaG42bGloRzU2ZWJEaDdLYkZKYnk3ZEtocmpsOGFaZWdiaTVya0dqdGFrOTFsSk9hQzQxQmVpeTM2bVFnOUZ5MUNLOWc?oc=5",
     "source": "New York University",
-    "published": "2026-12-01T14:02:15+00:00",
+    "published": "2026-12-01T08:00:00+00:00",
+    "official": false
+   },
+   {
+    "title": "NYU Langone partnered with an AI tool. Its researchers say the tech’s not up to par.",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRmRUZFZvSm9BQzI2UjJSMHdvX2NMNHdFM1luZkhwTFRVa00yWEF2WUx5emJyeTlKd1gxa2hlYUhMbUxSeEQ2SHBPSUc1bDV1d1VDcFNHbkdYYlRlWjZYNEJaTm9aRHFNU1BoYi13Y2x2dnJjU1lUXzdyVXh3cjNzaHNsRWlhVE1acVE?oc=5",
+    "source": "Washington Square News",
+    "published": "2026-11-24T08:00:00+00:00",
+    "official": false
+   },
+   {
+    "title": "The Kellar Family Foundation Makes Major Gift Donation to New York University",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdF9IS1BfMFlPQUVZbElJekdSRk5UN0FNdm9DOWRJTnJVSTd6cTZVVHd5d3UtV3AyRDlBV1JJRGVKNmtsbGdoT2s1SzROSzdNME1PMXdOTW9fTDhIdGdORmdnZ0t4WXFpNXhEeDd6QUNGakp0QjNhMnpsZXlWVXU2WnRmcDRHNmROeENtYmM5cFRYcHVMZDVvencxX2tBbUZ2blM4bUU3NVAyckFjamZsV214VEUzT08tYlNuWUFfS0l2aTM4ZXdXSWhYSVk?oc=5",
+    "source": "New York University",
+    "published": "2026-12-07T19:40:11+00:00",
     "official": false
    }
   ],
   "company": "NYU",
   "mode": "signals",
-  "analysed_at": "2026-12-03T13:45:43+00:00",
+  "analysed_at": "2026-12-10T14:45:53+00:00",
   "guidance_change": null,
-  "signals_at": "2026-12-03T13:45:43+00:00"
+  "signals_at": "2026-12-10T14:45:53+00:00"
  },
  "SLU": {
   "headline": "Saint Louis University announced layoffs of all main‑campus custodial staff as it outsources services",
@@ -1783,43 +1859,62 @@
   "signals_at": "2026-12-10T01:44:47+00:00"
  },
  "ACT": {
-  "headline": "Kentucky will resume ACT testing in 2027 after a year with the SAT",
+  "headline": "Several states and institutions are shifting back to or emphasizing the ACT exam",
   "highlights": [
-   "Kentucky juniors will return to the ACT next spring (3)",
-   "Mississippi ACT scores showed a slight increase (5)",
-   "Sacramento approved a $17.7M deal involving SAT/ACT testing (10)",
-   "Students and groups are urging universities to keep SAT and ACT out of admissions (9)",
-   "USC is exploring a return to mandatory SAT and ACT testing (1)"
+   "Kentucky juniors will return to the ACT after a year of SAT use",
+   "Wisconsin swaps its Grade 11 test for the ACT",
+   "USC is exploring a return to mandatory SAT/ACT testing",
+   "Mississippi releases 2026 ACT scores showing slight improvements"
   ],
   "risks": [
-   "Dependence on state contracts may shift again (3)",
-   "Political and student opposition to standardized testing could affect demand (9)",
-   "Funding uncertainties around new local deals (10)"
+   "Potential policy reversals could affect testing volume stability",
+   "Public opposition to standardized testing may impact future adoption"
   ],
   "sentiment": "Neutral",
-  "sentiment_reason": "Mixed signals with both contract wins and opposition",
+  "sentiment_reason": "Mixed policy moves without clear direction",
   "segments": [
    {
     "name": "Testing volumes",
     "trend": "Mixed",
-    "note": "State contract changes and local funding deals create variable demand"
+    "note": "State and college decisions are fluctuating"
    }
   ],
   "it_signals": [],
   "it_spend_outlook": "Unclear",
-  "it_spend_reason": "No specific information on technology or IT spending was disclosed",
+  "it_spend_reason": "No specific technology or IT investment information in the sources",
   "talking_points": [
-   "Discuss how recent state contract changes (e.g., Kentucky) might impact ACT’s testing platform needs",
-   "Explore opportunities to support digital testing infrastructure for new local deals like Sacramento’s $17.7M agreement",
-   "Address potential concerns around political pressure and how technology can improve test accessibility and security"
+   "Monitor state education board decisions that could drive demand for ACT testing platforms",
+   "Discuss how digital testing infrastructure can support rapid policy changes",
+   "Assess potential need for vendor support as institutions reconsider test administration"
   ],
   "unverified_dropped": [],
   "sources": [
    {
-    "title": "One year after switch to SAT, Kentucky juniors will return to ACT test in 2027",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOb3kxRC1qeFpMd0Noa1Fkbm16SHBWRmljTmVTa1VfRWZwTGItek5KaVBUYWEtNUxMRnBXNUhFOFhyRWpqZHNuLVZDV2Z4MmZHOXd5NzcyT01UanBWelI4RG8zaVFqTXFERGxBeFRkQTQ3WEQwTkU1UmVnNGxMRWxDZVVqZHNNcVZNMXAzSi14cVhDNmM?oc=5",
-    "source": "West Kentucky Star",
-    "published": "2026-11-25T16:47:02+00:00",
+    "title": "USC explores return to mandatory SAT, ACT testing",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeEw5WlpkNWVrNmNfTnhGYl9rYnhUYXhjYnNQOFdWZDVvUE14SGtHc3paZXBDaTFjUVNDckN6TjhNOTZNSWdxdTZQalFaZ3ZwbDRmclVSV3NZZlJVRE1OMzhPY2k4QWpUX3dZY1BsbnUyY0xxRzFVOG1hYUl6Vk40dFhheEVIVngtcFFkNnRPQVYtUQ?oc=5",
+    "source": "Campus Reform",
+    "published": "2026-11-27T21:25:00+00:00",
+    "official": false
+   },
+   {
+    "title": "One year after switch to SAT, Kentucky juniors will return to ACT test",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWFR6Slg5N2V0WXVVc0Q4MnRNTzFoNXpaclZXd3EwZnhESERZMm5OSEE0MURCNE9sbVNESGszblN5V0t1RWFqc1NTZ3NMODdtTHZSOEl0bEl2eHVkN2toZERMNFVVREtQbGllc05qY3RrQnZhbUM3TkFRZmtBcW5rWG5scVVhRVFuTUhrZGFKV21VaDF1bll2dWl6OW9uQ1F6WGQ3NHlfUTJ4Q0xwOFNfTjVFOUxsYjhjX2pCbXdaWTdQUFFjMTMzVGNuUQ?oc=5",
+    "source": "The Courier-Journal",
+    "published": "2026-11-19T08:00:00+00:00",
+    "official": false
+   },
+   {
+    "title": "State Swaps Grade 11 Test for ACT Exam",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWXI4YWZCNk9lc1N4SF9RUG42YnJtc2VuLW9fNU1aOEZRSEEzbV9mNjMyNzRwVEEtUldxRFV0b2pZQUQ3bDZpR19SZV9jZmZBcm50WUxKQ2tvNWtxT2o2NmU4d2JNVTk0UGFva1FwNzBkMWFpSHhfQ1F1c3duTUJ2M3NJeUkwRlh6M1VTOU9QamVRanNHTnVoa01HRnA?oc=5",
+    "source": "Wisevoter",
+    "published": "2026-11-17T08:00:00+00:00",
+    "official": false
+   },
+   {
+    "title": "ACT scores show slight improvement among Mississippi students",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeFJCaW53U2tLaWY2OUZhM2RDX0pEejNJSjVERW5yYkFvR0tOWHgyX2RaX2pYZlBHMVRkZGR6OEZHRTR4SzZLYVdLTXJYLW9USHJzMVYzVWxzdEhqTXF1Zk9xa2NMcWhVY3hiY3hqNW5OZnVPdWZpcHFfOXp3U2ZmMnFyX0l6aF8teUM1bnlFWXVPNFNvb3kwd0N30gGuAUFVX3lxTE9VNGk1ZmRHTklBUDNDQ2xrZGR5cXQ2RlY5UUZYM0JnMEFrWmc5bVlOLWo0MUxEeUxuLVpTZThpM2ZiU194LS1nN29VOGVvMGFFaFBNanZJTHJaZThLd0RXalVYYTBPb1hPdE9rRVVEYzlxTi05dmYwQmdBM0ROWFd2eXMzZzFlbGhqYWNFN05zS1MtXzF0WGVjVWtUYzMyc29IVEl4dFByY1BoZmpSZw?oc=5",
+    "source": "WLOX",
+    "published": "2026-11-20T08:00:00+00:00",
     "official": false
    },
    {
@@ -1828,33 +1923,12 @@
     "source": "Magnolia Tribune",
     "published": "2026-11-20T08:00:00+00:00",
     "official": false
-   },
-   {
-    "title": "Students urge UC to keep SAT, ACT tests out of admissions: ‘Deepens racial inequality’",
-    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5kNUl1WW9IcU9KdlV5RmEwelU0SDBucWRoM1BETlFJYUdwWWV0R2pXckstWktIRlVFU18zWGk0NzlQcEd1TEZyUllheHVVRGgxazF6ZWhzUU95T25iN05ldDU1QWhlOXlGTGktVmV3Qm5jaTjSAXNBVV95cUxOdGd0MUJmMTFoVW9ldWpoNjlFd256aVhMc3ZwTWo3OTVRN2xqZkhKQzgtRUQwSzBEcHFpSEVoZVZnVmlUUWFiQ0Iyd2lYNGt3NWN6cXhWTDJ1ZkhYSFUtcDhrTlFUTkU3QW9VZi1HMUZhakNr?oc=5",
-    "source": "Sacramento Bee",
-    "published": "2026-11-18T08:00:00+00:00",
-    "official": false
-   },
-   {
-    "title": "Sacramento approves $17.7M deal, students oppose SAT, ACT tests. What to know",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9EQ0ZXaDE0RmJIQTFFc1BmSXlzbzJOajRWdXYwME84SlFwdU5EcWVCWGhJLTQ2bEtXZG9KVjNManROVkZjbFhxOUdfTGRqd0NXdXEwV1ktMU5zdWN2TUtIUUZsNTlJdw?oc=5",
-    "source": "Sacramento Bee",
-    "published": "2026-11-18T08:00:00+00:00",
-    "official": false
-   },
-   {
-    "title": "USC explores return to mandatory SAT, ACT testing",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeEw5WlpkNWVrNmNfTnhGYl9rYnhUYXhjYnNQOFdWZDVvUE14SGtHc3paZXBDaTFjUVNDckN6TjhNOTZNSWdxdTZQalFaZ3ZwbDRmclVSV3NZZlJVRE1OMzhPY2k4QWpUX3dZY1BsbnUyY0xxRzFVOG1hYUl6Vk40dFhheEVIVngtcFFkNnRPQVYtUQ?oc=5",
-    "source": "Campus Reform",
-    "published": "2026-11-27T21:25:00+00:00",
-    "official": false
    }
   ],
   "company": "ACT",
   "mode": "signals",
-  "analysed_at": "2026-12-03T13:46:09+00:00",
+  "analysed_at": "2026-12-10T14:46:19+00:00",
   "guidance_change": null,
-  "signals_at": "2026-12-03T13:46:09+00:00"
+  "signals_at": "2026-12-10T14:46:19+00:00"
  }
 }
