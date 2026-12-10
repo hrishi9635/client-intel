@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T19:28:42+00:00",
+ "updated": "2026-12-10T21:22:58+00:00",
  "titles": [
   {
    "key": "tv-456",
@@ -21,8 +21,8 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
    "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to",
-   "popularity": 1052.0,
-   "tmdb_vote": 8.03,
+   "popularity": 880.3,
+   "tmdb_vote": 8.0,
    "tmdb_votes": 11235,
    "imdb_id": "tt0096697",
    "tmdb_url": "https://www.themoviedb.org/tv/456",
@@ -57,16 +57,8 @@
    "rt": null,
    "metascore": null,
    "box_office_usd": null,
-   "trade": [
-    {
-     "title": "‘The Simpsons’ Sequel Movie Teaser Trailer Trolls ‘Avengers: Doomsday’",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSzFIX1lEdGFQdXlZbHRFYktqVXlPRGs1Z0pPMTljZk9FbVdXQnE4bm1CUVV4dTJmWE9YZHFDOWZ3SlpnYXljMU00RWgzdXIxc0VYYkVMY3dXUHhlTHMyTDFVR0JoV3VESWxKTEV3SFo1N19lMkdqcFZJcGR0c3oxT1l3TUtKR1pnZVlKSWdBOGl4U2JOYzVFdks0amhlLTBsX2xRWFVRSjN1TVVtdEgw?oc=5",
-     "source": "The Hollywood Reporter",
-     "published": "2026-12-07",
-     "snippet": ""
-    }
-   ],
-   "input_hash": "8e6a40059a62",
+   "trade": [],
+   "input_hash": "fd318abdf289",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
@@ -75,104 +67,56 @@
     "gap_note": null,
     "praises": [
      "fun",
-     "right amount of heart",
-     "relatable"
+     "heartful episode",
+     "relatable characters"
     ],
     "complaints": [
      "stale humor",
      "past its use‑by date",
-     "forgotten"
+     "overly promotional"
     ],
     "buzz": "Medium",
     "box_office_verdict": "not stated",
-    "summary": "Fans are split, noting both nostalgic charm and dated jokes.",
+    "summary": "Fans are split, praising its nostalgic heart while criticizing dated jokes.",
     "unverified_dropped": [
      "key"
     ],
-    "analysed_at": "2026-12-08T17:12:08+00:00"
+    "analysed_at": "2026-12-10T21:22:06+00:00"
    }
   },
   {
-   "key": "tv-84773",
+   "key": "tv-2224",
    "kind": "tv",
-   "tmdb_id": 84773,
-   "title": "The Lord of the Rings: The Rings of Power",
-   "studio": "New Line Cinema",
+   "tmdb_id": 2224,
+   "title": "The Daily Show",
+   "studio": "Paramount Pictures",
    "parent": "WBD / Skydance",
    "group": "Tracked companies",
    "companies": [
-    "Prime Video",
-    "Amazon Studios",
-    "New Line Cinema",
-    "Amazon MGM Studios"
+    "Comedy Central",
+    "Comedy Central",
+    "MTV Entertainment Studios",
+    "Ark Angel",
+    "Busboy Productions"
    ],
-   "release_date": "2026-11-24",
-   "first_air_date": "2022-09-01",
+   "release_date": "2026-12-01",
+   "first_air_date": "1996-07-22",
    "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
-   "overview": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the ",
-   "popularity": 754.0,
-   "tmdb_vote": 7.223,
-   "tmdb_votes": 4214,
-   "imdb_id": "tt7631058",
-   "tmdb_url": "https://www.themoviedb.org/tv/84773",
-   "tmdb_reviews": [
-    {
-     "author": "Pentican",
-     "rating": 1.0,
-     "text": "This is a heinous abomination, a desecration of Tolkien's vision, and an insult to his work. Even if one ignores the fact that this show is supposed to be based on Tolkien's Legendarium and judges it as a stand-alone show, it is mediocre at best.",
-     "url": "https://www.themoviedb.org/review/6311923bd7a70a007e1c29fe"
-    },
-    {
-     "author": "MovieGuys",
-     "rating": 2.0,
-     "text": "What is this supposed to be? Superficially, it looks like Tolkien's work but for me, that's where the similarities end. Visually this is an impressive series.There are some genuinely talented actors in the cast, too. That said, Tolkien's work is, in every respect that truly matter's, absent. Really that's because this isn't Tolkien. Its a pretty but ultimately hollow,facsimile. Largely absent is the underlying message about courage,the battle between good and evil and the endless horror of war. ",
-     "url": "https://www.themoviedb.org/review/63126b5d0231f2007afea8f3"
-    },
-    {
-     "author": "Kay Cee",
-     "rating": 10.0,
-     "text": "I think so far the show is wonderful. visually the is clearly the best look Tv show ever created, from the crisp resolution to the colorful, elaborate and beautiful scenery, and the great HDR colors. Man I love watching this show so far. Story so far. There is a lot of world building. Im not a Tolkien nerd so I'm not sure where this story is going, but I'm enjoying it so far.",
-     "url": "https://www.themoviedb.org/review/63128afde78687007a3c9318"
-    },
-    {
-     "author": "Greg Raven",
-     "rating": null,
-     "text": "Woke and horrible. When the woke crowd steals ideas from those they profess to hate, as they did here, they are in essence admitting that they have no good ideas of their own.",
-     "url": "https://www.themoviedb.org/review/6315423ac048a9008504e52b"
-    }
-   ],
-   "imdb_rating": 6.8,
-   "imdb_votes": 451631.0,
+   "poster": "https://image.tmdb.org/t/p/w342/ixcfyK7it6FjRM36Te4OdblAq4X.jpg",
+   "overview": "The World's Fakest News Team tackle the biggest stories in news, politics and pop culture.",
+   "popularity": 592.1,
+   "tmdb_vote": 6.428,
+   "tmdb_votes": 686,
+   "imdb_id": "tt0115147",
+   "tmdb_url": "https://www.themoviedb.org/tv/2224",
+   "tmdb_reviews": [],
+   "imdb_rating": 8.3,
+   "imdb_votes": 49905.0,
    "rt": null,
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "7478905ff2fd",
-   "ai": {
-    "key": null,
-    "audience_sentiment": "Mixed",
-    "audience_score": 0,
-    "critics_vs_audience": "Unclear",
-    "gap_note": null,
-    "praises": [
-     "visually impressive",
-     "great HDR colors",
-     "rich world‑building"
-    ],
-    "complaints": [
-     "heinous abomination",
-     "hollow facsimile",
-     "woke"
-    ],
-    "buzz": "Medium",
-    "box_office_verdict": "not stated",
-    "summary": "Viewers praise the visuals but criticize the adaptation’s fidelity.",
-    "unverified_dropped": [
-     "key"
-    ],
-    "analysed_at": "2026-12-08T17:12:08+00:00"
-   }
+   "input_hash": "66e78aa39f4d"
   },
   {
    "key": "tv-1416",
@@ -194,8 +138,8 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/gO8Fo47KV1opiutRDdBS5jclTQB.jpg",
    "overview": "Follows the personal and professional lives of a group of doctors at Seattle's Grey Sloan Memorial Hospital.",
-   "popularity": 734.5,
-   "tmdb_vote": 8.198,
+   "popularity": 540.4,
+   "tmdb_vote": 8.197,
    "tmdb_votes": 11164,
    "imdb_id": "tt0413573",
    "tmdb_url": "https://www.themoviedb.org/tv/1416",
@@ -225,26 +169,26 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "cc68c8fca5dc",
+   "input_hash": "8d1551dc5bcc",
    "ai": {
     "key": null,
     "audience_sentiment": "Negative",
-    "audience_score": -40,
+    "audience_score": -60,
     "critics_vs_audience": "Unclear",
     "gap_note": null,
     "praises": [],
     "complaints": [
      "worst show ever",
-     "sexual tension only",
-     "going downhill"
+     "overreliance on sexual tension",
+     "decline after early seasons"
     ],
     "buzz": "Low",
     "box_office_verdict": "not stated",
-    "summary": "Audience reaction is largely negative, citing poor drama and decline.",
+    "summary": "Viewers overwhelmingly dislike the new season, citing weak drama and fatigue.",
     "unverified_dropped": [
      "key"
     ],
-    "analysed_at": "2026-12-08T17:12:08+00:00"
+    "analysed_at": "2026-12-10T21:22:06+00:00"
    }
   },
   {
@@ -267,9 +211,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/70kTz0OmjjZe7zHvIDrq2iKW7PJ.jpg",
    "overview": "Starting over isn't easy, especially for small-town guy John Nolan who, after a life-altering incident, is pursuing his dream of being an LAPD officer. As the force's oldest rookie, he's met with skepticism from some higher-ups who see him as just a walking midlife crisis.",
-   "popularity": 713.9,
+   "popularity": 506.5,
    "tmdb_vote": 8.53,
-   "tmdb_votes": 3663,
+   "tmdb_votes": 3666,
    "imdb_id": "tt7587890",
    "tmdb_url": "https://www.themoviedb.org/tv/79744",
    "tmdb_reviews": [
@@ -304,7 +248,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "965639f92dde",
+   "input_hash": "26018ef6d7d1",
    "ai": {
     "key": null,
     "audience_sentiment": "Positive",
@@ -327,206 +271,85 @@
    }
   },
   {
-   "key": "tv-1413",
+   "key": "tv-84773",
    "kind": "tv",
-   "tmdb_id": 1413,
-   "title": "American Horror Story",
-   "studio": "FX",
-   "parent": "Disney",
+   "tmdb_id": 84773,
+   "title": "The Lord of the Rings: The Rings of Power",
+   "studio": "New Line Cinema",
+   "parent": "WBD / Skydance",
    "group": "Tracked companies",
    "companies": [
-    "FX",
-    "Ryan Murphy Television",
-    "Brad Falchuk Teley-vision",
-    "20th Century Fox Television",
-    "20th Television"
+    "Prime Video",
+    "Amazon Studios",
+    "New Line Cinema",
+    "Amazon MGM Studios"
    ],
-   "release_date": "2026-10-29",
-   "first_air_date": "2011-10-05",
+   "release_date": "2026-11-24",
+   "first_air_date": "2022-09-01",
    "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/yCkPLQ10qKIUgRBXmQVVMF1h96d.jpg",
-   "overview": "An anthology horror drama series centering on different characters and locations, including a house with a murderous past, an asylum, a witch coven, a freak show, a hotel, a farmhouse in Roanoke, a cult, the apocalypse and a summer camp.",
-   "popularity": 601.6,
-   "tmdb_vote": 8.073,
-   "tmdb_votes": 6338,
-   "imdb_id": "tt1844624",
-   "tmdb_url": "https://www.themoviedb.org/tv/1413",
+   "poster": "https://image.tmdb.org/t/p/w342/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
+   "overview": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the ",
+   "popularity": 461.9,
+   "tmdb_vote": 7.225,
+   "tmdb_votes": 4218,
+   "imdb_id": "tt7631058",
+   "tmdb_url": "https://www.themoviedb.org/tv/84773",
    "tmdb_reviews": [
     {
-     "author": "Stephen Campbell",
-     "rating": 8.0,
-     "text": "**_Thoughts on Apocalypse_** > _In our new age of terrifying, lethal gadgets, which supplanted so swiftly the old one, the first great aggressive war, if it should come, will be launched by suicidal little madmen pressing an electronic button. Such a war will not last long and none will ever follow it. There will be no conquerors and no conquests, but only the charred bones of the dead on an uninhabited planet._ - William L. Shirer; _The Rise and Fall of the Third Reich: A History of Nazi German",
-     "url": "https://www.themoviedb.org/review/5d210f8815c6363acbf3cf72"
+     "author": "Pentican",
+     "rating": 1.0,
+     "text": "This is a heinous abomination, a desecration of Tolkien's vision, and an insult to his work. Even if one ignores the fact that this show is supposed to be based on Tolkien's Legendarium and judges it as a stand-alone show, it is mediocre at best.",
+     "url": "https://www.themoviedb.org/review/6311923bd7a70a007e1c29fe"
     },
     {
-     "author": "Stephen Campbell",
-     "rating": 8.0,
-     "text": "**_Thoughts on 1984_** >They Live _was a primal scream against Reaganism of the '80s. And the '80s never went away. They're still with us. That's what makes_ They Live _look so fresh – it's a document of greed and insanity. It's about life in the United States then and now. If anything, things have gotten worse._ - John Carpenter; \"_They Live_: John Carpenter talks about his sci-fi classic\" (Chris Nashawaty); _Entertainment Weekly_ (November 5, 2012) >_What you don't want is for violence and gor",
-     "url": "https://www.themoviedb.org/review/5f1296bbd46537003761a415"
+     "author": "MovieGuys",
+     "rating": 2.0,
+     "text": "What is this supposed to be? Superficially, it looks like Tolkien's work but for me, that's where the similarities end. Visually this is an impressive series.There are some genuinely talented actors in the cast, too. That said, Tolkien's work is, in every respect that truly matter's, absent. Really that's because this isn't Tolkien. Its a pretty but ultimately hollow,facsimile. Largely absent is the underlying message about courage,the battle between good and evil and the endless horror of war. ",
+     "url": "https://www.themoviedb.org/review/63126b5d0231f2007afea8f3"
+    },
+    {
+     "author": "Kay Cee",
+     "rating": 10.0,
+     "text": "I think so far the show is wonderful. visually the is clearly the best look Tv show ever created, from the crisp resolution to the colorful, elaborate and beautiful scenery, and the great HDR colors. Man I love watching this show so far. Story so far. There is a lot of world building. Im not a Tolkien nerd so I'm not sure where this story is going, but I'm enjoying it so far.",
+     "url": "https://www.themoviedb.org/review/63128afde78687007a3c9318"
+    },
+    {
+     "author": "Greg Raven",
+     "rating": null,
+     "text": "Woke and horrible. When the woke crowd steals ideas from those they profess to hate, as they did here, they are in essence admitting that they have no good ideas of their own.",
+     "url": "https://www.themoviedb.org/review/6315423ac048a9008504e52b"
     }
    ],
-   "imdb_rating": 7.9,
-   "imdb_votes": 366749.0,
+   "imdb_rating": 6.8,
+   "imdb_votes": 451631.0,
    "rt": null,
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "c0faa6eb52d2",
+   "input_hash": "d4684304259a",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
-    "audience_score": 0,
+    "audience_score": 10,
     "critics_vs_audience": "Unclear",
     "gap_note": null,
     "praises": [
-     "thought‑provoking themes"
+     "visually impressive",
+     "great HDR colors",
+     "strong world‑building"
     ],
     "complaints": [
-     "dark, bleak tone"
+     "hollow adaptation",
+     "woke overtones",
+     "abomination to source material"
     ],
-    "buzz": "Medium",
+    "buzz": "High",
     "box_office_verdict": "not stated",
-    "summary": "The show elicits mixed reactions, praised for its ideas but noted for its grim atmosphere.",
+    "summary": "Reactions vary, with praise for visuals and world‑building but criticism for faithfulness and tone.",
     "unverified_dropped": [
      "key"
     ],
-    "analysed_at": "2026-12-08T17:12:35+00:00"
-   }
-  },
-  {
-   "key": "tv-2224",
-   "kind": "tv",
-   "tmdb_id": 2224,
-   "title": "The Daily Show",
-   "studio": "Paramount Pictures",
-   "parent": "WBD / Skydance",
-   "group": "Tracked companies",
-   "companies": [
-    "Comedy Central",
-    "Comedy Central",
-    "MTV Entertainment Studios",
-    "Ark Angel",
-    "Busboy Productions"
-   ],
-   "release_date": "2026-12-01",
-   "first_air_date": "1996-07-22",
-   "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/ixcfyK7it6FjRM36Te4OdblAq4X.jpg",
-   "overview": "The World's Fakest News Team tackle the biggest stories in news, politics and pop culture.",
-   "popularity": 596.5,
-   "tmdb_vote": 6.428,
-   "tmdb_votes": 686,
-   "imdb_id": "tt0115147",
-   "tmdb_url": "https://www.themoviedb.org/tv/2224",
-   "tmdb_reviews": [],
-   "imdb_rating": 8.3,
-   "imdb_votes": 49905.0,
-   "rt": null,
-   "metascore": null,
-   "box_office_usd": null,
-   "trade": [],
-   "input_hash": "66e78aa39f4d"
-  },
-  {
-   "key": "tv-2710",
-   "kind": "tv",
-   "tmdb_id": 2710,
-   "title": "It's Always Sunny in Philadelphia",
-   "studio": "FX",
-   "parent": "Disney",
-   "group": "Tracked companies",
-   "companies": [
-    "FX",
-    "FXX",
-    "3 Arts Entertainment",
-    "Bluebush Productions",
-    "FX Productions"
-   ],
-   "release_date": "2026-10-12",
-   "first_air_date": "2005-08-04",
-   "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/o0tMMK33JqmtpcWw0H41cEr9xQB.jpg",
-   "overview": "Four egocentric friends run a neighborhood Irish pub in Philadelphia and try to find their way through the adult world of work and relationships. Unfortunately, their warped views and precarious judgments often lead them to trouble, creating a myriad of uncomfortable situations that usually only get",
-   "popularity": 480.7,
-   "tmdb_vote": 8.246,
-   "tmdb_votes": 1490,
-   "imdb_id": "tt0472954",
-   "tmdb_url": "https://www.themoviedb.org/tv/2710",
-   "tmdb_reviews": [],
-   "imdb_rating": 8.8,
-   "imdb_votes": 286191.0,
-   "rt": null,
-   "metascore": null,
-   "box_office_usd": null,
-   "trade": [],
-   "input_hash": "ee8566ceedbd"
-  },
-  {
-   "key": "tv-81723",
-   "kind": "tv",
-   "tmdb_id": 81723,
-   "title": "The Gilded Age",
-   "studio": "HBO",
-   "parent": "WBD / Skydance",
-   "group": "Tracked companies",
-   "companies": [
-    "HBO",
-    "Universal Television",
-    "HBO",
-    "Neamo Film and Television"
-   ],
-   "release_date": "2026-12-06",
-   "first_air_date": "2022-01-24",
-   "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/tdsuFe0JVLqjxfptElRA9YFJcUE.jpg",
-   "overview": "It's 1882 and the Gilded Age is in full swing when Marian Brook moves in with her rigidly conventional aunts in New York City. With the help of Peggy Scott, an African-American woman masquerading as her maid, Marian gets caught up in the dazzling lives of her rich neighbors as she struggles to decid",
-   "popularity": 450.6,
-   "tmdb_vote": 7.7,
-   "tmdb_votes": 315,
-   "imdb_id": "tt4406178",
-   "tmdb_url": "https://www.themoviedb.org/tv/81723",
-   "tmdb_reviews": [
-    {
-     "author": "Martin Oaks",
-     "rating": null,
-     "text": "**Aristocratic sobriety** This sensational period drama is set in New York City during the 1880s, an era of profound economic and technological change, as well as massive social conflict. Against this backdrop, we meet Marian Brook (Louisa Jacobson), a young woman with aristocratic but impoverished roots who moves in with her old-money New York aunts (the amazing Christine Baranski totally steals the show here). She immediately finds herself caught in a fierce social war between the traditional ",
-     "url": "https://www.themoviedb.org/review/6ad3b7acfc6413a6b91d3aa4"
-    }
-   ],
-   "imdb_rating": 8.1,
-   "imdb_votes": 54903.0,
-   "rt": null,
-   "metascore": null,
-   "box_office_usd": null,
-   "trade": [
-    {
-     "title": "How ‘The Gilded Age’ Centers Women and Power",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPU3pKaWRIb2VxRHd6TUc1a25UMWM5eEdEQ3pSWExtUm1wMnlsdTExZ3pVSXZzcG41ajNNbGhveFRoYy03amY0eFFHbXI5V1lreXp3OS1qenNOMmxub0ZMRWkyclVVSEo1OEdkMldRVk1KZmgyOGFnbkFKYnN0UzlOdUcwMklONjg5ZmpDZ3lmR2Mwb1E4TjhxemQ1X2s?oc=5",
-     "source": "The Hollywood Reporter",
-     "published": "2026-12-08",
-     "snippet": ""
-    }
-   ],
-   "input_hash": "2ed8f8686041",
-   "ai": {
-    "key": null,
-    "audience_sentiment": "Positive",
-    "audience_score": 77,
-    "critics_vs_audience": "Unclear",
-    "gap_note": null,
-    "praises": [
-     "sensational period drama",
-     "rich historical backdrop",
-     "focus on women and power"
-    ],
-    "complaints": [],
-    "buzz": "Medium",
-    "box_office_verdict": "not stated",
-    "summary": "A lavish 1880s drama praised for its setting and focus on female power dynamics.",
-    "unverified_dropped": [
-     "key"
-    ],
-    "analysed_at": "2026-12-09T19:27:50+00:00"
+    "analysed_at": "2026-12-10T21:22:06+00:00"
    }
   },
   {
@@ -548,7 +371,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/y4fGncqELtnvRQuwSpuH8LncZqU.jpg",
    "overview": "From murder and espionage to terrorism and stolen submarines, a team of special agents investigates any crime that has any connection to Navy and Marine Corps personnel, regardless of rank or position.",
-   "popularity": 408.4,
+   "popularity": 390.1,
    "tmdb_vote": 7.604,
    "tmdb_votes": 2637,
    "imdb_id": "tt0364845",
@@ -590,6 +413,74 @@
    }
   },
   {
+   "key": "tv-1413",
+   "kind": "tv",
+   "tmdb_id": 1413,
+   "title": "American Horror Story",
+   "studio": "FX",
+   "parent": "Disney",
+   "group": "Tracked companies",
+   "companies": [
+    "FX",
+    "Ryan Murphy Television",
+    "Brad Falchuk Teley-vision",
+    "20th Century Fox Television",
+    "20th Television"
+   ],
+   "release_date": "2026-10-29",
+   "first_air_date": "2011-10-05",
+   "upcoming": false,
+   "poster": "https://image.tmdb.org/t/p/w342/yCkPLQ10qKIUgRBXmQVVMF1h96d.jpg",
+   "overview": "An anthology horror drama series centering on different characters and locations, including a house with a murderous past, an asylum, a witch coven, a freak show, a hotel, a farmhouse in Roanoke, a cult, the apocalypse and a summer camp.",
+   "popularity": 386.6,
+   "tmdb_vote": 8.072,
+   "tmdb_votes": 6339,
+   "imdb_id": "tt1844624",
+   "tmdb_url": "https://www.themoviedb.org/tv/1413",
+   "tmdb_reviews": [
+    {
+     "author": "Stephen Campbell",
+     "rating": 8.0,
+     "text": "**_Thoughts on Apocalypse_** > _In our new age of terrifying, lethal gadgets, which supplanted so swiftly the old one, the first great aggressive war, if it should come, will be launched by suicidal little madmen pressing an electronic button. Such a war will not last long and none will ever follow it. There will be no conquerors and no conquests, but only the charred bones of the dead on an uninhabited planet._ - William L. Shirer; _The Rise and Fall of the Third Reich: A History of Nazi German",
+     "url": "https://www.themoviedb.org/review/5d210f8815c6363acbf3cf72"
+    },
+    {
+     "author": "Stephen Campbell",
+     "rating": 8.0,
+     "text": "**_Thoughts on 1984_** >They Live _was a primal scream against Reaganism of the '80s. And the '80s never went away. They're still with us. That's what makes_ They Live _look so fresh – it's a document of greed and insanity. It's about life in the United States then and now. If anything, things have gotten worse._ - John Carpenter; \"_They Live_: John Carpenter talks about his sci-fi classic\" (Chris Nashawaty); _Entertainment Weekly_ (November 5, 2012) >_What you don't want is for violence and gor",
+     "url": "https://www.themoviedb.org/review/5f1296bbd46537003761a415"
+    }
+   ],
+   "imdb_rating": 7.9,
+   "imdb_votes": 366749.0,
+   "rt": null,
+   "metascore": null,
+   "box_office_usd": null,
+   "trade": [],
+   "input_hash": "c6fe1796394d",
+   "ai": {
+    "key": null,
+    "audience_sentiment": "Mixed",
+    "audience_score": 0,
+    "critics_vs_audience": "Unclear",
+    "gap_note": null,
+    "praises": [
+     "thought‑provoking themes",
+     "dark atmosphere"
+    ],
+    "complaints": [
+     "confusing narrative"
+    ],
+    "buzz": "Medium",
+    "box_office_verdict": "not stated",
+    "summary": "The new season elicits mixed reactions, praised for its mood but noted as hard to follow.",
+    "unverified_dropped": [
+     "key"
+    ],
+    "analysed_at": "2026-12-10T21:22:32+00:00"
+   }
+  },
+  {
    "key": "tv-4656",
    "kind": "tv",
    "tmdb_id": 4656,
@@ -609,7 +500,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/fstEe6RsyNyPUnMwNcL20iNl0nE.jpg",
    "overview": "A regularly scheduled, live, year-round program featuring some of the biggest WWE Superstars.",
-   "popularity": 380.7,
+   "popularity": 368.8,
    "tmdb_vote": 6.703,
    "tmdb_votes": 391,
    "imdb_id": "tt0185103",
@@ -622,6 +513,40 @@
    "box_office_usd": null,
    "trade": [],
    "input_hash": "cd690eaf7a35"
+  },
+  {
+   "key": "tv-2710",
+   "kind": "tv",
+   "tmdb_id": 2710,
+   "title": "It's Always Sunny in Philadelphia",
+   "studio": "FX",
+   "parent": "Disney",
+   "group": "Tracked companies",
+   "companies": [
+    "FX",
+    "FXX",
+    "3 Arts Entertainment",
+    "Bluebush Productions",
+    "FX Productions"
+   ],
+   "release_date": "2026-10-12",
+   "first_air_date": "2005-08-04",
+   "upcoming": false,
+   "poster": "https://image.tmdb.org/t/p/w342/o0tMMK33JqmtpcWw0H41cEr9xQB.jpg",
+   "overview": "Four egocentric friends run a neighborhood Irish pub in Philadelphia and try to find their way through the adult world of work and relationships. Unfortunately, their warped views and precarious judgments often lead them to trouble, creating a myriad of uncomfortable situations that usually only get",
+   "popularity": 296.6,
+   "tmdb_vote": 8.246,
+   "tmdb_votes": 1491,
+   "imdb_id": "tt0472954",
+   "tmdb_url": "https://www.themoviedb.org/tv/2710",
+   "tmdb_reviews": [],
+   "imdb_rating": 8.8,
+   "imdb_votes": 286191.0,
+   "rt": null,
+   "metascore": null,
+   "box_office_usd": null,
+   "trade": [],
+   "input_hash": "12919db96064"
   },
   {
    "key": "tv-1433",
@@ -643,9 +568,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/eb9sH2am9IUSQ8GhXTNAVoujk8W.jpg",
    "overview": "The series focuses on an eccentric motley crew that is the Smith family and their three housemates: Father, husband, and breadwinner Stan Smith; his better half housewife, Francine Smith; their college-aged daughter, Hayley Smith; and their high-school-aged son, Steve Smith. Outside of the Smith fam",
-   "popularity": 320.0,
-   "tmdb_vote": 7.025,
-   "tmdb_votes": 2514,
+   "popularity": 287.9,
+   "tmdb_vote": 7.026,
+   "tmdb_votes": 2515,
    "imdb_id": "tt0397306",
    "tmdb_url": "https://www.themoviedb.org/tv/1433",
    "tmdb_reviews": [],
@@ -655,7 +580,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "d11f4da0ab86"
+   "input_hash": "b0f0c71a3653"
   },
   {
    "key": "tv-2221",
@@ -675,7 +600,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/pEUNIxCMh2jFjUj7u09f4O5CcR4.jpg",
    "overview": "ABC Daytime's morning chatfest, currently featuring Whoopi Goldberg, Joy Behar, Sunny Hostin, Sara Haines, Alyssa Farah Griffin, and Ana Navarro discussing the most exciting events of the day. Hot topics in the news, the best experts in their field, celebrity interviews and general entertainment are",
-   "popularity": 286.1,
+   "popularity": 277.8,
    "tmdb_vote": 4.275,
    "tmdb_votes": 120,
    "imdb_id": "tt0123366",
@@ -717,6 +642,66 @@
    }
   },
   {
+   "key": "tv-81723",
+   "kind": "tv",
+   "tmdb_id": 81723,
+   "title": "The Gilded Age",
+   "studio": "HBO",
+   "parent": "WBD / Skydance",
+   "group": "Tracked companies",
+   "companies": [
+    "HBO",
+    "Universal Television",
+    "HBO",
+    "Neamo Film and Television"
+   ],
+   "release_date": "2026-12-06",
+   "first_air_date": "2022-01-24",
+   "upcoming": false,
+   "poster": "https://image.tmdb.org/t/p/w342/tdsuFe0JVLqjxfptElRA9YFJcUE.jpg",
+   "overview": "It's 1882 and the Gilded Age is in full swing when Marian Brook moves in with her rigidly conventional aunts in New York City. With the help of Peggy Scott, an African-American woman masquerading as her maid, Marian gets caught up in the dazzling lives of her rich neighbors as she struggles to decid",
+   "popularity": 239.7,
+   "tmdb_vote": 7.7,
+   "tmdb_votes": 315,
+   "imdb_id": "tt4406178",
+   "tmdb_url": "https://www.themoviedb.org/tv/81723",
+   "tmdb_reviews": [
+    {
+     "author": "Martin Oaks",
+     "rating": null,
+     "text": "**Aristocratic sobriety** This sensational period drama is set in New York City during the 1880s, an era of profound economic and technological change, as well as massive social conflict. Against this backdrop, we meet Marian Brook (Louisa Jacobson), a young woman with aristocratic but impoverished roots who moves in with her old-money New York aunts (the amazing Christine Baranski totally steals the show here). She immediately finds herself caught in a fierce social war between the traditional ",
+     "url": "https://www.themoviedb.org/review/6ad3b7acfc6413a6b91d3aa4"
+    }
+   ],
+   "imdb_rating": 8.1,
+   "imdb_votes": 54903.0,
+   "rt": null,
+   "metascore": null,
+   "box_office_usd": null,
+   "trade": [],
+   "input_hash": "fd9884041c0d",
+   "ai": {
+    "key": null,
+    "audience_sentiment": "Positive",
+    "audience_score": 77,
+    "critics_vs_audience": "Unclear",
+    "gap_note": null,
+    "praises": [
+     "sensational period drama",
+     "rich historical backdrop",
+     "focus on women and power"
+    ],
+    "complaints": [],
+    "buzz": "Medium",
+    "box_office_verdict": "not stated",
+    "summary": "A lavish 1880s drama praised for its setting and focus on female power dynamics.",
+    "unverified_dropped": [
+     "key"
+    ],
+    "analysed_at": "2026-12-09T19:27:50+00:00"
+   }
+  },
+  {
    "key": "movie-1003596",
    "kind": "movie",
    "tmdb_id": 1003596,
@@ -729,51 +714,34 @@
     "Kevin Feige Productions",
     "AGBO"
    ],
-   "release_date": "2026-12-16",
+   "release_date": "2026-12-15",
    "first_air_date": null,
    "upcoming": true,
    "poster": "https://image.tmdb.org/t/p/w342/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
    "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-   "popularity": 336.7,
+   "popularity": 338.0,
    "tmdb_vote": null,
    "tmdb_votes": 0,
    "imdb_id": "tt21357150",
    "tmdb_url": "https://www.themoviedb.org/movie/1003596",
    "tmdb_reviews": [],
-   "trade": [
-    {
-     "title": "‘The Simpsons’ Sequel Movie Teaser Trailer Trolls ‘Avengers: Doomsday’",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSzFIX1lEdGFQdXlZbHRFYktqVXlPRGs1Z0pPMTljZk9FbVdXQnE4bm1CUVV4dTJmWE9YZHFDOWZ3SlpnYXljMU00RWgzdXIxc0VYYkVMY3dXUHhlTHMyTDFVR0JoV3VESWxKTEV3SFo1N19lMkdqcFZJcGR0c3oxT1l3TUtKR1pnZVlKSWdBOGl4U2JOYzVFdks0amhlLTBsX2xRWFVRSjN1TVVtdEgw?oc=5",
-     "source": "The Hollywood Reporter",
-     "published": "2026-12-07",
-     "snippet": ""
-    },
-    {
-     "title": "‘Dune’ Stars Weigh in on Going Up Against ‘Avengers: Doomsday’ for “Dunesday” Weekend",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVXIxOHBNWHNfVlZWcks0eUhyU1JJckNxV0tXc1NWSWRYMlZLQTlsNXI5STdVWXBNY1U5OXE5NlgxOVVjNHllU1ZDVFRTdW4zcmt0WmVnZDc3WUlOeHB4b3YxOFRzYl9pU0NJbjhReldzYkNSQ0Q0c2FpY1BCVE1DTzhvX3pvT0xxRFRSN1YzaEJtd2owTEEyd3VvUjNPSDNITVl2SGFhY3NnTmJvVjhhbVpNTVU?oc=5",
-     "source": "The Hollywood Reporter",
-     "published": "2026-12-03",
-     "snippet": ""
-    }
-   ],
-   "input_hash": "9b90c0549bf9",
+   "trade": [],
+   "input_hash": "1d253905c51f",
    "ai": {
     "key": null,
-    "audience_sentiment": "Positive",
-    "audience_score": 50,
+    "audience_sentiment": "Mixed",
+    "audience_score": 0,
     "critics_vs_audience": "Unclear",
     "gap_note": null,
-    "praises": [
-     "high anticipation"
-    ],
+    "praises": [],
     "complaints": [],
-    "buzz": "Medium",
+    "buzz": "High",
     "box_office_verdict": "not stated",
-    "summary": "Fans look forward to the Marvel entry, expecting strong interest despite no reviews yet.",
+    "summary": "Highly anticipated Marvel release with strong buzz but no audience feedback yet.",
     "unverified_dropped": [
      "key"
     ],
-    "analysed_at": "2026-12-08T17:12:35+00:00"
+    "analysed_at": "2026-12-10T21:22:32+00:00"
    }
   },
   {
@@ -796,9 +764,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg",
    "overview": "In the criminal justice system, sexually-based offenses are considered especially heinous. In New York City, the dedicated detectives who investigate these vicious felonies are members of an elite squad known as the Special Victims Unit. These are their stories.",
-   "popularity": 2407.6,
+   "popularity": 2279.8,
    "tmdb_vote": 7.96,
-   "tmdb_votes": 4440,
+   "tmdb_votes": 4441,
    "imdb_id": "tt0203259",
    "tmdb_url": "https://www.themoviedb.org/tv/2734",
    "tmdb_reviews": [
@@ -821,7 +789,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "7ab42f42ad73",
+   "input_hash": "0a73d0b9e739",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
@@ -862,7 +830,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/onSD9UXfJwrMXWhq7UY7hGF2S1h.jpg",
    "overview": "Bravo network executive Andy Cohen discusses pop culture topics with celebrities and reality show personalities.",
-   "popularity": 929.0,
+   "popularity": 906.8,
    "tmdb_vote": 4.913,
    "tmdb_votes": 104,
    "imdb_id": "tt2057880",
@@ -895,7 +863,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/1N4o5PmmqhlVDrcdJ2RlCFWbLGX.jpg",
    "overview": "After Jay Leno's second retirement from the program, Jimmy Fallon stepped in as his permanent replacement. After 42 years in Los Angeles the program was brought back to New York.",
-   "popularity": 711.4,
+   "popularity": 678.1,
    "tmdb_vote": 5.786,
    "tmdb_votes": 409,
    "imdb_id": "tt3444938",
@@ -955,7 +923,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/hZYQjSo7mHZ06w52mzfN8izFTwZ.jpg",
    "overview": "Seth Meyers, who is \"Saturday Night Live's\" longest serving anchor on the show's wildly popular \"Weekend Update,\" takes over as host of NBC's \"Late Night\" — home to A-list celebrity guests, memorable comedy and the best in musical talent. As the Emmy Award-winning head writer for \"SNL,\" Meyers has e",
-   "popularity": 589.7,
+   "popularity": 554.3,
    "tmdb_vote": 5.1,
    "tmdb_votes": 142,
    "imdb_id": "tt3513388",
@@ -997,78 +965,6 @@
    }
   },
   {
-   "key": "tv-95480",
-   "kind": "tv",
-   "tmdb_id": 95480,
-   "title": "Slow Horses",
-   "studio": "Apple",
-   "parent": "Apple",
-   "group": "Rest of industry",
-   "companies": [
-    "Apple TV",
-    "See-Saw Films",
-    "Flying Studio Pictures",
-    "Sony Pictures Television"
-   ],
-   "release_date": "2026-10-21",
-   "first_air_date": "2022-04-01",
-   "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/AdYr4DjOgXvDUMwu6vEhZy1Rnxk.jpg",
-   "overview": "Follow a dysfunctional team of MI5 agents—and their obnoxious boss, the notorious Jackson Lamb—as they navigate the espionage world's smoke and mirrors to defend England from sinister forces.",
-   "popularity": 522.3,
-   "tmdb_vote": 8.091,
-   "tmdb_votes": 1186,
-   "imdb_id": "tt5875444",
-   "tmdb_url": "https://www.themoviedb.org/tv/95480",
-   "tmdb_reviews": [
-    {
-     "author": "Chandler Danier",
-     "rating": 9.0,
-     "text": "Source material seems great. Oldman is a wonderful piece of work. Twisty spy craft with good humour. Bureaucratic nonsense and secret dealings.",
-     "url": "https://www.themoviedb.org/review/658c7414ebb99d085def0dce"
-    },
-    {
-     "author": "misubisu",
-     "rating": 9.0,
-     "text": "## **Slow Horses: A Gloriously Grubby Masterclass in Spycraft** Forget the slick, high-tech world of James Bond. In the shadowy corners of London, there’s a crumbling, foul-smelling building on Slough House where failed MI5 agents are sent to rot. They are the \"Slow Horses,\" and their story is the best spy thriller on television. A potent cocktail of whip-smart writing, flawless performances, and unapologetic grit, *Slow Horses* is a near-perfect series that consistently exceeds expectations. ##",
-     "url": "https://www.themoviedb.org/review/6902e30865d9cca8119a7a41"
-    },
-    {
-     "author": "TarynsEyes",
-     "rating": null,
-     "text": "A little late to this site, and certainly wish I knew about it sooner. This is a fantastic show with a awesome cast with each filling their role incredibly. Gary Oldman is by far a most underrated actor. The plots, dialog, settingsare wonderful. Do not ignore this show.",
-     "url": "https://www.themoviedb.org/review/69b465be01e1361e4d718f80"
-    }
-   ],
-   "imdb_rating": 8.4,
-   "imdb_votes": 162097.0,
-   "rt": null,
-   "metascore": null,
-   "box_office_usd": null,
-   "trade": [],
-   "input_hash": "9595a672f0ad",
-   "ai": {
-    "key": null,
-    "audience_sentiment": "Positive",
-    "audience_score": 80,
-    "critics_vs_audience": "Aligned",
-    "gap_note": null,
-    "praises": [
-     "sharp spycraft",
-     "strong cast",
-     "witty writing"
-    ],
-    "complaints": [],
-    "buzz": "High",
-    "box_office_verdict": "not stated",
-    "summary": "Critics and audiences alike praise the series for its clever storytelling and standout performances.",
-    "unverified_dropped": [
-     "key"
-    ],
-    "analysed_at": "2026-12-08T17:12:35+00:00"
-   }
-  },
-  {
    "key": "tv-549",
    "kind": "tv",
    "tmdb_id": 549,
@@ -1088,9 +984,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/hmd2tEtjolLWpNLCTvXS2PO5VCi.jpg",
    "overview": "In cases ripped from the headlines, police investigate serious and often deadly crimes, weighing the evidence and questioning the suspects until someone is taken into custody. The district attorney's office then builds a case to convict the perpetrator by proving the person guilty beyond a reasonabl",
-   "popularity": 520.1,
+   "popularity": 462.0,
    "tmdb_vote": 7.275,
-   "tmdb_votes": 748,
+   "tmdb_votes": 749,
    "imdb_id": "tt0098844",
    "tmdb_url": "https://www.themoviedb.org/tv/549",
    "tmdb_reviews": [],
@@ -1100,7 +996,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "05b60f4442f0",
+   "input_hash": "558a0a560876",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
@@ -1135,7 +1031,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/5x1HXqYqPyYw7oc7Isu1lvVmwRP.jpg",
    "overview": "The residents of Coronation Street are ordinary, working-class people, and the show follows them through regular social and family interactions at home, in the workplace, and in their local pub, the Rovers Return Inn. Britain's longest-running soap.",
-   "popularity": 374.7,
+   "popularity": 388.3,
    "tmdb_vote": 5.3,
    "tmdb_votes": 122,
    "imdb_id": "tt0053494",
@@ -1180,6 +1076,78 @@
    }
   },
   {
+   "key": "tv-95480",
+   "kind": "tv",
+   "tmdb_id": 95480,
+   "title": "Slow Horses",
+   "studio": "Apple",
+   "parent": "Apple",
+   "group": "Rest of industry",
+   "companies": [
+    "Apple TV",
+    "See-Saw Films",
+    "Flying Studio Pictures",
+    "Sony Pictures Television"
+   ],
+   "release_date": "2026-10-21",
+   "first_air_date": "2022-04-01",
+   "upcoming": false,
+   "poster": "https://image.tmdb.org/t/p/w342/AdYr4DjOgXvDUMwu6vEhZy1Rnxk.jpg",
+   "overview": "Follow a dysfunctional team of MI5 agents—and their obnoxious boss, the notorious Jackson Lamb—as they navigate the espionage world's smoke and mirrors to defend England from sinister forces.",
+   "popularity": 348.5,
+   "tmdb_vote": 8.091,
+   "tmdb_votes": 1188,
+   "imdb_id": "tt5875444",
+   "tmdb_url": "https://www.themoviedb.org/tv/95480",
+   "tmdb_reviews": [
+    {
+     "author": "Chandler Danier",
+     "rating": 9.0,
+     "text": "Source material seems great. Oldman is a wonderful piece of work. Twisty spy craft with good humour. Bureaucratic nonsense and secret dealings.",
+     "url": "https://www.themoviedb.org/review/658c7414ebb99d085def0dce"
+    },
+    {
+     "author": "misubisu",
+     "rating": 9.0,
+     "text": "## **Slow Horses: A Gloriously Grubby Masterclass in Spycraft** Forget the slick, high-tech world of James Bond. In the shadowy corners of London, there’s a crumbling, foul-smelling building on Slough House where failed MI5 agents are sent to rot. They are the \"Slow Horses,\" and their story is the best spy thriller on television. A potent cocktail of whip-smart writing, flawless performances, and unapologetic grit, *Slow Horses* is a near-perfect series that consistently exceeds expectations. ##",
+     "url": "https://www.themoviedb.org/review/6902e30865d9cca8119a7a41"
+    },
+    {
+     "author": "TarynsEyes",
+     "rating": null,
+     "text": "A little late to this site, and certainly wish I knew about it sooner. This is a fantastic show with a awesome cast with each filling their role incredibly. Gary Oldman is by far a most underrated actor. The plots, dialog, settingsare wonderful. Do not ignore this show.",
+     "url": "https://www.themoviedb.org/review/69b465be01e1361e4d718f80"
+    }
+   ],
+   "imdb_rating": 8.4,
+   "imdb_votes": 162097.0,
+   "rt": null,
+   "metascore": null,
+   "box_office_usd": null,
+   "trade": [],
+   "input_hash": "b389c2a55f5f",
+   "ai": {
+    "key": null,
+    "audience_sentiment": "Positive",
+    "audience_score": 80,
+    "critics_vs_audience": "Audience higher",
+    "gap_note": null,
+    "praises": [
+     "great source material",
+     "wonderful cast",
+     "smart writing"
+    ],
+    "complaints": [],
+    "buzz": "High",
+    "box_office_verdict": "not stated",
+    "summary": "Critically acclaimed spy thriller praised for its cast and clever storytelling.",
+    "unverified_dropped": [
+     "key"
+    ],
+    "analysed_at": "2026-12-10T21:22:32+00:00"
+   }
+  },
+  {
    "key": "tv-1871",
    "kind": "tv",
    "tmdb_id": 1871,
@@ -1196,7 +1164,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/ETFWCToRFx45vNAsNexh31ufSE.jpg",
    "overview": "The everyday lives of working-class residents of Albert Square, a traditional Victorian square of terrace houses surrounding a park in the East End of London's Walford borough.",
-   "popularity": 323.6,
+   "popularity": 322.5,
    "tmdb_vote": 4.357,
    "tmdb_votes": 235,
    "imdb_id": "tt0088512",
@@ -1209,6 +1177,39 @@
    "box_office_usd": null,
    "trade": [],
    "input_hash": "94036a07c0b9"
+  },
+  {
+   "key": "tv-65701",
+   "kind": "tv",
+   "tmdb_id": 65701,
+   "title": "Good Mythical Morning",
+   "studio": "Netflix",
+   "parent": "Netflix",
+   "group": "Rest of industry",
+   "companies": [
+    "Netflix",
+    "YouTube",
+    "Mythical Society",
+    "Mythical Entertainment"
+   ],
+   "release_date": "2026-11-20",
+   "first_air_date": "2012-01-09",
+   "upcoming": false,
+   "poster": "https://image.tmdb.org/t/p/w342/jMpBQr2aNOFAI6wsC47zsOG6qOh.jpg",
+   "overview": "Two \"Internetainers\" (Rhett & Link) go far out and do the weirdest things, giving you a daily dose of casual comedy every Monday-Friday.",
+   "popularity": 284.0,
+   "tmdb_vote": 6.865,
+   "tmdb_votes": 100,
+   "imdb_id": "tt4087032",
+   "tmdb_url": "https://www.themoviedb.org/tv/65701",
+   "tmdb_reviews": [],
+   "imdb_rating": 8.7,
+   "imdb_votes": 2580.0,
+   "rt": null,
+   "metascore": null,
+   "box_office_usd": null,
+   "trade": [],
+   "input_hash": "c2439f5ef8b3"
   },
   {
    "key": "tv-2912",
@@ -1230,7 +1231,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/11rWvQOEZBouD7wet0sWHwu7NDs.jpg",
    "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
-   "popularity": 282.2,
+   "popularity": 274.0,
    "tmdb_vote": 6.9,
    "tmdb_votes": 171,
    "imdb_id": "tt0159881",
@@ -1243,6 +1244,94 @@
    "box_office_usd": null,
    "trade": [],
    "input_hash": "89fdbc24ed25"
+  },
+  {
+   "key": "movie-1368337",
+   "kind": "movie",
+   "tmdb_id": 1368337,
+   "title": "The Odyssey",
+   "studio": "Universal Pictures",
+   "parent": "Comcast (NBCUniversal)",
+   "group": "Rest of industry",
+   "companies": [
+    "Universal Pictures",
+    "Syncopy"
+   ],
+   "release_date": "2026-07-15",
+   "first_air_date": null,
+   "upcoming": false,
+   "poster": "https://image.tmdb.org/t/p/w342/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+   "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
+   "popularity": 254.6,
+   "tmdb_vote": 8.047,
+   "tmdb_votes": 5944,
+   "imdb_id": "tt33764258",
+   "tmdb_url": "https://www.themoviedb.org/movie/1368337",
+   "tmdb_reviews": [
+    {
+     "author": "MovieGuys",
+     "rating": 4.0,
+     "text": "Monty Python couldn't improve on this. Suffice to say, someone doesn't know their classical Greek history/mythology too well. They have excavated remains from the site of Troy and undertaken facial recreations. Would it surprise anyone to know they look Greek? Would it surprise anyone, too, to know the main figures of Homer's work, are described clearly, as Greek? Upsides include reasonable if at times miscast acting, great sets, okay action and top locations. In summary, I wonder what actual Gr",
+     "url": "https://www.themoviedb.org/review/6a55abb707cf27ca7fcf26ba"
+    },
+    {
+     "author": "Manuel São Bento",
+     "rating": 10.0,
+     "text": "Check out my full review @ https://www.manuelsbento.com/the-odyssey-2026-christopher-nolans-most-faithful-epic-is-also-his-most-ambitious-one/ Rating: A+ (updated after second viewing) THE ODYSSEY is a maximalist, deeply faithful adaptation of Homer's poem that somehow ends on a quiet, contemplative note despite everything it throws at you along the way. Completely unafraid of its own scale and scope, it's ten years of war, myth, and horror (!) woven into the story so tightly that the whole thin",
+     "url": "https://www.themoviedb.org/review/6a57bb188acab94fa30511d1"
+    },
+    {
+     "author": "AlphaLucifer",
+     "rating": 1.0,
+     "text": "The hype was massive, the crowd was packed, but the boredom in the theatre at the end credits said it all. A 172-minute film felt like it was a 6+ hour watch. This isn’t a respectful adaptation of Homer’s epic; it’s a bloated, self-important disaster that butchers the source material, erases Greek identity, and rams woke DEI nonsense down your throat while delivering some of the worst big-name acting I’ve seen in years. Right from the opener, it was clear Nolan had zero interest in Homer’s actua",
+     "url": "https://www.themoviedb.org/review/6a5a45359163f0f6e3b855d8"
+    },
+    {
+     "author": "jwtx",
+     "rating": null,
+     "text": "This has to be the best movie theater experience I’ve ever had. I unfortunately couldn’t see it in 70MM IMAX as Houston doesn’t have one and didn’t want to drive to San Antonio. I watched it in standard IMAX at Regal Lonestar 12 minutes from home. I’m a Nolan fan but not everything he’s done has been great. The passing in this movie is amazing. I was waiting for a slow part in the movie to go the bathroom but it just kept going and kept you hooked. I’ve seen all the negative reactions of this fi",
+     "url": "https://www.themoviedb.org/review/6a5b38243e980640f259175c"
+    }
+   ],
+   "imdb_rating": 8.4,
+   "imdb_votes": 544815.0,
+   "rt": 94.0,
+   "metascore": 88.0,
+   "box_office_usd": 625595435.0,
+   "trade": [
+    {
+     "title": "American Cinematheque Crafts Tribute to Honor ‘Digger,’ ‘The Odyssey,’ ‘Dune: Part Three’",
+     "link": "https://www.indiewire.com/awards/results/american-cinematheques-tribute-to-crafts-2027-full-list-1235235137/",
+     "source": "IndieWire",
+     "published": "2026-12-10",
+     "snippet": "The American Cinematheque will honor \"Primetime\" for the best trailer of the year and \"The Further Mis-Adventures of Cliff Booth\" for being made in Los Angeles."
+    }
+   ],
+   "input_hash": "95fc1e183a19",
+   "ai": {
+    "key": null,
+    "audience_sentiment": "Mixed",
+    "audience_score": -20,
+    "critics_vs_audience": "Unclear",
+    "gap_note": null,
+    "praises": [
+     "faithful adaptation",
+     "maximalist epic",
+     "impressive visual passing"
+    ],
+    "complaints": [
+     "bloated runtime",
+     "perceived DEI agenda",
+     "boredom at end"
+    ],
+    "buzz": "High",
+    "box_office_verdict": "hit",
+    "summary": "The Odyssey divides viewers with its ambitious, faithful scope but draws criticism for length and tonal choices.",
+    "unverified_dropped": [
+     "key"
+    ],
+    "analysed_at": "2026-12-10T21:22:58+00:00"
+   }
   },
   {
    "key": "tv-1667",
@@ -1264,7 +1353,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/s1cZBqbMwAF3w8S3Yo0j5nr2Yuo.jpg",
    "overview": "A late-night live television sketch comedy and variety show created by Lorne Michaels. The show's comedy sketches, which parody contemporary culture and politics, are performed by a large and varying cast of repertory and newer cast members. Each episode is hosted by a celebrity guest, who usually d",
-   "popularity": 281.9,
+   "popularity": 253.9,
    "tmdb_vote": 6.875,
    "tmdb_votes": 561,
    "imdb_id": "tt0072562",
@@ -1314,134 +1403,6 @@
    }
   },
   {
-   "key": "tv-65701",
-   "kind": "tv",
-   "tmdb_id": 65701,
-   "title": "Good Mythical Morning",
-   "studio": "Netflix",
-   "parent": "Netflix",
-   "group": "Rest of industry",
-   "companies": [
-    "Netflix",
-    "YouTube",
-    "Mythical Society",
-    "Mythical Entertainment"
-   ],
-   "release_date": "2026-11-20",
-   "first_air_date": "2012-01-09",
-   "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/jMpBQr2aNOFAI6wsC47zsOG6qOh.jpg",
-   "overview": "Two \"Internetainers\" (Rhett & Link) go far out and do the weirdest things, giving you a daily dose of casual comedy every Monday-Friday.",
-   "popularity": 278.7,
-   "tmdb_vote": 6.865,
-   "tmdb_votes": 100,
-   "imdb_id": "tt4087032",
-   "tmdb_url": "https://www.themoviedb.org/tv/65701",
-   "tmdb_reviews": [],
-   "imdb_rating": 8.7,
-   "imdb_votes": 2580.0,
-   "rt": null,
-   "metascore": null,
-   "box_office_usd": null,
-   "trade": [],
-   "input_hash": "c2439f5ef8b3"
-  },
-  {
-   "key": "movie-1368337",
-   "kind": "movie",
-   "tmdb_id": 1368337,
-   "title": "The Odyssey",
-   "studio": "Universal Pictures",
-   "parent": "Comcast (NBCUniversal)",
-   "group": "Rest of industry",
-   "companies": [
-    "Universal Pictures",
-    "Syncopy"
-   ],
-   "release_date": "2026-07-15",
-   "first_air_date": null,
-   "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-   "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
-   "popularity": 277.0,
-   "tmdb_vote": 8.0,
-   "tmdb_votes": 5928,
-   "imdb_id": "tt33764258",
-   "tmdb_url": "https://www.themoviedb.org/movie/1368337",
-   "tmdb_reviews": [
-    {
-     "author": "MovieGuys",
-     "rating": 4.0,
-     "text": "Monty Python couldn't improve on this. Suffice to say, someone doesn't know their classical Greek history/mythology too well. They have excavated remains from the site of Troy and undertaken facial recreations. Would it surprise anyone to know they look Greek? Would it surprise anyone, too, to know the main figures of Homer's work, are described clearly, as Greek? Upsides include reasonable if at times miscast acting, great sets, okay action and top locations. In summary, I wonder what actual Gr",
-     "url": "https://www.themoviedb.org/review/6a55abb707cf27ca7fcf26ba"
-    },
-    {
-     "author": "Manuel São Bento",
-     "rating": 10.0,
-     "text": "Check out my full review @ https://www.manuelsbento.com/the-odyssey-2026-christopher-nolans-most-faithful-epic-is-also-his-most-ambitious-one/ Rating: A+ (updated after second viewing) THE ODYSSEY is a maximalist, deeply faithful adaptation of Homer's poem that somehow ends on a quiet, contemplative note despite everything it throws at you along the way. Completely unafraid of its own scale and scope, it's ten years of war, myth, and horror (!) woven into the story so tightly that the whole thin",
-     "url": "https://www.themoviedb.org/review/6a57bb188acab94fa30511d1"
-    },
-    {
-     "author": "AlphaLucifer",
-     "rating": 1.0,
-     "text": "The hype was massive, the crowd was packed, but the boredom in the theatre at the end credits said it all. A 172-minute film felt like it was a 6+ hour watch. This isn’t a respectful adaptation of Homer’s epic; it’s a bloated, self-important disaster that butchers the source material, erases Greek identity, and rams woke DEI nonsense down your throat while delivering some of the worst big-name acting I’ve seen in years. Right from the opener, it was clear Nolan had zero interest in Homer’s actua",
-     "url": "https://www.themoviedb.org/review/6a5a45359163f0f6e3b855d8"
-    },
-    {
-     "author": "jwtx",
-     "rating": null,
-     "text": "This has to be the best movie theater experience I’ve ever had. I unfortunately couldn’t see it in 70MM IMAX as Houston doesn’t have one and didn’t want to drive to San Antonio. I watched it in standard IMAX at Regal Lonestar 12 minutes from home. I’m a Nolan fan but not everything he’s done has been great. The passing in this movie is amazing. I was waiting for a slow part in the movie to go the bathroom but it just kept going and kept you hooked. I’ve seen all the negative reactions of this fi",
-     "url": "https://www.themoviedb.org/review/6a5b38243e980640f259175c"
-    }
-   ],
-   "imdb_rating": 8.4,
-   "imdb_votes": 544815.0,
-   "rt": 94.0,
-   "metascore": 88.0,
-   "box_office_usd": 625595435.0,
-   "trade": [
-    {
-     "title": "Golden Globes: ‘The Odyssey’ Leads Nominations With Nine",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQd1ZBa3BBbmliLXRnc0Ztam05Y0Z6cURDSjY5LWFfVHhLN0hydWZ1QXo3YTFzX1lBU3ZvX3FIQ0J5UGlzNFdDc1ZBQU0zb2tZTjQ0OS15RFZ6ZjlGRjhjWTVpMXhVTWZsU1lydzFrUVkxVVNwQy1zOWRkMlJWU1lNTFF4eDFxZGsxZVI2VWl5WlBfaGVPc1ptSF9hSGdKTE9ZUW9fV0lJUk9DZjl5?oc=5",
-     "source": "The Hollywood Reporter",
-     "published": "2026-12-08",
-     "snippet": ""
-    },
-    {
-     "title": "2027 Critics Choice Nominations: ‘The Odyssey’ Scores Record 19 Film Nods",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNR3dSbFBPNFcyN01oZjJlVmNwX21Dbkw1ZTUzZ3Z4QTQ1eE4wTXotMXFNMzFzRnhUakxpQzE3ME5Kd29LWXFzSERCQTZJY1YtT3psZ1BFZXo2Vy16MElTSEx0aXQxU3RMQng4X1o3dS1DR2U2M1pMNEVpOUpkZzMyT1hGYkJRUHJON3VlR082MFFkYk5oc2tUSEk4SHlPOV93QUo5aTRPbE5Yb2dKa1E?oc=5",
-     "source": "The Hollywood Reporter",
-     "published": "2026-12-04",
-     "snippet": ""
-    }
-   ],
-   "input_hash": "74e681859d4a",
-   "ai": {
-    "key": null,
-    "audience_sentiment": "Mixed",
-    "audience_score": -20,
-    "critics_vs_audience": "Unclear",
-    "gap_note": "",
-    "praises": [
-     "faithful adaptation",
-     "maximalist epic",
-     "amazing visual passing"
-    ],
-    "complaints": [
-     "bloated runtime",
-     "woke DEI nonsense",
-     "boredom at end"
-    ],
-    "buzz": "High",
-    "box_office_verdict": "hit",
-    "summary": "Audience reaction is split despite strong box‑office performance.",
-    "unverified_dropped": [
-     "key"
-    ],
-    "analysed_at": "2026-12-08T17:13:01+00:00"
-   }
-  },
-  {
    "key": "movie-1170608",
    "kind": "movie",
    "tmdb_id": 1170608,
@@ -1456,24 +1417,24 @@
    "release_date": "2026-12-15",
    "first_air_date": null,
    "upcoming": true,
-   "poster": "https://image.tmdb.org/t/p/w342/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/f1VpJjOuOhN6pHLL3axX58zFSFB.jpg",
    "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of hi",
-   "popularity": 110.5,
-   "tmdb_vote": null,
-   "tmdb_votes": 0,
+   "popularity": 116.9,
+   "tmdb_vote": 4.5,
+   "tmdb_votes": 10,
    "imdb_id": "tt31378509",
    "tmdb_url": "https://www.themoviedb.org/movie/1170608",
    "tmdb_reviews": [],
    "trade": [
     {
-     "title": "‘Dune: Part Three’: First Reactions From the Premiere",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeVFGVnJKUXNOeGVESk9HT0pyOG94Y3EwZlVHdU9ncE9VVzJtYzRMQzEzY2dvNzRRQXp6Mng4d3g5Y3VSaGpsaFNXemtWWWJRYmlNOEU1ak9NVzRDaGxDMlpZbHVydldkYVdkVjdhNkxvdXltVWE0eEd6QnN1Sk5JQVlUM0VwMS1JRU8wX0pETQ?oc=5",
-     "source": "The Hollywood Reporter",
-     "published": "2026-12-03",
-     "snippet": ""
+     "title": "American Cinematheque Crafts Tribute to Honor ‘Digger,’ ‘The Odyssey,’ ‘Dune: Part Three’",
+     "link": "https://www.indiewire.com/awards/results/american-cinematheques-tribute-to-crafts-2027-full-list-1235235137/",
+     "source": "IndieWire",
+     "published": "2026-12-10",
+     "snippet": "The American Cinematheque will honor \"Primetime\" for the best trailer of the year and \"The Further Mis-Adventures of Cliff Booth\" for being made in Los Angeles."
     }
    ],
-   "input_hash": "74f7236d4463",
+   "input_hash": "01bc6c8d13f3",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
