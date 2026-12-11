@@ -1570,35 +1570,43 @@
   "it_signals": [
    {
     "type": "AI & tech investment",
-    "detail": "AI, accessibility and lifelong learning highlighted in educator awards",
-    "source_id": 6,
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZFE0aWNFc1VVMi1PQjFCN0ZQaEd6N1pFcGFMaDk3RVZteFZ3Ym82U2RXdTRnYndyRmZRVXF4dmZMU051bEtQRkNkM2ZrOXZFbVkyWW5pdWlCTURteVBwTjJHTHl6RlZfQkNmdjlXVlk5V0xDTlJtYVZSbng4MkRfZV9KQ2xpWDVVaEpvQ1hMNk56M1lFbmdVSHJ1WUpoblBxSlIyaGhJdGZaRzJQemRIS21VYw?oc=5",
-    "source": "Stock Titan",
-    "published": "2026-12-03"
+    "detail": "Guidance upgraded due to faster revenue growth and AI skills demand",
+    "source_id": 3,
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQY2NncVpfZHZnUlNldzZHVnMyeHZTaEp4X19jRzRjOVJzTXRPOF8ySHpsLXdQQ0I3b0dVN1B6NXoyWFNxc3ZsMkN1czdieU1UQkIyY25EMVdTdFA0c2pacGpoZDRyWVYyaVNPRGt1eVRpMlZtQ0FhbUQ3dzRvOW1sbHR0b01QVGQ2dTRxUkNzQWI0RHIzRnFJa0ZYYTdxdTd0WmVBQjVBQU5tSm5nMExvbWFwTVdqQi05MktrS2Q0YXlyZ1dQd0c2ZjlMNFhGNnI2Tk8xVnp5Z0c2QXJn?oc=5",
+    "source": "Kalkine Media",
+    "published": "2026-12-10"
    },
    {
     "type": "AI & tech investment",
-    "detail": "Discussion of AI skills demand after recent AWS report",
-    "source_id": 23,
-    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNRzVEYzI5LW9Jd21wU3BWWTAxS1Y2YnZqNmVHMFdfZk5FR1NaYUFweEFUWkhrSloyNkxpRktEQ0UxYjNkVUlkeWpHM254WndYRjdydUNZZzMtN0Z1VndHQ296cDFVYy1EWXdhV2c0S3hhbzZOLURvcTFLdE9mcE1MRHNrN2ZPTENOanVOYU9tdnc4MVJpTHJZdU5SNDdzRDRZM1NBMFQxVVRuaV96WkZGV2hzYThJenZTVk1DVFlJbFZGN3JhYXJpclNtNlQ3LWx2UUVEekQxRzZjYzBnN2ljbnJQQ3U?oc=5",
-    "source": "Kalkine Media",
-    "published": "2026-12-01"
+    "detail": "Analysts highlight AI‑linked expansion as a growth driver",
+    "source_id": 6,
+    "link": "https://seekingalpha.com/article/4976589-pearson-investor-stake-increase-draws-attention",
+    "source": "seekingalpha.com",
+    "published": "2026-12-09"
    },
    {
     "type": "Other",
-    "detail": "Credly platform surpassed 150 million digital credentials",
+    "detail": "Pearson hosted a regional roundtable on AI‑ready graduates",
+    "source_id": 7,
+    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQYjY4SlhLUlpPSDdUbDZRTkNhTWV4MUNWXzhtUkFtQUhpOGlYclBSb2FRZTRKcGpES3Uxd3NkcDBYNjJoYjVYYlh4VnQ0N2dvZEVmVTVGamZ6aVhxS1A4d1V5OHZUdTRhay03OWpsTWF0Sk0tdmE5bjJFLV9WckVtcFFfcVJvSV9vTFJtdU1oX2dhczNJc1Z5WkFLeDBDakd1RmtEOVBZNDJBdThCdXdHZ1dtcmhXMU41LWtMa2VwcWJvaGdNYTFObHdWYlMtX01BQ2I5ZWxHNWdvZDJTUnNsYXFIUS1GdW5lbV9VSWdtOFd4TVR2dFg4OVlpT2VpR1E?oc=5",
+    "source": "Zawya",
+    "published": "2026-12-09"
+   },
+   {
+    "type": "Digital / platform rebuild",
+    "detail": "Credly digital credentials platform passed 150 million credentials",
     "source_id": 37,
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcEdSbXA5dERWdF9lTk9wc0pGdVhtWHJzR044c1pZQ28xTndxZkI5ZVFnZG90bzVLb1pWZGRVZzNXTnA3Nmx6Ql9Mc1V0Vm1vN3FpY3pFUkhyQXpWNXYyeHpyaXJmQjY4bzJQeEJ4a09uNGlYcmJVcmcyMmE4MFRkMGFvSzZFLTBnaFlaM0J5azhGcV91SlE?oc=5",
     "source": "AskTraders.com",
     "published": "2026-11-20"
    }
   ],
-  "it_spend_outlook": "Expanding",
-  "it_spend_reason": "Pearson is investing in AI capabilities and scaling its digital credentialing service",
+  "it_spend_outlook": "Unclear",
+  "it_spend_reason": "Company signals AI investment but no explicit spend guidance",
   "talking_points": [
-   "How can Pearson’s AI‑enhanced assessment tools integrate with our solutions?",
-   "Opportunities to support the scaling of Credly’s digital credential platform",
-   "Potential collaboration around cloud/AI services following the AWS discussion"
+   "Discuss Pearson’s AI‑focused product roadmap and potential partnership opportunities",
+   "Explore how the Credly credential platform could integrate with your client’s learning ecosystems",
+   "Assess the impact of recent share performance on Pearson’s capital allocation for technology"
   ],
   "unverified_dropped": [],
   "sources": [
@@ -1624,27 +1632,27 @@
    "published": "2026-10-22"
   },
   "release_key": "0001654954-26-009084",
-  "signals_at": "2026-12-03T21:07:43+00:00",
+  "signals_at": "2026-12-11T04:40:33+00:00",
   "signal_sources": [
    {
-    "title": "AI, accessibility and lifelong learning feature in Pearson's 12 educator award categories",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZFE0aWNFc1VVMi1PQjFCN0ZQaEd6N1pFcGFMaDk3RVZteFZ3Ym82U2RXdTRnYndyRmZRVXF4dmZMU051bEtQRkNkM2ZrOXZFbVkyWW5pdWlCTURteVBwTjJHTHl6RlZfQkNmdjlXVlk5V0xDTlJtYVZSbng4MkRfZV9KQ2xpWDVVaEpvQ1hMNk56M1lFbmdVSHJ1WUpoblBxSlIyaGhJdGZaRzJQemRIS21VYw?oc=5",
-    "source": "Stock Titan",
-    "published": "2026-12-03T14:00:00+00:00",
+    "title": "FTSE 100 Firm Pearson (LSE:PSO) Faster Revenue Growth and AI Skills Demand Back Guidance",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQY2NncVpfZHZnUlNldzZHVnMyeHZTaEp4X19jRzRjOVJzTXRPOF8ySHpsLXdQQ0I3b0dVN1B6NXoyWFNxc3ZsMkN1czdieU1UQkIyY25EMVdTdFA0c2pacGpoZDRyWVYyaVNPRGt1eVRpMlZtQ0FhbUQ3dzRvOW1sbHR0b01QVGQ2dTRxUkNzQWI0RHIzRnFJa0ZYYTdxdTd0WmVBQjVBQU5tSm5nMExvbWFwTVdqQi05MktrS2Q0YXlyZ1dQd0c2ZjlMNFhGNnI2Tk8xVnp5Z0c2QXJn?oc=5",
+    "source": "Kalkine Media",
+    "published": "2026-12-10T12:28:00+00:00",
     "official": false
    },
    {
-    "title": "Is Pearson (LSE:PSON) Strengthening Its AI Skills Credentials After Its Latest Report With AWS?",
-    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNRzVEYzI5LW9Jd21wU3BWWTAxS1Y2YnZqNmVHMFdfZk5FR1NaYUFweEFUWkhrSloyNkxpRktEQ0UxYjNkVUlkeWpHM254WndYRjdydUNZZzMtN0Z1VndHQ296cDFVYy1EWXdhV2c0S3hhbzZOLURvcTFLdE9mcE1MRHNrN2ZPTENOanVOYU9tdnc4MVJpTHJZdU5SNDdzRDRZM1NBMFQxVVRuaV96WkZGV2hzYThJenZTVk1DVFlJbFZGN3JhYXJpclNtNlQ3LWx2UUVEekQxRzZjYzBnN2ljbnJQQ3U?oc=5",
-    "source": "Kalkine Media",
-    "published": "2026-12-01T07:18:00+00:00",
+    "title": "Pearson: Investor Stake Increase Draws Attention",
+    "link": "https://seekingalpha.com/article/4976589-pearson-investor-stake-increase-draws-attention",
+    "source": "seekingalpha.com",
+    "published": "2026-12-09T22:35:00+00:00",
     "official": false
    },
    {
-    "title": "Why Did Pearson (LSE:PSON) Slide After Its Update Even as AI Skills Demand Lifted Assessment Growth?",
-    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRFNIT0ZQU1lmRjVBQWx5X1U3Vk8yV1hiMFowa3kwV2l5NGw0RFFaSFVpRXJGUW5pLXA4TXVLMkRUc0tNRTc3RWxMVi04UGhGWWE1bzdjMXVoNGZNVE5pTTVBRWNvYmhRVm1BaWRmR1BYUGNBNDZBVnNZN3oyTl82LWdVRUpGZXBXeWhKN3RSbVZHVXdaOUcwRkROYkdCN2g4WXpNTTljVUZHc2xvR0hpalI0c0pFYnZ2c0RPck05MU5zQnFMaHR6aFdXdjJfWEFnTm9fM25IZm5xM3p0Y09odVNGdzY4blZrbTFV?oc=5",
-    "source": "Kalkine Media",
-    "published": "2026-11-27T08:47:00+00:00",
+    "title": "Gulf university leaders set five priorities for AI-ready graduates at Pearson’s first regional roundtable",
+    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQYjY4SlhLUlpPSDdUbDZRTkNhTWV4MUNWXzhtUkFtQUhpOGlYclBSb2FRZTRKcGpES3Uxd3NkcDBYNjJoYjVYYlh4VnQ0N2dvZEVmVTVGamZ6aVhxS1A4d1V5OHZUdTRhay03OWpsTWF0Sk0tdmE5bjJFLV9WckVtcFFfcVJvSV9vTFJtdU1oX2dhczNJc1Z5WkFLeDBDakd1RmtEOVBZNDJBdThCdXdHZ1dtcmhXMU41LWtMa2VwcWJvaGdNYTFObHdWYlMtX01BQ2I5ZWxHNWdvZDJTUnNsYXFIUS1GdW5lbV9VSWdtOFd4TVR2dFg4OVlpT2VpR1E?oc=5",
+    "source": "Zawya",
+    "published": "2026-12-09T11:24:00+00:00",
     "official": false
    },
    {
@@ -1655,10 +1663,17 @@
     "official": false
    },
    {
-    "title": "FTSE 100 Pearson (LSE:PSON) Rides the AI Skills Wave",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYkhLeDhva1V5T2xyRzFVZVV1SVRUeDF3Wk9rRl9zVHF5T2RJel9QWVpjYWwyUkZsWmVsN1NvdUVwRFhQUDVoYkJ2cm1Ub2IweHRGUTRRY0M1b1VhbmtVSkt1aW8wNkRCQ3NJYzZLclZlMTd1T1E5NUtFakw5aVBkakdFMHN0WDN6eURSbDBJS28zSDl0dVUtY3FRYWQ0N3g2aWNZUVA5cHRWRDAx?oc=5",
-    "source": "Kalkine Media",
-    "published": "2026-12-03T12:45:00+00:00",
+    "title": "Pearson slides Thursday, underperforms market",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOd1hyQUQ1QlFhNHNiYnlHbVVfZ01kTzRTZXVVcVdTVm1XeV9INnk3SU5WT2ViVEg0b2gzRU5VVjFUcnZ1c3c1MjZKb0MyNXNGRVk4ZExmYkJiMjc3UjFuekNzcEJRMmtQSk5iSW14LTFUSlRhajdYWklWQlhuTWJPaVF4M05GbmFUNFJfc0kzR2dfX3RheUF5aXJrYkhRelJoWnFpWVl0dw?oc=5",
+    "source": "MarketWatch",
+    "published": "2026-12-10T17:05:00+00:00",
+    "official": false
+   },
+   {
+    "title": "Pearson plc Announces Board Committee Changes",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdDRIbW1NQzRHVFY0ZVhBYkhwQzMtSHhKTFBreXIxYl9VazhINVlIbk1sYVBkbENmTHRJN25HbTV2Rk5nbVFBMUI4SkZLSUF0NS1CSG1QUkluR2ZIenlUSFZyNzFSTzRrVTB6azlrU2l0alM3aWpDODVDU1U0MXFhLVRxQQ?oc=5",
+    "source": "Nasdaq",
+    "published": "2026-12-04T12:38:00+00:00",
     "official": false
    }
   ]
