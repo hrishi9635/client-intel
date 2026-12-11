@@ -1,5 +1,23 @@
 [
  {
+  "started": "2026-12-11T07:13:20+00:00",
+  "part": "results",
+  "steps": [
+   "market data for 10 listed companies",
+   "news updated",
+   "AI analysed: none",
+   "Wolters Kluwer: 0 documents from the company's results page",
+   "account updates written: none"
+  ],
+  "errors": [
+   "yahoo WBD / Skydance: a period seems missing between 2025-06-30 and 2026-03-31",
+   "yahoo Bally's: a period seems missing between 2025-09-30 and 2026-03-31"
+  ],
+  "finished": "2026-12-11T07:15:18+00:00",
+  "ai_calls": 0,
+  "ai_tokens": 0
+ },
+ {
   "started": "2026-12-11T04:38:31+00:00",
   "part": "results",
   "steps": [
@@ -652,23 +670,5 @@
   "finished": "2026-12-02T21:55:35+00:00",
   "ai_calls": 4,
   "ai_tokens": 11506
- },
- {
-  "started": "2026-12-02T16:56:23+00:00",
-  "part": "results",
-  "steps": [
-   "market data for 10 listed companies",
-   "news updated",
-   "AI analysed: none",
-   "Wolters Kluwer: 0 documents from the company's results page",
-   "account updates written: none"
-  ],
-  "errors": [
-   "yahoo WBD / Skydance: a period seems missing between 2025-06-30 and 2026-03-31",
-   "yahoo Bally's: a period seems missing between 2025-09-30 and 2026-03-31"
-  ],
-  "finished": "2026-12-02T16:58:20+00:00",
-  "ai_calls": 0,
-  "ai_tokens": 0
  }
 ]
