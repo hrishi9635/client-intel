@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-10T21:22:58+00:00",
+ "updated": "2026-12-11T22:26:41+00:00",
  "titles": [
+  {
+   "key": "tv-4614",
+   "kind": "tv",
+   "tmdb_id": 4614,
+   "title": "NCIS",
+   "studio": "CBS",
+   "parent": "WBD / Skydance",
+   "group": "Tracked companies",
+   "companies": [
+    "CBS",
+    "Paramount Television",
+    "Belisarius Productions",
+    "CBS Studios"
+   ],
+   "release_date": "2026-11-17",
+   "first_air_date": "2003-09-23",
+   "upcoming": false,
+   "poster": "https://image.tmdb.org/t/p/w342/y4fGncqELtnvRQuwSpuH8LncZqU.jpg",
+   "overview": "From murder and espionage to terrorism and stolen submarines, a team of special agents investigates any crime that has any connection to Navy and Marine Corps personnel, regardless of rank or position.",
+   "popularity": 1008.6,
+   "tmdb_vote": 7.602,
+   "tmdb_votes": 2639,
+   "imdb_id": "tt0364845",
+   "tmdb_url": "https://www.themoviedb.org/tv/4614",
+   "tmdb_reviews": [
+    {
+     "author": "drystyx",
+     "rating": 1.0,
+     "text": "Written to depress young men. It seems that Bellisario writes mostly the same depressing and predictable story each time. Everything is contrived to kill women with dark hair and dark eyes. I don't know if he was jilted by too many brunettes as a kid, or if he's just into worship of Hitler and the Nazi ideology. Either way, it makes for a depressing show for any young man. I watched about five of these shows, and it was always the same. He bent over backwards for the Nazi ideology, for whatever ",
+     "url": "https://www.themoviedb.org/review/643eef19aad9c205419f39e9"
+    }
+   ],
+   "imdb_rating": 7.8,
+   "imdb_votes": 178368.0,
+   "rt": null,
+   "metascore": null,
+   "box_office_usd": null,
+   "trade": [],
+   "input_hash": "6c3d9083f73c",
+   "ai": {
+    "key": null,
+    "audience_sentiment": "Negative",
+    "audience_score": -80,
+    "critics_vs_audience": "Unclear",
+    "gap_note": null,
+    "praises": [],
+    "complaints": [
+     "depressing tone",
+     "predictable story",
+     "contrived female deaths"
+    ],
+    "buzz": "Low",
+    "box_office_verdict": "not stated",
+    "summary": "Viewers find the show overly bleak and repetitive.",
+    "unverified_dropped": [
+     "key"
+    ],
+    "analysed_at": "2026-12-11T22:25:48+00:00"
+   }
+  },
   {
    "key": "tv-456",
    "kind": "tv",
@@ -21,9 +81,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
    "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to",
-   "popularity": 880.3,
-   "tmdb_vote": 8.0,
-   "tmdb_votes": 11235,
+   "popularity": 684.3,
+   "tmdb_vote": 8.031,
+   "tmdb_votes": 11241,
    "imdb_id": "tt0096697",
    "tmdb_url": "https://www.themoviedb.org/tv/456",
    "tmdb_reviews": [
@@ -58,7 +118,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "fd318abdf289",
+   "input_hash": "4247905eec8e",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
@@ -104,9 +164,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/ixcfyK7it6FjRM36Te4OdblAq4X.jpg",
    "overview": "The World's Fakest News Team tackle the biggest stories in news, politics and pop culture.",
-   "popularity": 592.1,
-   "tmdb_vote": 6.428,
-   "tmdb_votes": 686,
+   "popularity": 508.0,
+   "tmdb_vote": 6.432,
+   "tmdb_votes": 688,
    "imdb_id": "tt0115147",
    "tmdb_url": "https://www.themoviedb.org/tv/2224",
    "tmdb_reviews": [],
@@ -116,7 +176,82 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "66e78aa39f4d"
+   "input_hash": "d40b765ab95a"
+  },
+  {
+   "key": "tv-211288",
+   "kind": "tv",
+   "tmdb_id": 211288,
+   "title": "Tracker",
+   "studio": "CBS",
+   "parent": "WBD / Skydance",
+   "group": "Tracked companies",
+   "companies": [
+    "CBS",
+    "ChangeUp Productions",
+    "AfterPortsmouth Productions",
+    "Beekeeper Entertainment",
+    "20th Television"
+   ],
+   "release_date": "2026-11-29",
+   "first_air_date": "2024-02-11",
+   "upcoming": false,
+   "poster": "https://image.tmdb.org/t/p/w342/otula4h1ITZ0eV84eg7Lb8u614C.jpg",
+   "overview": "Lone-wolf survivalist Colter Shaw roams the country as a “reward seeker,” using his expert tracking skills to help private citizens and law enforcement solve all manner of mysteries while contending with his own fractured family.",
+   "popularity": 430.7,
+   "tmdb_vote": 7.608,
+   "tmdb_votes": 361,
+   "imdb_id": "tt13875494",
+   "tmdb_url": "https://www.themoviedb.org/tv/211288",
+   "tmdb_reviews": [
+    {
+     "author": "MovieGuys",
+     "rating": 6.0,
+     "text": "Tracker see's a lone wolf style character, track people who have gone astray. Influences of series like Reacher are evident, with a quiet independent, lone wolf, tough guy, who finds and rescues the misguided, lost and the vulnerable. That said, this series lead character is somewhat less selfless than Reacher, as the tracker extracts a finders fee, upon success. What helps this series is the above average character development. The main character fits the dependable, tough guy stereotype but ha",
+     "url": "https://www.themoviedb.org/review/65d3b96c56b9f7017cb0f856"
+    },
+    {
+     "author": "TriceratopsAU",
+     "rating": 9.0,
+     "text": "This is one of the few American network TV shows we're still watching. It can be hit-or-miss but overall it's pretty good. The lead is a pretty talented actor and does a good job between understated comedy and being an 'action' star type guy. Randy was a great addition to the cast last year, and I read that some of the questionable actors are no longer with the show, which was just fine by me. We're looking forward to Colter Shaw in Season 3.",
+     "url": "https://www.themoviedb.org/review/68eda7dc71cc8676730d7f41"
+    },
+    {
+     "author": "misubisu",
+     "rating": 9.0,
+     "text": "## **Tracker (2024) Review: The Triumphant Return of the Self-Contained Story - 9/10** In an era of serialised mysteries, universe-building, and spectacle-driven television, *Tracker* is a revelation. It is a refreshingly confident series that proves the most powerful special effect is a great story, well told. This show is a masterclass in classic, character-driven drama, earning a stellar 9/10 for its unwavering focus on human connection, integrity, and smart, grounded storytelling. The format",
+     "url": "https://www.themoviedb.org/review/694899d5ea775d1468b1ca93"
+    }
+   ],
+   "imdb_rating": 7.2,
+   "imdb_votes": 31529.0,
+   "rt": null,
+   "metascore": null,
+   "box_office_usd": null,
+   "trade": [],
+   "input_hash": "fca4393fe152",
+   "ai": {
+    "key": null,
+    "audience_sentiment": "Positive",
+    "audience_score": 70,
+    "critics_vs_audience": "Unclear",
+    "gap_note": null,
+    "praises": [
+     "lone‑wolf protagonist",
+     "strong lead performance",
+     "character‑driven drama"
+    ],
+    "complaints": [
+     "finder's‑fee motive"
+    ],
+    "buzz": "Medium",
+    "box_office_verdict": "not stated",
+    "summary": "Generally praised for its lead and storytelling, with minor concerns about motives.",
+    "unverified_dropped": [
+     "key"
+    ],
+    "analysed_at": "2026-12-11T22:25:48+00:00"
+   }
   },
   {
    "key": "tv-1416",
@@ -138,9 +273,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/gO8Fo47KV1opiutRDdBS5jclTQB.jpg",
    "overview": "Follows the personal and professional lives of a group of doctors at Seattle's Grey Sloan Memorial Hospital.",
-   "popularity": 540.4,
+   "popularity": 349.0,
    "tmdb_vote": 8.197,
-   "tmdb_votes": 11164,
+   "tmdb_votes": 11167,
    "imdb_id": "tt0413573",
    "tmdb_url": "https://www.themoviedb.org/tv/1416",
    "tmdb_reviews": [
@@ -169,7 +304,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "8d1551dc5bcc",
+   "input_hash": "f760fcf65b55",
    "ai": {
     "key": null,
     "audience_sentiment": "Negative",
@@ -192,6 +327,40 @@
    }
   },
   {
+   "key": "tv-4656",
+   "kind": "tv",
+   "tmdb_id": 4656,
+   "title": "Raw",
+   "studio": "USA Network",
+   "parent": "Versant",
+   "group": "Tracked companies",
+   "companies": [
+    "USA Network",
+    "Spike",
+    "Netflix",
+    "The New TNN",
+    "WWE Home Video"
+   ],
+   "release_date": "2026-11-30",
+   "first_air_date": "1993-01-11",
+   "upcoming": false,
+   "poster": "https://image.tmdb.org/t/p/w342/fstEe6RsyNyPUnMwNcL20iNl0nE.jpg",
+   "overview": "A regularly scheduled, live, year-round program featuring some of the biggest WWE Superstars.",
+   "popularity": 341.1,
+   "tmdb_vote": 6.682,
+   "tmdb_votes": 393,
+   "imdb_id": "tt0185103",
+   "tmdb_url": "https://www.themoviedb.org/tv/4656",
+   "tmdb_reviews": [],
+   "imdb_rating": 7.7,
+   "imdb_votes": 11088.0,
+   "rt": null,
+   "metascore": null,
+   "box_office_usd": null,
+   "trade": [],
+   "input_hash": "497c69b2cfec"
+  },
+  {
    "key": "tv-79744",
    "kind": "tv",
    "tmdb_id": 79744,
@@ -211,9 +380,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/70kTz0OmjjZe7zHvIDrq2iKW7PJ.jpg",
    "overview": "Starting over isn't easy, especially for small-town guy John Nolan who, after a life-altering incident, is pursuing his dream of being an LAPD officer. As the force's oldest rookie, he's met with skepticism from some higher-ups who see him as just a walking midlife crisis.",
-   "popularity": 506.5,
-   "tmdb_vote": 8.53,
-   "tmdb_votes": 3666,
+   "popularity": 320.9,
+   "tmdb_vote": 8.527,
+   "tmdb_votes": 3668,
    "imdb_id": "tt7587890",
    "tmdb_url": "https://www.themoviedb.org/tv/79744",
    "tmdb_reviews": [
@@ -248,7 +417,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "26018ef6d7d1",
+   "input_hash": "b3153f626143",
    "ai": {
     "key": null,
     "audience_sentiment": "Positive",
@@ -258,17 +427,54 @@
     "praises": [
      "hilarious and kick‑ass",
      "well‑developed characters",
-     "fun procedural"
+     "balanced handling of social issues"
     ],
-    "complaints": [],
+    "complaints": [
+     "flawed",
+     "naïve"
+    ],
     "buzz": "High",
     "box_office_verdict": "not stated",
-    "summary": "A light‑hearted, character‑driven procedural that many viewers find entertaining and well‑crafted.",
+    "summary": "Widely enjoyed for its tone and characters, despite some perceived flaws.",
     "unverified_dropped": [
      "key"
     ],
-    "analysed_at": "2026-12-09T19:27:50+00:00"
+    "analysed_at": "2026-12-11T22:25:48+00:00"
    }
+  },
+  {
+   "key": "tv-1433",
+   "kind": "tv",
+   "tmdb_id": 1433,
+   "title": "American Dad!",
+   "studio": "20th Century Studios",
+   "parent": "Disney",
+   "group": "Tracked companies",
+   "companies": [
+    "FOX",
+    "TBS",
+    "20th Century Fox Television",
+    "Underdog Productions",
+    "Fuzzy Door Productions"
+   ],
+   "release_date": "2026-09-13",
+   "first_air_date": "2005-02-06",
+   "upcoming": false,
+   "poster": "https://image.tmdb.org/t/p/w342/eb9sH2am9IUSQ8GhXTNAVoujk8W.jpg",
+   "overview": "The series focuses on an eccentric motley crew that is the Smith family and their three housemates: Father, husband, and breadwinner Stan Smith; his better half housewife, Francine Smith; their college-aged daughter, Hayley Smith; and their high-school-aged son, Steve Smith. Outside of the Smith fam",
+   "popularity": 251.3,
+   "tmdb_vote": 7.027,
+   "tmdb_votes": 2517,
+   "imdb_id": "tt0397306",
+   "tmdb_url": "https://www.themoviedb.org/tv/1433",
+   "tmdb_reviews": [],
+   "imdb_rating": 7.4,
+   "imdb_votes": 145904.0,
+   "rt": null,
+   "metascore": null,
+   "box_office_usd": null,
+   "trade": [],
+   "input_hash": "f2dbee70736a"
   },
   {
    "key": "tv-84773",
@@ -289,9 +495,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
    "overview": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the ",
-   "popularity": 461.9,
-   "tmdb_vote": 7.225,
-   "tmdb_votes": 4218,
+   "popularity": 245.5,
+   "tmdb_vote": 7.223,
+   "tmdb_votes": 4225,
    "imdb_id": "tt7631058",
    "tmdb_url": "https://www.themoviedb.org/tv/84773",
    "tmdb_reviews": [
@@ -326,7 +532,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "d4684304259a",
+   "input_hash": "bba1f1fb3512",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
@@ -353,236 +559,6 @@
    }
   },
   {
-   "key": "tv-4614",
-   "kind": "tv",
-   "tmdb_id": 4614,
-   "title": "NCIS",
-   "studio": "CBS",
-   "parent": "WBD / Skydance",
-   "group": "Tracked companies",
-   "companies": [
-    "CBS",
-    "Paramount Television",
-    "Belisarius Productions",
-    "CBS Studios"
-   ],
-   "release_date": "2026-11-17",
-   "first_air_date": "2003-09-23",
-   "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/y4fGncqELtnvRQuwSpuH8LncZqU.jpg",
-   "overview": "From murder and espionage to terrorism and stolen submarines, a team of special agents investigates any crime that has any connection to Navy and Marine Corps personnel, regardless of rank or position.",
-   "popularity": 390.1,
-   "tmdb_vote": 7.604,
-   "tmdb_votes": 2637,
-   "imdb_id": "tt0364845",
-   "tmdb_url": "https://www.themoviedb.org/tv/4614",
-   "tmdb_reviews": [
-    {
-     "author": "drystyx",
-     "rating": 1.0,
-     "text": "Written to depress young men. It seems that Bellisario writes mostly the same depressing and predictable story each time. Everything is contrived to kill women with dark hair and dark eyes. I don't know if he was jilted by too many brunettes as a kid, or if he's just into worship of Hitler and the Nazi ideology. Either way, it makes for a depressing show for any young man. I watched about five of these shows, and it was always the same. He bent over backwards for the Nazi ideology, for whatever ",
-     "url": "https://www.themoviedb.org/review/643eef19aad9c205419f39e9"
-    }
-   ],
-   "imdb_rating": 7.8,
-   "imdb_votes": 178368.0,
-   "rt": null,
-   "metascore": null,
-   "box_office_usd": null,
-   "trade": [],
-   "input_hash": "a2dc94d633c8",
-   "ai": {
-    "key": null,
-    "audience_sentiment": "Negative",
-    "audience_score": 76,
-    "critics_vs_audience": "Unclear",
-    "gap_note": null,
-    "praises": [],
-    "complaints": [
-     "depressing and predictable",
-     "contrived kill women",
-     "offensive content"
-    ],
-    "buzz": "Low",
-    "box_office_verdict": "not stated",
-    "summary": "Viewers criticize the show as bleak, formulaic, and containing troubling themes.",
-    "unverified_dropped": [
-     "key"
-    ],
-    "analysed_at": "2026-12-09T19:27:50+00:00"
-   }
-  },
-  {
-   "key": "tv-1413",
-   "kind": "tv",
-   "tmdb_id": 1413,
-   "title": "American Horror Story",
-   "studio": "FX",
-   "parent": "Disney",
-   "group": "Tracked companies",
-   "companies": [
-    "FX",
-    "Ryan Murphy Television",
-    "Brad Falchuk Teley-vision",
-    "20th Century Fox Television",
-    "20th Television"
-   ],
-   "release_date": "2026-10-29",
-   "first_air_date": "2011-10-05",
-   "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/yCkPLQ10qKIUgRBXmQVVMF1h96d.jpg",
-   "overview": "An anthology horror drama series centering on different characters and locations, including a house with a murderous past, an asylum, a witch coven, a freak show, a hotel, a farmhouse in Roanoke, a cult, the apocalypse and a summer camp.",
-   "popularity": 386.6,
-   "tmdb_vote": 8.072,
-   "tmdb_votes": 6339,
-   "imdb_id": "tt1844624",
-   "tmdb_url": "https://www.themoviedb.org/tv/1413",
-   "tmdb_reviews": [
-    {
-     "author": "Stephen Campbell",
-     "rating": 8.0,
-     "text": "**_Thoughts on Apocalypse_** > _In our new age of terrifying, lethal gadgets, which supplanted so swiftly the old one, the first great aggressive war, if it should come, will be launched by suicidal little madmen pressing an electronic button. Such a war will not last long and none will ever follow it. There will be no conquerors and no conquests, but only the charred bones of the dead on an uninhabited planet._ - William L. Shirer; _The Rise and Fall of the Third Reich: A History of Nazi German",
-     "url": "https://www.themoviedb.org/review/5d210f8815c6363acbf3cf72"
-    },
-    {
-     "author": "Stephen Campbell",
-     "rating": 8.0,
-     "text": "**_Thoughts on 1984_** >They Live _was a primal scream against Reaganism of the '80s. And the '80s never went away. They're still with us. That's what makes_ They Live _look so fresh – it's a document of greed and insanity. It's about life in the United States then and now. If anything, things have gotten worse._ - John Carpenter; \"_They Live_: John Carpenter talks about his sci-fi classic\" (Chris Nashawaty); _Entertainment Weekly_ (November 5, 2012) >_What you don't want is for violence and gor",
-     "url": "https://www.themoviedb.org/review/5f1296bbd46537003761a415"
-    }
-   ],
-   "imdb_rating": 7.9,
-   "imdb_votes": 366749.0,
-   "rt": null,
-   "metascore": null,
-   "box_office_usd": null,
-   "trade": [],
-   "input_hash": "c6fe1796394d",
-   "ai": {
-    "key": null,
-    "audience_sentiment": "Mixed",
-    "audience_score": 0,
-    "critics_vs_audience": "Unclear",
-    "gap_note": null,
-    "praises": [
-     "thought‑provoking themes",
-     "dark atmosphere"
-    ],
-    "complaints": [
-     "confusing narrative"
-    ],
-    "buzz": "Medium",
-    "box_office_verdict": "not stated",
-    "summary": "The new season elicits mixed reactions, praised for its mood but noted as hard to follow.",
-    "unverified_dropped": [
-     "key"
-    ],
-    "analysed_at": "2026-12-10T21:22:32+00:00"
-   }
-  },
-  {
-   "key": "tv-4656",
-   "kind": "tv",
-   "tmdb_id": 4656,
-   "title": "Raw",
-   "studio": "USA Network",
-   "parent": "Versant",
-   "group": "Tracked companies",
-   "companies": [
-    "USA Network",
-    "Spike",
-    "Netflix",
-    "The New TNN",
-    "WWE Home Video"
-   ],
-   "release_date": "2026-11-30",
-   "first_air_date": "1993-01-11",
-   "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/fstEe6RsyNyPUnMwNcL20iNl0nE.jpg",
-   "overview": "A regularly scheduled, live, year-round program featuring some of the biggest WWE Superstars.",
-   "popularity": 368.8,
-   "tmdb_vote": 6.703,
-   "tmdb_votes": 391,
-   "imdb_id": "tt0185103",
-   "tmdb_url": "https://www.themoviedb.org/tv/4656",
-   "tmdb_reviews": [],
-   "imdb_rating": 7.7,
-   "imdb_votes": 11088.0,
-   "rt": null,
-   "metascore": null,
-   "box_office_usd": null,
-   "trade": [],
-   "input_hash": "cd690eaf7a35"
-  },
-  {
-   "key": "tv-2710",
-   "kind": "tv",
-   "tmdb_id": 2710,
-   "title": "It's Always Sunny in Philadelphia",
-   "studio": "FX",
-   "parent": "Disney",
-   "group": "Tracked companies",
-   "companies": [
-    "FX",
-    "FXX",
-    "3 Arts Entertainment",
-    "Bluebush Productions",
-    "FX Productions"
-   ],
-   "release_date": "2026-10-12",
-   "first_air_date": "2005-08-04",
-   "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/o0tMMK33JqmtpcWw0H41cEr9xQB.jpg",
-   "overview": "Four egocentric friends run a neighborhood Irish pub in Philadelphia and try to find their way through the adult world of work and relationships. Unfortunately, their warped views and precarious judgments often lead them to trouble, creating a myriad of uncomfortable situations that usually only get",
-   "popularity": 296.6,
-   "tmdb_vote": 8.246,
-   "tmdb_votes": 1491,
-   "imdb_id": "tt0472954",
-   "tmdb_url": "https://www.themoviedb.org/tv/2710",
-   "tmdb_reviews": [],
-   "imdb_rating": 8.8,
-   "imdb_votes": 286191.0,
-   "rt": null,
-   "metascore": null,
-   "box_office_usd": null,
-   "trade": [],
-   "input_hash": "12919db96064"
-  },
-  {
-   "key": "tv-1433",
-   "kind": "tv",
-   "tmdb_id": 1433,
-   "title": "American Dad!",
-   "studio": "20th Century Studios",
-   "parent": "Disney",
-   "group": "Tracked companies",
-   "companies": [
-    "FOX",
-    "TBS",
-    "20th Century Fox Television",
-    "Underdog Productions",
-    "Fuzzy Door Productions"
-   ],
-   "release_date": "2026-09-13",
-   "first_air_date": "2005-02-06",
-   "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/eb9sH2am9IUSQ8GhXTNAVoujk8W.jpg",
-   "overview": "The series focuses on an eccentric motley crew that is the Smith family and their three housemates: Father, husband, and breadwinner Stan Smith; his better half housewife, Francine Smith; their college-aged daughter, Hayley Smith; and their high-school-aged son, Steve Smith. Outside of the Smith fam",
-   "popularity": 287.9,
-   "tmdb_vote": 7.026,
-   "tmdb_votes": 2515,
-   "imdb_id": "tt0397306",
-   "tmdb_url": "https://www.themoviedb.org/tv/1433",
-   "tmdb_reviews": [],
-   "imdb_rating": 7.4,
-   "imdb_votes": 145904.0,
-   "rt": null,
-   "metascore": null,
-   "box_office_usd": null,
-   "trade": [],
-   "input_hash": "b0f0c71a3653"
-  },
-  {
    "key": "tv-2221",
    "kind": "tv",
    "tmdb_id": 2221,
@@ -600,7 +576,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/pEUNIxCMh2jFjUj7u09f4O5CcR4.jpg",
    "overview": "ABC Daytime's morning chatfest, currently featuring Whoopi Goldberg, Joy Behar, Sunny Hostin, Sara Haines, Alyssa Farah Griffin, and Ana Navarro discussing the most exciting events of the day. Hot topics in the news, the best experts in their field, celebrity interviews and general entertainment are",
-   "popularity": 277.8,
+   "popularity": 234.1,
    "tmdb_vote": 4.275,
    "tmdb_votes": 120,
    "imdb_id": "tt0123366",
@@ -642,64 +618,121 @@
    }
   },
   {
-   "key": "tv-81723",
+   "key": "movie-1400940",
+   "kind": "movie",
+   "tmdb_id": 1400940,
+   "title": "Clayface",
+   "studio": "DC Studios",
+   "parent": "WBD / Skydance",
+   "group": "Tracked companies",
+   "companies": [
+    "DC Studios",
+    "Domain Entertainment",
+    "6th & Idaho Motion Picture Company",
+    "Troll Court Entertainment",
+    "The Safran Company"
+   ],
+   "release_date": "2026-10-19",
+   "first_air_date": null,
+   "upcoming": false,
+   "poster": "https://image.tmdb.org/t/p/w342/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+   "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… b",
+   "popularity": 233.1,
+   "tmdb_vote": 7.71,
+   "tmdb_votes": 929,
+   "imdb_id": "tt34890576",
+   "tmdb_url": "https://www.themoviedb.org/movie/1400940",
+   "tmdb_reviews": [
+    {
+     "author": "Abliss_",
+     "rating": 7.0,
+     "text": "I originally thought this was a straight horror film, so I was surprised to find out it was more of a drama, but I LOVED the visual effects!",
+     "url": "https://www.themoviedb.org/review/6adac740762c9c36c8b0d9fa"
+    },
+    {
+     "author": "Manuel São Bento",
+     "rating": 7.0,
+     "text": "Check out my full review @ https://movieswetextedabout.com/clayface-movie-review-tom-rhys-harries-leads-a-gruesome-satisfying-dcu-villain-story/ Rating: B CLAYFACE is a grotesque, committed body horror villain origin story that’s refreshingly standalone. Tom Rhys Harries gives a pretty great lead performance, subtle for most of it and menacing when it counts. Naomi Ackie is good alongside him. The practical effects and prosthetics are remarkable, the disco set piece is a blast, and the airplane ",
+     "url": "https://www.themoviedb.org/review/6adbcc0f30905141b350fdab"
+    },
+    {
+     "author": "RyanReaXts",
+     "rating": 10.0,
+     "text": "The Dark Knight has many tragic villains, and Clayface is one I can't help but feel bad for. This movie is horrifying, heartbreaking and completely original. Tom Rhys-Harries brings the character to life with a tragic and memorable performance. The body horror effects were grotesque and made my skin crawl. This movie has opened the door for a new era of DC films and I'm excited if a few of them end up being horror.",
+     "url": "https://www.themoviedb.org/review/6add1dab40f2d18dff170e8b"
+    },
+    {
+     "author": "JJ Rosales",
+     "rating": 4.0,
+     "text": "Man, this had so much potential. This just flat out wasn’t good. It was entertaining because it’s an IP we haven’t seen before but the writing was bad, the acting wasn’t great, there was zero chemistry between the two love interests. The quick change from character to character was an interesting choice when it seemed the logic of the movie said something else. This just needed more time to bake. It could’ve been actually scary and earned the label of “horror” but it only gained that label becau",
+     "url": "https://www.themoviedb.org/review/6add67061c3ed3bac1d81e8a"
+    }
+   ],
+   "imdb_rating": 7.4,
+   "imdb_votes": 62473.0,
+   "rt": 77.0,
+   "metascore": 58.0,
+   "box_office_usd": 67487653.0,
+   "trade": [],
+   "input_hash": "7e610fc2f802",
+   "ai": {
+    "key": null,
+    "audience_sentiment": "Mixed",
+    "audience_score": 20,
+    "critics_vs_audience": "Unclear",
+    "gap_note": null,
+    "praises": [
+     "visual effects praised",
+     "lead performance highlighted",
+     "original body‑horror"
+    ],
+    "complaints": [
+     "writing bad",
+     "acting not great",
+     "lack of chemistry"
+    ],
+    "buzz": "Medium",
+    "box_office_verdict": "not stated",
+    "summary": "Divisive reactions to Clayface blend praise for effects and lead work with criticism of script and chemistry.",
+    "unverified_dropped": [
+     "key"
+    ],
+    "analysed_at": "2026-12-11T22:26:15+00:00"
+   }
+  },
+  {
+   "key": "tv-502",
    "kind": "tv",
-   "tmdb_id": 81723,
-   "title": "The Gilded Age",
+   "tmdb_id": 502,
+   "title": "Sesame Street",
    "studio": "HBO",
    "parent": "WBD / Skydance",
    "group": "Tracked companies",
    "companies": [
+    "PBS",
     "HBO",
-    "Universal Television",
-    "HBO",
-    "Neamo Film and Television"
+    "National Educational Television",
+    "PBS Kids",
+    "Netflix"
    ],
-   "release_date": "2026-12-06",
-   "first_air_date": "2022-01-24",
+   "release_date": "2026-11-23",
+   "first_air_date": "1969-11-10",
    "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/tdsuFe0JVLqjxfptElRA9YFJcUE.jpg",
-   "overview": "It's 1882 and the Gilded Age is in full swing when Marian Brook moves in with her rigidly conventional aunts in New York City. With the help of Peggy Scott, an African-American woman masquerading as her maid, Marian gets caught up in the dazzling lives of her rich neighbors as she struggles to decid",
-   "popularity": 239.7,
-   "tmdb_vote": 7.7,
-   "tmdb_votes": 315,
-   "imdb_id": "tt4406178",
-   "tmdb_url": "https://www.themoviedb.org/tv/81723",
-   "tmdb_reviews": [
-    {
-     "author": "Martin Oaks",
-     "rating": null,
-     "text": "**Aristocratic sobriety** This sensational period drama is set in New York City during the 1880s, an era of profound economic and technological change, as well as massive social conflict. Against this backdrop, we meet Marian Brook (Louisa Jacobson), a young woman with aristocratic but impoverished roots who moves in with her old-money New York aunts (the amazing Christine Baranski totally steals the show here). She immediately finds herself caught in a fierce social war between the traditional ",
-     "url": "https://www.themoviedb.org/review/6ad3b7acfc6413a6b91d3aa4"
-    }
-   ],
+   "poster": "https://image.tmdb.org/t/p/w342/14k9BfZ2p4rQBMeJ5crKTfUZVwD.jpg",
+   "overview": "On a special inner city street, the inhabitants—human and muppet—teach preschoolers basic educational and social concepts using comedy, cartoons, games, and songs.",
+   "popularity": 213.7,
+   "tmdb_vote": 7.149,
+   "tmdb_votes": 306,
+   "imdb_id": "tt0063951",
+   "tmdb_url": "https://www.themoviedb.org/tv/502",
+   "tmdb_reviews": [],
    "imdb_rating": 8.1,
-   "imdb_votes": 54903.0,
+   "imdb_votes": 17462.0,
    "rt": null,
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "fd9884041c0d",
-   "ai": {
-    "key": null,
-    "audience_sentiment": "Positive",
-    "audience_score": 77,
-    "critics_vs_audience": "Unclear",
-    "gap_note": null,
-    "praises": [
-     "sensational period drama",
-     "rich historical backdrop",
-     "focus on women and power"
-    ],
-    "complaints": [],
-    "buzz": "Medium",
-    "box_office_verdict": "not stated",
-    "summary": "A lavish 1880s drama praised for its setting and focus on female power dynamics.",
-    "unverified_dropped": [
-     "key"
-    ],
-    "analysed_at": "2026-12-09T19:27:50+00:00"
-   }
+   "input_hash": "ae259aec946e"
   },
   {
    "key": "movie-1003596",
@@ -719,14 +752,14 @@
    "upcoming": true,
    "poster": "https://image.tmdb.org/t/p/w342/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
    "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-   "popularity": 338.0,
-   "tmdb_vote": null,
-   "tmdb_votes": 0,
+   "popularity": 359.6,
+   "tmdb_vote": 7.6,
+   "tmdb_votes": 18,
    "imdb_id": "tt21357150",
    "tmdb_url": "https://www.themoviedb.org/movie/1003596",
    "tmdb_reviews": [],
    "trade": [],
-   "input_hash": "1d253905c51f",
+   "input_hash": "582f6ff12de2",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
@@ -764,9 +797,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg",
    "overview": "In the criminal justice system, sexually-based offenses are considered especially heinous. In New York City, the dedicated detectives who investigate these vicious felonies are members of an elite squad known as the Special Victims Unit. These are their stories.",
-   "popularity": 2279.8,
+   "popularity": 2097.3,
    "tmdb_vote": 7.96,
-   "tmdb_votes": 4441,
+   "tmdb_votes": 4444,
    "imdb_id": "tt0203259",
    "tmdb_url": "https://www.themoviedb.org/tv/2734",
    "tmdb_reviews": [
@@ -789,27 +822,29 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "0a73d0b9e739",
+   "input_hash": "316775d6c791",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
-    "audience_score": 0,
+    "audience_score": 30,
     "critics_vs_audience": "Unclear",
     "gap_note": null,
     "praises": [
+     "long‑running series",
      "compelling storylines",
      "fresh cast changes"
     ],
     "complaints": [
-     "abusive justice system portrayal"
+     "portrayal of justice system",
+     "perceived abuse theme"
     ],
-    "buzz": "Medium",
+    "buzz": "High",
     "box_office_verdict": "not stated",
-    "summary": "SVU draws mixed reactions, praised for its longevity and storylines but criticized for its portrayal of justice.",
+    "summary": "SVU draws mixed feedback, lauded for longevity and stories while some critique its justice system depiction.",
     "unverified_dropped": [
      "key"
     ],
-    "analysed_at": "2026-12-09T19:28:17+00:00"
+    "analysed_at": "2026-12-11T22:26:15+00:00"
    }
   },
   {
@@ -830,9 +865,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/onSD9UXfJwrMXWhq7UY7hGF2S1h.jpg",
    "overview": "Bravo network executive Andy Cohen discusses pop culture topics with celebrities and reality show personalities.",
-   "popularity": 906.8,
-   "tmdb_vote": 4.913,
-   "tmdb_votes": 104,
+   "popularity": 794.7,
+   "tmdb_vote": 4.886,
+   "tmdb_votes": 105,
    "imdb_id": "tt2057880",
    "tmdb_url": "https://www.themoviedb.org/tv/22980",
    "tmdb_reviews": [],
@@ -842,7 +877,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "f6eb6c86a982"
+   "input_hash": "c6d49329c8fb"
   },
   {
    "key": "tv-59941",
@@ -863,9 +898,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/1N4o5PmmqhlVDrcdJ2RlCFWbLGX.jpg",
    "overview": "After Jay Leno's second retirement from the program, Jimmy Fallon stepped in as his permanent replacement. After 42 years in Los Angeles the program was brought back to New York.",
-   "popularity": 678.1,
-   "tmdb_vote": 5.786,
-   "tmdb_votes": 409,
+   "popularity": 578.8,
+   "tmdb_vote": 5.777,
+   "tmdb_votes": 410,
    "imdb_id": "tt3444938",
    "tmdb_url": "https://www.themoviedb.org/tv/59941",
    "tmdb_reviews": [
@@ -882,26 +917,26 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "ac1f2ac43cba",
+   "input_hash": "d675fff38ce5",
    "ai": {
     "key": null,
     "audience_sentiment": "Negative",
-    "audience_score": -70,
+    "audience_score": -80,
     "critics_vs_audience": "Unclear",
     "gap_note": null,
     "praises": [],
     "complaints": [
      "not funny",
-     "unentertaining",
-     "backroom deals"
+     "not entertaining",
+     "backroom‑deal perception"
     ],
     "buzz": "Low",
     "box_office_verdict": "not stated",
-    "summary": "Viewers find the show unfunny and poorly justified",
+    "summary": "The Tonight Show with Jimmy Fallon receives strongly negative audience reaction.",
     "unverified_dropped": [
      "key"
     ],
-    "analysed_at": "2026-12-06T14:43:41+00:00"
+    "analysed_at": "2026-12-11T22:26:15+00:00"
    }
   },
   {
@@ -923,9 +958,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/hZYQjSo7mHZ06w52mzfN8izFTwZ.jpg",
    "overview": "Seth Meyers, who is \"Saturday Night Live's\" longest serving anchor on the show's wildly popular \"Weekend Update,\" takes over as host of NBC's \"Late Night\" — home to A-list celebrity guests, memorable comedy and the best in musical talent. As the Emmy Award-winning head writer for \"SNL,\" Meyers has e",
-   "popularity": 554.3,
-   "tmdb_vote": 5.1,
-   "tmdb_votes": 142,
+   "popularity": 465.3,
+   "tmdb_vote": 5.112,
+   "tmdb_votes": 143,
    "imdb_id": "tt3513388",
    "tmdb_url": "https://www.themoviedb.org/tv/61818",
    "tmdb_reviews": [
@@ -942,11 +977,11 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "9c466894c55b",
+   "input_hash": "87231bd4ef8c",
    "ai": {
     "key": null,
     "audience_sentiment": "Negative",
-    "audience_score": -80,
+    "audience_score": -60,
     "critics_vs_audience": "Unclear",
     "gap_note": null,
     "praises": [],
@@ -957,11 +992,11 @@
     ],
     "buzz": "Low",
     "box_office_verdict": "not stated",
-    "summary": "Late Night with Seth Meyers is viewed negatively, seen as dull and unprepared.",
+    "summary": "The show is seen as unfunny and self‑aggrandizing.",
     "unverified_dropped": [
      "key"
     ],
-    "analysed_at": "2026-12-09T19:28:17+00:00"
+    "analysed_at": "2026-12-11T22:26:41+00:00"
    }
   },
   {
@@ -984,9 +1019,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/hmd2tEtjolLWpNLCTvXS2PO5VCi.jpg",
    "overview": "In cases ripped from the headlines, police investigate serious and often deadly crimes, weighing the evidence and questioning the suspects until someone is taken into custody. The district attorney's office then builds a case to convict the perpetrator by proving the person guilty beyond a reasonabl",
-   "popularity": 462.0,
-   "tmdb_vote": 7.275,
-   "tmdb_votes": 749,
+   "popularity": 400.5,
+   "tmdb_vote": 7.272,
+   "tmdb_votes": 750,
    "imdb_id": "tt0098844",
    "tmdb_url": "https://www.themoviedb.org/tv/549",
    "tmdb_reviews": [],
@@ -996,7 +1031,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "558a0a560876",
+   "input_hash": "492d4a4a4379",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
@@ -1031,7 +1066,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/5x1HXqYqPyYw7oc7Isu1lvVmwRP.jpg",
    "overview": "The residents of Coronation Street are ordinary, working-class people, and the show follows them through regular social and family interactions at home, in the workplace, and in their local pub, the Rovers Return Inn. Britain's longest-running soap.",
-   "popularity": 388.3,
+   "popularity": 342.1,
    "tmdb_vote": 5.3,
    "tmdb_votes": 122,
    "imdb_id": "tt0053494",
@@ -1076,78 +1111,6 @@
    }
   },
   {
-   "key": "tv-95480",
-   "kind": "tv",
-   "tmdb_id": 95480,
-   "title": "Slow Horses",
-   "studio": "Apple",
-   "parent": "Apple",
-   "group": "Rest of industry",
-   "companies": [
-    "Apple TV",
-    "See-Saw Films",
-    "Flying Studio Pictures",
-    "Sony Pictures Television"
-   ],
-   "release_date": "2026-10-21",
-   "first_air_date": "2022-04-01",
-   "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/AdYr4DjOgXvDUMwu6vEhZy1Rnxk.jpg",
-   "overview": "Follow a dysfunctional team of MI5 agents—and their obnoxious boss, the notorious Jackson Lamb—as they navigate the espionage world's smoke and mirrors to defend England from sinister forces.",
-   "popularity": 348.5,
-   "tmdb_vote": 8.091,
-   "tmdb_votes": 1188,
-   "imdb_id": "tt5875444",
-   "tmdb_url": "https://www.themoviedb.org/tv/95480",
-   "tmdb_reviews": [
-    {
-     "author": "Chandler Danier",
-     "rating": 9.0,
-     "text": "Source material seems great. Oldman is a wonderful piece of work. Twisty spy craft with good humour. Bureaucratic nonsense and secret dealings.",
-     "url": "https://www.themoviedb.org/review/658c7414ebb99d085def0dce"
-    },
-    {
-     "author": "misubisu",
-     "rating": 9.0,
-     "text": "## **Slow Horses: A Gloriously Grubby Masterclass in Spycraft** Forget the slick, high-tech world of James Bond. In the shadowy corners of London, there’s a crumbling, foul-smelling building on Slough House where failed MI5 agents are sent to rot. They are the \"Slow Horses,\" and their story is the best spy thriller on television. A potent cocktail of whip-smart writing, flawless performances, and unapologetic grit, *Slow Horses* is a near-perfect series that consistently exceeds expectations. ##",
-     "url": "https://www.themoviedb.org/review/6902e30865d9cca8119a7a41"
-    },
-    {
-     "author": "TarynsEyes",
-     "rating": null,
-     "text": "A little late to this site, and certainly wish I knew about it sooner. This is a fantastic show with a awesome cast with each filling their role incredibly. Gary Oldman is by far a most underrated actor. The plots, dialog, settingsare wonderful. Do not ignore this show.",
-     "url": "https://www.themoviedb.org/review/69b465be01e1361e4d718f80"
-    }
-   ],
-   "imdb_rating": 8.4,
-   "imdb_votes": 162097.0,
-   "rt": null,
-   "metascore": null,
-   "box_office_usd": null,
-   "trade": [],
-   "input_hash": "b389c2a55f5f",
-   "ai": {
-    "key": null,
-    "audience_sentiment": "Positive",
-    "audience_score": 80,
-    "critics_vs_audience": "Audience higher",
-    "gap_note": null,
-    "praises": [
-     "great source material",
-     "wonderful cast",
-     "smart writing"
-    ],
-    "complaints": [],
-    "buzz": "High",
-    "box_office_verdict": "not stated",
-    "summary": "Critically acclaimed spy thriller praised for its cast and clever storytelling.",
-    "unverified_dropped": [
-     "key"
-    ],
-    "analysed_at": "2026-12-10T21:22:32+00:00"
-   }
-  },
-  {
    "key": "tv-1871",
    "kind": "tv",
    "tmdb_id": 1871,
@@ -1159,13 +1122,13 @@
     "BBC One",
     "BBC Studios Drama Productions"
    ],
-   "release_date": "2026-11-30",
+   "release_date": "2026-12-10",
    "first_air_date": "1985-02-19",
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/ETFWCToRFx45vNAsNexh31ufSE.jpg",
    "overview": "The everyday lives of working-class residents of Albert Square, a traditional Victorian square of terrace houses surrounding a park in the East End of London's Walford borough.",
-   "popularity": 322.5,
-   "tmdb_vote": 4.357,
+   "popularity": 282.1,
+   "tmdb_vote": 4.4,
    "tmdb_votes": 235,
    "imdb_id": "tt0088512",
    "tmdb_url": "https://www.themoviedb.org/tv/1871",
@@ -1176,7 +1139,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "94036a07c0b9"
+   "input_hash": "5267e8dc43d5"
   },
   {
    "key": "tv-65701",
@@ -1197,7 +1160,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/jMpBQr2aNOFAI6wsC47zsOG6qOh.jpg",
    "overview": "Two \"Internetainers\" (Rhett & Link) go far out and do the weirdest things, giving you a daily dose of casual comedy every Monday-Friday.",
-   "popularity": 284.0,
+   "popularity": 258.2,
    "tmdb_vote": 6.865,
    "tmdb_votes": 100,
    "imdb_id": "tt4087032",
@@ -1210,40 +1173,6 @@
    "box_office_usd": null,
    "trade": [],
    "input_hash": "c2439f5ef8b3"
-  },
-  {
-   "key": "tv-2912",
-   "kind": "tv",
-   "tmdb_id": 2912,
-   "title": "Jeopardy!",
-   "studio": "Sony Pictures",
-   "parent": "Sony",
-   "group": "Rest of industry",
-   "companies": [
-    "Syndication",
-    "Sony Pictures Television",
-    "Columbia TriStar Television",
-    "Jeopardy Productions",
-    "Merv Griffin Enterprises"
-   ],
-   "release_date": "2026-11-25",
-   "first_air_date": "1984-09-10",
-   "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/11rWvQOEZBouD7wet0sWHwu7NDs.jpg",
-   "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
-   "popularity": 274.0,
-   "tmdb_vote": 6.9,
-   "tmdb_votes": 171,
-   "imdb_id": "tt0159881",
-   "tmdb_url": "https://www.themoviedb.org/tv/2912",
-   "tmdb_reviews": [],
-   "imdb_rating": 8.3,
-   "imdb_votes": 9134.0,
-   "rt": null,
-   "metascore": null,
-   "box_office_usd": null,
-   "trade": [],
-   "input_hash": "89fdbc24ed25"
   },
   {
    "key": "movie-1368337",
@@ -1262,9 +1191,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
    "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
-   "popularity": 254.6,
-   "tmdb_vote": 8.047,
-   "tmdb_votes": 5944,
+   "popularity": 250.6,
+   "tmdb_vote": 8.045,
+   "tmdb_votes": 5972,
    "imdb_id": "tt33764258",
    "tmdb_url": "https://www.themoviedb.org/movie/1368337",
    "tmdb_reviews": [
@@ -1300,14 +1229,14 @@
    "box_office_usd": 625595435.0,
    "trade": [
     {
-     "title": "American Cinematheque Crafts Tribute to Honor ‘Digger,’ ‘The Odyssey,’ ‘Dune: Part Three’",
-     "link": "https://www.indiewire.com/awards/results/american-cinematheques-tribute-to-crafts-2027-full-list-1235235137/",
+     "title": "Ludwig Göransson Put Up Walls Inside ‘The Odyssey’ Score So It Would Sound Like Something We’ve Never Heard Before",
+     "link": "https://www.indiewire.com/features/craft/ludwig-goransson-the-odyssey-score-interview-1235235658/",
      "source": "IndieWire",
-     "published": "2026-12-10",
-     "snippet": "The American Cinematheque will honor \"Primetime\" for the best trailer of the year and \"The Further Mis-Adventures of Cliff Booth\" for being made in Los Angeles."
+     "published": "2026-12-11",
+     "snippet": "The composer tells IndieWire about going on his own musical odyssey to find ancient, resonant sounds."
     }
    ],
-   "input_hash": "95fc1e183a19",
+   "input_hash": "0cba037f8499",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
@@ -1334,6 +1263,73 @@
    }
   },
   {
+   "key": "tv-2912",
+   "kind": "tv",
+   "tmdb_id": 2912,
+   "title": "Jeopardy!",
+   "studio": "Sony Pictures",
+   "parent": "Sony",
+   "group": "Rest of industry",
+   "companies": [
+    "Syndication",
+    "Sony Pictures Television",
+    "Columbia TriStar Television",
+    "Jeopardy Productions",
+    "Merv Griffin Enterprises"
+   ],
+   "release_date": "2026-11-25",
+   "first_air_date": "1984-09-10",
+   "upcoming": false,
+   "poster": "https://image.tmdb.org/t/p/w342/11rWvQOEZBouD7wet0sWHwu7NDs.jpg",
+   "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
+   "popularity": 240.2,
+   "tmdb_vote": 6.9,
+   "tmdb_votes": 171,
+   "imdb_id": "tt0159881",
+   "tmdb_url": "https://www.themoviedb.org/tv/2912",
+   "tmdb_reviews": [],
+   "imdb_rating": 8.3,
+   "imdb_votes": 9134.0,
+   "rt": null,
+   "metascore": null,
+   "box_office_usd": null,
+   "trade": [],
+   "input_hash": "89fdbc24ed25"
+  },
+  {
+   "key": "movie-1481600",
+   "kind": "movie",
+   "tmdb_id": 1481600,
+   "title": "Operation Kabul",
+   "studio": "Szupermodern Stúdió",
+   "parent": "Szupermodern Stúdió",
+   "group": "Rest of industry",
+   "companies": [
+    "Szupermodern Stúdió",
+    "MTVA",
+    "National Film Institute Hungary",
+    "Hungarian Defence Forces"
+   ],
+   "release_date": "2025-11-20",
+   "first_air_date": null,
+   "upcoming": false,
+   "poster": "https://image.tmdb.org/t/p/w342/p7OeCkNKNjaTvQud5YV1jdIqiwK.jpg",
+   "overview": "A Hungarian doctor's story intertwines with soldiers' sacrificial fight and desperate refugees' escape from a war-torn city.",
+   "popularity": 229.1,
+   "tmdb_vote": 7.0,
+   "tmdb_votes": 10,
+   "imdb_id": "tt34375721",
+   "tmdb_url": "https://www.themoviedb.org/movie/1481600",
+   "tmdb_reviews": [],
+   "imdb_rating": null,
+   "imdb_votes": null,
+   "rt": null,
+   "metascore": null,
+   "box_office_usd": null,
+   "trade": [],
+   "input_hash": "81f13c912d9f"
+  },
+  {
    "key": "tv-1667",
    "kind": "tv",
    "tmdb_id": 1667,
@@ -1353,9 +1349,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/s1cZBqbMwAF3w8S3Yo0j5nr2Yuo.jpg",
    "overview": "A late-night live television sketch comedy and variety show created by Lorne Michaels. The show's comedy sketches, which parody contemporary culture and politics, are performed by a large and varying cast of repertory and newer cast members. Each episode is hosted by a celebrity guest, who usually d",
-   "popularity": 253.9,
-   "tmdb_vote": 6.875,
-   "tmdb_votes": 561,
+   "popularity": 214.3,
+   "tmdb_vote": 6.872,
+   "tmdb_votes": 562,
    "imdb_id": "tt0072562",
    "tmdb_url": "https://www.themoviedb.org/tv/1667",
    "tmdb_reviews": [
@@ -1378,7 +1374,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "dc4145772d0d",
+   "input_hash": "b3bbdcaffd26",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
@@ -1387,19 +1383,19 @@
     "gap_note": null,
     "praises": [
      "comfort show",
-     "longevity and influence"
+     "longstanding influence"
     ],
     "complaints": [
-     "lost edginess",
-     "no risks"
+     "edginess gone",
+     "jokes lack punchlines"
     ],
     "buzz": "Medium",
     "box_office_verdict": "not stated",
-    "summary": "SNL remains a mixed bag, valued for its legacy but criticized for declining edge.",
+    "summary": "Viewers note both nostalgic strengths and recent decline.",
     "unverified_dropped": [
      "key"
     ],
-    "analysed_at": "2026-12-09T19:28:17+00:00"
+    "analysed_at": "2026-12-11T22:26:41+00:00"
    }
   },
   {
@@ -1417,39 +1413,52 @@
    "release_date": "2026-12-15",
    "first_air_date": null,
    "upcoming": true,
-   "poster": "https://image.tmdb.org/t/p/w342/f1VpJjOuOhN6pHLL3axX58zFSFB.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
    "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of hi",
-   "popularity": 116.9,
-   "tmdb_vote": 4.5,
-   "tmdb_votes": 10,
+   "popularity": 143.6,
+   "tmdb_vote": 5.3,
+   "tmdb_votes": 23,
    "imdb_id": "tt31378509",
    "tmdb_url": "https://www.themoviedb.org/movie/1170608",
-   "tmdb_reviews": [],
-   "trade": [
+   "tmdb_reviews": [
     {
-     "title": "American Cinematheque Crafts Tribute to Honor ‘Digger,’ ‘The Odyssey,’ ‘Dune: Part Three’",
-     "link": "https://www.indiewire.com/awards/results/american-cinematheques-tribute-to-crafts-2027-full-list-1235235137/",
-     "source": "IndieWire",
-     "published": "2026-12-10",
-     "snippet": "The American Cinematheque will honor \"Primetime\" for the best trailer of the year and \"The Further Mis-Adventures of Cliff Booth\" for being made in Los Angeles."
+     "author": "Manuel São Bento",
+     "rating": 8.0,
+     "text": "Check out my full review @ https://movieswetextedabout.com/dune-part-three-movie-review-denis-villeneuve-closes-his-trilogy-with-its-boldest-chapter/ Rating: A- DUNE: PART THREE might be the weakest installment of Denis Villeneuve’s sci-fi epic saga, but it’s still a remarkable blockbuster from a filmmaker who refuses to play it safe. Watching the trilogy’s hero become the very nightmare he once feared is as haunting as it is compelling, and Timothée Chalamet makes every bit of that tragedy beli",
+     "url": "https://www.themoviedb.org/review/6b1b04d31cea7e06cf74875f"
     }
    ],
-   "input_hash": "01bc6c8d13f3",
+   "trade": [
+    {
+     "title": "‘Dune: Part Three’ Oscar Hopes Decline Beyond the Crafts — What About Denis Villeneuve and Zendaya?",
+     "link": "https://www.indiewire.com/awards/consider-this/dune-part-three-oscar-predictions-denis-villeneuve-zendaya-1235235556/",
+     "source": "IndieWire",
+     "published": "2026-12-10",
+     "snippet": "The third entry of Villeneuve's sci-fi trilogy earned mixed reviews, and its chances of scoring nominations outside the crafts categories are dropping fast."
+    }
+   ],
+   "input_hash": "4d4da73ff174",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
-    "audience_score": 0,
+    "audience_score": 20,
     "critics_vs_audience": "Unclear",
     "gap_note": null,
-    "praises": [],
-    "complaints": [],
-    "buzz": "Medium",
+    "praises": [
+     "remarkable blockbuster",
+     "bold chapter"
+    ],
+    "complaints": [
+     "weakest installment",
+     "Oscar hopes declining"
+    ],
+    "buzz": "High",
     "box_office_verdict": "not stated",
-    "summary": "First reactions reported from the premiere, with no clear consensus.",
+    "summary": "The third film is praised for spectacle but criticized as the weakest entry.",
     "unverified_dropped": [
      "key"
     ],
-    "analysed_at": "2026-12-09T19:28:42+00:00"
+    "analysed_at": "2026-12-11T22:26:41+00:00"
    }
   }
  ]
