@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T21:03:57+00:00",
+ "updated": "2026-12-13T20:23:18+00:00",
  "titles": [
   {
    "key": "tv-4614",
@@ -20,7 +20,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/y4fGncqELtnvRQuwSpuH8LncZqU.jpg",
    "overview": "From murder and espionage to terrorism and stolen submarines, a team of special agents investigates any crime that has any connection to Navy and Marine Corps personnel, regardless of rank or position.",
-   "popularity": 639.3,
+   "popularity": 603.4,
    "tmdb_vote": 7.601,
    "tmdb_votes": 2640,
    "imdb_id": "tt0364845",
@@ -81,9 +81,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
    "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to",
-   "popularity": 589.3,
-   "tmdb_vote": 8.0,
-   "tmdb_votes": 11242,
+   "popularity": 532.6,
+   "tmdb_vote": 8.031,
+   "tmdb_votes": 11245,
    "imdb_id": "tt0096697",
    "tmdb_url": "https://www.themoviedb.org/tv/456",
    "tmdb_reviews": [
@@ -118,7 +118,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "b73046efe63b",
+   "input_hash": "4f61ea653150",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
@@ -127,21 +127,20 @@
     "gap_note": null,
     "praises": [
      "fun",
-     "heartful episode",
-     "relatable characters"
+     "right amount of heart",
+     "relatable"
     ],
     "complaints": [
      "stale humor",
-     "past its use‑by date",
-     "overly promotional"
+     "past its use‑by date"
     ],
     "buzz": "Medium",
     "box_office_verdict": "not stated",
-    "summary": "Fans are split, praising its nostalgic heart while criticizing dated jokes.",
+    "summary": "Fans are divided, noting both nostalgic charm and dated jokes.",
     "unverified_dropped": [
      "key"
     ],
-    "analysed_at": "2026-12-10T21:22:06+00:00"
+    "analysed_at": "2026-12-13T20:22:52+00:00"
    }
   },
   {
@@ -164,7 +163,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/ixcfyK7it6FjRM36Te4OdblAq4X.jpg",
    "overview": "The World's Fakest News Team tackle the biggest stories in news, politics and pop culture.",
-   "popularity": 499.8,
+   "popularity": 468.1,
    "tmdb_vote": 6.432,
    "tmdb_votes": 689,
    "imdb_id": "tt0115147",
@@ -198,7 +197,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/fstEe6RsyNyPUnMwNcL20iNl0nE.jpg",
    "overview": "A regularly scheduled, live, year-round program featuring some of the biggest WWE Superstars.",
-   "popularity": 352.1,
+   "popularity": 327.9,
    "tmdb_vote": 6.666,
    "tmdb_votes": 394,
    "imdb_id": "tt0185103",
@@ -232,7 +231,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/gO8Fo47KV1opiutRDdBS5jclTQB.jpg",
    "overview": "Follows the personal and professional lives of a group of doctors at Seattle's Grey Sloan Memorial Hospital.",
-   "popularity": 310.3,
+   "popularity": 285.2,
    "tmdb_vote": 8.2,
    "tmdb_votes": 11167,
    "imdb_id": "tt0413573",
@@ -286,122 +285,6 @@
    }
   },
   {
-   "key": "tv-1433",
-   "kind": "tv",
-   "tmdb_id": 1433,
-   "title": "American Dad!",
-   "studio": "20th Century Studios",
-   "parent": "Disney",
-   "group": "Tracked companies",
-   "companies": [
-    "FOX",
-    "TBS",
-    "20th Century Fox Television",
-    "Underdog Productions",
-    "Fuzzy Door Productions"
-   ],
-   "release_date": "2026-09-13",
-   "first_air_date": "2005-02-06",
-   "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/eb9sH2am9IUSQ8GhXTNAVoujk8W.jpg",
-   "overview": "The series focuses on an eccentric motley crew that is the Smith family and their three housemates: Father, husband, and breadwinner Stan Smith; his better half housewife, Francine Smith; their college-aged daughter, Hayley Smith; and their high-school-aged son, Steve Smith. Outside of the Smith fam",
-   "popularity": 253.2,
-   "tmdb_vote": 7.028,
-   "tmdb_votes": 2519,
-   "imdb_id": "tt0397306",
-   "tmdb_url": "https://www.themoviedb.org/tv/1433",
-   "tmdb_reviews": [],
-   "imdb_rating": 7.4,
-   "imdb_votes": 145904.0,
-   "rt": null,
-   "metascore": null,
-   "box_office_usd": null,
-   "trade": [],
-   "input_hash": "680999069130"
-  },
-  {
-   "key": "tv-79744",
-   "kind": "tv",
-   "tmdb_id": 79744,
-   "title": "The Rookie",
-   "studio": "ABC",
-   "parent": "Disney",
-   "group": "Tracked companies",
-   "companies": [
-    "ABC",
-    "ABC Studios",
-    "Entertainment One",
-    "Lionsgate Television",
-    "ABC Signature"
-   ],
-   "release_date": "2026-05-04",
-   "first_air_date": "2018-10-16",
-   "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/70kTz0OmjjZe7zHvIDrq2iKW7PJ.jpg",
-   "overview": "Starting over isn't easy, especially for small-town guy John Nolan who, after a life-altering incident, is pursuing his dream of being an LAPD officer. As the force's oldest rookie, he's met with skepticism from some higher-ups who see him as just a walking midlife crisis.",
-   "popularity": 235.5,
-   "tmdb_vote": 8.527,
-   "tmdb_votes": 3669,
-   "imdb_id": "tt7587890",
-   "tmdb_url": "https://www.themoviedb.org/tv/79744",
-   "tmdb_reviews": [
-    {
-     "author": "superbro",
-     "rating": 10.0,
-     "text": "Wow wow wow thats all I can say I watched the premeire of this show and it was a all out blast this is not a show that takes itsself too seriously or jokes too much it's kinda in the middle just rhe way I love it hilarious and also kick-ass the guy from castle is upbeat and charming. As well I love love loved this show it was fantastic no doubt one of the falls best",
-     "url": "https://www.themoviedb.org/review/5bca5294c3a36840aa01c352"
-    },
-    {
-     "author": "Dean",
-     "rating": 10.0,
-     "text": "What a great show! No propaganda, agenda or any political BS. Characters are very well developed. You care about them, you love them. I really can't say anything bad about this show. It's great. Definitely deserves 10/10!",
-     "url": "https://www.themoviedb.org/review/667a865c4641262f1a566eaa"
-    },
-    {
-     "author": "misubisu",
-     "rating": 7.0,
-     "text": "**Score: 7/10 — A Fun, Flawed, and Unapologetically Idealistic Procedural** *The Rookie* succeeds because of [not in spite of] its well crafted contradictions... It is a show that is at once deeply entertaining and profoundly naive, a character-driven workplace drama wrapped in the glossy, sun-drenched packaging of a police recruitment ad. For what it sets out to do—provide optimistic, weekly escapism with a beloved cast—it earns its keep, even as its disconnect from reality grows more pronounce",
-     "url": "https://www.themoviedb.org/review/667f757e5d2fbf285257304b"
-    },
-    {
-     "author": "ephraimk",
-     "rating": 9.0,
-     "text": "Really good. Like really good. The way it navigated through the drama following George Floyd's death was really good. A balance between a need for reform and a need for police. Well done.",
-     "url": "https://www.themoviedb.org/review/67a7d77c58d93cefedc8c3bd"
-    }
-   ],
-   "imdb_rating": 8.0,
-   "imdb_votes": 137322.0,
-   "rt": null,
-   "metascore": null,
-   "box_office_usd": null,
-   "trade": [],
-   "input_hash": "2caa78e96054",
-   "ai": {
-    "key": null,
-    "audience_sentiment": "Positive",
-    "audience_score": 85,
-    "critics_vs_audience": "Unclear",
-    "gap_note": null,
-    "praises": [
-     "hilarious and kick‑ass",
-     "well‑developed characters",
-     "balanced handling of social issues"
-    ],
-    "complaints": [
-     "flawed",
-     "naïve"
-    ],
-    "buzz": "High",
-    "box_office_verdict": "not stated",
-    "summary": "Widely enjoyed for its tone and characters, despite some perceived flaws.",
-    "unverified_dropped": [
-     "key"
-    ],
-    "analysed_at": "2026-12-11T22:25:48+00:00"
-   }
-  },
-  {
    "key": "tv-502",
    "kind": "tv",
    "tmdb_id": 502,
@@ -421,7 +304,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/14k9BfZ2p4rQBMeJ5crKTfUZVwD.jpg",
    "overview": "On a special inner city street, the inhabitants—human and muppet—teach preschoolers basic educational and social concepts using comedy, cartoons, games, and songs.",
-   "popularity": 232.9,
+   "popularity": 241.2,
    "tmdb_vote": 7.149,
    "tmdb_votes": 306,
    "imdb_id": "tt0063951",
@@ -434,6 +317,166 @@
    "box_office_usd": null,
    "trade": [],
    "input_hash": "ae259aec946e"
+  },
+  {
+   "key": "movie-1400940",
+   "kind": "movie",
+   "tmdb_id": 1400940,
+   "title": "Clayface",
+   "studio": "DC Studios",
+   "parent": "WBD / Skydance",
+   "group": "Tracked companies",
+   "companies": [
+    "DC Studios",
+    "Domain Entertainment",
+    "6th & Idaho Motion Picture Company",
+    "Troll Court Entertainment",
+    "The Safran Company"
+   ],
+   "release_date": "2026-10-19",
+   "first_air_date": null,
+   "upcoming": false,
+   "poster": "https://image.tmdb.org/t/p/w342/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+   "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… b",
+   "popularity": 228.1,
+   "tmdb_vote": 7.7,
+   "tmdb_votes": 1010,
+   "imdb_id": "tt34890576",
+   "tmdb_url": "https://www.themoviedb.org/movie/1400940",
+   "tmdb_reviews": [
+    {
+     "author": "Abliss_",
+     "rating": 7.0,
+     "text": "I originally thought this was a straight horror film, so I was surprised to find out it was more of a drama, but I LOVED the visual effects!",
+     "url": "https://www.themoviedb.org/review/6adac740762c9c36c8b0d9fa"
+    },
+    {
+     "author": "Manuel São Bento",
+     "rating": 7.0,
+     "text": "Check out my full review @ https://movieswetextedabout.com/clayface-movie-review-tom-rhys-harries-leads-a-gruesome-satisfying-dcu-villain-story/ Rating: B CLAYFACE is a grotesque, committed body horror villain origin story that’s refreshingly standalone. Tom Rhys Harries gives a pretty great lead performance, subtle for most of it and menacing when it counts. Naomi Ackie is good alongside him. The practical effects and prosthetics are remarkable, the disco set piece is a blast, and the airplane ",
+     "url": "https://www.themoviedb.org/review/6adbcc0f30905141b350fdab"
+    },
+    {
+     "author": "RyanReaXts",
+     "rating": 10.0,
+     "text": "The Dark Knight has many tragic villains, and Clayface is one I can't help but feel bad for. This movie is horrifying, heartbreaking and completely original. Tom Rhys-Harries brings the character to life with a tragic and memorable performance. The body horror effects were grotesque and made my skin crawl. This movie has opened the door for a new era of DC films and I'm excited if a few of them end up being horror.",
+     "url": "https://www.themoviedb.org/review/6add1dab40f2d18dff170e8b"
+    },
+    {
+     "author": "JJ Rosales",
+     "rating": 4.0,
+     "text": "Man, this had so much potential. This just flat out wasn’t good. It was entertaining because it’s an IP we haven’t seen before but the writing was bad, the acting wasn’t great, there was zero chemistry between the two love interests. The quick change from character to character was an interesting choice when it seemed the logic of the movie said something else. This just needed more time to bake. It could’ve been actually scary and earned the label of “horror” but it only gained that label becau",
+     "url": "https://www.themoviedb.org/review/6add67061c3ed3bac1d81e8a"
+    }
+   ],
+   "imdb_rating": 7.4,
+   "imdb_votes": 62473.0,
+   "rt": 77.0,
+   "metascore": 58.0,
+   "box_office_usd": 67487653.0,
+   "trade": [],
+   "input_hash": "0f20cfc7e2f6",
+   "ai": {
+    "key": null,
+    "audience_sentiment": "Mixed",
+    "audience_score": 20,
+    "critics_vs_audience": "Unclear",
+    "gap_note": null,
+    "praises": [
+     "visual effects praised",
+     "lead performance highlighted",
+     "original body‑horror"
+    ],
+    "complaints": [
+     "writing bad",
+     "acting not great",
+     "lack of chemistry"
+    ],
+    "buzz": "Medium",
+    "box_office_verdict": "not stated",
+    "summary": "Divisive reactions to Clayface blend praise for effects and lead work with criticism of script and chemistry.",
+    "unverified_dropped": [
+     "key"
+    ],
+    "analysed_at": "2026-12-11T22:26:15+00:00"
+   }
+  },
+  {
+   "key": "tv-153312",
+   "kind": "tv",
+   "tmdb_id": 153312,
+   "title": "Tulsa King",
+   "studio": "Paramount+ originals",
+   "parent": "WBD / Skydance",
+   "group": "Tracked companies",
+   "companies": [
+    "Paramount+",
+    "101 Studios",
+    "MTV Entertainment Studios",
+    "Bosque Ranch Productions",
+    "Balboa Productions"
+   ],
+   "release_date": "2026-12-11",
+   "first_air_date": "2022-11-13",
+   "upcoming": false,
+   "poster": "https://image.tmdb.org/t/p/w342/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
+   "overview": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
+   "popularity": 224.8,
+   "tmdb_vote": 8.318,
+   "tmdb_votes": 3009,
+   "imdb_id": "tt16358384",
+   "tmdb_url": "https://www.themoviedb.org/tv/153312",
+   "tmdb_reviews": [
+    {
+     "author": "MovieGuys",
+     "rating": 6.0,
+     "text": "I have to confess I stumbled across this, quite by chance. I don't watch a lot of US entertainment these days. I did however, grow up watching my share of Stallone action films, so a dash of nostalgia and curiosity, drew me in. There's nothing terribly original by now about the plot of Tulsa King. Its Mafia style antics are noting new. I think it was a smart move, playing this as a dark comedy. It fits the well worn character, Stallone, inhabits. That said, I guess the key question is, is it ent",
+     "url": "https://www.themoviedb.org/review/6372afbbed2ac2009b9f60e9"
+    },
+    {
+     "author": "Emily",
+     "rating": 9.0,
+     "text": "It's not Shakespeare but it's a fun show to watch after you get home from work or school. Plus it's nice to see a show that is set somewhere other then usual: NYC or LA. I really liked it and I'm looking forward to next season.",
+     "url": "https://www.themoviedb.org/review/68b792df55ff55b5e58cd610"
+    },
+    {
+     "author": "Marco-Hugo Landeta Vacas",
+     "rating": 8.0,
+     "text": "(CASTELLANO) Tulsa King me ha encantado. No será la serie más profunda, más innovadora ni más perfecta del mundo, pero tiene algo que muchas otras no tienen: carisma, ritmo y una forma muy consciente de divertirse con su propio planteamiento. Y eso, en un panorama lleno de series que van de importantísimas sin serlo tanto, se agradece muchísimo. Aquí se nota desde el principio que la serie sabe muy bien lo que quiere ser y no pierde el tiempo fingiendo otra cosa. Gran parte de su encanto está en",
+     "url": "https://www.themoviedb.org/review/69cc6a6d0626634fe4c9d34d"
+    }
+   ],
+   "imdb_rating": 7.9,
+   "imdb_votes": 121614.0,
+   "rt": null,
+   "metascore": null,
+   "box_office_usd": null,
+   "trade": [],
+   "input_hash": "a014acc6a82a",
+   "ai": {
+    "key": null,
+    "audience_sentiment": "Mixed",
+    "audience_score": 30,
+    "critics_vs_audience": "Unclear",
+    "gap_note": null,
+    "praises": [
+     "fun show after work",
+     "charisma and rhythm",
+     "different setting from NYC/LA"
+    ],
+    "complaints": [
+     "plot not original",
+     "lacks depth",
+     "not Shakespeare-level"
+    ],
+    "buzz": "Medium",
+    "box_office_verdict": "not stated",
+    "summary": "Tulsa King offers entertaining, charismatic action but feels unoriginal and shallow.",
+    "unverified_dropped": [
+     "key"
+    ],
+    "analysed_at": "2026-12-12T21:03:57+00:00"
+   }
   },
   {
    "key": "tv-2221",
@@ -453,7 +496,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/pEUNIxCMh2jFjUj7u09f4O5CcR4.jpg",
    "overview": "ABC Daytime's morning chatfest, currently featuring Whoopi Goldberg, Joy Behar, Sunny Hostin, Sara Haines, Alyssa Farah Griffin, and Ana Navarro discussing the most exciting events of the day. Hot topics in the news, the best experts in their field, celebrity interviews and general entertainment are",
-   "popularity": 227.6,
+   "popularity": 210.8,
    "tmdb_vote": 4.275,
    "tmdb_votes": 120,
    "imdb_id": "tt0123366",
@@ -495,89 +538,6 @@
    }
   },
   {
-   "key": "movie-1400940",
-   "kind": "movie",
-   "tmdb_id": 1400940,
-   "title": "Clayface",
-   "studio": "DC Studios",
-   "parent": "WBD / Skydance",
-   "group": "Tracked companies",
-   "companies": [
-    "DC Studios",
-    "Domain Entertainment",
-    "6th & Idaho Motion Picture Company",
-    "Troll Court Entertainment",
-    "The Safran Company"
-   ],
-   "release_date": "2026-10-19",
-   "first_air_date": null,
-   "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
-   "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… b",
-   "popularity": 227.1,
-   "tmdb_vote": 7.701,
-   "tmdb_votes": 967,
-   "imdb_id": "tt34890576",
-   "tmdb_url": "https://www.themoviedb.org/movie/1400940",
-   "tmdb_reviews": [
-    {
-     "author": "Abliss_",
-     "rating": 7.0,
-     "text": "I originally thought this was a straight horror film, so I was surprised to find out it was more of a drama, but I LOVED the visual effects!",
-     "url": "https://www.themoviedb.org/review/6adac740762c9c36c8b0d9fa"
-    },
-    {
-     "author": "Manuel São Bento",
-     "rating": 7.0,
-     "text": "Check out my full review @ https://movieswetextedabout.com/clayface-movie-review-tom-rhys-harries-leads-a-gruesome-satisfying-dcu-villain-story/ Rating: B CLAYFACE is a grotesque, committed body horror villain origin story that’s refreshingly standalone. Tom Rhys Harries gives a pretty great lead performance, subtle for most of it and menacing when it counts. Naomi Ackie is good alongside him. The practical effects and prosthetics are remarkable, the disco set piece is a blast, and the airplane ",
-     "url": "https://www.themoviedb.org/review/6adbcc0f30905141b350fdab"
-    },
-    {
-     "author": "RyanReaXts",
-     "rating": 10.0,
-     "text": "The Dark Knight has many tragic villains, and Clayface is one I can't help but feel bad for. This movie is horrifying, heartbreaking and completely original. Tom Rhys-Harries brings the character to life with a tragic and memorable performance. The body horror effects were grotesque and made my skin crawl. This movie has opened the door for a new era of DC films and I'm excited if a few of them end up being horror.",
-     "url": "https://www.themoviedb.org/review/6add1dab40f2d18dff170e8b"
-    },
-    {
-     "author": "JJ Rosales",
-     "rating": 4.0,
-     "text": "Man, this had so much potential. This just flat out wasn’t good. It was entertaining because it’s an IP we haven’t seen before but the writing was bad, the acting wasn’t great, there was zero chemistry between the two love interests. The quick change from character to character was an interesting choice when it seemed the logic of the movie said something else. This just needed more time to bake. It could’ve been actually scary and earned the label of “horror” but it only gained that label becau",
-     "url": "https://www.themoviedb.org/review/6add67061c3ed3bac1d81e8a"
-    }
-   ],
-   "imdb_rating": 7.4,
-   "imdb_votes": 62473.0,
-   "rt": 77.0,
-   "metascore": 58.0,
-   "box_office_usd": 67487653.0,
-   "trade": [],
-   "input_hash": "8ed41c9939cb",
-   "ai": {
-    "key": null,
-    "audience_sentiment": "Mixed",
-    "audience_score": 20,
-    "critics_vs_audience": "Unclear",
-    "gap_note": null,
-    "praises": [
-     "visual effects praised",
-     "lead performance highlighted",
-     "original body‑horror"
-    ],
-    "complaints": [
-     "writing bad",
-     "acting not great",
-     "lack of chemistry"
-    ],
-    "buzz": "Medium",
-    "box_office_verdict": "not stated",
-    "summary": "Divisive reactions to Clayface blend praise for effects and lead work with criticism of script and chemistry.",
-    "unverified_dropped": [
-     "key"
-    ],
-    "analysed_at": "2026-12-11T22:26:15+00:00"
-   }
-  },
-  {
    "key": "tv-211288",
    "kind": "tv",
    "tmdb_id": 211288,
@@ -597,7 +557,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/otula4h1ITZ0eV84eg7Lb8u614C.jpg",
    "overview": "Lone-wolf survivalist Colter Shaw roams the country as a “reward seeker,” using his expert tracking skills to help private citizens and law enforcement solve all manner of mysteries while contending with his own fractured family.",
-   "popularity": 215.3,
+   "popularity": 206.4,
    "tmdb_vote": 7.604,
    "tmdb_votes": 362,
    "imdb_id": "tt13875494",
@@ -653,80 +613,166 @@
    }
   },
   {
-   "key": "tv-153312",
+   "key": "tv-79744",
    "kind": "tv",
-   "tmdb_id": 153312,
-   "title": "Tulsa King",
-   "studio": "Paramount+ originals",
-   "parent": "WBD / Skydance",
+   "tmdb_id": 79744,
+   "title": "The Rookie",
+   "studio": "ABC",
+   "parent": "Disney",
    "group": "Tracked companies",
    "companies": [
-    "Paramount+",
-    "101 Studios",
-    "MTV Entertainment Studios",
-    "Bosque Ranch Productions",
-    "Balboa Productions"
+    "ABC",
+    "ABC Studios",
+    "Entertainment One",
+    "Lionsgate Television",
+    "ABC Signature"
    ],
-   "release_date": "2026-12-04",
-   "first_air_date": "2022-11-13",
+   "release_date": "2026-05-04",
+   "first_air_date": "2018-10-16",
    "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
-   "overview": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
-   "popularity": 214.3,
-   "tmdb_vote": 8.32,
-   "tmdb_votes": 3008,
-   "imdb_id": "tt16358384",
-   "tmdb_url": "https://www.themoviedb.org/tv/153312",
+   "poster": "https://image.tmdb.org/t/p/w342/70kTz0OmjjZe7zHvIDrq2iKW7PJ.jpg",
+   "overview": "Starting over isn't easy, especially for small-town guy John Nolan who, after a life-altering incident, is pursuing his dream of being an LAPD officer. As the force's oldest rookie, he's met with skepticism from some higher-ups who see him as just a walking midlife crisis.",
+   "popularity": 204.3,
+   "tmdb_vote": 8.5,
+   "tmdb_votes": 3672,
+   "imdb_id": "tt7587890",
+   "tmdb_url": "https://www.themoviedb.org/tv/79744",
    "tmdb_reviews": [
     {
-     "author": "MovieGuys",
-     "rating": 6.0,
-     "text": "I have to confess I stumbled across this, quite by chance. I don't watch a lot of US entertainment these days. I did however, grow up watching my share of Stallone action films, so a dash of nostalgia and curiosity, drew me in. There's nothing terribly original by now about the plot of Tulsa King. Its Mafia style antics are noting new. I think it was a smart move, playing this as a dark comedy. It fits the well worn character, Stallone, inhabits. That said, I guess the key question is, is it ent",
-     "url": "https://www.themoviedb.org/review/6372afbbed2ac2009b9f60e9"
+     "author": "superbro",
+     "rating": 10.0,
+     "text": "Wow wow wow thats all I can say I watched the premeire of this show and it was a all out blast this is not a show that takes itsself too seriously or jokes too much it's kinda in the middle just rhe way I love it hilarious and also kick-ass the guy from castle is upbeat and charming. As well I love love loved this show it was fantastic no doubt one of the falls best",
+     "url": "https://www.themoviedb.org/review/5bca5294c3a36840aa01c352"
     },
     {
-     "author": "Emily",
+     "author": "Dean",
+     "rating": 10.0,
+     "text": "What a great show! No propaganda, agenda or any political BS. Characters are very well developed. You care about them, you love them. I really can't say anything bad about this show. It's great. Definitely deserves 10/10!",
+     "url": "https://www.themoviedb.org/review/667a865c4641262f1a566eaa"
+    },
+    {
+     "author": "misubisu",
+     "rating": 7.0,
+     "text": "**Score: 7/10 — A Fun, Flawed, and Unapologetically Idealistic Procedural** *The Rookie* succeeds because of [not in spite of] its well crafted contradictions... It is a show that is at once deeply entertaining and profoundly naive, a character-driven workplace drama wrapped in the glossy, sun-drenched packaging of a police recruitment ad. For what it sets out to do—provide optimistic, weekly escapism with a beloved cast—it earns its keep, even as its disconnect from reality grows more pronounce",
+     "url": "https://www.themoviedb.org/review/667f757e5d2fbf285257304b"
+    },
+    {
+     "author": "ephraimk",
      "rating": 9.0,
-     "text": "It's not Shakespeare but it's a fun show to watch after you get home from work or school. Plus it's nice to see a show that is set somewhere other then usual: NYC or LA. I really liked it and I'm looking forward to next season.",
-     "url": "https://www.themoviedb.org/review/68b792df55ff55b5e58cd610"
-    },
-    {
-     "author": "Marco-Hugo Landeta Vacas",
-     "rating": 8.0,
-     "text": "(CASTELLANO) Tulsa King me ha encantado. No será la serie más profunda, más innovadora ni más perfecta del mundo, pero tiene algo que muchas otras no tienen: carisma, ritmo y una forma muy consciente de divertirse con su propio planteamiento. Y eso, en un panorama lleno de series que van de importantísimas sin serlo tanto, se agradece muchísimo. Aquí se nota desde el principio que la serie sabe muy bien lo que quiere ser y no pierde el tiempo fingiendo otra cosa. Gran parte de su encanto está en",
-     "url": "https://www.themoviedb.org/review/69cc6a6d0626634fe4c9d34d"
+     "text": "Really good. Like really good. The way it navigated through the drama following George Floyd's death was really good. A balance between a need for reform and a need for police. Well done.",
+     "url": "https://www.themoviedb.org/review/67a7d77c58d93cefedc8c3bd"
     }
    ],
-   "imdb_rating": 7.9,
-   "imdb_votes": 121614.0,
+   "imdb_rating": 8.0,
+   "imdb_votes": 137322.0,
    "rt": null,
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "98a31f46c1fd",
+   "input_hash": "3c06d8002ec5",
    "ai": {
     "key": null,
-    "audience_sentiment": "Mixed",
-    "audience_score": 30,
+    "audience_sentiment": "Positive",
+    "audience_score": 85,
     "critics_vs_audience": "Unclear",
     "gap_note": null,
     "praises": [
-     "fun show after work",
-     "charisma and rhythm",
-     "different setting from NYC/LA"
+     "hilarious and kick‑ass",
+     "well‑developed characters",
+     "balanced handling of social issues"
     ],
     "complaints": [
-     "plot not original",
-     "lacks depth",
-     "not Shakespeare-level"
+     "flawed",
+     "naïve"
     ],
-    "buzz": "Medium",
+    "buzz": "High",
     "box_office_verdict": "not stated",
-    "summary": "Tulsa King offers entertaining, charismatic action but feels unoriginal and shallow.",
+    "summary": "Widely enjoyed for its tone and characters, despite some perceived flaws.",
     "unverified_dropped": [
      "key"
     ],
-    "analysed_at": "2026-12-12T21:03:57+00:00"
+    "analysed_at": "2026-12-11T22:25:48+00:00"
+   }
+  },
+  {
+   "key": "movie-969681",
+   "kind": "movie",
+   "tmdb_id": 969681,
+   "title": "Spider-Man: Brand New Day",
+   "studio": "Marvel Studios",
+   "parent": "Disney",
+   "group": "Tracked companies",
+   "companies": [
+    "Marvel Studios",
+    "Columbia Pictures",
+    "Pascal Pictures",
+    "TSG Entertainment"
+   ],
+   "release_date": "2026-07-29",
+   "first_air_date": null,
+   "upcoming": false,
+   "poster": "https://image.tmdb.org/t/p/w342/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+   "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to",
+   "popularity": 197.5,
+   "tmdb_vote": 8.422,
+   "tmdb_votes": 7557,
+   "imdb_id": "tt22084616",
+   "tmdb_url": "https://www.themoviedb.org/movie/969681",
+   "tmdb_reviews": [
+    {
+     "author": "Manuel São Bento",
+     "rating": 9.0,
+     "text": "Check out my full review @ movieswetextedabout.com/spider-man-brand-new-day-movie-review-destin-daniel-cretton-delivers-peter-parkers-most-personal-story-yet Rating: A SPIDER-MAN: BRAND NEW DAY had every excuse to become a bloated victory lap for the MCU’s biggest names, and instead it turns out to be the most emotionally mature, personal Peter Parker story we’ve gotten yet — one that treats its sprawling cast as tools in service of a single, aching question about isolation, identity, and what i",
+     "url": "https://www.themoviedb.org/review/6a68a88e728b93dbab812337"
+    },
+    {
+     "author": "nkuk",
+     "rating": 5.0,
+     "text": "The name \"Brand New Day\" is very much a misnomer, there is nothing new in this film, you've seen it all before. The film REALLY drags, is boring and I zoned out multiple times, the film didn't hold my attention at all. It feels like its twice the length of its runtime it goes on, and on, and on, and on. I think that Spiderman worked better when it was separate from the MCU shared universe goofiness, there is some really cringy MCU stuff shoehorned in. Not a bad film, its a perfectly competent ro",
+     "url": "https://www.themoviedb.org/review/6a6bb36be055bb37bb4796ee"
+    },
+    {
+     "author": "Sejian",
+     "rating": 4.0,
+     "text": "I enjoyed this, but I have a few glaring issues. SPOILERS AHEAD: 1. How many times are we gonna do this !@#$ where folks don't say what the !@#$ their problem is? We spent half of the movie with Jean terrorizing Peter simply because he got in her way. At no point does she think to reason with him and say, \"DEM MOFOS HAVE MY MOFO-ING SISTER, YOU MOFO-ING ARSEHOLE!\" Really? Really? We \"SSAAVVVEEE MMAAAAAARRRRRRTTTTHHHHAAAAA\"-ing this up again? 2. Damage Control has been out of control since WandaV",
+     "url": "https://www.themoviedb.org/review/6a6bf2a8b742963db164defb"
+    },
+    {
+     "author": "Brent Marchant",
+     "rating": 6.0,
+     "text": "When I watch a movie, I expect to be entertained, enlightened and/or informed (not necessarily in that order or all at once). But what I *don’t* want is to be treated like a marketing prospect. And that, unfortunately, is one of the problems with many of the releases in the Marvel Universe, including this latest installment in the Spider-Man franchise. Given the studio’s intricate web of properties (no pun intended) in this overlapping assortment of superhero franchises, there are considerable c",
+     "url": "https://www.themoviedb.org/review/6a6e8fde958a79021d967586"
+    }
+   ],
+   "imdb_rating": 8.0,
+   "imdb_votes": 327986.0,
+   "rt": 90.0,
+   "metascore": 66.0,
+   "box_office_usd": 954994964.0,
+   "trade": [],
+   "input_hash": "4967daf4b992",
+   "ai": {
+    "key": null,
+    "audience_sentiment": "Mixed",
+    "audience_score": 10,
+    "critics_vs_audience": "Unclear",
+    "gap_note": null,
+    "praises": [
+     "emotional maturity",
+     "personal Peter Parker story"
+    ],
+    "complaints": [
+     "misleading title",
+     "drags and boring",
+     "over‑marketing"
+    ],
+    "buzz": "High",
+    "box_office_verdict": "hit",
+    "summary": "Reactions range from praise for depth to criticism of pacing and marketing.",
+    "unverified_dropped": [
+     "key"
+    ],
+    "analysed_at": "2026-12-13T20:22:52+00:00"
    }
   },
   {
@@ -747,14 +793,14 @@
    "upcoming": true,
    "poster": "https://image.tmdb.org/t/p/w342/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
    "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-   "popularity": 372.3,
-   "tmdb_vote": 7.7,
-   "tmdb_votes": 20,
+   "popularity": 379.3,
+   "tmdb_vote": 7.9,
+   "tmdb_votes": 27,
    "imdb_id": "tt21357150",
    "tmdb_url": "https://www.themoviedb.org/movie/1003596",
    "tmdb_reviews": [],
    "trade": [],
-   "input_hash": "865fd1640fc5",
+   "input_hash": "9f250dc4562b",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
@@ -763,13 +809,13 @@
     "gap_note": null,
     "praises": [],
     "complaints": [],
-    "buzz": "High",
+    "buzz": "Low",
     "box_office_verdict": "not stated",
-    "summary": "Highly anticipated Marvel release with strong buzz but no audience feedback yet.",
+    "summary": "Anticipation is neutral with no specific praises or concerns voiced yet.",
     "unverified_dropped": [
      "key"
     ],
-    "analysed_at": "2026-12-10T21:22:32+00:00"
+    "analysed_at": "2026-12-13T20:22:52+00:00"
    }
   },
   {
@@ -792,9 +838,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg",
    "overview": "In the criminal justice system, sexually-based offenses are considered especially heinous. In New York City, the dedicated detectives who investigate these vicious felonies are members of an elite squad known as the Special Victims Unit. These are their stories.",
-   "popularity": 1894.5,
+   "popularity": 1593.2,
    "tmdb_vote": 7.96,
-   "tmdb_votes": 4446,
+   "tmdb_votes": 4447,
    "imdb_id": "tt0203259",
    "tmdb_url": "https://www.themoviedb.org/tv/2734",
    "tmdb_reviews": [
@@ -817,7 +863,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "01708af1f6d8",
+   "input_hash": "2c6d92c88fbd",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
@@ -860,7 +906,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/onSD9UXfJwrMXWhq7UY7hGF2S1h.jpg",
    "overview": "Bravo network executive Andy Cohen discusses pop culture topics with celebrities and reality show personalities.",
-   "popularity": 771.0,
+   "popularity": 725.0,
    "tmdb_vote": 4.886,
    "tmdb_votes": 105,
    "imdb_id": "tt2057880",
@@ -888,14 +934,14 @@
     "Universal Television",
     "Electric Hot Dog"
    ],
-   "release_date": "2026-12-02",
+   "release_date": "2026-12-03",
    "first_air_date": "2014-02-17",
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/1N4o5PmmqhlVDrcdJ2RlCFWbLGX.jpg",
    "overview": "After Jay Leno's second retirement from the program, Jimmy Fallon stepped in as his permanent replacement. After 42 years in Los Angeles the program was brought back to New York.",
-   "popularity": 565.0,
-   "tmdb_vote": 5.765,
-   "tmdb_votes": 411,
+   "popularity": 540.3,
+   "tmdb_vote": 5.8,
+   "tmdb_votes": 413,
    "imdb_id": "tt3444938",
    "tmdb_url": "https://www.themoviedb.org/tv/59941",
    "tmdb_reviews": [
@@ -912,7 +958,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "63db92db7781",
+   "input_hash": "ca0f7ca4d44f",
    "ai": {
     "key": null,
     "audience_sentiment": "Negative",
@@ -948,13 +994,13 @@
     "Sethmaker Shoemeyers Productions",
     "Broadway Video"
    ],
-   "release_date": "2026-11-27",
+   "release_date": "2026-12-10",
    "first_air_date": "2014-02-25",
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/hZYQjSo7mHZ06w52mzfN8izFTwZ.jpg",
    "overview": "Seth Meyers, who is \"Saturday Night Live's\" longest serving anchor on the show's wildly popular \"Weekend Update,\" takes over as host of NBC's \"Late Night\" — home to A-list celebrity guests, memorable comedy and the best in musical talent. As the Emmy Award-winning head writer for \"SNL,\" Meyers has e",
-   "popularity": 455.5,
-   "tmdb_vote": 5.112,
+   "popularity": 431.2,
+   "tmdb_vote": 5.1,
    "tmdb_votes": 143,
    "imdb_id": "tt3513388",
    "tmdb_url": "https://www.themoviedb.org/tv/61818",
@@ -972,7 +1018,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "87231bd4ef8c",
+   "input_hash": "e0d04d1a5923",
    "ai": {
     "key": null,
     "audience_sentiment": "Negative",
@@ -1014,7 +1060,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/hmd2tEtjolLWpNLCTvXS2PO5VCi.jpg",
    "overview": "In cases ripped from the headlines, police investigate serious and often deadly crimes, weighing the evidence and questioning the suspects until someone is taken into custody. The district attorney's office then builds a case to convict the perpetrator by proving the person guilty beyond a reasonabl",
-   "popularity": 410.3,
+   "popularity": 416.6,
    "tmdb_vote": 7.272,
    "tmdb_votes": 750,
    "imdb_id": "tt0098844",
@@ -1061,7 +1107,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/5x1HXqYqPyYw7oc7Isu1lvVmwRP.jpg",
    "overview": "The residents of Coronation Street are ordinary, working-class people, and the show follows them through regular social and family interactions at home, in the workplace, and in their local pub, the Rovers Return Inn. Britain's longest-running soap.",
-   "popularity": 338.8,
+   "popularity": 338.9,
    "tmdb_vote": 5.268,
    "tmdb_votes": 123,
    "imdb_id": "tt0053494",
@@ -1123,7 +1169,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/ETFWCToRFx45vNAsNexh31ufSE.jpg",
    "overview": "The everyday lives of working-class residents of Albert Square, a traditional Victorian square of terrace houses surrounding a park in the East End of London's Walford borough.",
-   "popularity": 276.5,
+   "popularity": 261.6,
    "tmdb_vote": 4.4,
    "tmdb_votes": 235,
    "imdb_id": "tt0088512",
@@ -1151,13 +1197,13 @@
     "Mythical Society",
     "Mythical Entertainment"
    ],
-   "release_date": "2026-11-20",
+   "release_date": "2026-12-11",
    "first_air_date": "2012-01-09",
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/jMpBQr2aNOFAI6wsC47zsOG6qOh.jpg",
    "overview": "Two \"Internetainers\" (Rhett & Link) go far out and do the weirdest things, giving you a daily dose of casual comedy every Monday-Friday.",
-   "popularity": 254.3,
-   "tmdb_vote": 6.865,
+   "popularity": 246.2,
+   "tmdb_vote": 6.9,
    "tmdb_votes": 100,
    "imdb_id": "tt4087032",
    "tmdb_url": "https://www.themoviedb.org/tv/65701",
@@ -1168,7 +1214,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "c2439f5ef8b3"
+   "input_hash": "ac522b66be74"
   },
   {
    "key": "tv-2912",
@@ -1190,7 +1236,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/11rWvQOEZBouD7wet0sWHwu7NDs.jpg",
    "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
-   "popularity": 238.8,
+   "popularity": 234.8,
    "tmdb_vote": 6.9,
    "tmdb_votes": 171,
    "imdb_id": "tt0159881",
@@ -1221,9 +1267,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
    "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
-   "popularity": 238.8,
+   "popularity": 225.7,
    "tmdb_vote": 8.045,
-   "tmdb_votes": 5985,
+   "tmdb_votes": 6033,
    "imdb_id": "tt33764258",
    "tmdb_url": "https://www.themoviedb.org/movie/1368337",
    "tmdb_reviews": [
@@ -1266,64 +1312,31 @@
      "snippet": "The composer tells IndieWire about going on his own musical odyssey to find ancient, resonant sounds."
     }
    ],
-   "input_hash": "9314b0b172f8",
+   "input_hash": "d0e0aad2f480",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
-    "audience_score": -20,
-    "critics_vs_audience": "Unclear",
-    "gap_note": null,
+    "audience_score": 0,
+    "critics_vs_audience": "Critics higher",
+    "gap_note": "high critic scores vs mixed audience",
     "praises": [
      "faithful adaptation",
      "maximalist epic",
-     "impressive visual passing"
+     "contemplative ending"
     ],
     "complaints": [
      "bloated runtime",
-     "perceived DEI agenda",
-     "boredom at end"
+     "self‑important disaster",
+     "woke DEI nonsense"
     ],
     "buzz": "High",
     "box_office_verdict": "hit",
-    "summary": "The Odyssey divides viewers with its ambitious, faithful scope but draws criticism for length and tonal choices.",
+    "summary": "The Odyssey draws polarized audience reactions despite strong critical acclaim and a strong box‑office showing.",
     "unverified_dropped": [
      "key"
     ],
-    "analysed_at": "2026-12-10T21:22:58+00:00"
+    "analysed_at": "2026-12-13T20:23:18+00:00"
    }
-  },
-  {
-   "key": "movie-1481600",
-   "kind": "movie",
-   "tmdb_id": 1481600,
-   "title": "Operation Kabul",
-   "studio": "Szupermodern Stúdió",
-   "parent": "Szupermodern Stúdió",
-   "group": "Rest of industry",
-   "companies": [
-    "Szupermodern Stúdió",
-    "MTVA",
-    "National Film Institute Hungary",
-    "Hungarian Defence Forces"
-   ],
-   "release_date": "2025-11-20",
-   "first_air_date": null,
-   "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/p7OeCkNKNjaTvQud5YV1jdIqiwK.jpg",
-   "overview": "A Hungarian doctor's story intertwines with soldiers' sacrificial fight and desperate refugees' escape from a war-torn city.",
-   "popularity": 209.2,
-   "tmdb_vote": 6.955,
-   "tmdb_votes": 11,
-   "imdb_id": "tt34375721",
-   "tmdb_url": "https://www.themoviedb.org/movie/1481600",
-   "tmdb_reviews": [],
-   "imdb_rating": null,
-   "imdb_votes": null,
-   "rt": null,
-   "metascore": null,
-   "box_office_usd": null,
-   "trade": [],
-   "input_hash": "5840bec4d44c"
   },
   {
    "key": "tv-1667",
@@ -1345,7 +1358,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/s1cZBqbMwAF3w8S3Yo0j5nr2Yuo.jpg",
    "overview": "A late-night live television sketch comedy and variety show created by Lorne Michaels. The show's comedy sketches, which parody contemporary culture and politics, are performed by a large and varying cast of repertory and newer cast members. Each episode is hosted by a celebrity guest, who usually d",
-   "popularity": 208.3,
+   "popularity": 199.6,
    "tmdb_vote": 6.872,
    "tmdb_votes": 562,
    "imdb_id": "tt0072562",
@@ -1395,6 +1408,38 @@
    }
   },
   {
+   "key": "tv-224",
+   "kind": "tv",
+   "tmdb_id": 224,
+   "title": "Match of the Day",
+   "studio": "BBC One",
+   "parent": "BBC One",
+   "group": "Rest of industry",
+   "companies": [
+    "BBC One",
+    "BBC Two",
+    "BBC Sport"
+   ],
+   "release_date": "2026-12-06",
+   "first_air_date": "1964-08-22",
+   "upcoming": false,
+   "poster": "https://image.tmdb.org/t/p/w342/tVFCu0jE9m5QHmHM4rzEFGs1kUI.jpg",
+   "overview": "BBC's football highlights and analysis.\n\n\"The longest-running football television programme in the world\" as recognised by Guinness World Records in 2015.",
+   "popularity": 193.8,
+   "tmdb_vote": 7.667,
+   "tmdb_votes": 54,
+   "imdb_id": "tt0135733",
+   "tmdb_url": "https://www.themoviedb.org/tv/224",
+   "tmdb_reviews": [],
+   "imdb_rating": 8.5,
+   "imdb_votes": 2837.0,
+   "rt": null,
+   "metascore": null,
+   "box_office_usd": null,
+   "trade": [],
+   "input_hash": "aa238d4b05e2"
+  },
+  {
    "key": "movie-1170608",
    "kind": "movie",
    "tmdb_id": 1170608,
@@ -1411,9 +1456,9 @@
    "upcoming": true,
    "poster": "https://image.tmdb.org/t/p/w342/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
    "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of hi",
-   "popularity": 147.7,
-   "tmdb_vote": 5.1,
-   "tmdb_votes": 24,
+   "popularity": 146.7,
+   "tmdb_vote": 5.5,
+   "tmdb_votes": 28,
    "imdb_id": "tt31378509",
    "tmdb_url": "https://www.themoviedb.org/movie/1170608",
    "tmdb_reviews": [
@@ -1425,7 +1470,7 @@
     }
    ],
    "trade": [],
-   "input_hash": "b67ada358760",
+   "input_hash": "c816929b1d91",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
