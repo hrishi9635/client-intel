@@ -534,41 +534,40 @@
   "signals_at": "2026-12-10T01:43:28+00:00"
  },
  "LA Times": {
-  "headline": "Apple strikes deals with news outlets to power Siri AI, including LA Times",
+  "headline": "Los Angeles Times partners with Apple to supply content for Siri AI",
   "highlights": [
-   "LA Times partnered with Apple to integrate its content into Siri AI",
-   "Collaboration aims to boost digital subscription engagement",
-   "AI integration could enhance user experience on Apple devices"
+   "Apple signed a deal with LA Times to power Siri's AI responses",
+   "Collaboration expands the newspaper's digital reach",
+   "Content integration announced in late November 2026"
   ],
   "risks": [
-   "Dependence on Apple’s AI platform may limit control",
-   "Potential privacy and data handling concerns for readers"
+   "Reliance on a single tech partner for AI distribution",
+   "Potential audience data privacy concerns"
   ],
   "sentiment": "Positive",
-  "sentiment_reason": "New AI partnership offers growth opportunities",
+  "sentiment_reason": "New partnership expands digital distribution",
   "segments": [
    {
     "name": "digital subscriptions",
     "trend": "Up",
-    "note": "AI integration expected to attract more subscribers"
+    "note": "AI integration may drive new subscriber growth"
    }
   ],
   "it_signals": [
    {
     "type": "Vendor / outsourcing",
-    "detail": "LA Times will provide content to power Apple’s Siri AI",
+    "detail": "Apple will use LA Times content for Siri AI",
     "source_id": 4,
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObXdIUmYwTDgxc0lCMWZLUXRsem4tUkJmSVN3VWJ3VUJ6WjVvb1duQ2pGM1RDQmV6ZERlRVlsRUVsaWZpYm5IZlJIWng3RlZQRGJFOTdhWVBEQzd1THFfdHBOU1pVZDdvaTBaUmxnRkNpc29hMHNHZGNTeGdORXJxeWt0ZzFYQjVyQ3JNMjR1TGk3dmFSTjN2X1JrdE40TElTcjNsbGR5d2o2dw?oc=5",
     "source": "Variety",
     "published": "2026-11-30"
    }
   ],
-  "it_spend_outlook": "Unclear",
-  "it_spend_reason": "No specific spend figures mentioned in the sources",
+  "it_spend_outlook": "Stable",
+  "it_spend_reason": "No new spending announcements beyond the existing partnership",
   "talking_points": [
-   "How can the AI integration be leveraged to increase subscriber conversions?",
-   "What technical support might the LA Times need for ongoing content delivery to Siri?",
-   "Are there opportunities for further collaboration on data analytics or personalization?"
+   "Discuss how AI content feeds can enhance subscriber engagement",
+   "Explore opportunities for additional data or analytics services with Apple"
   ],
   "unverified_dropped": [],
   "sources": [
@@ -576,15 +575,15 @@
     "title": "Apple Strikes Deals With News Outlets to Power Siri AI, Including CNN, Condé Nast and LA Times",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObXdIUmYwTDgxc0lCMWZLUXRsem4tUkJmSVN3VWJ3VUJ6WjVvb1duQ2pGM1RDQmV6ZERlRVlsRUVsaWZpYm5IZlJIWng3RlZQRGJFOTdhWVBEQzd1THFfdHBOU1pVZDdvaTBaUmxnRkNpc29hMHNHZGNTeGdORXJxeWt0ZzFYQjVyQ3JNMjR1TGk3dmFSTjN2X1JrdE40TElTcjNsbGR5d2o2dw?oc=5",
     "source": "Variety",
-    "published": "2026-11-30T14:54:00+00:00",
+    "published": "2026-11-30T08:00:00+00:00",
     "official": false
    }
   ],
   "company": "LA Times",
   "mode": "signals",
-  "analysed_at": "2026-12-08T07:15:35+00:00",
+  "analysed_at": "2026-12-15T11:37:14+00:00",
   "guidance_change": null,
-  "signals_at": "2026-12-08T07:15:35+00:00"
+  "signals_at": "2026-12-15T11:37:14+00:00"
  },
  "Caesars": {
   "results_found": true,
