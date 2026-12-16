@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T01:34:32+00:00",
+ "updated": "2026-12-16T16:19:51+00:00",
  "titles": [
   {
    "key": "movie-1003596",
@@ -17,11 +17,11 @@
    "release_date": "2026-12-16",
    "first_air_date": null,
    "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/hMotqODyfCeyKCgZSrjAskZ10zt.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
    "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-   "popularity": 771.8,
-   "tmdb_vote": 7.323,
-   "tmdb_votes": 48,
+   "popularity": 707.3,
+   "tmdb_vote": 7.074,
+   "tmdb_votes": 81,
    "imdb_id": "tt21357150",
    "tmdb_url": "https://www.themoviedb.org/movie/1003596",
    "tmdb_reviews": [],
@@ -32,25 +32,11 @@
    "box_office_usd": null,
    "trade": [
     {
-     "title": "‘Avengers: Doomsday’ Review: Robert Downey Jr’s New Masked Villain Steals Marvel’s All-Star Fan Service Epic",
-     "link": "https://deadline.com/2026/12/avengers-doomsday-review-marvel-movie-1237251071/",
-     "source": "Deadline",
-     "published": "2026-12-15",
-     "snippet": "Avengers: Doomsday is big. Really BIG. How big? Well, they held the premiere in the Intuit Dome, an 18,000-seat basketball arena where they installed a 100-foot screen. All of that plus the incessant global marketing push with its plethora of stars turning up everywhere around the globe for the past two weeks, plus the fact […]"
-    },
-    {
-     "title": "‘Avengers: Doomsday’ Review: The Avengers Join Half the Characters From the MCU in a Messy but Diverting Piece of Dystopian Fan Service",
-     "link": "https://variety.com/2026/film/reviews/avengers-doomsday-review-robert-downey-jr-chris-hemsworth-1236974335/",
+     "title": "‘Avengers: Doomsday’ Negative Reviews Raise Concerns From Wall Street Analyst: ‘This Much Money and Talent Should Have Yielded a Better Result’",
+     "link": "https://variety.com/2026/film/news/avengers-doomsday-bad-rotten-tomatoes-reviews-concerns-wall-street-analyst-1236976551/",
      "source": "Variety",
-     "published": "2026-12-15",
-     "snippet": "\"Avengers: Doomsday\" has a villain who’s a worthy successor to Thanos, it builds to a climax of shaky grandeur, and the fact that the film often seems to be making itself up as it goes along actually gives it a genuine comic-book flavor."
-    },
-    {
-     "title": "‘Avengers: Doomsday’ Review: Everything the Russo Brothers Learned on the Unexpectedly Satisfying ‘Endgame’ Has Been Discarded in Another Universe",
-     "link": "https://www.hollywoodreporter.com/movies/movie-reviews/avengers-doomsday-review-robert-downey-jr-chris-evans-1236777702/",
-     "source": "The Hollywood Reporter",
-     "published": "2026-12-15",
-     "snippet": "Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal and almost every marquee name who ever set foot in the MCU return for an almighty clash with Doctor Doom."
+     "published": "2026-12-16",
+     "snippet": "Marvel’s “Avengers: Doomsday” has pulled in one of the lowest Rotten Tomatoes critics scores of all 39 MCU movies — and that has prompted at least one Wall Street analyst to warn that the bad buzz could “further diminish the Marvel brand.” “Doomsday” had an estimated production budget of $400 million. “This much money and […]"
     },
     {
      "title": "‘Avengers: Doomsday’ Review: Robert Downey Jr. Tries to Destroy the Marvel Cinematic Universe in a Movie So Bad You’ll Wish the Superheroes Let Him",
@@ -67,7 +53,7 @@
      "snippet": "3,500+ people gathered at the Intuit Dome in Inglewood, CA to watch the latest Marvel movie on a 100-foot screen inside a basketball arena."
     }
    ],
-   "input_hash": "a84eaaf0fd39",
+   "input_hash": "3eb27f0944da",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
@@ -110,7 +96,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/y4fGncqELtnvRQuwSpuH8LncZqU.jpg",
    "overview": "From murder and espionage to terrorism and stolen submarines, a team of special agents investigates any crime that has any connection to Navy and Marine Corps personnel, regardless of rank or position.",
-   "popularity": 520.9,
+   "popularity": 468.8,
    "tmdb_vote": 7.602,
    "tmdb_votes": 2642,
    "imdb_id": "tt0364845",
@@ -171,7 +157,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/ixcfyK7it6FjRM36Te4OdblAq4X.jpg",
    "overview": "The World's Fakest News Team tackle the biggest stories in news, politics and pop culture.",
-   "popularity": 445.7,
+   "popularity": 416.1,
    "tmdb_vote": 6.4,
    "tmdb_votes": 690,
    "imdb_id": "tt0115147",
@@ -205,9 +191,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
    "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to",
-   "popularity": 400.5,
+   "popularity": 389.6,
    "tmdb_vote": 8.031,
-   "tmdb_votes": 11250,
+   "tmdb_votes": 11251,
    "imdb_id": "tt0096697",
    "tmdb_url": "https://www.themoviedb.org/tv/456",
    "tmdb_reviews": [
@@ -242,7 +228,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "c469e02bf33e",
+   "input_hash": "038aefd1fe66",
    "ai": {
     "key": null,
     "audience_sentiment": "Positive",
@@ -287,7 +273,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/fstEe6RsyNyPUnMwNcL20iNl0nE.jpg",
    "overview": "A regularly scheduled, live, year-round program featuring some of the biggest WWE Superstars.",
-   "popularity": 324.2,
+   "popularity": 303.5,
    "tmdb_vote": 6.7,
    "tmdb_votes": 394,
    "imdb_id": "tt0185103",
@@ -321,9 +307,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/gO8Fo47KV1opiutRDdBS5jclTQB.jpg",
    "overview": "Follows the personal and professional lives of a group of doctors at Seattle's Grey Sloan Memorial Hospital.",
-   "popularity": 265.8,
-   "tmdb_vote": 8.2,
-   "tmdb_votes": 11167,
+   "popularity": 247.1,
+   "tmdb_vote": 8.196,
+   "tmdb_votes": 11169,
    "imdb_id": "tt0413573",
    "tmdb_url": "https://www.themoviedb.org/tv/1416",
    "tmdb_reviews": [
@@ -352,7 +338,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "04378666ca14",
+   "input_hash": "966bf66dd8dc",
    "ai": {
     "key": null,
     "audience_sentiment": "Negative",
@@ -394,7 +380,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/14k9BfZ2p4rQBMeJ5crKTfUZVwD.jpg",
    "overview": "On a special inner city street, the inhabitants—human and muppet—teach preschoolers basic educational and social concepts using comedy, cartoons, games, and songs.",
-   "popularity": 217.7,
+   "popularity": 214.1,
    "tmdb_vote": 7.151,
    "tmdb_votes": 307,
    "imdb_id": "tt0063951",
@@ -409,86 +395,83 @@
    "input_hash": "b9ba6b318c8d"
   },
   {
-   "key": "movie-1400940",
+   "key": "movie-969681",
    "kind": "movie",
-   "tmdb_id": 1400940,
-   "title": "Clayface",
-   "studio": "DC Studios",
-   "parent": "WBD / Skydance",
+   "tmdb_id": 969681,
+   "title": "Spider-Man: Brand New Day",
+   "studio": "Marvel Studios",
+   "parent": "Disney",
    "group": "Tracked companies",
    "companies": [
-    "DC Studios",
-    "Domain Entertainment",
-    "6th & Idaho Motion Picture Company",
-    "Troll Court Entertainment",
-    "The Safran Company"
+    "Marvel Studios",
+    "Columbia Pictures",
+    "Pascal Pictures",
+    "TSG Entertainment"
    ],
-   "release_date": "2026-10-19",
+   "release_date": "2026-07-29",
    "first_air_date": null,
    "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
-   "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… b",
-   "popularity": 209.6,
-   "tmdb_vote": 7.71,
-   "tmdb_votes": 1071,
-   "imdb_id": "tt34890576",
-   "tmdb_url": "https://www.themoviedb.org/movie/1400940",
+   "poster": "https://image.tmdb.org/t/p/w342/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+   "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to",
+   "popularity": 203.7,
+   "tmdb_vote": 8.418,
+   "tmdb_votes": 7619,
+   "imdb_id": "tt22084616",
+   "tmdb_url": "https://www.themoviedb.org/movie/969681",
    "tmdb_reviews": [
     {
-     "author": "Abliss_",
-     "rating": 7.0,
-     "text": "I originally thought this was a straight horror film, so I was surprised to find out it was more of a drama, but I LOVED the visual effects!",
-     "url": "https://www.themoviedb.org/review/6adac740762c9c36c8b0d9fa"
-    },
-    {
      "author": "Manuel São Bento",
-     "rating": 7.0,
-     "text": "Check out my full review @ https://movieswetextedabout.com/clayface-movie-review-tom-rhys-harries-leads-a-gruesome-satisfying-dcu-villain-story/ Rating: B CLAYFACE is a grotesque, committed body horror villain origin story that’s refreshingly standalone. Tom Rhys Harries gives a pretty great lead performance, subtle for most of it and menacing when it counts. Naomi Ackie is good alongside him. The practical effects and prosthetics are remarkable, the disco set piece is a blast, and the airplane ",
-     "url": "https://www.themoviedb.org/review/6adbcc0f30905141b350fdab"
+     "rating": 9.0,
+     "text": "Rewatched for the Once Upon a Franchise podcast. Listen to the full episode here: https://open.spotify.com/episode/6s9YWME7LGyWLDIb9KeHM1?si=3KMIrZe9Tj-2A3k1EfIXVA Rating: A SPIDER-MAN: BRAND NEW DAY had every excuse to become a bloated victory lap for the MCU’s biggest names, and instead it’s the most emotionally mature, personal Peter Parker story we’ve gotten yet. It uses its sprawling cast as tools in service of one aching question about isolation, identity, and what it costs to keep pretend",
+     "url": "https://www.themoviedb.org/review/6a68a88e728b93dbab812337"
     },
     {
-     "author": "RyanReaXts",
-     "rating": 10.0,
-     "text": "The Dark Knight has many tragic villains, and Clayface is one I can't help but feel bad for. This movie is horrifying, heartbreaking and completely original. Tom Rhys-Harries brings the character to life with a tragic and memorable performance. The body horror effects were grotesque and made my skin crawl. This movie has opened the door for a new era of DC films and I'm excited if a few of them end up being horror.",
-     "url": "https://www.themoviedb.org/review/6add1dab40f2d18dff170e8b"
+     "author": "nkuk",
+     "rating": 5.0,
+     "text": "The name \"Brand New Day\" is very much a misnomer, there is nothing new in this film, you've seen it all before. The film REALLY drags, is boring and I zoned out multiple times, the film didn't hold my attention at all. It feels like its twice the length of its runtime it goes on, and on, and on, and on. I think that Spiderman worked better when it was separate from the MCU shared universe goofiness, there is some really cringy MCU stuff shoehorned in. Not a bad film, its a perfectly competent ro",
+     "url": "https://www.themoviedb.org/review/6a6bb36be055bb37bb4796ee"
     },
     {
-     "author": "JJ Rosales",
+     "author": "Sejian",
      "rating": 4.0,
-     "text": "Man, this had so much potential. This just flat out wasn’t good. It was entertaining because it’s an IP we haven’t seen before but the writing was bad, the acting wasn’t great, there was zero chemistry between the two love interests. The quick change from character to character was an interesting choice when it seemed the logic of the movie said something else. This just needed more time to bake. It could’ve been actually scary and earned the label of “horror” but it only gained that label becau",
-     "url": "https://www.themoviedb.org/review/6add67061c3ed3bac1d81e8a"
+     "text": "I enjoyed this, but I have a few glaring issues. SPOILERS AHEAD: 1. How many times are we gonna do this !@#$ where folks don't say what the !@#$ their problem is? We spent half of the movie with Jean terrorizing Peter simply because he got in her way. At no point does she think to reason with him and say, \"DEM MOFOS HAVE MY MOFO-ING SISTER, YOU MOFO-ING ARSEHOLE!\" Really? Really? We \"SSAAVVVEEE MMAAAAAARRRRRRTTTTHHHHAAAAA\"-ing this up again? 2. Damage Control has been out of control since WandaV",
+     "url": "https://www.themoviedb.org/review/6a6bf2a8b742963db164defb"
+    },
+    {
+     "author": "Brent Marchant",
+     "rating": 6.0,
+     "text": "When I watch a movie, I expect to be entertained, enlightened and/or informed (not necessarily in that order or all at once). But what I *don’t* want is to be treated like a marketing prospect. And that, unfortunately, is one of the problems with many of the releases in the Marvel Universe, including this latest installment in the Spider-Man franchise. Given the studio’s intricate web of properties (no pun intended) in this overlapping assortment of superhero franchises, there are considerable c",
+     "url": "https://www.themoviedb.org/review/6a6e8fde958a79021d967586"
     }
    ],
-   "imdb_rating": 7.4,
-   "imdb_votes": 62473.0,
-   "rt": 77.0,
-   "metascore": 58.0,
-   "box_office_usd": 67487653.0,
+   "imdb_rating": 8.0,
+   "imdb_votes": 327986.0,
+   "rt": 90.0,
+   "metascore": 66.0,
+   "box_office_usd": 954994964.0,
    "trade": [],
-   "input_hash": "b7c26c8a5105",
+   "input_hash": "be7481f4ca86",
    "ai": {
     "key": null,
-    "audience_sentiment": "Mixed",
-    "audience_score": 30,
-    "critics_vs_audience": "Unclear",
+    "audience_sentiment": "Positive",
+    "audience_score": 50,
+    "critics_vs_audience": "Aligned",
     "gap_note": null,
     "praises": [
-     "strong visual effects",
-     "lead performance praised",
-     "original body‑horror"
+     "emotionally mature",
+     "personal Peter Parker story"
     ],
     "complaints": [
-     "writing weak",
-     "acting uneven",
-     "lack of chemistry"
+     "misnomer, nothing new",
+     "drags and boring"
     ],
     "buzz": "High",
-    "box_office_verdict": "not stated",
-    "summary": "Clayface divides audiences with striking effects but uneven storytelling.",
+    "box_office_verdict": "hit",
+    "summary": "Well‑received for its mature storytelling despite complaints about pacing and originality.",
     "unverified_dropped": [
      "key"
     ],
-    "analysed_at": "2026-12-14T23:28:28+00:00"
+    "analysed_at": "2026-12-16T01:34:07+00:00"
    }
   },
   {
@@ -511,8 +494,8 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
    "overview": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
-   "popularity": 207.1,
-   "tmdb_vote": 8.319,
+   "popularity": 199.7,
+   "tmdb_vote": 8.3,
    "tmdb_votes": 3013,
    "imdb_id": "tt16358384",
    "tmdb_url": "https://www.themoviedb.org/tv/153312",
@@ -542,7 +525,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "5c289cdb395c",
+   "input_hash": "5b0101a3d412",
    "ai": {
     "key": null,
     "audience_sentiment": "Positive",
@@ -585,7 +568,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/pEUNIxCMh2jFjUj7u09f4O5CcR4.jpg",
    "overview": "ABC Daytime's morning chatfest, currently featuring Whoopi Goldberg, Joy Behar, Sunny Hostin, Sara Haines, Alyssa Farah Griffin, and Ana Navarro discussing the most exciting events of the day. Hot topics in the news, the best experts in their field, celebrity interviews and general entertainment are",
-   "popularity": 201.8,
+   "popularity": 192.3,
    "tmdb_vote": 4.275,
    "tmdb_votes": 120,
    "imdb_id": "tt0123366",
@@ -627,94 +610,6 @@
    }
   },
   {
-   "key": "movie-969681",
-   "kind": "movie",
-   "tmdb_id": 969681,
-   "title": "Spider-Man: Brand New Day",
-   "studio": "Marvel Studios",
-   "parent": "Disney",
-   "group": "Tracked companies",
-   "companies": [
-    "Marvel Studios",
-    "Columbia Pictures",
-    "Pascal Pictures",
-    "TSG Entertainment"
-   ],
-   "release_date": "2026-07-29",
-   "first_air_date": null,
-   "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-   "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to",
-   "popularity": 201.7,
-   "tmdb_vote": 8.418,
-   "tmdb_votes": 7604,
-   "imdb_id": "tt22084616",
-   "tmdb_url": "https://www.themoviedb.org/movie/969681",
-   "tmdb_reviews": [
-    {
-     "author": "Manuel São Bento",
-     "rating": 9.0,
-     "text": "Rewatched for the Once Upon a Franchise podcast. Listen to the full episode here: https://open.spotify.com/episode/6s9YWME7LGyWLDIb9KeHM1?si=3KMIrZe9Tj-2A3k1EfIXVA Rating: A SPIDER-MAN: BRAND NEW DAY had every excuse to become a bloated victory lap for the MCU’s biggest names, and instead it’s the most emotionally mature, personal Peter Parker story we’ve gotten yet. It uses its sprawling cast as tools in service of one aching question about isolation, identity, and what it costs to keep pretend",
-     "url": "https://www.themoviedb.org/review/6a68a88e728b93dbab812337"
-    },
-    {
-     "author": "nkuk",
-     "rating": 5.0,
-     "text": "The name \"Brand New Day\" is very much a misnomer, there is nothing new in this film, you've seen it all before. The film REALLY drags, is boring and I zoned out multiple times, the film didn't hold my attention at all. It feels like its twice the length of its runtime it goes on, and on, and on, and on. I think that Spiderman worked better when it was separate from the MCU shared universe goofiness, there is some really cringy MCU stuff shoehorned in. Not a bad film, its a perfectly competent ro",
-     "url": "https://www.themoviedb.org/review/6a6bb36be055bb37bb4796ee"
-    },
-    {
-     "author": "Sejian",
-     "rating": 4.0,
-     "text": "I enjoyed this, but I have a few glaring issues. SPOILERS AHEAD: 1. How many times are we gonna do this !@#$ where folks don't say what the !@#$ their problem is? We spent half of the movie with Jean terrorizing Peter simply because he got in her way. At no point does she think to reason with him and say, \"DEM MOFOS HAVE MY MOFO-ING SISTER, YOU MOFO-ING ARSEHOLE!\" Really? Really? We \"SSAAVVVEEE MMAAAAAARRRRRRTTTTHHHHAAAAA\"-ing this up again? 2. Damage Control has been out of control since WandaV",
-     "url": "https://www.themoviedb.org/review/6a6bf2a8b742963db164defb"
-    },
-    {
-     "author": "Brent Marchant",
-     "rating": 6.0,
-     "text": "When I watch a movie, I expect to be entertained, enlightened and/or informed (not necessarily in that order or all at once). But what I *don’t* want is to be treated like a marketing prospect. And that, unfortunately, is one of the problems with many of the releases in the Marvel Universe, including this latest installment in the Spider-Man franchise. Given the studio’s intricate web of properties (no pun intended) in this overlapping assortment of superhero franchises, there are considerable c",
-     "url": "https://www.themoviedb.org/review/6a6e8fde958a79021d967586"
-    }
-   ],
-   "imdb_rating": 8.0,
-   "imdb_votes": 327986.0,
-   "rt": 90.0,
-   "metascore": 66.0,
-   "box_office_usd": 954994964.0,
-   "trade": [
-    {
-     "title": "Oscars Crafts Shortlists: ‘Digger’ Comeback, ‘Wildwood’ Marks Animated History & ‘Spider-Man: Brand New Day’ Swings Into The Race",
-     "link": "https://deadline.com/2026/12/oscars-crafts-shortlist-2026-1237251153/",
-     "source": "Deadline",
-     "published": "2026-12-15",
-     "snippet": "The shortlists are out for the 99th Academy Awards ceremony, and as expected, there are some notable heavy hitters. But, surprisingly, there are also some arguable box office slumps that have found a potential second life across several categories. Some inclusions in the 12-category list are not surprises, like Christopher Nolan’s adventure epic The Odyssey, […]"
-    }
-   ],
-   "input_hash": "bbdc0cfc0b97",
-   "ai": {
-    "key": null,
-    "audience_sentiment": "Positive",
-    "audience_score": 50,
-    "critics_vs_audience": "Aligned",
-    "gap_note": null,
-    "praises": [
-     "emotionally mature",
-     "personal Peter Parker story"
-    ],
-    "complaints": [
-     "misnomer, nothing new",
-     "drags and boring"
-    ],
-    "buzz": "High",
-    "box_office_verdict": "hit",
-    "summary": "Well‑received for its mature storytelling despite complaints about pacing and originality.",
-    "unverified_dropped": [
-     "key"
-    ],
-    "analysed_at": "2026-12-16T01:34:07+00:00"
-   }
-  },
-  {
    "key": "tv-79744",
    "kind": "tv",
    "tmdb_id": 79744,
@@ -734,9 +629,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/70kTz0OmjjZe7zHvIDrq2iKW7PJ.jpg",
    "overview": "Starting over isn't easy, especially for small-town guy John Nolan who, after a life-altering incident, is pursuing his dream of being an LAPD officer. As the force's oldest rookie, he's met with skepticism from some higher-ups who see him as just a walking midlife crisis.",
-   "popularity": 196.4,
-   "tmdb_vote": 8.527,
-   "tmdb_votes": 3675,
+   "popularity": 190.9,
+   "tmdb_vote": 8.528,
+   "tmdb_votes": 3676,
    "imdb_id": "tt7587890",
    "tmdb_url": "https://www.themoviedb.org/tv/79744",
    "tmdb_reviews": [
@@ -771,7 +666,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "3dc08f453005",
+   "input_hash": "4d39d1e0d274",
    "ai": {
     "key": null,
     "audience_sentiment": "Positive",
@@ -794,48 +689,86 @@
    }
   },
   {
-   "key": "movie-1401586",
+   "key": "movie-1400940",
    "kind": "movie",
-   "tmdb_id": 1401586,
-   "title": "Sonic the Hedgehog 4",
-   "studio": "Paramount Pictures",
+   "tmdb_id": 1400940,
+   "title": "Clayface",
+   "studio": "DC Studios",
    "parent": "WBD / Skydance",
    "group": "Tracked companies",
    "companies": [
-    "Paramount Pictures",
-    "Original Film",
-    "Blur Studio",
-    "Marza Animation Planet",
-    "SEGA"
+    "DC Studios",
+    "Domain Entertainment",
+    "6th & Idaho Motion Picture Company",
+    "Troll Court Entertainment",
+    "The Safran Company"
    ],
-   "release_date": "2027-03-11",
+   "release_date": "2026-10-19",
    "first_air_date": null,
-   "upcoming": true,
-   "poster": "https://image.tmdb.org/t/p/w342/fszzCq8FHAw0Z5aTu9EuRtcpDuP.jpg",
-   "overview": "Just when life in Green Hills seems back to normal, a mysterious hammer-wielding hedgehog named Amy arrives to deliver a warning; Sonic's arch nemesis Dr. Robotnik is alive and planning to rewrite history in order to rule the world. Now it's up to Sonic and his friends, along with Shadow, to embark ",
-   "popularity": 44.8,
-   "tmdb_vote": null,
-   "tmdb_votes": 0,
-   "imdb_id": "tt16744566",
-   "tmdb_url": "https://www.themoviedb.org/movie/1401586",
-   "tmdb_reviews": [],
+   "upcoming": false,
+   "poster": "https://image.tmdb.org/t/p/w342/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+   "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… b",
+   "popularity": 190.8,
+   "tmdb_vote": 7.7,
+   "tmdb_votes": 1088,
+   "imdb_id": "tt34890576",
+   "tmdb_url": "https://www.themoviedb.org/movie/1400940",
+   "tmdb_reviews": [
+    {
+     "author": "Abliss_",
+     "rating": 7.0,
+     "text": "I originally thought this was a straight horror film, so I was surprised to find out it was more of a drama, but I LOVED the visual effects!",
+     "url": "https://www.themoviedb.org/review/6adac740762c9c36c8b0d9fa"
+    },
+    {
+     "author": "Manuel São Bento",
+     "rating": 7.0,
+     "text": "Check out my full review @ https://movieswetextedabout.com/clayface-movie-review-tom-rhys-harries-leads-a-gruesome-satisfying-dcu-villain-story/ Rating: B CLAYFACE is a grotesque, committed body horror villain origin story that’s refreshingly standalone. Tom Rhys Harries gives a pretty great lead performance, subtle for most of it and menacing when it counts. Naomi Ackie is good alongside him. The practical effects and prosthetics are remarkable, the disco set piece is a blast, and the airplane ",
+     "url": "https://www.themoviedb.org/review/6adbcc0f30905141b350fdab"
+    },
+    {
+     "author": "RyanReaXts",
+     "rating": 10.0,
+     "text": "The Dark Knight has many tragic villains, and Clayface is one I can't help but feel bad for. This movie is horrifying, heartbreaking and completely original. Tom Rhys-Harries brings the character to life with a tragic and memorable performance. The body horror effects were grotesque and made my skin crawl. This movie has opened the door for a new era of DC films and I'm excited if a few of them end up being horror.",
+     "url": "https://www.themoviedb.org/review/6add1dab40f2d18dff170e8b"
+    },
+    {
+     "author": "JJ Rosales",
+     "rating": 4.0,
+     "text": "Man, this had so much potential. This just flat out wasn’t good. It was entertaining because it’s an IP we haven’t seen before but the writing was bad, the acting wasn’t great, there was zero chemistry between the two love interests. The quick change from character to character was an interesting choice when it seemed the logic of the movie said something else. This just needed more time to bake. It could’ve been actually scary and earned the label of “horror” but it only gained that label becau",
+     "url": "https://www.themoviedb.org/review/6add67061c3ed3bac1d81e8a"
+    }
+   ],
+   "imdb_rating": 7.4,
+   "imdb_votes": 62473.0,
+   "rt": 77.0,
+   "metascore": 58.0,
+   "box_office_usd": 67487653.0,
    "trade": [],
-   "input_hash": "1d253905c51f",
+   "input_hash": "8c5c8d26f2be",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
-    "audience_score": 0,
+    "audience_score": 30,
     "critics_vs_audience": "Unclear",
     "gap_note": null,
-    "praises": [],
-    "complaints": [],
-    "buzz": "Low",
+    "praises": [
+     "strong visual effects",
+     "lead performance praised",
+     "original body‑horror"
+    ],
+    "complaints": [
+     "writing weak",
+     "acting uneven",
+     "lack of chemistry"
+    ],
+    "buzz": "High",
     "box_office_verdict": "not stated",
-    "summary": "No audience feedback available yet.",
+    "summary": "Clayface divides audiences with striking effects but uneven storytelling.",
     "unverified_dropped": [
      "key"
     ],
-    "analysed_at": "2026-12-16T01:34:32+00:00"
+    "analysed_at": "2026-12-14T23:28:28+00:00"
    }
   },
   {
@@ -869,64 +802,6 @@
    "box_office_usd": null,
    "trade": [],
    "input_hash": "c6d49329c8fb"
-  },
-  {
-   "key": "movie-1170608",
-   "kind": "movie",
-   "tmdb_id": 1170608,
-   "title": "Dune: Part Three",
-   "studio": "Legendary",
-   "parent": "Legendary",
-   "group": "Rest of industry",
-   "companies": [
-    "Legendary Pictures",
-    "Image Nation Studios"
-   ],
-   "release_date": "2026-12-15",
-   "first_air_date": null,
-   "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/glt0v4I89rMWstDNCaFXc5SNyO1.jpg",
-   "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of hi",
-   "popularity": 444.4,
-   "tmdb_vote": 5.9,
-   "tmdb_votes": 41,
-   "imdb_id": "tt31378509",
-   "tmdb_url": "https://www.themoviedb.org/movie/1170608",
-   "tmdb_reviews": [
-    {
-     "author": "Manuel São Bento",
-     "rating": 8.0,
-     "text": "Check out my full review @ https://movieswetextedabout.com/dune-part-three-movie-review-denis-villeneuve-closes-his-trilogy-with-its-boldest-chapter/ Rating: A- DUNE: PART THREE might be the weakest installment of Denis Villeneuve’s sci-fi epic saga, but it’s still a remarkable blockbuster from a filmmaker who refuses to play it safe. Watching the trilogy’s hero become the very nightmare he once feared is as haunting as it is compelling, and Timothée Chalamet makes every bit of that tragedy beli",
-     "url": "https://www.themoviedb.org/review/6b1b04d31cea7e06cf74875f"
-    }
-   ],
-   "imdb_rating": null,
-   "imdb_votes": null,
-   "rt": null,
-   "metascore": null,
-   "box_office_usd": null,
-   "trade": [],
-   "input_hash": "1baede871ec4",
-   "ai": {
-    "key": null,
-    "audience_sentiment": "Mixed",
-    "audience_score": 10,
-    "critics_vs_audience": "Unclear",
-    "gap_note": "mixed reception",
-    "praises": [
-     "remarkable blockbuster"
-    ],
-    "complaints": [
-     "weakest installment"
-    ],
-    "buzz": "Low",
-    "box_office_verdict": "not stated",
-    "summary": "Audience sees strengths but notes it may be the weakest entry in the trilogy.",
-    "unverified_dropped": [
-     "key"
-    ],
-    "analysed_at": "2026-12-14T23:28:54+00:00"
-   }
   },
   {
    "key": "tv-59941",
@@ -989,6 +864,75 @@
    }
   },
   {
+   "key": "tv-2734",
+   "kind": "tv",
+   "tmdb_id": 2734,
+   "title": "Law & Order: Special Victims Unit",
+   "studio": "NBC & Peacock",
+   "parent": "Comcast (NBCUniversal)",
+   "group": "Rest of industry",
+   "companies": [
+    "NBC",
+    "Wolf Entertainment",
+    "Universal Television",
+    "Studios USA",
+    "Universal Media Studios"
+   ],
+   "release_date": "2026-12-03",
+   "first_air_date": "1999-09-20",
+   "upcoming": false,
+   "poster": "https://image.tmdb.org/t/p/w342/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg",
+   "overview": "In the criminal justice system, sexually-based offenses are considered especially heinous. In New York City, the dedicated detectives who investigate these vicious felonies are members of an elite squad known as the Special Victims Unit. These are their stories.",
+   "popularity": 355.3,
+   "tmdb_vote": 7.96,
+   "tmdb_votes": 4450,
+   "imdb_id": "tt0203259",
+   "tmdb_url": "https://www.themoviedb.org/tv/2734",
+   "tmdb_reviews": [
+    {
+     "author": "MovieGuys",
+     "rating": 3.0,
+     "text": "This series is a poster child for the way the US wants the world, to perceive its justice system. Hard working, earnest police, backed by an imperfect but mostly well meaning, justice system. Of course, if you look behind the veil nothing could be further from the truth. The justice system and not just in the US, mind you is abusive and broken. More often than not failing victims and on a certain level, criminals, who often started out as victims of its indifference and outright cruelty. I find ",
+     "url": "https://www.themoviedb.org/review/66c1325eecbb1915cc898af9"
+    },
+    {
+     "author": "Nicki",
+     "rating": 9.0,
+     "text": "**26 SEASONS** there's a reason SVU is the longest-running primetime live-action series on American television. Every year this show is a must watch. The storylines are compelling and the actors are usually current, former or up-and-coming stars. Some \"fans\" have complained about the changing of cast members but I think it's what keeps the show fresh. Hoping for many more seasons with Benson to come.",
+     "url": "https://www.themoviedb.org/review/6708dd1b8d487f6541286af6"
+    }
+   ],
+   "imdb_rating": 8.1,
+   "imdb_votes": 147907.0,
+   "rt": null,
+   "metascore": null,
+   "box_office_usd": null,
+   "trade": [],
+   "input_hash": "60acac6dcec8",
+   "ai": {
+    "key": null,
+    "audience_sentiment": "Mixed",
+    "audience_score": 20,
+    "critics_vs_audience": "Unclear",
+    "gap_note": "mixed reviews",
+    "praises": [
+     "compelling storylines",
+     "longest‑running series"
+    ],
+    "complaints": [
+     "portrayal of abusive justice system",
+     "cast changes"
+    ],
+    "buzz": "Medium",
+    "box_office_verdict": "not stated",
+    "summary": "Fans are divided, praising longevity but criticizing tone and casting.",
+    "unverified_dropped": [
+     "key"
+    ],
+    "analysed_at": "2026-12-14T23:28:54+00:00"
+   }
+  },
+  {
    "key": "tv-61818",
    "kind": "tv",
    "tmdb_id": 61818,
@@ -1007,7 +951,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/hZYQjSo7mHZ06w52mzfN8izFTwZ.jpg",
    "overview": "Seth Meyers, who is \"Saturday Night Live's\" longest serving anchor on the show's wildly popular \"Weekend Update,\" takes over as host of NBC's \"Late Night\" — home to A-list celebrity guests, memorable comedy and the best in musical talent. As the Emmy Award-winning head writer for \"SNL,\" Meyers has e",
-   "popularity": 369.0,
+   "popularity": 327.7,
    "tmdb_vote": 5.1,
    "tmdb_votes": 143,
    "imdb_id": "tt3513388",
@@ -1049,75 +993,6 @@
    }
   },
   {
-   "key": "tv-2734",
-   "kind": "tv",
-   "tmdb_id": 2734,
-   "title": "Law & Order: Special Victims Unit",
-   "studio": "NBC & Peacock",
-   "parent": "Comcast (NBCUniversal)",
-   "group": "Rest of industry",
-   "companies": [
-    "NBC",
-    "Wolf Entertainment",
-    "Universal Television",
-    "Studios USA",
-    "Universal Media Studios"
-   ],
-   "release_date": "2026-12-03",
-   "first_air_date": "1999-09-20",
-   "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg",
-   "overview": "In the criminal justice system, sexually-based offenses are considered especially heinous. In New York City, the dedicated detectives who investigate these vicious felonies are members of an elite squad known as the Special Victims Unit. These are their stories.",
-   "popularity": 366.3,
-   "tmdb_vote": 7.96,
-   "tmdb_votes": 4448,
-   "imdb_id": "tt0203259",
-   "tmdb_url": "https://www.themoviedb.org/tv/2734",
-   "tmdb_reviews": [
-    {
-     "author": "MovieGuys",
-     "rating": 3.0,
-     "text": "This series is a poster child for the way the US wants the world, to perceive its justice system. Hard working, earnest police, backed by an imperfect but mostly well meaning, justice system. Of course, if you look behind the veil nothing could be further from the truth. The justice system and not just in the US, mind you is abusive and broken. More often than not failing victims and on a certain level, criminals, who often started out as victims of its indifference and outright cruelty. I find ",
-     "url": "https://www.themoviedb.org/review/66c1325eecbb1915cc898af9"
-    },
-    {
-     "author": "Nicki",
-     "rating": 9.0,
-     "text": "**26 SEASONS** there's a reason SVU is the longest-running primetime live-action series on American television. Every year this show is a must watch. The storylines are compelling and the actors are usually current, former or up-and-coming stars. Some \"fans\" have complained about the changing of cast members but I think it's what keeps the show fresh. Hoping for many more seasons with Benson to come.",
-     "url": "https://www.themoviedb.org/review/6708dd1b8d487f6541286af6"
-    }
-   ],
-   "imdb_rating": 8.1,
-   "imdb_votes": 147907.0,
-   "rt": null,
-   "metascore": null,
-   "box_office_usd": null,
-   "trade": [],
-   "input_hash": "0b5e46518497",
-   "ai": {
-    "key": null,
-    "audience_sentiment": "Mixed",
-    "audience_score": 20,
-    "critics_vs_audience": "Unclear",
-    "gap_note": "mixed reviews",
-    "praises": [
-     "compelling storylines",
-     "longest‑running series"
-    ],
-    "complaints": [
-     "portrayal of abusive justice system",
-     "cast changes"
-    ],
-    "buzz": "Medium",
-    "box_office_verdict": "not stated",
-    "summary": "Fans are divided, praising longevity but criticizing tone and casting.",
-    "unverified_dropped": [
-     "key"
-    ],
-    "analysed_at": "2026-12-14T23:28:54+00:00"
-   }
-  },
-  {
    "key": "tv-549",
    "kind": "tv",
    "tmdb_id": 549,
@@ -1137,9 +1012,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/hmd2tEtjolLWpNLCTvXS2PO5VCi.jpg",
    "overview": "In cases ripped from the headlines, police investigate serious and often deadly crimes, weighing the evidence and questioning the suspects until someone is taken into custody. The district attorney's office then builds a case to convict the perpetrator by proving the person guilty beyond a reasonabl",
-   "popularity": 343.4,
-   "tmdb_vote": 7.3,
-   "tmdb_votes": 750,
+   "popularity": 322.7,
+   "tmdb_vote": 7.273,
+   "tmdb_votes": 751,
    "imdb_id": "tt0098844",
    "tmdb_url": "https://www.themoviedb.org/tv/549",
    "tmdb_reviews": [],
@@ -1149,7 +1024,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "5a7d84721cc0",
+   "input_hash": "5332472ec462",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
@@ -1165,6 +1040,70 @@
      "key"
     ],
     "analysed_at": "2026-12-05T14:43:21+00:00"
+   }
+  },
+  {
+   "key": "movie-1170608",
+   "kind": "movie",
+   "tmdb_id": 1170608,
+   "title": "Dune: Part Three",
+   "studio": "Legendary",
+   "parent": "Legendary",
+   "group": "Rest of industry",
+   "companies": [
+    "Legendary Pictures",
+    "Image Nation Studios"
+   ],
+   "release_date": "2026-12-15",
+   "first_air_date": null,
+   "upcoming": false,
+   "poster": "https://image.tmdb.org/t/p/w342/glt0v4I89rMWstDNCaFXc5SNyO1.jpg",
+   "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of hi",
+   "popularity": 313.0,
+   "tmdb_vote": 6.763,
+   "tmdb_votes": 99,
+   "imdb_id": "tt31378509",
+   "tmdb_url": "https://www.themoviedb.org/movie/1170608",
+   "tmdb_reviews": [
+    {
+     "author": "Manuel São Bento",
+     "rating": 8.0,
+     "text": "Check out my full review @ https://movieswetextedabout.com/dune-part-three-movie-review-denis-villeneuve-closes-his-trilogy-with-its-boldest-chapter/ Rating: A- DUNE: PART THREE might be the weakest installment of Denis Villeneuve’s sci-fi epic saga, but it’s still a remarkable blockbuster from a filmmaker who refuses to play it safe. Watching the trilogy’s hero become the very nightmare he once feared is as haunting as it is compelling, and Timothée Chalamet makes every bit of that tragedy beli",
+     "url": "https://www.themoviedb.org/review/6b1b04d31cea7e06cf74875f"
+    },
+    {
+     "author": "Harish Napa Janakiraman",
+     "rating": 8.0,
+     "text": "The science fiction epic brings Denis Villeneuve's trilogy to a grand, visually staggering close, jumping eighteen years forward as Paul Atreides rules a war torn cosmos haunted by the consequences of his rise. Denis Villeneuve's signature filmmaking style remains undeniable, delivering towering visual scale, meticulous world building, and awe inspiring set pieces that demand the biggest screen possible. Linus Sandgren's breathtaking cinematography and Hans Zimmer's thunderous, deeply immersive ",
+     "url": "https://www.themoviedb.org/review/6b220177286557222c8e1547"
+    }
+   ],
+   "imdb_rating": null,
+   "imdb_votes": null,
+   "rt": null,
+   "metascore": null,
+   "box_office_usd": null,
+   "trade": [],
+   "input_hash": "46afa1c5bb23",
+   "ai": {
+    "key": null,
+    "audience_sentiment": "Mixed",
+    "audience_score": 10,
+    "critics_vs_audience": "Unclear",
+    "gap_note": "mixed reception",
+    "praises": [
+     "remarkable blockbuster"
+    ],
+    "complaints": [
+     "weakest installment"
+    ],
+    "buzz": "Low",
+    "box_office_verdict": "not stated",
+    "summary": "Audience sees strengths but notes it may be the weakest entry in the trilogy.",
+    "unverified_dropped": [
+     "key"
+    ],
+    "analysed_at": "2026-12-14T23:28:54+00:00"
    }
   },
   {
@@ -1184,7 +1123,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/5x1HXqYqPyYw7oc7Isu1lvVmwRP.jpg",
    "overview": "The residents of Coronation Street are ordinary, working-class people, and the show follows them through regular social and family interactions at home, in the workplace, and in their local pub, the Rovers Return Inn. Britain's longest-running soap.",
-   "popularity": 330.0,
+   "popularity": 311.1,
    "tmdb_vote": 5.268,
    "tmdb_votes": 123,
    "imdb_id": "tt0053494",
@@ -1246,7 +1185,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/ETFWCToRFx45vNAsNexh31ufSE.jpg",
    "overview": "The everyday lives of working-class residents of Albert Square, a traditional Victorian square of terrace houses surrounding a park in the East End of London's Walford borough.",
-   "popularity": 251.3,
+   "popularity": 234.2,
    "tmdb_vote": 4.377,
    "tmdb_votes": 236,
    "imdb_id": "tt0088512",
@@ -1279,7 +1218,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/jMpBQr2aNOFAI6wsC47zsOG6qOh.jpg",
    "overview": "Two \"Internetainers\" (Rhett & Link) go far out and do the weirdest things, giving you a daily dose of casual comedy every Monday-Friday.",
-   "popularity": 245.1,
+   "popularity": 229.8,
    "tmdb_vote": 6.9,
    "tmdb_votes": 100,
    "imdb_id": "tt4087032",
@@ -1313,7 +1252,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/11rWvQOEZBouD7wet0sWHwu7NDs.jpg",
    "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
-   "popularity": 210.2,
+   "popularity": 197.1,
    "tmdb_vote": 6.9,
    "tmdb_votes": 171,
    "imdb_id": "tt0159881",
@@ -1326,38 +1265,6 @@
    "box_office_usd": null,
    "trade": [],
    "input_hash": "89fdbc24ed25"
-  },
-  {
-   "key": "tv-224",
-   "kind": "tv",
-   "tmdb_id": 224,
-   "title": "Match of the Day",
-   "studio": "BBC One",
-   "parent": "BBC One",
-   "group": "Rest of industry",
-   "companies": [
-    "BBC One",
-    "BBC Two",
-    "BBC Sport"
-   ],
-   "release_date": "2026-12-06",
-   "first_air_date": "1964-08-22",
-   "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/tVFCu0jE9m5QHmHM4rzEFGs1kUI.jpg",
-   "overview": "BBC's football highlights and analysis.\n\n\"The longest-running football television programme in the world\" as recognised by Guinness World Records in 2015.",
-   "popularity": 196.0,
-   "tmdb_vote": 7.667,
-   "tmdb_votes": 54,
-   "imdb_id": "tt0135733",
-   "tmdb_url": "https://www.themoviedb.org/tv/224",
-   "tmdb_reviews": [],
-   "imdb_rating": 8.5,
-   "imdb_votes": 2837.0,
-   "rt": null,
-   "metascore": null,
-   "box_office_usd": null,
-   "trade": [],
-   "input_hash": "aa238d4b05e2"
   },
   {
    "key": "movie-1515392",
@@ -1375,9 +1282,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
    "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
-   "popularity": 186.8,
-   "tmdb_vote": 6.087,
-   "tmdb_votes": 138,
+   "popularity": 191.0,
+   "tmdb_vote": 6.1,
+   "tmdb_votes": 148,
    "imdb_id": "tt37593192",
    "tmdb_url": "https://www.themoviedb.org/movie/1515392",
    "tmdb_reviews": [],
@@ -1387,7 +1294,38 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "baa7ae0d1231"
+   "input_hash": "d423e6864aea"
+  },
+  {
+   "key": "tv-70558",
+   "kind": "tv",
+   "tmdb_id": 70558,
+   "title": "NPR Tiny Desk Concerts",
+   "studio": "NPR",
+   "parent": "NPR",
+   "group": "Rest of industry",
+   "companies": [
+    "NPR",
+    "NPR Music"
+   ],
+   "release_date": "2026-11-16",
+   "first_air_date": "2008-04-22",
+   "upcoming": false,
+   "poster": "https://image.tmdb.org/t/p/w342/sJ6HdzajIVkC5G2kRROhNu8at43.jpg",
+   "overview": "Intimate musical performances, recorded live at the desk of All Songs Considered host Bob Boilen.",
+   "popularity": 189.7,
+   "tmdb_vote": 7.538,
+   "tmdb_votes": 13,
+   "imdb_id": "tt6413026",
+   "tmdb_url": "https://www.themoviedb.org/tv/70558",
+   "tmdb_reviews": [],
+   "imdb_rating": 9.2,
+   "imdb_votes": 48.0,
+   "rt": null,
+   "metascore": null,
+   "box_office_usd": null,
+   "trade": [],
+   "input_hash": "11e2bca8f2ce"
   }
  ]
 }
