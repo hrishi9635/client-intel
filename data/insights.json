@@ -1996,76 +1996,75 @@
   "signals_at": "2026-12-17T01:55:51+00:00"
  },
  "ACT": {
-  "headline": "Several states and institutions are shifting back to or emphasizing the ACT exam",
+  "headline": "ACT scores show mixed changes with slight gains in some states and declines in others",
   "highlights": [
-   "Kentucky juniors will return to the ACT after a year of SAT use",
-   "Wisconsin swaps its Grade 11 test for the ACT",
-   "USC is exploring a return to mandatory SAT/ACT testing",
-   "Mississippi releases 2026 ACT scores showing slight improvements"
+   "Nebraska ACT scores similar to last year while Mississippi juniors see slight increase (8,10,13)",
+   "Idaho ACT scores drop to lowest in 30 years (12)",
+   "Kentucky will return to ACT testing next spring after a year with SAT (11)"
   ],
   "risks": [
-   "Potential policy reversals could affect testing volume stability",
-   "Public opposition to standardized testing may impact future adoption"
+   "Score declines in Idaho may signal testing demand weakness (12)",
+   "State policy shifts could affect test volume (11,2)"
   ],
   "sentiment": "Neutral",
-  "sentiment_reason": "Mixed policy moves without clear direction",
+  "sentiment_reason": "Mixed performance and policy changes",
   "segments": [
    {
-    "name": "Testing volumes",
+    "name": "Testing performance",
     "trend": "Mixed",
-    "note": "State and college decisions are fluctuating"
+    "note": "Some states up, others down"
    }
   ],
   "it_signals": [],
   "it_spend_outlook": "Unclear",
   "it_spend_reason": "No specific technology or IT investment information in the sources",
   "talking_points": [
-   "Monitor state education board decisions that could drive demand for ACT testing platforms",
-   "Discuss how digital testing infrastructure can support rapid policy changes",
-   "Assess potential need for vendor support as institutions reconsider test administration"
+   "How are state policy changes impacting ACT testing demand?",
+   "Are schools considering digital testing platforms for ACT?",
+   "What support might ACT need for potential technology upgrades?"
   ],
   "unverified_dropped": [],
   "sources": [
    {
-    "title": "USC explores return to mandatory SAT, ACT testing",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeEw5WlpkNWVrNmNfTnhGYl9rYnhUYXhjYnNQOFdWZDVvUE14SGtHc3paZXBDaTFjUVNDckN6TjhNOTZNSWdxdTZQalFaZ3ZwbDRmclVSV3NZZlJVRE1OMzhPY2k4QWpUX3dZY1BsbnUyY0xxRzFVOG1hYUl6Vk40dFhheEVIVngtcFFkNnRPQVYtUQ?oc=5",
-    "source": "Campus Reform",
-    "published": "2026-11-27T21:25:00+00:00",
-    "official": false
-   },
-   {
-    "title": "One year after switch to SAT, Kentucky juniors will return to ACT test",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWFR6Slg5N2V0WXVVc0Q4MnRNTzFoNXpaclZXd3EwZnhESERZMm5OSEE0MURCNE9sbVNESGszblN5V0t1RWFqc1NTZ3NMODdtTHZSOEl0bEl2eHVkN2toZERMNFVVREtQbGllc05qY3RrQnZhbUM3TkFRZmtBcW5rWG5scVVhRVFuTUhrZGFKV21VaDF1bll2dWl6OW9uQ1F6WGQ3NHlfUTJ4Q0xwOFNfTjVFOUxsYjhjX2pCbXdaWTdQUFFjMTMzVGNuUQ?oc=5",
-    "source": "The Courier-Journal",
-    "published": "2026-11-19T08:00:00+00:00",
-    "official": false
-   },
-   {
-    "title": "State Swaps Grade 11 Test for ACT Exam",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWXI4YWZCNk9lc1N4SF9RUG42YnJtc2VuLW9fNU1aOEZRSEEzbV9mNjMyNzRwVEEtUldxRFV0b2pZQUQ3bDZpR19SZV9jZmZBcm50WUxKQ2tvNWtxT2o2NmU4d2JNVTk0UGFva1FwNzBkMWFpSHhfQ1F1c3duTUJ2M3NJeUkwRlh6M1VTOU9QamVRanNHTnVoa01HRnA?oc=5",
-    "source": "Wisevoter",
-    "published": "2026-11-17T08:00:00+00:00",
+    "title": "Nebraska test scores similar to last school year, ACT scores improve",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOR3N2akZ0TkxxMWhkMkV6QmNoUm1zVkxGaXJaUTN1R2RXdk04RWJDNkRPY0F0elk0d3dpd19BTmVDUFc0TnJkSzdfV3BOVU9FTmpfb3lSUW9CTFhGOXotQUd6dHdFVU15ZEJWM0dhSzBXQVhyOEFzWG1RMzh3WFduR09qR051bVhjVjJIYkp0YUlRMGc4a2RpcFFHTWJzbkNZWXNMT3FqWUt1TFluVUVDckVxMGI3ckktQ19QeDF6aw?oc=5",
+    "source": "Nebraska Public Media",
+    "published": "2026-11-25T16:18:00+00:00",
     "official": false
    },
    {
     "title": "ACT scores show slight improvement among Mississippi students",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeFJCaW53U2tLaWY2OUZhM2RDX0pEejNJSjVERW5yYkFvR0tOWHgyX2RaX2pYZlBHMVRkZGR6OEZHRTR4SzZLYVdLTXJYLW9USHJzMVYzVWxzdEhqTXF1Zk9xa2NMcWhVY3hiY3hqNW5OZnVPdWZpcHFfOXp3U2ZmMnFyX0l6aF8teUM1bnlFWXVPNFNvb3kwd0N30gGuAUFVX3lxTE9VNGk1ZmRHTklBUDNDQ2xrZGR5cXQ2RlY5UUZYM0JnMEFrWmc5bVlOLWo0MUxEeUxuLVpTZThpM2ZiU194LS1nN29VOGVvMGFFaFBNanZJTHJaZThLd0RXalVYYTBPb1hPdE9rRVVEYzlxTi05dmYwQmdBM0ROWFd2eXMzZzFlbGhqYWNFN05zS1MtXzF0WGVjVWtUYzMyc29IVEl4dFByY1BoZmpSZw?oc=5",
-    "source": "WLOX",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRlBGX3BnSFFRYWNkY1dPSGtGYnhKYUdKOGx6bzY3bC1Kai1aVHJIcUtibktHR1FPa1NSYWVNVk1WcTVOY0FHdUdGWnZTMU42V3cwRW9jcDhMMHRtYzdDd1J5emswRS1ON1BYdGZRWHBPVHREck02NEQ4RWpOM0VHd3lhcXJndk9ReDgyZkx4QTJIM1FFcENpdFJn0gGuAUFVX3lxTE9jbU1JWmdpZHN6Tk9VR1Boc0dyRk9NS3JMazA3bUs1SUxGbEgyaXRfbFMxS2MwV0Rhbnk4Vi1JTEQyYWhRWXM0REtSUHhNUlJhRTBwNy1DTzZYeExUX3NQNHlDTU5vcFFBNUJYWHVKYi0tNXpBSVpvS2g5YmtGQjlyVGE0ZUI5NUdlQnUwdm1Kdk1MMkg4YVRVV2JYUUJ1b0p1RFFKYi1vZHc4WDF1QQ?oc=5",
+    "source": "WLBT",
     "published": "2026-11-20T08:00:00+00:00",
     "official": false
    },
    {
-    "title": "Miss. Dept. of Education releases 2026 ACT scores for high school juniors, graduates",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPR1NkMklrZXlEYzNGS09obkFsX010SG42TUlZeWc3MF91S3luaVBBdElrckZLTV91aHZLc21uMlJ4ZEYxNTcxYkRNV2F2eVZWdDdkVVljSldrZUlKb0hma1lEN2ZxNlduZGJucXg0dmF1NjdLZzJVTGwwd0ZtMVNSdmZoeDFkcUl1Zng5M3lOYUdSSC1VRmk4UXNfTVI4c0ktRS10cTFjdnRTQTF3bTc3by1hWHRWUXAtLXk5d1BR?oc=5",
-    "source": "Magnolia Tribune",
-    "published": "2026-11-20T08:00:00+00:00",
+    "title": "ACT test scores drop to lowest in 30 years in pandemic slide",
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQXzlZb2E2WDhxSGtGTzlqS25VOHRuQ1EwR2I2VUh0ZGVqS2NLZUxWdFAwd3l0R29ZSkdFNS1iT1ZOeTQ1bjNpMV9UUk1lTnQ4VUZVQTVSVTdoaEJWMENrODN6ODJIUHBWNkFoWnhsVnZhc1dEMFRPcF9ZYkV0eU1sWDc5Tnkxd21xSUIzb1dhMnE0UWhqNHlJU1pHZlJjVkthbzV3U3FITktaMnZabXd5VEE2Q1BqNkg4UTd4eHpRaEtqZUMzS0toT3lOTjZiZGcxYU13S0RoazNzaG9YTmtSUTBWX0Q2RGcxRXp3?oc=5",
+    "source": "Idaho State Journal",
+    "published": "2026-11-19T08:00:00+00:00",
+    "official": false
+   },
+   {
+    "title": "ACT scores for Mississippi juniors see slight increase",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQc0h1VndtVGg3U01QUmNyeGlwRUhkSnd1bVd4U1FNT1RDeWtIRjZaaUFGclM1aXcyNFBlQWVaNlBObGozNVh1OXhBZUVMOHZvYkJDRzlZdVRfR3BMNUs5SlRlWTVqRnNsdDRMT3Z3MVloMElqakp6WkFpRFE2aTN3M3czN09DX0E?oc=5",
+    "source": "AOL.co.uk",
+    "published": "2026-11-19T08:00:00+00:00",
+    "official": false
+   },
+   {
+    "title": "One year after switch to SAT, Kentucky juniors will return to ACT test",
+    "link": "https://volswire.usatoday.com/story/news/education/2026/11/19/kentucky-juniors-will-return-to-act-exam-kde-announces/92608714007/",
+    "source": "volswire.usatoday.com",
+    "published": "2026-11-19T09:11:00+00:00",
     "official": false
    }
   ],
   "company": "ACT",
   "mode": "signals",
-  "analysed_at": "2026-12-10T14:46:19+00:00",
+  "analysed_at": "2026-12-17T19:13:14+00:00",
   "guidance_change": null,
-  "signals_at": "2026-12-10T14:46:19+00:00"
+  "signals_at": "2026-12-17T19:13:14+00:00"
  }
 }
