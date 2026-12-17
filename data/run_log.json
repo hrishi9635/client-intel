@@ -1,5 +1,23 @@
 [
  {
+  "started": "2026-12-17T17:18:08+00:00",
+  "part": "results",
+  "steps": [
+   "market data for 10 listed companies",
+   "news updated",
+   "AI analysed: Light & Wonder, NYU",
+   "Wolters Kluwer: 0 documents from the company's results page",
+   "account updates written: none"
+  ],
+  "errors": [
+   "yahoo WBD / Skydance: a period seems missing between 2025-06-30 and 2026-03-31",
+   "yahoo Bally's: a period seems missing between 2025-09-30 and 2026-03-31"
+  ],
+  "finished": "2026-12-17T17:21:18+00:00",
+  "ai_calls": 3,
+  "ai_tokens": 8381
+ },
+ {
   "started": "2026-12-17T11:55:24+00:00",
   "part": "daily",
   "steps": [
@@ -652,23 +670,5 @@
   "finished": "2026-12-10T05:11:50+00:00",
   "ai_calls": 0,
   "ai_tokens": 0
- },
- {
-  "started": "2026-12-10T01:41:28+00:00",
-  "part": "results",
-  "steps": [
-   "market data for 10 listed companies",
-   "news updated",
-   "AI analysed: Cox, Wolters Kluwer, Scholastic, SLU",
-   "Wolters Kluwer: 0 documents from the company's results page",
-   "account updates written: none"
-  ],
-  "errors": [
-   "yahoo WBD / Skydance: a period seems missing between 2025-06-30 and 2026-03-31",
-   "yahoo Bally's: a period seems missing between 2025-09-30 and 2026-03-31"
-  ],
-  "finished": "2026-12-10T01:45:16+00:00",
-  "ai_calls": 5,
-  "ai_tokens": 13340
  }
 ]
