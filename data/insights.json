@@ -1542,126 +1542,118 @@
  },
  "Scholastic": {
   "results_found": true,
-  "period_label": "Q1 2027",
-  "fiscal_label": "fiscal Q1 2027",
-  "period_end": "2026-08-31",
-  "results_date": "2026-09-24",
-  "headline": "Scholastic reports a $216.8 million revenue miss and a widening operating loss for its fiscal Q1 2027",
+  "period_label": "Q2 2027",
+  "fiscal_label": "fiscal Q2 2027",
+  "period_end": "2026-11-30",
+  "results_date": "2026-12-17",
+  "headline": "Scholastic posted $572.9 M revenue, a 4% increase, and EPS of $3.63 for Q2 2027.",
   "metrics": {
-   "revenue_m": 216.8,
+   "revenue_m": 572.9,
    "revenue_growth_yoy_pct": null,
    "operating_income_m": null,
    "operating_margin_pct": null,
-   "net_income_m": null,
-   "eps": null
+   "net_income_m": 62.7,
+   "eps": 3.63
   },
-  "guidance": null,
-  "guidance_change": "unknown",
-  "segments": [],
+  "guidance": "The company reaffirmed its FY2027 earnings guidance.",
+  "guidance_change": "retained",
+  "segments": [
+   {
+    "name": "Children's Book Publishing & Distribution",
+    "trend": "Up",
+    "note": "Revenue growth driven by this core segment."
+   }
+  ],
   "highlights": [
-   "Revenue fell 4% to $216.8 million",
-   "Management reaffirmed full‑year outlook",
-   "Company announced acquisition of Cottage Door Press for $71 million",
-   "No new guidance issued"
+   "Revenue rose 4% to $572.9 M.",
+   "Net income increased 12% to $62.7 M.",
+   "EPS jumped 67% to $3.63.",
+   "Quarterly dividend increased to $0.25 per share."
   ],
-  "management_view": "Management said the company remains focused on its long‑term strategy while navigating a challenging market environment",
+  "management_view": "Management highlighted strong demand for its core publishing titles and confidence in continued growth.",
   "risks": [
-   "Declining education revenue",
-   "Competitive pressure in children’s publishing",
-   "Execution risk around new acquisitions"
+   "Potential slowdown in discretionary spending on children's books.",
+   "Currency fluctuations affecting international sales."
   ],
-  "sentiment": "Negative",
-  "sentiment_reason": "Operating loss and revenue decline",
+  "sentiment": "Positive",
+  "sentiment_reason": "Revenue and earnings both beat prior expectations.",
   "it_signals": [
    {
-    "type": "AI & tech investment",
-    "detail": "Korean media debate AI’s impact on the College Scholastic Ability Test, indicating Scholastic may explore AI tools for assessments",
-    "source_id": 9,
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wZGdEQlJuWktUZ3VfVmJOcDZCcmFTZzc4c3p5c2otbF9JaE5tYkkxSzRvZUpTZWFLSkJkaUVhMlBBWkxEc2pnWFFCNGVNdURqNWs5MUdrVTk?oc=5",
-    "source": "파이낸셜뉴스",
-    "published": "2026-12-16"
+    "type": "Other",
+    "detail": "Appointment of Sasha Quinton as President and CEO effective Jan 1 2027.",
+    "source_id": 14,
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPejNrekloNEMzb2IzQklnQnNYU2EtOHM2eUp0NDRlUG12b0FsME16d1g5RkhEQ1ZIeFpHdGFGLWVqMFJ1Vms5YVl5Rk0zZmMtaVN2ZFNnT1MwNGc0OERWYmk3Y0JiaVhHQ3JaSVp3akxkbnFrYzhCNHNuSlJ4bGc2a09mM2VscVpWS3NwaFQtMWpCTEJWUEtVaDdia0JfbEQ4TWhZS3VYRkpvcmE3LXdGdWd3NTlpM3BsYlE?oc=5",
+    "source": "Investing.com",
+    "published": "2026-12-17"
+   },
+   {
+    "type": "Other",
+    "detail": "Quarterly dividend raised to $0.25 per share.",
+    "source_id": 25,
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbDd6THpLZGlqUWZINEdkcFYyV3FVVzhLbWFJYTNQTGZJVHIyeFFHbVR5NjljRGYzWU41X3EtS2dvMkpzcEFJcklENHlHUDNXaUY3YjJxUlpxdFY2dHl1djdWdEtiU2o0NkdaakdYaGJGbGVEUnd4c3VtS3ZPbHFGQVdmeEFjMGZEc2Q4Zk5YLVJ4SzY0Q1JWWDBsWEVWZ0NsR21UU2I1MjAyVmU4UlFkaFNNa2JIdnZDeHBvVld1RjFCSTI5WFlNVGRBRHZRdVhFR21Z?oc=5",
+    "source": "MarketBeat",
+    "published": "2026-12-17"
    }
   ],
   "it_spend_outlook": "Unclear",
-  "it_spend_reason": "No explicit spending guidance, but AI focus suggests possible future investment",
+  "it_spend_reason": "No explicit technology‑spending guidance was disclosed.",
   "talking_points": [
-   "How might Scholastic’s AI assessment initiatives affect their technology vendor needs?",
-   "Could AI integration drive new cloud or data platform requirements?",
-   "What opportunities exist for supporting AI‑enabled testing tools?"
+   "Discuss how Scholastic’s growth in core publishing may drive demand for digital content platforms.",
+   "Explore opportunities to support the new CEO’s strategic initiatives, especially around AI‑enabled learning tools."
   ],
-  "unverified_dropped": [
-   "metrics.revenue_growth_yoy_pct",
-   "metrics.operating_margin_pct",
-   "highlights.1"
-  ],
+  "unverified_dropped": [],
   "sources": [
    {
     "title": "Scholastic 8-K earnings release (Item 2.02)",
-    "link": "https://www.sec.gov/Archives/edgar/data/866729/000086672926000022/schl-20260924.htm",
+    "link": "https://www.sec.gov/Archives/edgar/data/866729/000086672926000029/schl-20261217.htm",
     "source": "8-K",
-    "published": "2026-09-24",
+    "published": "2026-12-17",
     "official": true
    },
    {
-    "title": "Scholastic to Acquire Cottage Door Press, a Leading, Fast-Growing Innovator in Early Childhood Publishing",
-    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNU0dZa0dfdHNmVW9wRkdEUGdhQnZXcU9INWVueFhiZDNuMEp4ellXLVB0QXdZZmNLWk9aWVdOVTdoa0QwSVRjVGhVOWlDR2g5TGJlLThOSU1IYXRCZFlncVlZc19ueDVhaHlySGtSRWN2d2hSWms5UjNfQkVubnN3eWlZd0NWdklScUlPM2FrQm1Bb2RxMkN1LWxQaTFkd1NsdHl6OVJsay1uaDN2eUIxWklHMDBLaUhDSUJLelRxQWtaNFZWVmprZW0xXzVyTjVkTWd3X1dXS2RSdzA4UXJ6cnRScXBmR1dfTTR5YkRqaVE?oc=5",
-    "source": "PR Newswire",
-    "published": "2026-09-29T07:00:00+00:00",
+    "title": "Scholastic Q2 EPS jumps 67% to $3.63 as revenue hits $572.9M",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMUJtYzQ4dFdCb1hFMzhlVlFXMy1xWlozWDVVbGRFWEVlZjVnek9iTG1xazhkXy02ejNmaExaY0pNOGZPVGZPaHhLT0dpTEdiSjBWMWIyRzctcENXQkFCMXVkWnFadllOSHFRMEZuS21JSlZSQ1BxRXo3cUJoYW9LVjJR?oc=5",
+    "source": "MLQ.ai",
+    "published": "2026-12-17T21:55:09+00:00",
+    "official": false
+   },
+   {
+    "title": "Scholastic Reports 4% Revenue Growth and 12% Net Income Increase in Q2 FY2027",
+    "link": "https://kalkinemedia.com/us/news/announcements/scholastic-reports-4-revenue-growth-and-12-net-income-increase-in-q2-fy2027",
+    "source": "kalkinemedia.com",
+    "published": "2026-12-17T13:16:00+00:00",
+    "official": false
+   },
+   {
+    "title": "Scholastic names Sasha Quinton as CEO, replacing Peter Warwick",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPejNrekloNEMzb2IzQklnQnNYU2EtOHM2eUp0NDRlUG12b0FsME16d1g5RkhEQ1ZIeFpHdGFGLWVqMFJ1Vms5YVl5Rk0zZmMtaVN2ZFNnT1MwNGc0OERWYmk3Y0JiaVhHQ3JaSVp3akxkbnFrYzhCNHNuSlJ4bGc2a09mM2VscVpWS3NwaFQtMWpCTEJWUEtVaDdia0JfbEQ4TWhZS3VYRkpvcmE3LXdGdWd3NTlpM3BsYlE?oc=5",
+    "source": "Investing.com",
+    "published": "2026-12-17T21:20:21+00:00",
+    "official": false
+   },
+   {
+    "title": "Scholastic Corporation (NASDAQ:SCHL) Shares to Pay Quarterly Dividend of $0.25",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbDd6THpLZGlqUWZINEdkcFYyV3FVVzhLbWFJYTNQTGZJVHIyeFFHbVR5NjljRGYzWU41X3EtS2dvMkpzcEFJcklENHlHUDNXaUY3YjJxUlpxdFY2dHl1djdWdEtiU2o0NkdaakdYaGJGbGVEUnd4c3VtS3ZPbHFGQVdmeEFjMGZEc2Q4Zk5YLVJ4SzY0Q1JWWDBsWEVWZ0NsR21UU2I1MjAyVmU4UlFkaFNNa2JIdnZDeHBvVld1RjFCSTI5WFlNVGRBRHZRdVhFR21Z?oc=5",
+    "source": "MarketBeat",
+    "published": "2026-12-17T14:20:56+00:00",
     "official": false
    }
   ],
   "company": "Scholastic",
   "mode": "results",
-  "analysed_at": "2026-10-13T19:22:39+00:00",
+  "analysed_at": "2026-12-18T00:55:53+00:00",
   "release": {
    "form": "8-K",
-   "filed": "2026-09-24",
-   "accepted": "2026-09-25T00:01:36.000Z",
-   "accession": "0000866729-26-000022",
-   "url": "https://www.sec.gov/Archives/edgar/data/866729/000086672926000022/schl-20260924.htm",
+   "filed": "2026-12-17",
+   "accepted": "2026-12-17T21:07:39.000Z",
+   "accession": "0000866729-26-000029",
+   "url": "https://www.sec.gov/Archives/edgar/data/866729/000086672926000029/schl-20261217.htm",
    "title": "Scholastic 8-K earnings release (Item 2.02)",
-   "index": "https://www.sec.gov/Archives/edgar/data/866729/000086672926000022",
-   "published": "2026-09-24"
+   "index": "https://www.sec.gov/Archives/edgar/data/866729/000086672926000029",
+   "published": "2026-12-17"
   },
-  "release_key": "0000866729-26-000022",
-  "signals_at": "2026-12-17T01:55:24+00:00",
-  "signal_sources": [
-   {
-    "title": "'In the AI Era, Can the College Scholastic Ability Test (CSAT) as It Stands Identify Future Talent?'... Seoul Middle and High School Students Debate the Issue Themselves",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wZGdEQlJuWktUZ3VfVmJOcDZCcmFTZzc4c3p5c2otbF9JaE5tYkkxSzRvZUpTZWFLSkJkaUVhMlBBWkxEc2pnWFFCNGVNdURqNWs5MUdrVTk?oc=5",
-    "source": "파이낸셜뉴스",
-    "published": "2026-12-16T00:32:28+00:00",
-    "official": false
-   },
-   {
-    "title": "Scholastic (SCHL) Q2 Earnings Preview: Is the Dividend Secure?",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVjZNeUQ3TGNUWnhZb05XODViYnlOYjVRczc2Y2Q2eW9ETDdnc0dOb0JmcUQxU3I0VHBaWkVmZlA4eXZhTi1PRllELW5fbUdUYlg2X2huWU5weTRaYmNNU3ZXTVdsRHhMRmhOM1poYVcyMzdxNjRRZnEtYzVTczN6Vjk2LUdxbm1semNhcm1GcV94N2ZQUjZ5UmpGN3BKQQ?oc=5",
-    "source": "GuruFocus",
-    "published": "2026-12-16T23:22:36+00:00",
-    "official": false
-   },
-   {
-    "title": "Scholastic declares $0.25 quarterly dividend for Q3 fiscal 2027",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVGg0aTREUHROSzNxd05ZSC1kVEdhS2MwSHFlNFVTdmIwNHE3TGxoTTRVUnhrS1N0WkZqTkd5clpXMzBfVzFOckdPSFRRWC1zVmkzOFByZlRSb2hFWVZlcU5tUGVFMHYtZDd6NHBsTlk0ck1xN25ydnFGV0R4YmJHTFRaRGV2cndic2VCTEcxVW5yM2FHVmtIUURQYUowWUZ1NWVheDR0VlkxSVRWQlExcHVBcGlEaW5nV3c?oc=5",
-    "source": "Investing.com",
-    "published": "2026-12-16T21:24:51+00:00",
-    "official": false
-   },
-   {
-    "title": "Scholastic Q1FY27 Results: Adj. loss widens to $3.63, shares fall 9.9%",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaXpZbmNxOWpEMlZRMl9XSFE0bUUycDAtVF92MmFpcmUxaEthdGpGMnRkTGphSWNQbHd4Zm8xeF9kZGR1OGwyRGxrM2ZlZWl1UmdJazVyRGJGZFh5YkFIZ3dKVi1hZmVsT3VVb2otc3NZZ0g1dWFQM2hxQnhtd29Fc09fc19LWS1DbUdlLWE2SThSTTktcmVXZ2VDcFN1eVlha1Foc3dRSUtCanRtWFFYLXhnSHpNQQ?oc=5",
-    "source": "scanx.trade",
-    "published": "2026-12-16T15:15:05+00:00",
-    "official": false
-   },
-   {
-    "title": "Scholastic Expands Global Franchise Team",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVEExQlhvUjctMWZmYkQzcm9MNUNGRV9vVUlLU2REWlU2OGNZRjRHb19TR3JwM0dLc2NyQU5MM1I0elBwZkdYNjVJTmZCYzNINXVKY1FDWlRPcmF6X2N2SWNPZmNKWkJ0NDNCWnZNVFQ1Mkl6cEE4NFdIR2NnVUNMZy1UQzJQZW42Q2NLTWhwRWJiOU1RZUVfcFVIZ0V6eTJRTXVSSU1Edk1yOGR3RjZQRW5QOVduMWhqTjBYVUdyT0RFeWo0RGM3eDdIc2pMN0E?oc=5",
-    "source": "Publishers Weekly",
-    "published": "2026-11-23T08:00:00+00:00",
-    "official": false
-   }
-  ]
+  "release_key": "0000866729-26-000029",
+  "signals_at": "2026-12-18T00:55:53+00:00"
  },
  "Pearson": {
   "results_found": true,

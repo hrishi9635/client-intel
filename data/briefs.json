@@ -1210,60 +1210,65 @@
  },
  "Scholastic": {
   "document_type": "Quarterly results",
-  "period": "quarter ended August 31, 2026",
-  "headline": "Scholastic announced the acquisition of Cottage Door Press for $71 Million. Executive Vice President and CFO Haji L. Glover signed on September 24, 2026.",
-  "key_numbers": [],
+  "period": "quarter ended November 30, 2026",
+  "headline": "Scholastic reported Q2 revenue of $572.9M, up 4% year‑over‑year, and EPS of $3.63, a 67% increase. The company named Sasha Quinton as CEO and added Haji L. Glover as CFO.",
+  "key_numbers": [
+   {
+    "label": "Revenue",
+    "value": "$572.9M",
+    "context": "Q2 2026",
+    "src": "official"
+   },
+   {
+    "label": "EPS",
+    "value": "$3.63",
+    "context": "Q2 2026",
+    "src": "official"
+   },
+   {
+    "label": "Revenue growth",
+    "value": "+4%",
+    "context": "Q2 2026",
+    "src": "official"
+   }
+  ],
   "outlook_line": null,
   "segments_basis": null,
   "segments": [],
-  "focus": [
-   {
-    "area": "Acquisition",
-    "plan": "Purchase of Cottage Door Press",
-    "amount": "$71 Million",
-    "timing": null,
-    "tech": false,
-    "src": "news"
-   }
-  ],
+  "focus": [],
   "tech_spend": [],
   "organisation": null,
-  "key_changes": [
-   {
-    "type": "Acquisition",
-    "change": "Cottage Door Press",
-    "detail": "Scholastic will acquire the early‑childhood publisher for $71 Million.",
-    "when": "2026-09-29",
-    "src": "news"
-   }
-  ],
+  "key_changes": [],
   "leadership": [
+   {
+    "person": "Sasha Quinton",
+    "role": "Chief Executive Officer",
+    "change": "Appointed",
+    "when": "December 17, 2026",
+    "src": "news"
+   },
    {
     "person": "Haji L. Glover",
     "role": "Executive Vice President and Chief Financial Officer",
-    "change": "Signing",
-    "when": "September 24, 2026",
+    "change": "Joining",
+    "when": "December 17, 2026",
     "src": "official"
    }
   ],
   "dates": [
    {
-    "date": "2026-09-29",
-    "event": "Acquisition announcement of Cottage Door Press",
-    "src": "official"
-   },
-   {
-    "date": "September 24, 2026",
-    "event": "CFO Haji L. Glover signing",
+    "date": "2026-12-17",
+    "event": "Quarterly results release",
     "src": "official"
    }
   ],
   "summary": {
    "focus": [
-    "Acquire Cottage Door Press for $71 Million."
+    "No specific technology or IT spending disclosed"
    ],
    "changes": [
-    "CFO Haji L. Glover signed on September 24 2026."
+    "Sasha Quinton appointed CEO replacing Peter Warwick",
+    "Haji L. Glover joins as CFO"
    ]
   },
   "unverified_dropped": [],
@@ -1272,12 +1277,12 @@
   "name": "Scholastic",
   "industry": "Publishing & Information",
   "currency": "USD",
-  "release_key": "0000866729-26-000022",
-  "release_date": "2026-09-24",
+  "release_key": "0000866729-26-000029",
+  "release_date": "2026-12-17",
   "documents": [
    {
     "title": "Scholastic 8-K earnings release (Item 2.02)",
-    "url": "https://www.sec.gov/Archives/edgar/data/866729/000086672926000022/schl-20260924.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/866729/000086672926000029/schl-20261217.htm",
     "official": true,
     "kind": "release",
     "site": false,
@@ -1286,7 +1291,7 @@
   ],
   "news_used": true,
   "chunks_read": 1,
-  "written_at": "2026-10-26T14:05:14+00:00"
+  "written_at": "2026-12-18T00:56:44+00:00"
  },
  "Pearson": {
   "document_type": "Trading update",
