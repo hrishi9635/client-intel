@@ -820,8 +820,9 @@ Scholastic,SCHL,2026-05-31,Q2 2026,3,revenue,476.1,USD,SEC XBRL 10-K (full year 
 Scholastic,,2026-08-31,Q3 2026,3,net_income,-71.2,USD,SEC XBRL 10-Q
 Scholastic,,2026-08-31,Q3 2026,3,operating_income,-92.2,USD,SEC XBRL 10-Q
 Scholastic,,2026-08-31,Q3 2026,3,revenue,216.8,USD,SEC XBRL 10-Q
-Scholastic,,2026-11-30,Q4 2026,3,net_income,62.7,USD,"Official release (8-K, read by the agent)"
-Scholastic,,2026-11-30,Q4 2026,3,revenue,572.9,USD,"Official release (8-K, read by the agent)"
+Scholastic,,2026-11-30,Q4 2026,3,net_income,62.7,USD,SEC XBRL 10-Q
+Scholastic,,2026-11-30,Q4 2026,3,operating_income,85.5,USD,SEC XBRL 10-Q
+Scholastic,,2026-11-30,Q4 2026,3,revenue,572.9,USD,SEC XBRL 10-Q
 Versant,VSNT,2025-03-31,Q1 2025,3,net_income,367.0,USD,SEC XBRL 10-Q
 Versant,VSNT,2025-03-31,Q1 2025,3,operating_income,499.0,USD,SEC XBRL 10-Q
 Versant,VSNT,2025-03-31,Q1 2025,3,revenue,1706.0,USD,SEC XBRL 10-Q
