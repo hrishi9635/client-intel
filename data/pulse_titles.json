@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T11:38:25+00:00",
+ "updated": "2026-12-19T11:00:19+00:00",
  "titles": [
   {
    "key": "movie-1003596",
@@ -14,14 +14,14 @@
     "Kevin Feige Productions",
     "AGBO"
    ],
-   "release_date": "2026-12-16",
+   "release_date": "2026-12-15",
    "first_air_date": null,
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
    "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-   "popularity": 1623.6,
-   "tmdb_vote": 6.754,
-   "tmdb_votes": 416,
+   "popularity": 1742.7,
+   "tmdb_vote": 6.729,
+   "tmdb_votes": 568,
    "imdb_id": "tt21357150",
    "tmdb_url": "https://www.themoviedb.org/movie/1003596",
    "tmdb_reviews": [
@@ -42,6 +42,12 @@
      "rating": 9.0,
      "text": "This two and a half hour superhero epic takes a remarkably bold, unexpected leap that completely resets the direction of the entire franchise. Rather than playing it safe with a predictable retread of past victories, the story pivots into startling narrative territory filled with genuine surprises, weaving the clash of universes and the threat of Doctor Doom into a darker, more unpredictable chapter that feels genuinely fresh and consequential. Chris Evans is simply stunning as Steve Rogers, bri",
      "url": "https://www.themoviedb.org/review/6b2474d63797d2d8f624560a"
+    },
+    {
+     "author": "exelleromt666666732",
+     "rating": null,
+     "text": "The movie is incredible. The visuals, sound effects, story, characters and the acting in general is extraordinary. Doom was well portrayed throughout the movie on how he's the grand mastermind of all of the pain and annihilation and destruction, all of that. Each character had their own screen time, they were all well scripted and well interactive. This movie has nearly shed tears in my eyes. Absolutely a 10/10.",
+     "url": "https://www.themoviedb.org/review/6b24b458450883b8d60cd83f"
     }
    ],
    "imdb_rating": null,
@@ -51,35 +57,21 @@
    "box_office_usd": null,
    "trade": [
     {
-     "title": "‘Avengers: Doomsday’ Conquers All-Time Preview Record With $72M+ U.S.; ‘Dune 3’ Rises To $19M+ – Box Office Update",
-     "link": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/",
-     "source": "Deadline",
-     "published": "2026-12-18",
-     "snippet": "EXCLUSIVE: Disney/Marvel Studio’s Avengers: Doomsday has broken its first major domestic record at the box office according to sources with the Russo Brothers directed movie counting the best preview night ever with $72M+. While Sony/Marvel Studio’s Spider-Man: Brand New Day set the previous record high with previews this past summer with $72M, we’re told that […]"
-    },
-    {
-     "title": "‘Avengers: Doomsday’ Russos On Robert Downey Jr.’s “Fine Line” Portrayal As Hero & Villain; Also Who’s More Evil: Thanos Or Doom?",
-     "link": "https://deadline.com/2026/12/avengers-doomsday-russo-brothers-interview-1237253814/",
-     "source": "Deadline",
-     "published": "2026-12-18",
-     "snippet": "Many have marveled over James Cameron’s distinction as the director of three of the top ten highest grossing movies of all-time. However, this season, Joe and Anthony Russo are poised to match that record as Avengers: Doomsday is bound to rack up record amounts of cash; the global opening this weekend pegged between a $950M-$980M […]"
-    },
-    {
-     "title": "‘Avengers: Doomsday’ Cast: All the Deaths and Who Survives for ‘Secret Wars’",
-     "link": "https://variety.com/lists/avengers-doomsday-cast-deaths-thor-ant-man/",
+     "title": "Samuel L. Jackson Grills Marvel After Nick Fury Misses Out on ‘Avengers: Doomsday,’ ‘Endgame’ and More: ‘How the F— Did I Miss That?’",
+     "link": "https://variety.com/2026/film/news/samuel-l-jackson-marvel-avengers-doomsday-endgame-missing-nick-fury-1236979425/",
      "source": "Variety",
      "published": "2026-12-18",
-     "snippet": "SPOILER ALERT: This article contains major spoilers for “Avengers: Doomsday,” now playing in theaters. “Avengers: Doomsday” raises the death tolls significantly from “Infinity War” and “Endgame.” As always, death isn’t permanent in the MCU, but some of these fatalities in “Doomsday” sure look hard to recover from. “Infinity War” killed off Paul Bettany’s Vision (who […]"
+     "snippet": "Samuel L. Jackson gave rise to the birth of the Avengers on the big screen when he made his Marvel debut as S.H.I.E.L.D. director Nick Fury in the credits scene of 2008’s “Iron Man,” where his character approaches Robert Downey Jr.’s Tony Stark to discuss the “Avengers Initiative.” But for as pivotal of a role […]"
     },
     {
-     "title": "How Many Post-Credit Scenes Does ‘Avengers: Doomsday’ Have?",
-     "link": "https://deadline.com/2026/12/avengers-doomsday-post-credit-scene-explained-savage-land-1237252656/",
-     "source": "Deadline",
+     "title": "Box Office: ‘Avengers: Doomsday’ Earns Record-Breaking $75 Million in Previews",
+     "link": "https://www.indiewire.com/news/box-office/box-office-avengers-doomsday-record-breaking-75-million-in-previews-dune-3-1235238067/",
+     "source": "IndieWire",
      "published": "2026-12-18",
-     "snippet": "SPOILER ALERT: This post spoils the ending and post-credit scenes for Avengers: Doomsday. The day of Doom is close at hand, and, in typical Marvel movie fashion, the film has a surprising end tag moment, a sentimental mid-credit scene and a post-credit clip. Fans are in store for the potentially strongest shocker moment when the […]"
+     "snippet": "\"Dune: Part Three\" grosses $20 million in previews and early screenings as cinemas brace for a busy weekend."
     }
    ],
-   "input_hash": "5972476abecd",
+   "input_hash": "eb2db8123366",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
@@ -125,7 +117,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/ixcfyK7it6FjRM36Te4OdblAq4X.jpg",
    "overview": "The World's Fakest News Team tackle the biggest stories in news, politics and pop culture.",
-   "popularity": 426.3,
+   "popularity": 421.8,
    "tmdb_vote": 6.436,
    "tmdb_votes": 692,
    "imdb_id": "tt0115147",
@@ -159,9 +151,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
    "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to",
-   "popularity": 417.5,
-   "tmdb_vote": 8.0,
-   "tmdb_votes": 11257,
+   "popularity": 393.4,
+   "tmdb_vote": 8.03,
+   "tmdb_votes": 11260,
    "imdb_id": "tt0096697",
    "tmdb_url": "https://www.themoviedb.org/tv/456",
    "tmdb_reviews": [
@@ -196,7 +188,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "65e1a68d5783",
+   "input_hash": "cd4512497bc3",
    "ai": {
     "key": null,
     "audience_sentiment": "Positive",
@@ -241,9 +233,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/y4fGncqELtnvRQuwSpuH8LncZqU.jpg",
    "overview": "From murder and espionage to terrorism and stolen submarines, a team of special agents investigates any crime that has any connection to Navy and Marine Corps personnel, regardless of rank or position.",
-   "popularity": 333.2,
-   "tmdb_vote": 7.601,
-   "tmdb_votes": 2643,
+   "popularity": 310.5,
+   "tmdb_vote": 7.597,
+   "tmdb_votes": 2645,
    "imdb_id": "tt0364845",
    "tmdb_url": "https://www.themoviedb.org/tv/4614",
    "tmdb_reviews": [
@@ -260,7 +252,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "b6cc3bbe615d",
+   "input_hash": "95e9bdb1e7c2",
    "ai": {
     "key": null,
     "audience_sentiment": "Negative",
@@ -302,7 +294,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/fstEe6RsyNyPUnMwNcL20iNl0nE.jpg",
    "overview": "A regularly scheduled, live, year-round program featuring some of the biggest WWE Superstars.",
-   "popularity": 289.1,
+   "popularity": 282.7,
    "tmdb_vote": 6.7,
    "tmdb_votes": 394,
    "imdb_id": "tt0185103",
@@ -336,7 +328,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/gO8Fo47KV1opiutRDdBS5jclTQB.jpg",
    "overview": "Follows the personal and professional lives of a group of doctors at Seattle's Grey Sloan Memorial Hospital.",
-   "popularity": 264.7,
+   "popularity": 258.3,
    "tmdb_vote": 8.196,
    "tmdb_votes": 11171,
    "imdb_id": "tt0413573",
@@ -408,9 +400,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
    "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to",
-   "popularity": 227.7,
-   "tmdb_vote": 8.414,
-   "tmdb_votes": 7663,
+   "popularity": 236.6,
+   "tmdb_vote": 8.4,
+   "tmdb_votes": 7689,
    "imdb_id": "tt22084616",
    "tmdb_url": "https://www.themoviedb.org/movie/969681",
    "tmdb_reviews": [
@@ -445,7 +437,7 @@
    "metascore": 66.0,
    "box_office_usd": 954994964.0,
    "trade": [],
-   "input_hash": "f6b75123b2a2",
+   "input_hash": "6644d9d81df2",
    "ai": {
     "key": null,
     "audience_sentiment": "Positive",
@@ -491,7 +483,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
    "overview": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
-   "popularity": 220.0,
+   "popularity": 227.1,
    "tmdb_vote": 8.4,
    "tmdb_votes": 2388,
    "imdb_id": "tt11691774",
@@ -549,6 +541,83 @@
    }
   },
   {
+   "key": "tv-153312",
+   "kind": "tv",
+   "tmdb_id": 153312,
+   "title": "Tulsa King",
+   "studio": "Paramount+ originals",
+   "parent": "WBD / Skydance",
+   "group": "Tracked companies",
+   "companies": [
+    "Paramount+",
+    "101 Studios",
+    "MTV Entertainment Studios",
+    "Bosque Ranch Productions",
+    "Balboa Productions"
+   ],
+   "release_date": "2026-12-18",
+   "first_air_date": "2022-11-13",
+   "upcoming": false,
+   "poster": "https://image.tmdb.org/t/p/w342/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
+   "overview": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
+   "popularity": 210.9,
+   "tmdb_vote": 8.317,
+   "tmdb_votes": 3025,
+   "imdb_id": "tt16358384",
+   "tmdb_url": "https://www.themoviedb.org/tv/153312",
+   "tmdb_reviews": [
+    {
+     "author": "MovieGuys",
+     "rating": 6.0,
+     "text": "I have to confess I stumbled across this, quite by chance. I don't watch a lot of US entertainment these days. I did however, grow up watching my share of Stallone action films, so a dash of nostalgia and curiosity, drew me in. There's nothing terribly original by now about the plot of Tulsa King. Its Mafia style antics are noting new. I think it was a smart move, playing this as a dark comedy. It fits the well worn character, Stallone, inhabits. That said, I guess the key question is, is it ent",
+     "url": "https://www.themoviedb.org/review/6372afbbed2ac2009b9f60e9"
+    },
+    {
+     "author": "Emily",
+     "rating": 9.0,
+     "text": "It's not Shakespeare but it's a fun show to watch after you get home from work or school. Plus it's nice to see a show that is set somewhere other then usual: NYC or LA. I really liked it and I'm looking forward to next season.",
+     "url": "https://www.themoviedb.org/review/68b792df55ff55b5e58cd610"
+    },
+    {
+     "author": "Marco-Hugo Landeta Vacas",
+     "rating": 8.0,
+     "text": "(CASTELLANO) Tulsa King me ha encantado. No será la serie más profunda, más innovadora ni más perfecta del mundo, pero tiene algo que muchas otras no tienen: carisma, ritmo y una forma muy consciente de divertirse con su propio planteamiento. Y eso, en un panorama lleno de series que van de importantísimas sin serlo tanto, se agradece muchísimo. Aquí se nota desde el principio que la serie sabe muy bien lo que quiere ser y no pierde el tiempo fingiendo otra cosa. Gran parte de su encanto está en",
+     "url": "https://www.themoviedb.org/review/69cc6a6d0626634fe4c9d34d"
+    }
+   ],
+   "imdb_rating": 7.9,
+   "imdb_votes": 121614.0,
+   "rt": null,
+   "metascore": null,
+   "box_office_usd": null,
+   "trade": [],
+   "input_hash": "a32fe9f33d3e",
+   "ai": {
+    "key": null,
+    "audience_sentiment": "Mixed",
+    "audience_score": 60,
+    "critics_vs_audience": "Unclear",
+    "gap_note": null,
+    "praises": [
+     "nostalgic action vibe",
+     "fun after work",
+     "charisma and rhythm"
+    ],
+    "complaints": [
+     "not original plot",
+     "lacks depth",
+     "not groundbreaking"
+    ],
+    "buzz": "Medium",
+    "box_office_verdict": "not stated",
+    "summary": "Viewers find it enjoyable but note a lack of originality and depth.",
+    "unverified_dropped": [
+     "key"
+    ],
+    "analysed_at": "2026-12-17T11:56:01+00:00"
+   }
+  },
+  {
    "key": "tv-502",
    "kind": "tv",
    "tmdb_id": 502,
@@ -568,7 +637,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/14k9BfZ2p4rQBMeJ5crKTfUZVwD.jpg",
    "overview": "On a special inner city street, the inhabitants—human and muppet—teach preschoolers basic educational and social concepts using comedy, cartoons, games, and songs.",
-   "popularity": 219.7,
+   "popularity": 205.4,
    "tmdb_vote": 7.2,
    "tmdb_votes": 307,
    "imdb_id": "tt0063951",
@@ -595,13 +664,13 @@
     "Barwall Productions",
     "Lincoln Square Productions"
    ],
-   "release_date": "2026-11-25",
+   "release_date": "2026-12-17",
    "first_air_date": "1997-08-11",
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/pEUNIxCMh2jFjUj7u09f4O5CcR4.jpg",
    "overview": "ABC Daytime's morning chatfest, currently featuring Whoopi Goldberg, Joy Behar, Sunny Hostin, Sara Haines, Alyssa Farah Griffin, and Ana Navarro discussing the most exciting events of the day. Hot topics in the news, the best experts in their field, celebrity interviews and general entertainment are",
-   "popularity": 204.8,
-   "tmdb_vote": 4.275,
+   "popularity": 200.6,
+   "tmdb_vote": 4.3,
    "tmdb_votes": 120,
    "imdb_id": "tt0123366",
    "tmdb_url": "https://www.themoviedb.org/tv/2221",
@@ -618,16 +687,8 @@
    "rt": null,
    "metascore": null,
    "box_office_usd": null,
-   "trade": [
-    {
-     "title": "Joy Behar Taking A Step Back From ‘The View’ Amid Shoulder Recovery: “I’ll Be Here Once In A While, But Not Every Day”",
-     "link": "https://deadline.com/2026/12/joy-behar-step-back-the-view-shoulder-recovery-1237253813/",
-     "source": "Deadline",
-     "published": "2026-12-18",
-     "snippet": "Joy Behar returned to The View on Thursday after missing a couple of days and announced she would step back from co-hosting. The ABC daytime talk show host is still recovering from a shoulder injury she sustained in September. “You know that I took a fall in this building and I went down hard, baby, […]"
-    }
-   ],
-   "input_hash": "aaa05807d9e1",
+   "trade": [],
+   "input_hash": "410dab0b9bf6",
    "ai": {
     "key": null,
     "audience_sentiment": "Negative",
@@ -669,9 +730,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/70kTz0OmjjZe7zHvIDrq2iKW7PJ.jpg",
    "overview": "Starting over isn't easy, especially for small-town guy John Nolan who, after a life-altering incident, is pursuing his dream of being an LAPD officer. As the force's oldest rookie, he's met with skepticism from some higher-ups who see him as just a walking midlife crisis.",
-   "popularity": 202.0,
-   "tmdb_vote": 8.5,
-   "tmdb_votes": 3678,
+   "popularity": 192.6,
+   "tmdb_vote": 8.529,
+   "tmdb_votes": 3680,
    "imdb_id": "tt7587890",
    "tmdb_url": "https://www.themoviedb.org/tv/79744",
    "tmdb_reviews": [
@@ -706,7 +767,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "6cdddab09cae",
+   "input_hash": "b7ef8eb1675b",
    "ai": {
     "key": null,
     "audience_sentiment": "Positive",
@@ -722,91 +783,6 @@
     "buzz": "High",
     "box_office_verdict": "not stated",
     "summary": "Enthusiastic audience praise for its humor, characters and entertaining procedural style.",
-    "unverified_dropped": [
-     "key"
-    ],
-    "analysed_at": "2026-12-17T11:56:01+00:00"
-   }
-  },
-  {
-   "key": "tv-153312",
-   "kind": "tv",
-   "tmdb_id": 153312,
-   "title": "Tulsa King",
-   "studio": "Paramount+ originals",
-   "parent": "WBD / Skydance",
-   "group": "Tracked companies",
-   "companies": [
-    "Paramount+",
-    "101 Studios",
-    "MTV Entertainment Studios",
-    "Bosque Ranch Productions",
-    "Balboa Productions"
-   ],
-   "release_date": "2026-12-11",
-   "first_air_date": "2022-11-13",
-   "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
-   "overview": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
-   "popularity": 186.3,
-   "tmdb_vote": 8.318,
-   "tmdb_votes": 3019,
-   "imdb_id": "tt16358384",
-   "tmdb_url": "https://www.themoviedb.org/tv/153312",
-   "tmdb_reviews": [
-    {
-     "author": "MovieGuys",
-     "rating": 6.0,
-     "text": "I have to confess I stumbled across this, quite by chance. I don't watch a lot of US entertainment these days. I did however, grow up watching my share of Stallone action films, so a dash of nostalgia and curiosity, drew me in. There's nothing terribly original by now about the plot of Tulsa King. Its Mafia style antics are noting new. I think it was a smart move, playing this as a dark comedy. It fits the well worn character, Stallone, inhabits. That said, I guess the key question is, is it ent",
-     "url": "https://www.themoviedb.org/review/6372afbbed2ac2009b9f60e9"
-    },
-    {
-     "author": "Emily",
-     "rating": 9.0,
-     "text": "It's not Shakespeare but it's a fun show to watch after you get home from work or school. Plus it's nice to see a show that is set somewhere other then usual: NYC or LA. I really liked it and I'm looking forward to next season.",
-     "url": "https://www.themoviedb.org/review/68b792df55ff55b5e58cd610"
-    },
-    {
-     "author": "Marco-Hugo Landeta Vacas",
-     "rating": 8.0,
-     "text": "(CASTELLANO) Tulsa King me ha encantado. No será la serie más profunda, más innovadora ni más perfecta del mundo, pero tiene algo que muchas otras no tienen: carisma, ritmo y una forma muy consciente de divertirse con su propio planteamiento. Y eso, en un panorama lleno de series que van de importantísimas sin serlo tanto, se agradece muchísimo. Aquí se nota desde el principio que la serie sabe muy bien lo que quiere ser y no pierde el tiempo fingiendo otra cosa. Gran parte de su encanto está en",
-     "url": "https://www.themoviedb.org/review/69cc6a6d0626634fe4c9d34d"
-    }
-   ],
-   "imdb_rating": 7.9,
-   "imdb_votes": 121614.0,
-   "rt": null,
-   "metascore": null,
-   "box_office_usd": null,
-   "trade": [
-    {
-     "title": "Where to Watch ‘Frisco King,’ Taylor Sheridan’s ‘Tulsa King’ Spinoff Starring Samuel L. Jackson",
-     "link": "https://www.hollywoodreporter.com/tv/tv-news/where-to-watch-frisco-king-season-1-tulsa-king-spinoff-free-1236779736/",
-     "source": "The Hollywood Reporter",
-     "published": "2026-12-18",
-     "snippet": "Executive producer Sylvester Stallone also reprises his role as Dwight Manfredi."
-    }
-   ],
-   "input_hash": "482c735d948b",
-   "ai": {
-    "key": null,
-    "audience_sentiment": "Mixed",
-    "audience_score": 60,
-    "critics_vs_audience": "Unclear",
-    "gap_note": null,
-    "praises": [
-     "nostalgic action vibe",
-     "fun after work",
-     "charisma and rhythm"
-    ],
-    "complaints": [
-     "not original plot",
-     "lacks depth",
-     "not groundbreaking"
-    ],
-    "buzz": "Medium",
-    "box_office_verdict": "not stated",
-    "summary": "Viewers find it enjoyable but note a lack of originality and depth.",
     "unverified_dropped": [
      "key"
     ],
@@ -831,7 +807,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/onSD9UXfJwrMXWhq7UY7hGF2S1h.jpg",
    "overview": "Bravo network executive Andy Cohen discusses pop culture topics with celebrities and reality show personalities.",
-   "popularity": 601.3,
+   "popularity": 600.7,
    "tmdb_vote": 4.886,
    "tmdb_votes": 105,
    "imdb_id": "tt2057880",
@@ -864,9 +840,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/1N4o5PmmqhlVDrcdJ2RlCFWbLGX.jpg",
    "overview": "After Jay Leno's second retirement from the program, Jimmy Fallon stepped in as his permanent replacement. After 42 years in Los Angeles the program was brought back to New York.",
-   "popularity": 447.1,
-   "tmdb_vote": 5.767,
-   "tmdb_votes": 414,
+   "popularity": 441.2,
+   "tmdb_vote": 5.755,
+   "tmdb_votes": 415,
    "imdb_id": "tt3444938",
    "tmdb_url": "https://www.themoviedb.org/tv/59941",
    "tmdb_reviews": [
@@ -883,7 +859,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "acc3276cc5f1",
+   "input_hash": "08486b4e5f4b",
    "ai": {
     "key": null,
     "audience_sentiment": "Negative",
@@ -925,9 +901,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg",
    "overview": "In the criminal justice system, sexually-based offenses are considered especially heinous. In New York City, the dedicated detectives who investigate these vicious felonies are members of an elite squad known as the Special Victims Unit. These are their stories.",
-   "popularity": 405.1,
-   "tmdb_vote": 7.961,
-   "tmdb_votes": 4450,
+   "popularity": 414.4,
+   "tmdb_vote": 7.96,
+   "tmdb_votes": 4451,
    "imdb_id": "tt0203259",
    "tmdb_url": "https://www.themoviedb.org/tv/2734",
    "tmdb_reviews": [
@@ -950,7 +926,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "63d7569dc500",
+   "input_hash": "6a44bcd493e5",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
@@ -988,11 +964,11 @@
    "release_date": "2026-12-15",
    "first_air_date": null,
    "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/glt0v4I89rMWstDNCaFXc5SNyO1.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
    "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of hi",
-   "popularity": 384.8,
-   "tmdb_vote": 7.244,
-   "tmdb_votes": 221,
+   "popularity": 406.9,
+   "tmdb_vote": 7.316,
+   "tmdb_votes": 297,
    "imdb_id": "tt31378509",
    "tmdb_url": "https://www.themoviedb.org/movie/1170608",
    "tmdb_reviews": [
@@ -1014,8 +990,30 @@
    "rt": null,
    "metascore": null,
    "box_office_usd": null,
-   "trade": [],
-   "input_hash": "91c6de2e9cbb",
+   "trade": [
+    {
+     "title": "‘Dune: Part Three’ China Premiere With Denis Villeneuve Canceled",
+     "link": "https://variety.com/2026/film/news/dune-part-three-china-premiere-denis-villeneuve-canceled-1236979734/",
+     "source": "Variety",
+     "published": "2026-12-19",
+     "snippet": "The China premiere of “Dune: Part Three,” which director Denis Villeneuve had been set to attend in Beijing on Dec. 21–22, has been canceled, a day after advance screenings were pulled across the country amid a row over costume designer Jacqueline West’s Dalai Lama remarks. The film’s official Weibo account announced the cancellation of the […]"
+    },
+    {
+     "title": "‘Dune: Part Three’ China Advance Screenings Canceled Amid Dalai Lama Controversy",
+     "link": "https://variety.com/2026/film/news/dune-part-three-china-previews-canceled-dalai-lama-row-1236978753/",
+     "source": "Variety",
+     "published": "2026-12-19",
+     "snippet": "China’s film regulator has halted all promotion for “Dune: Part Three,” according to an industry source, after weekend advance screenings were canceled amid online speculation linking the move to costume designer Jacqueline West’s remarks that star Timothee Chalamet’s look in the film drew on the Dalai Lama. The first round of previews had been scheduled […]"
+    },
+    {
+     "title": "How Editor Joe Walker Wrangled the Massive ‘Dune: Part Three’ Into Submission",
+     "link": "https://www.indiewire.com/awards/consider-this/dune-part-three-editor-joe-walker-1235238145/",
+     "source": "IndieWire",
+     "published": "2026-12-18",
+     "snippet": "The \"Dune\" Oscar winner, who works at home, waited for increasingly detailed versions of shots to arrive on his computer."
+    }
+   ],
+   "input_hash": "f093ccd7869c",
    "ai": {
     "key": null,
     "audience_sentiment": "Positive",
@@ -1057,7 +1055,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/hmd2tEtjolLWpNLCTvXS2PO5VCi.jpg",
    "overview": "In cases ripped from the headlines, police investigate serious and often deadly crimes, weighing the evidence and questioning the suspects until someone is taken into custody. The district attorney's office then builds a case to convict the perpetrator by proving the person guilty beyond a reasonabl",
-   "popularity": 353.4,
+   "popularity": 328.7,
    "tmdb_vote": 7.277,
    "tmdb_votes": 752,
    "imdb_id": "tt0098844",
@@ -1104,9 +1102,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/5x1HXqYqPyYw7oc7Isu1lvVmwRP.jpg",
    "overview": "The residents of Coronation Street are ordinary, working-class people, and the show follows them through regular social and family interactions at home, in the workplace, and in their local pub, the Rovers Return Inn. Britain's longest-running soap.",
-   "popularity": 329.6,
-   "tmdb_vote": 5.268,
-   "tmdb_votes": 123,
+   "popularity": 327.9,
+   "tmdb_vote": 5.25,
+   "tmdb_votes": 124,
    "imdb_id": "tt0053494",
    "tmdb_url": "https://www.themoviedb.org/tv/291",
    "tmdb_reviews": [
@@ -1123,7 +1121,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "2c9b7d6e1af6",
+   "input_hash": "9de18da2c12e",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
@@ -1168,9 +1166,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/hZYQjSo7mHZ06w52mzfN8izFTwZ.jpg",
    "overview": "Seth Meyers, who is \"Saturday Night Live's\" longest serving anchor on the show's wildly popular \"Weekend Update,\" takes over as host of NBC's \"Late Night\" — home to A-list celebrity guests, memorable comedy and the best in musical talent. As the Emmy Award-winning head writer for \"SNL,\" Meyers has e",
-   "popularity": 329.4,
-   "tmdb_vote": 5.103,
-   "tmdb_votes": 145,
+   "popularity": 325.3,
+   "tmdb_vote": 5.075,
+   "tmdb_votes": 146,
    "imdb_id": "tt3513388",
    "tmdb_url": "https://www.themoviedb.org/tv/61818",
    "tmdb_reviews": [
@@ -1187,7 +1185,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "bd94d61840c9",
+   "input_hash": "b50a9fcc62c0",
    "ai": {
     "key": null,
     "audience_sentiment": "Negative",
@@ -1226,7 +1224,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/ETFWCToRFx45vNAsNexh31ufSE.jpg",
    "overview": "The everyday lives of working-class residents of Albert Square, a traditional Victorian square of terrace houses surrounding a park in the East End of London's Walford borough.",
-   "popularity": 267.9,
+   "popularity": 270.3,
    "tmdb_vote": 4.377,
    "tmdb_votes": 236,
    "imdb_id": "tt0088512",
@@ -1293,7 +1291,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/11rWvQOEZBouD7wet0sWHwu7NDs.jpg",
    "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
-   "popularity": 215.6,
+   "popularity": 211.3,
    "tmdb_vote": 6.922,
    "tmdb_votes": 172,
    "imdb_id": "tt0159881",
@@ -1325,7 +1323,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/tVFCu0jE9m5QHmHM4rzEFGs1kUI.jpg",
    "overview": "BBC's football highlights and analysis.\n\n\"The longest-running football television programme in the world\" as recognised by Guinness World Records in 2015.",
-   "popularity": 176.7,
+   "popularity": 176.6,
    "tmdb_vote": 7.667,
    "tmdb_votes": 54,
    "imdb_id": "tt0135733",
@@ -1355,9 +1353,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
    "overview": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
-   "popularity": 165.6,
-   "tmdb_vote": 7.931,
-   "tmdb_votes": 180,
+   "popularity": 168.9,
+   "tmdb_vote": 7.941,
+   "tmdb_votes": 202,
    "imdb_id": "tt38973703",
    "tmdb_url": "https://www.themoviedb.org/movie/1623160",
    "tmdb_reviews": [],
@@ -1367,7 +1365,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "d5f6d237c65e"
+   "input_hash": "097ae0c40317"
   },
   {
    "key": "movie-1260649",
@@ -1387,16 +1385,16 @@
    "release_date": "2026-12-23",
    "first_air_date": null,
    "upcoming": true,
-   "poster": "https://image.tmdb.org/t/p/w342/eo1lbyYVkOcgAf3AsgKcLb5hOS1.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
    "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
-   "popularity": 36.4,
-   "tmdb_vote": 6.0,
-   "tmdb_votes": 1,
+   "popularity": 39.2,
+   "tmdb_vote": 8.0,
+   "tmdb_votes": 2,
    "imdb_id": "tt26735127",
    "tmdb_url": "https://www.themoviedb.org/movie/1260649",
    "tmdb_reviews": [],
    "trade": [],
-   "input_hash": "6719a029a62d",
+   "input_hash": "1079d86cd083",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
