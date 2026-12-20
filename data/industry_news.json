@@ -3,11 +3,11 @@
   "Education": {
    "area": "Education",
    "mood": "Mixed",
-   "mood_reason": "Enrollment declines and financial strain clash with rapid AI program expansion, creating a mixed outlook for the sector",
+   "mood_reason": "Enrollment trends are diverging while AI adoption sparks both opportunity and concern",
    "themes": [
     "AI",
     "Enrolment",
-    "Funding",
+    "Regulation",
     "Technology",
     "Policy"
    ],
@@ -17,7 +17,7 @@
      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8tdi15bnFRUTZybzdwaTdrclZQSEJxQmJNN0EtekZNYm9KaC11UVdDUWRETEVKYmdtakRNY3pnM3Vzb09hUUZLcmJFRXdud01qWGY4akVqd3ZPcE51Y1NHZlIwMnJwb0hHRWNKZ3pKal9sMEwyVmpwd0YzTQ?oc=5",
      "source": "EdTech Innovation Hub",
      "published": "2026-12-16",
-     "why": "NYU launches an AI‑focused master’s to test learning‑tool efficacy, signaling deeper EdTech integration",
+     "why": "NYU launches an AI‑focused master’s to test learning‑tool effectiveness, signaling market demand for AI‑driven curricula",
      "mentions": [
       "NYU"
      ]
@@ -27,17 +27,33 @@
      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdnE0RWRkSGktbXdqVzlpVGNrSnVVY09aTkUtZnlPczQtQm1JVGJtTWZxNG9PRFZ5SVpGSVI0cU1GN0ZLa0trcWtvSm9lNV9yN05ObzRweU8wazZlZEk2M3hFdV9Qd2ZQeE1NWkxaT0pnSGRsZnM4eFNYdjJHc05sVlF5QVVrQzNrQ1JxdWI5Vmh2UjcyYlUySjJVWHZvaWstZm9HQVBqT2NKNEs5aFVjbENVNlhZZXJMZW9Ra19hd2o5X1IwSGsw?oc=5",
      "source": "Milwaukee Journal Sentinel",
      "published": "2026-12-10",
-     "why": "Wisconsin makes SAT/ACT optional, reflecting a shift away from standardized testing",
+     "why": "Wisconsin makes SAT/ACT optional, highlighting a shift away from standardized testing in admissions",
      "mentions": [
       "ACT"
      ]
+    },
+    {
+     "title": "UK Universities Record 12 Percent Drop in International Enrollments",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA5a2ZLUTJwMHh0T1hpZS1sVnRyMG1vTEFMNUdMMHliXzlDYzZpbjdxRlFWclZfUU50MFd3TEhULWtQN3VmZ3VRLUtmMV85Qm9PQTVZeExoVG5fNHhjNlNNLW5WQkNrNThOTXc?oc=5",
+     "source": "cwibc.co.id",
+     "published": "2026-12-20",
+     "why": "UK universities see a 12% drop in international students, underscoring enrollment pressures in mature markets",
+     "mentions": []
+    },
+    {
+     "title": "Controversial decision by a Sydney university to allow AI in all marking",
+     "link": "https://www.smh.com.au/national/controversial-decision-by-a-sydney-university-to-allow-ai-in-all-marking-20261220-p61byi.html",
+     "source": "smh.com.au",
+     "published": "2026-12-19",
+     "why": "A Sydney university permits AI for all marking, illustrating growing institutional debate over AI governance",
+     "mentions": []
     },
     {
      "title": "Schools That Invest in AI Tools for Teachers See Gains in Student Achievement",
      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUWdhVzh4QVNLUmNhODlYWlg5ZHp2b1h6QjcxVERmdlpkTi0wdWNwb2t2QnZzX19fQkFBRnc5QURHZFphSzY3N0FfZzZFVXBqY3cwSjNoZ0hVU3Z2UUoyejRWbVBZVEIteC0wOVFmRGtjdGhnSTIxb3RSSTZrYWVjMnY3SnlnY3pQMkd0ZnZfRVpPTkRnS2loSU45ZE5tblpRY2JBTC1TWS05R2pqejl3Rlo0LTl0anZleWVWclhQZFEzeE9CbFE?oc=5",
      "source": "Governing",
      "published": "2026-12-18",
-     "why": "Schools that adopt AI tools report higher student achievement, proving technology’s impact on outcomes",
+     "why": "Schools investing in AI tools report higher student achievement, showing measurable benefits of AI in teaching",
      "mentions": []
     },
     {
@@ -45,49 +61,43 @@
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb0RtdTlraElBeGstWGJaa01vaXBtakhGMHJSb3ZFRHJ0XzBOcDNMNDA3RmM0aDdrUXdSenY1ZURaUC12Sm9hdlZJZHhUak5yWlVrTTUxbzhSTUk2Tm1JQjQzVkhDakZ3Mk5RMFVMenRET1h5NzJaekpsbDVpWk1zYWhXS2JJZ1hEV012MVJ6OWFFMk9RN2JEX3F1V2t1SEpZcDhLTGViaTAzN1MxVG5uMA?oc=5",
      "source": "The Washington Post",
      "published": "2026-12-18",
-     "why": "Major universities face financial stress as enrollment drops and costs rise, highlighting sustainability challenges",
+     "why": "Major colleges face financial strain as enrollment falls and costs rise, raising concerns about sustainability",
      "mentions": []
     },
     {
-     "title": "Clemson University to Launch AI Bachelor’s, Master’s and Doctoral Degrees in 2027",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZ0xIQTh3YzhtOWJzb2wxX1lyRHhTLXdTdkZEYktESmNPd0piV2xHWUJPcWt2SVVrUTUxNEtuQ1Jka1lkQnlOSmJJbHZTYWhwaTNMZEtPUXlPZ1g4SmdqU0J3SWdmMXpxZEFXVGdCWkg5VllOenZZZ1pQZTk4d1lSZHBUU21GOGZOYVE1T0tnMDdvVGtfSEhoODRhWkRVY3Q2TWJySVI5NVJKZFRtV3k0VnB3SEdCX1k0QXVwSFBOU1hmUDRuZnpKUA?oc=5",
-     "source": "University Herald",
+     "title": "University to launch bachelor’s degrees in AI in business and computer science with a cybersecurity emphasis",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdGdmd3YzRmpPWEhkTTRUT2lxWVJfMGhsV1NpbEFTd3pKMEpkWnl1c3ZkV2p1ek81by1TVHB0cy1zN3dpb2RTSjVpY2VUeDNtcUVwbEFxU2llbUpadTZjYmY2TWpKdDMwNWZ3RG1wY29MdzdHYXpZblY0VjEzcGpuOG1KMU9KSEN5TnFoaVpURDVJVlRk?oc=5",
+     "source": "The Daily Progress",
      "published": "2026-12-18",
-     "why": "Clemson announces AI bachelor’s, master’s and doctoral programs for 2027, expanding AI education pipelines",
-     "mentions": []
-    },
-    {
-     "title": "What Will Happen in AI in 2027? Eight Predictions from Stanford HAI Experts",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQjdxaU9UVC1XZVg3ZEF5blZoSTFlUHZFNjRlSWJldlBLU0d4cklsaTVlclZoaURxUWhJU3VMM0lPY19EUF9yS2tTVG1oSmcwc3NIR2FTclVTRjdxODhYWkJpbERadXFNdUtmRlkyTFdMWlFJLThXSmJ4OFh4UG9WLTg4ZTk2YUUzeGlCZXpBMV9PUDRkMXZSX2lhcUVROWFBNEw1MWI5TQ?oc=5",
-     "source": "Stanford HAI",
-     "published": "2026-12-18",
-     "why": "Stanford HAI experts outline eight AI predictions for 2027, guiding strategic planning",
+     "why": "A university will offer bachelor’s degrees in AI with a cybersecurity focus, expanding the talent pipeline for tech sectors",
      "mentions": []
     }
    ],
-   "it_implications": "Institutions will need robust AI infrastructure, data analytics, and secure cloud services to support new curricula and performance tracking. Vendors offering scalable AI platforms and cost‑effective analytics tools stand to gain, while providers of legacy testing and campus management systems must adapt to reduced reliance on standardized assessments.",
+   "it_implications": "Institutions are accelerating AI integration, creating demand for robust AI platforms, data analytics, and compliance tools. Vendors that can provide secure, scalable AI services and support enrollment management will find growth opportunities, while providers of traditional testing infrastructure may see declining relevance. IT teams must balance innovation with governance to address ethical and regulatory concerns.",
    "tracked_mentions": [],
    "unverified_dropped": [],
-   "analysed_at": "2026-12-19T11:00:45+00:00",
-   "input_hash": "4b594cbda9dd",
-   "stories_count": 463
+   "analysed_at": "2026-12-20T11:11:31+00:00",
+   "input_hash": "41893ae2473e",
+   "stories_count": 472
   },
   "Publishing": {
    "area": "Publishing",
    "mood": "Negative",
-   "mood_reason": "Widespread layoffs and leadership changes signal instability in publishing and media tech spending",
+   "mood_reason": "Multiple layoff announcements and policy shifts signal pressure on publishing operations.",
    "themes": [
     "Layoffs",
+    "Regulation",
+    "Policy",
     "Digital",
-    "Earnings"
+    "Labour"
    ],
    "top_stories": [
     {
-     "title": "Newly formed Skydance planning to delay salary hikes, bonuses till March; may begin layoffs in February: Report",
-     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQVk1xUkdoTm9nRVMybG9ydWZZNmdiNFBSX1E5N2hCemJ4eE5qYnV1Mk5XRWNkZUx0T3h6TzZHZ25wcHMzM0ZvSlprTkYxSGlKdVFQeHd1dHpKYi1mMXRROGhONnNJMlFzUjdPOV9VU1ZvOE1oRWxjV24ySmdvek5fYl9NZXhaQUFzVmxCcTAtSGdsRjI4RW1rMXA1NnI0VC1OZzBHYzlpaUJOUTQ2a19IbUF3aU5sSnJ2Y2JvYkhlcjc4Wkd2Rkc0UVNGdTZoYVRtR3NtODJTQXhEZklXb3hDWE8yZkVLZXhRR3JmR3pqRDllVW9xY211dEpndTfSAYICQVVfeXFMT3lQaTNUcGdCM2JMUWd6ak9zNkVmNm5sajBHSlJmSFA0OVhibXdhdFoyM0JkMU84VEhxNVdKTXRpaFQwb29UbVhFei0zNmV6RmNhNXUtTFdScjBNOHd2ZWxCOVRYNklrajR2S0NBdGFWbUFNbk4za1pwQ3dVVGk1NnVNQVJWS0tpaDB4OWNrT3hOMzNIMjdKRFZvSFdOY0Z5d3o5RFY5MWJ2aXNBVjdfel84c2dlbjZXWGpESmlhSTU1ZG5DNXZOOTlueXN5U284WE8xQUlROFpTVlFxOVBfUE9CaVdKbXRBV0pqeXpDWVZtTHBLM2VBVWFnN0hnWUlOQ2NB?oc=5",
-     "source": "Livemint",
+     "title": "Skydance delays raises and bonuses, plans layoffs from February",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQR2Rxd3Bxd0w1dUcyODd1S21qbDNDQ0RrSUMzbEFFVHRhY2dHUVp4X18yM0pDRkVNcmpjV2ltTHZ2MlVaS3puM0V3X2h3eThqRkdLMUJ5VHNRSmdMSXhGdGR5Q1NQNlZCM1ZSMkxNb21HRGZvb2l5WVd4MGIyWWs3TTBxVl9wRTk1bDF4blZyaGZJbVVJQ21nVUc1aUVWXzhBWHJzcGx6TXFVTDhHMUNLMng3THlDLWZOTkHSAb8BQVVfeXFMUE5udjZXNE5YcVRoMjl2OUlhdlRhQ3k2ZW9BLW0yYi01akJ0QVhYaVdzb3puUnNXSzJkUkdyQnl2MlVYNWNqTVF4a2p3SUJ5c0hTdlBOMlM5SW80UWQxamV1dmlmTU9saTJ5WmJ5QTMzYzJFbTkyTkE3SDFUQ01oOUxDVGlJQ0piR09ucU5rN0N6b3J6em1YU21KMW1hVVFWZFVDcVVLN3lPblFMVFh0NnFrWm4tSkpxeWN3WmRNMGs?oc=5",
+     "source": "Storyboard18",
      "published": "2026-12-19",
-     "why": "Skydance plans to delay raises and may start layoffs in February, indicating cost‑cut pressures in media production",
+     "why": "Skydance plans salary delays and February layoffs, indicating cost‑cutting in media production.",
      "mentions": [
       "WBD / Skydance"
      ]
@@ -97,27 +107,33 @@
      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQXlYVTFMTGhRY1hBV0otQjMtQlJ2eG5wcW11V3BqRnFkVEVubmt2ZVpVVjBRbDdnRHlkZzhTWmVUQTlhX3d1LTlfTlVteS1Kb2J1cTc0S2ZtNmJsU2tqaU9RLXl1V0hMNllQd0FqcktDVUhheG8tcEpxRFg3QXVtRU5jN2Z5T1JSNjdTVUdlcWR2OU1VYThUWlNLNkJGM0podkt0SkZNVUJoajZ6NFhfWmdpS19UZWpPbUNLMVhYMkYyS1VxR0xfckNIejZodzdLd0M3UG1hbjVudEwzdUx3Qzc3VVdOaGhGbEE?oc=5",
      "source": "Publishers Weekly",
      "published": "2026-12-18",
-     "why": "Scholastic appoints Sasha Quinton as CEO, marking a leadership transition for a major children's publisher",
+     "why": "Scholastic names a new CEO as its long‑time president retires, marking a leadership transition.",
      "mentions": [
       "Scholastic"
      ]
     },
     {
-     "title": "Tech layoffs 2026: Tracking the job losses across Spotify, Amazon, Intel, Disney, Apple, Meta and others",
-     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPUFZxWkdDTUxoMm42TlVvUnhvbWN2MUV4LUJXcEJJdU1pX0g5TFZnU3NvY21zVnF6Q0hCMTV2RXVXNEJhYm0ycHZGUmhHdmlDazNTeFJDU0xNUmo5SVpuVWtLbFRNV21CakpPY3Q3ZnZiWUhkeE1CTjN4MDRIVVVvQnBGdWRhVzZfcUZVb1BkZWYtc0l0QVUtR3NZcHh5dU1KWktqZkZYc3NrVGc1NUdWcmpOOVZnXzN0X1UzOWJSSkR1aENyZlN2MzlrcVZ2NE15clRDbVp4c1lsRFcxd2tTLUNxZllfZzN5NFNmWWE4TEdidmxqNVJiU3BR?oc=5",
-     "source": "Yahoo Tech",
-     "published": "2026-12-11",
-     "why": "Tech‑sector layoffs include Disney, highlighting reduced investment in digital content platforms",
-     "mentions": [
-      "Disney"
-     ]
+     "title": "$17.3-billion HR company offers 'layoffs as a service', gets slammed; CEO responds",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNU2g3T3RoQlVtZHdtLWZYNU1yaDJKNzgtNW4ybXhaeTJlUXltNTNtRloxX0c5M1FvZDM0VTBkRm1QcUVDLUVnVGM2aXZCQ2JtWGJNczVMSjBFaU42bVdWd0tUOERSaGQxSFplcGRmWDBwcHhCTFJnZ0FrLWJEWGJmZ3o4T2hlNlN5b05IV1h1WFZBWkFjMWdiV2szN1dHWUFYVl9vSWRfc1YwbWN3Y3VTcEZaaEF4dUltTVFIdnRSZ0JycmhWUkZwQXJPbER2WmZxam43cHN30gHbAUFVX3lxTE1iU09hV0tlQk1zbW1VWkFyM0FYM1g0c2FEMk1tU2pJR3pPblI2OGxTSGY3U1RUUDBPZFI1Rm9ubU9FYUVmeEtJQm1KU2J0MmFOT0FmS0hCZUxsSUUteGFjU1paWVF5MmV4SW9sX2M3MU9fdjBUTUphcVBtWEN0VG9GWjhDZWtHdHB0WFVNY0xwYkQ4eWlDVXQ4RVZYREhaVGxBbkR5c1J5aUpVdTNobDJPanRBS0VlTHJXVmhkal9VYk9LRXZLR2tZNVhCdTBhR0ttVjNKRWlha2Rmaw?oc=5",
+     "source": "Moneycontrol.com",
+     "published": "2026-12-20",
+     "why": "A $17.3 bn HR firm launches ‘layoffs‑as‑a‑service’, drawing industry backlash and highlighting new outsourcing models.",
+     "mentions": []
     },
     {
-     "title": "The Top 10 Bookselling Stories of 2026",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNY2ZwVDdOeEwtZEpONjdhQ2VNT0x4VHVDblI2V1ZxbDB5NzBRdG02UWktUlZqTllIUElSUzVMVjM1T2tPRTNUVl9DQnBXYUt5YllRMUR5a095N2lNdDR1cDJOTzNGNHRBWlpCT1VvUlowb1N4QnBrek9zYzE0THhGWFhFc1I4Q2Z1cnUySWhQMkF5SzVwUDc3NDlxQVhfV3JJLVhCeElGc243b3dBek5ld1JKNWM5WU42VWppVGgxbDlrcDhma2xqNg?oc=5",
-     "source": "Publishers Weekly",
-     "published": "2026-12-18",
-     "why": "Publishers Weekly’s Top 10 Bookselling Stories recap strong consumer demand despite industry headwinds",
+     "title": "After Google’s R688 Million Deal With South African Publishers, Dataphyte Launches Platform to Help Nigerian Bloggers Get Paid by AI Companies",
+     "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOMHZud2QxbFpnMXNRNm9sX2wxdUlxT3FHNmhYU3NmMzZ5VFlmNHNnSEd2cEw3aWxCLUlmNDM1OE5IeWZXRGJjVDJRS0NFTDBhZ2dCenI1SzMxd01ORmVMWlltVnF4d0Rod05DdnNQZzdfbktWZlFTUlczblJtd1VPdmpPal9nT1BWakpITm9ERXV0MFhMUWdlUzQ2TXNPLS1Dd2VEQWR6MmJIR3BBZU1yODQ3VkJ0TmNEb2s4a0ZreWF3c08tMmNfQmdfRnF6cDJjNjh4UV9GaFlQQTZnYUxhMVJ2dENYNVJEN3lZRDR4cHdHNXlGS18yM3dzanR4cHE0NWNhUw?oc=5",
+     "source": "Nigeria Startup News",
+     "published": "2026-12-19",
+     "why": "Google’s $688 M deal with South African publishers spurs a platform to monetize Nigerian bloggers via AI, expanding digital revenue streams.",
+     "mentions": []
+    },
+    {
+     "title": "New textbook policy threatens Nigeria’s publishing industry",
+     "link": "https://www.msn.com/en-xl/money/general/new-textbook-policy-threatens-nigeria-s-publishing-industry/ar-AA2jWqqb",
+     "source": "msn.com",
+     "published": "2026-12-19",
+     "why": "Nigeria’s new textbook ranking policy threatens local publishers, creating regulatory risk for the market.",
      "mentions": []
     },
     {
@@ -125,82 +141,85 @@
      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5mLURmb19HRW9FV3l3dzEyaDh2TUUxM2NLZjdoaE9CcElEd1N4eEdBUVlocXhYeldCTFVjdFI4a01XcWZPRUpDTjdkX2FHVU9yWXZCdlNxMG80XzJ3Y3NqcDFSeGJtR0dYdUZXcC04SG1tRWoyV3IySkJn?oc=5",
      "source": "The Bookseller",
      "published": "2026-12-18",
-     "why": "The shutdown of pirate site Anna’s Archive removes a major source of unauthorized content, affecting digital rights management",
+     "why": "The shutdown of pirate site Anna’s Archive reduces illegal content access, impacting digital distribution.",
      "mentions": []
     }
    ],
-   "it_implications": "Vendors should anticipate reduced budgets for large‑scale IT projects as publishers trim staff and delay compensation. At the same time, heightened focus on digital rights and content security creates opportunities for DRM, anti‑piracy, and cloud‑based publishing platforms. Service providers that can deliver cost‑effective automation and security will be positioned to win contracts in this tightening environment.",
+   "it_implications": "Publishers will need robust IT support for workforce reductions, including secure data handling and transition services. New digital platforms and compliance tools will be in demand to navigate AI monetisation and regulatory changes. Vendors offering scalable cloud, security, and automation solutions can capture growth as publishers modernise their tech stacks.",
    "tracked_mentions": [
     {
-     "company": "Disney",
-     "note": "Listed among firms cutting tech jobs in the broader 2026 tech layoffs"
-    },
-    {
      "company": "Scholastic",
-     "note": "Announced new CEO Sasha Quinton"
+     "note": "Announced CEO succession with Peter Warwick retiring and Sasha Quinton appointed."
     }
    ],
    "unverified_dropped": [],
-   "analysed_at": "2026-12-19T11:01:11+00:00",
-   "input_hash": "e2de3fe61b61",
-   "stories_count": 400
+   "analysed_at": "2026-12-20T11:11:57+00:00",
+   "input_hash": "295d731b4b50",
+   "stories_count": 409
   },
   "Lottery": {
    "area": "Lottery",
-   "mood": "Mixed",
-   "mood_reason": "Strong contract wins and earnings growth are offset by leadership changes and litigation risk.",
+   "mood": "Positive",
+   "mood_reason": "Multiple long‑term contract extensions signal stable revenue for lottery technology providers.",
    "themes": [
     "Technology",
-    "Earnings",
-    "Leadership",
+    "Regulation",
     "Litigation",
-    "Labour"
+    "Funding"
    ],
    "top_stories": [
     {
-     "title": "Brightstar to upgrade WestLotto’s central lottery system under extension running to 2033",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBic3MzcVUxXzdyZ2JFeENtR0tSNFpSamx4MkFzTXYyMTF5RHpGLXhEX2VyRUtjREM1N2hJVE0zZ1ZXN3JBYW5WWG9xLTYxX2xvWWpBdkpFTFcydlZmbFZIc0liTnl6SHgyelRBRTlCRGozVGY3Y2RWaw?oc=5",
-     "source": "ValueWalk",
+     "title": "Brightstar Lottery to Upgrade WestLotto's Central Gaming System in Germany with Contract Extension",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPX3lLMndabWlILV9Zc3BYdjl6eXNTNzlEOUl2aUJHTXZWcFlSOE8ySU1LNWFvWTNMS0VCUEZZZ0pTeE9oMC1abi0ydU14RklLZ3ptdkFCRkhxb2xBZDV1VTdrbldTU1FwOWZpRTdoSzlFNGppNVM3ZXdRbEZuVHl0NVlhaW9vZ3dadUxKc0l4VjVoc0xMMExGMHRuMkJ1dTZGdVpIOWQtNVc3WnVWU3NhRlg2N1F2cFExQW1sRWptTDVGeXpiZS1YLURhLXFyd1h2MjlmOWU4VVhQcFFBNDJMc2J1ZDU?oc=5",
+     "source": "PressGiochi",
      "published": "2026-12-18",
-     "why": "Brightstar secures an extension of WestLotto's central lottery system to 2033, confirming long‑term revenue.",
+     "why": "Brightstar wins a contract extension to upgrade WestLotto's central gaming system, confirming its platform leadership in Germany.",
      "mentions": [
       "Brightstar (IGT)"
      ]
     },
     {
-     "title": "Brightstar Lottery's $289 Million EBITDA Quarter: Is Growth Finally Accelerating?",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONV9lclhweXN3bU9ZSW43TlNDazY4TWR3aklBR0V5eXJnRWJZbTV5eTk4elk1bHJWLTZ3SFVzR096dTZ0WGhfY2MtSzluUXhyNUFPb1gzX2h1ZHR4a2dIMEdkaklndVhlMXZ1c0w4bVIwZ3hRajhCNnhpdzhHMGFSNTAyN2V0bkd1MTkyOWt1dVlmbVpZbTA4OG0zYWxYY2xJS2VSalYzeUkya0pCajhLZW9UY08?oc=5",
-     "source": "Smartkarma",
+     "title": "Brightstar Lottery extends WestLotto contract through 2033",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWmhOS25fclNlOFluQ29wdjBwSW1uWWhtR2l4LVBfdUJwWTU4aXJXWWMtdHJtaXBmd2lIZnBFSTVCcnVjaHBfclhVa3U0bm5YYVBPWFl3VVFZTWNnWmJQa1JpRGJMbUdZVy03X3FSeFphaWtPTnp2TG82MVlkX09OUTJ4bUg2bVNaOF9hMlgxclFEWFI5WGc3LUpvVWZtVFNRdnBOU3FFZmduYkxlcE5WQVdPbkNJVWMt?oc=5",
+     "source": "StreetInsider",
      "published": "2026-12-17",
-     "why": "Brightstar reports a $289 million EBITDA quarter, indicating accelerating profitability.",
+     "why": "The WestLotto extension runs through 2033, providing a decade‑plus pipeline of upgrade and support work.",
      "mentions": [
       "Brightstar (IGT)"
      ]
     },
     {
-     "title": "Brightstar Lottery appoints Thomas Warsop as CEO, effective Jan 2027",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSGZpQW5DbkpNWGNUaEtWTEF3ZVA5Wlc1NmV1TjhoZWRNbHZENTU5c1hVdkY3MEg5bFNmSllVbDJCV19YXzNCZmdRUlRWTkh6ZWhOX1ZZUFpSMHVGNEFVU0hFeW5ybE1rQ0plaEFQV3VkMFh0UjZNNFFjcEIteU9EcWU4R2ZPWnZtQ1VTWDJXTHdhODFlaVR4b0hGRjg1b25PSWJYcVA2Y29BTEtqdkY3bDYyclVnR25WRmJNQjBB?oc=5",
+     "title": "Brightstar extends Washington Lottery contract through June 30, 2036",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONXJNVldScXN5dGVkWVgwUU04Vnl5TEhzOUN1U3hzdG5lSjNxeGhDZ3R4RWdycklvLVBXZ1FVM1hXZnRSc2x6aHZRZXEtd1Nsb1R2YjM4OUhpOTJqZExyaU44a0YxV0JnaW9BQ3V0SHdHRFFZTEZpZHhqZ3FfdUtMQWo3T25RdTlPWkRHX2l4cUdiek81amJyeTRsS0d1elpyaTgzRlppa0xNSlpfVGktZg?oc=5",
      "source": "scanx.trade",
-     "published": "2026-12-15",
-     "why": "Brightstar appoints Thomas Warsop as CEO, signalling a strategic leadership transition.",
+     "published": "2026-12-14",
+     "why": "Brightstar secures a Washington Lottery contract until 2036, expanding its US footprint.",
      "mentions": [
       "Brightstar (IGT)"
      ]
     },
     {
-     "title": "Lottery Board appoints Martin Talian as chief executive",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9OV2RrUWJJZl9ybDlqemI1bGxIMG9GWGR5eWJyVDBBbFFwZkV4M2p1eVR6ODJNV0NEdTAwMkYyYUxmQVk2M01LWjU5bmhfZ0tWQ2dkRmh0MWVQX3hkRUUzTkNRZ3o0ODFMNlZLZUZsN3B0MzQ?oc=5",
-     "source": "5050 Markets",
-     "published": "2026-12-19",
-     "why": "National Lottery Board names Martin Talian as chief executive, a key governance change.",
+     "title": "Bruising lottery litigation looms in new year",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdnpFWm8wR1hjUExPc0Z3bTNNcjNsamVLbGRrYWRIal9SdWxKUl9BQ0ZaeUxfVTNYaDN6bGRJSkxQTGdIMHFqR2RZXzRzU3c3VGZFcXU1NlphVGxZSzVNaDBuQkFYMDByNXVRUzFQaGdNcU9pRVFJd3BmX0hFMGgwNGp6OXpIa2M2QXhaWnBzblNid1p6UHFkdkRQUDBzOGVyZ2hLQ2YtR3BCbFN6R1Vwbg?oc=5",
+     "source": "Business Day",
+     "published": "2026-12-20",
+     "why": "Pending litigation could affect lottery operators' procurement strategies and risk management.",
      "mentions": []
     },
     {
-     "title": "Scientific Games and Loto-Québec Extend 50+ Year Primary Scratch Game Partnership",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5hWUM0UmYwUUtlblFiWTZpMDRUSGlyOFhoM2xlV0wxeDVhYk9yZmwzWmN5S3hRcnR1RlJZMlZzbDAzRWFtMVA1ckZUdk9pa1ROMGliS0c3Sjk?oc=5",
-     "source": "Webull",
-     "published": "2026-12-18",
-     "why": "Scientific Games extends its 50‑year partnership with Loto‑Québec, reinforcing product stability.",
+     "title": "NC Lottery Commission Proposed Sports Wagering Rules 2026",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNTA0Umw2eElTYzJxU2ZfYVZRajZCWWxOY2F6ZEMyb3pjNzE4amFHVUJDS2lYM082ZDhXOGJkSmFVTkJ6UHNKRS1BWkVyUFNORWdFSmw4cFQ0b3YzQ19qVU8wSDZKVWdQVWhxSjQtYmJWZGduenhoeDZTZUw3S2pqNWd6UnFDbmZnU3RlV2pJUGJqTF9uQU5UUkgtWHJTdzhhSFBQeXgwTTRpb25rTHZhZWd6WGtTV2JM?oc=5",
+     "source": "RG.org",
+     "published": "2026-12-17",
+     "why": "North Carolina proposes new sports‑wagering rules, indicating regulatory change that may require system upgrades.",
+     "mentions": []
+    },
+    {
+     "title": "Kenya opens national lottery tender, targets July 2027 launch",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBhclItQjlXSlJ5dkVhb1V0Nk9hTWxEcGZFR2NOczFCc3FmbUZYMlNfSDB6c3ZtZHo4SmhPOW10R2hMUXRRSzBmbUR5eFFmTmNER3VnWTUzam5HeVJ2WmNRWk1FRVFwQUl5dElzQUNkelgyYThGa1UyVi1n?oc=5",
+     "source": "Focus Gaming News",
+     "published": "2026-12-17",
+     "why": "Kenya launches a national lottery tender for a July 2027 start, opening a new market for technology vendors.",
      "mentions": []
     },
     {
@@ -208,35 +227,44 @@
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcDBfcHAyUk1YRi1sMFFySWJBa0JFT3NHM09qVHdQNUdWZVpNcEpZcGtBTWVjSWJ5WENJR3BRSXpyS2pxV2dWR2trVmVOUEIzWDVINTBmZWRKRVJtbVhBZWJMUUhCN0xTd25BY05FNWxBLVEyZG1iUTU2a3FBRzRoajJfLW1jQlZONE1oY1otbDZXMkItVU1kZjZKOWtjU2liZUpJdC15RGZweVBsVjVtWA?oc=5",
      "source": "Covers.com",
      "published": "2026-12-17",
-     "why": "bet365 faces a lawsuit from Canadian lottery groups, raising regulatory and compliance concerns.",
-     "mentions": []
-    },
-    {
-     "title": "Casino strike to take huge toll on Liquor and Lotteries’ revenue",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWWxSTzkxVnRYWW56WVFtbHUyUzZ1by0tMnN0ZS1XN3BvbUI2N3FkbXZ6MUIyUjN0b3haeHprTk8zS0xhU3ppcEdiSE42WXdWOHBkY2NYSmViT1hoR1RDX2RkUE84NEZRZHE0VWRETW53OUgza1EwcnU3MzVLYUZQNWVqZlcwbXp4ZGRrMVNWeUl1Qjk5SlVkOFo4TEh6c2gzX3NrTWZpNzdDTUNtWHo5ZjE0Vi1sbjFWZ21CY2JR?oc=5",
-     "source": "Winnipeg Free Press",
-     "published": "2026-12-18",
-     "why": "Casino strike threatens liquor and lottery revenues, highlighting labour risk for operators.",
+     "why": "bet365 faces lawsuits from Canadian lottery groups, highlighting compliance risks for cross‑border gambling platforms.",
      "mentions": []
     }
    ],
-   "it_implications": "IT service providers should prioritize scalable, secure platform upgrades for long‑term contracts like Brightstar's WestLotto extension. Vendors can also leverage the earnings momentum to propose analytics and performance‑monitoring solutions. Litigation and labour disruptions underscore the need for robust compliance and risk‑management tools across lottery and gaming systems.",
-   "tracked_mentions": [],
+   "it_implications": "Lottery operators are committing to multi‑year technology upgrades, creating demand for system integration, cloud migration, and cybersecurity services. Vendors must be ready to support legacy platform modernization while ensuring compliance with emerging regulatory frameworks in the US, Canada, and emerging markets like Kenya.",
+   "tracked_mentions": [
+    {
+     "company": "Caesars",
+     "note": "Not mentioned in the selected items."
+    },
+    {
+     "company": "Bally's",
+     "note": "Not mentioned in the selected items."
+    },
+    {
+     "company": "Light & Wonder",
+     "note": "Not mentioned in the selected items."
+    },
+    {
+     "company": "Wolters Kluwer",
+     "note": "Not mentioned in the selected items."
+    }
+   ],
    "unverified_dropped": [],
-   "analysed_at": "2026-12-19T11:01:37+00:00",
-   "input_hash": "30af14651695",
-   "stories_count": 116
+   "analysed_at": "2026-12-20T11:12:23+00:00",
+   "input_hash": "fc507e01975f",
+   "stories_count": 93
   },
   "Gaming": {
    "area": "Gaming",
    "mood": "Mixed",
-   "mood_reason": "Strong expansion moves coexist with regulatory and litigation pressures.",
+   "mood_reason": "Strong growth signals from AI and M&A are offset by regulatory bans and falling sportsbook revenue.",
    "themes": [
+    "AI",
     "Regulation",
     "M&A",
-    "Litigation",
     "Earnings",
-    "Digital"
+    "Litigation"
    ],
    "top_stories": [
     {
@@ -250,11 +278,19 @@
      ]
     },
     {
-     "title": "Casinos' sportsbook revenue tumbled in November",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX3RfcUlNdldJVzNxWWdyc2RiTXRxR3ItRmRveVNSN2FCTllMMlpyNGRtb1RqVnhuMXF5dE92a21iOVV4R3RpdFZvTzBFVkFmc1BiZENnUng5UE5DbUJvZHMzQ09aTkFsNmFWdXFVQnBRWmprd1c5OFlYNmtDUl9hSnU0WGI?oc=5",
-     "source": "The Day",
+     "title": "CBC to ban sports betting and online gambling ads starting April 2027",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdzFDRkxkUEtMZlFyRzNtTlFXQ09Jd3JFejFvbGFyWTYzR1hLdXFzNTlZU29NM2RVd1RGVzdIeXpCaWlBR0pia2hGV0M4cDlCVC1ZSlFYUzNZNG1uNlptZFYxelVOOHBZcThtZGRhdjBrNE1PS3lsejMycF9RclE2X1RJNExoVEJ6UGt4TTVEUEpsb1ZIUTRhMVBB?oc=5",
+     "source": "Awful Announcing",
      "published": "2026-12-19",
-     "why": "Casino sportsbook revenue fell in November, signalling pressure on betting margins.",
+     "why": "Canada will ban sports betting and online gambling ads, limiting market exposure.",
+     "mentions": []
+    },
+    {
+     "title": "Pennsylvania iGaming rises 10.7% to $268.8 million as sportsbook revenue drops 53.6%",
+     "link": "https://readwrite.com/pennsylvania-igaming-rises-10-7-to-268-8-million-as-sportsbook-revenue-drops-53-6/",
+     "source": "readwrite.com",
+     "published": "2026-12-19",
+     "why": "Pennsylvania iGaming revenue rose 10.7% while sportsbook revenue fell 53.6%, showing a shift to casino games.",
      "mentions": []
     },
     {
@@ -262,7 +298,7 @@
      "link": "https://www.msn.com/en-us/news/other/global-gambling-industry-nears-1-trillion-as-ai-and-online-betting-reshape-the-market/ar-AA2jUjhA",
      "source": "msn.com",
      "published": "2026-12-18",
-     "why": "Global gambling market approaching $1 trillion, driven by AI and online betting growth.",
+     "why": "The global gambling market is projected to near $1 trillion, driven by AI and online betting.",
      "mentions": []
     },
     {
@@ -270,58 +306,162 @@
      "link": "https://cdcgaming.com/coalition-of-state-attorneys-general-criticize-cftc-for-trying-to-regulate-sports-betting/",
      "source": "CDC Gaming Reports",
      "published": "2026-12-18",
-     "why": "State attorneys general challenge CFTC’s authority over sports betting, highlighting regulatory uncertainty.",
+     "why": "State attorneys general criticize CFTC’s attempt to regulate sports betting, highlighting regulatory uncertainty.",
      "mentions": []
     },
     {
-     "title": "24 States Sue CFTC Over Sports Betting on Prediction Markets",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWGhVZV9KbEUzZzZ3eF9LOXRXQXJBZlRiRklobFNzbzVYbVpfMGlIQ2Nrd2ZyT1dnZVVMaHRuSXRaanVBVjlfOXFpNnhBRXBKRjdnQmwyNEp6S005NFpVY0hrazhIRU0zOU9MTDVpMlJvaERYODIzbU1QX0VUYnFsUnZmUDV4T0xO?oc=5",
-     "source": "JD Supra",
+     "title": "Casinos' sportsbook revenue tumbled in November",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX3RfcUlNdldJVzNxWWdyc2RiTXRxR3ItRmRveVNSN2FCTllMMlpyNGRtb1RqVnhuMXF5dE92a21iOVV4R3RpdFZvTzBFVkFmc1BiZENnUng5UE5DbUJvZHMzQ09aTkFsNmFWdXFVQnBRWmprd1c5OFlYNmtDUl9hSnU0WGI?oc=5",
+     "source": "The Day",
      "published": "2026-12-18",
-     "why": "Twenty‑four states sue the CFTC over prediction‑market betting, raising nationwide legal risk.",
+     "why": "Casino sportsbook revenue tumbled in November, indicating pressure on traditional betting lines.",
      "mentions": []
     },
     {
-     "title": "Record sports betting pushes North Carolina past Virginia",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPX2pJbGIyNnIyelEyQUp0X01uZlNnTTQtc0FnQ1p5cFBuOUlBRm1UU1pBSVYwNUdGZ0FwWkpndV83SjZneHk3NjJGWXpqZVZTaTNTYUtOb1NHNHZHQkdKWldyWDI3dDd6ampFYVRuM24tMWpSSFBhd0VBRDZnY1E1X2hsVXVTbDFL?oc=5",
-     "source": "Business North Carolina",
+     "title": "Massachusetts Regulators Consider Reforms to Sports Betting VIP Programs",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcXZ5M3hqSFhYQWdhT1FjazZkZkxZM280TWktTzU2YmpBaG01M25oNWpwVjhQSHpWbm1pdFRUTHBmeXZpV0FKOFBYT2NBUFUxcnByejJfMVNRNXh4czYtU2p0WEhLLXNxeTQwTHk2VHh0Vlk3UTVJX3JpUmtuZXpmY1NxblpRNG1nTzE3Wmpfc3NSQ05hTTV6dzdXYzFMdw?oc=5",
+     "source": "ProPublica",
      "published": "2026-12-18",
-     "why": "North Carolina’s record sports‑betting volume overtook Virginia, showing shifting consumer demand.",
-     "mentions": []
-    },
-    {
-     "title": "As tribes fight prediction markets in court, a handful see a business opportunity",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSllrSnk1MkMxUzRoUjlvN3F6STdMRC1aTGMtdW56Q081RTVKUS1QVWVSZlBsVUc3R2g5NmszS3FQenVvNHJoSUZkZEg4WTBya0JlRW92cjJQNXFKUHhxMzFfTFBjVlduaUQtTzhEaFhXd3BkWmZFX3FtWThPQy1KNkpoUm11RDhISGIwQkt1UW52R3dESlZDQjZOQjlPRjFWSG1uUmhxRFFTa3NlaGfSAbMBQVVfeXFMUHB0N2VHWTBGZUktZWEzZmNpTklLSTlfNEpRSFl6WV96QWVKRl8xLWVfbGNEUkROcHFhUGtzRlVDLTVmRUNlRFpDVUN5Q0JEWjdmNlFLUmc1TjlpTnZ4LTgtS0R4OTlFWHJsRm0zVTdJbmh0dVc0dklVR0JRSzhaZXJiTjJ4dnRaOHVXYmNoSDBMejl4Zi1aSS1SdWVqRDhVdlFBVDNsRFRVaEJneVlJWExMVHc?oc=5",
-     "source": "ABC News - Breaking News, Latest News and Videos",
-     "published": "2026-12-18",
-     "why": "Tribal opposition to prediction markets creates niche opportunities for new betting products.",
+     "why": "Massachusetts regulators are reviewing VIP program reforms, which could reshape high‑roller tech platforms.",
      "mentions": []
     }
    ],
-   "it_implications": "Operators will need robust compliance platforms to navigate evolving regulatory battles, while AI‑driven analytics and digital betting interfaces become essential for capturing growth. Vendors that can deliver scalable cloud infrastructure, real‑time data processing, and secure transaction services will be in high demand.",
+   "it_implications": "Operators will need scalable cloud infrastructure to support AI‑driven product launches and rapid integration of acquired brands. At the same time, tightening ad regulations and VIP reforms will drive demand for compliance‑focused data analytics and secure customer‑identity solutions.",
    "tracked_mentions": [
     {
      "company": "Bally's",
-     "note": "Featured in multiple stories about acquisitions, revenue, and litigation."
+     "note": "Multiple stories detail its expansion, acquisition, and litigation activities."
     },
     {
      "company": "Caesars",
-     "note": "Opened a new sportsbook location in New Mexico."
+     "note": "Mentioned for its Seven Stars loyalty tier naming change."
     }
    ],
    "unverified_dropped": [],
-   "analysed_at": "2026-12-19T11:02:03+00:00",
-   "input_hash": "837eb21fd8c9",
-   "stories_count": 439
+   "analysed_at": "2026-12-20T11:12:49+00:00",
+   "input_hash": "d2685ca5ebcc",
+   "stories_count": 445
   }
  },
  "items": [
+  {
+   "area": "Education",
+   "title": "UK Universities Record 12 Percent Drop in International Enrollments",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA5a2ZLUTJwMHh0T1hpZS1sVnRyMG1vTEFMNUdMMHliXzlDYzZpbjdxRlFWclZfUU50MFd3TEhULWtQN3VmZ3VRLUtmMV85Qm9PQTVZeExoVG5fNHhjNlNNLW5WQkNrNThOTXc?oc=5",
+   "source": "cwibc.co.id",
+   "published": "2026-12-20T10:35:31+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Education",
+   "title": "Streamlining the general education curriculum and reforming university admissions.",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOLUpzNE1ubU9OOEtCdm5hMmhXOXEzUTRRbk83WXIxSmFoWjhVTk5OYmpjMU9GbjFQeFBzR2FEQ2R2YTJiaVJNU1FqazZ1TElmUHZ4anBmLThQNWR5ZUFOTHN5d2hEQ2dGVmNLd0E3d1VsZWxqbUVSNF9kX0tXZk52VklpZG1pdUtKU2pyU0hrNldkUndfZzBJVjRB?oc=5",
+   "source": "Vietnam.vn",
+   "published": "2026-12-20T05:56:48+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Education",
+   "title": "FIU uses artificial intelligence to advance medicine and research",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNnB0UDhXQ25xbTNIUWV5UWZQa282bVZQaHJHVXd5cjhXRng0VU13aldTV3FKdzFlNnlmN3cyS0JuVHY1b3ZUa0FsMWtZTC1xWUpkZ3pQM3ozYkphVUZtMTUtdE9UOU4tcy1QWUFsRmN6Y2FhOWo5dmItZ3RnOWl4SGFR0gGHAUFVX3lxTE9UZXVZYkt5TFpWT2ZNajlFMU1hMHhsQzh2TlpCaFg1a3l0SllZY05Nc3A3Ul9wZ240bzZYYVhKZkJDYlYzbUlPWnBYVUYxQlpxbkVycm8za1RWSmpISkg2UXFFYktEckFYOVBqWlFfcmVITm9QSV9DVDE1OHBrNUYwWDhJcG1pUQ?oc=5",
+   "source": "NewsNation",
+   "published": "2026-12-20T03:19:47+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Education",
+   "title": "European Experts Set Minimum Standards for Autonomic Neurology Units",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQVlYTms0bmluNU5KX0Rwd0VMSVk1a1RyQ1gzb0J4TWFiUDVIZUlXam4zZzhVMG5WYXVaNUJKT0N4UnN2RjZjUS1vLTk2Q1RFNkNobElaY1VSSWlKcF9BOEswclNNT0hUNjRBQ0RCbno2TWR2NVB3ZmQxV0NUSWppSktpN2NUcFkyOUxPUkhaUUhicW92czBGcQ?oc=5",
+   "source": "Bioengineer.org",
+   "published": "2026-12-20T02:36:07+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Education",
+   "title": "Controversial decision by a Sydney university to allow AI in all marking",
+   "link": "https://www.smh.com.au/national/controversial-decision-by-a-sydney-university-to-allow-ai-in-all-marking-20261220-p61byi.html",
+   "source": "smh.com.au",
+   "published": "2026-12-19T21:30:00+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Education",
+   "title": "Global patient data helps AI spot rare genetic disorders more accurately",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAta20tSExfeHlEZlFrNG1yS2JWTjByUmZmeEplOHo0OF84dzJHOUhRaV9rZWVwNFAzN2RhcjJFOGRqZDl6VUVNV2VVQUFmR2c4VFZYdm41ZFNyTmVtWkF4MXk5eUJNTHlEbzJFVGVCMzdIcU96MjJ1ZDVBUklSUmc?oc=5",
+   "source": "Medical Xpress",
+   "published": "2026-12-19T19:00:08+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Education",
+   "title": "AIM: Health Informatics and AI",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNEg4WEt5czF2a05CMWRuWjZwbW1hSXhVTVpUT3pFU0VGdDhIdDJUVXNWOTgtbkJObnJjQk03S3VQZnpzOG9mQmVvRmNuZXlrNHgyTHFJbTNQbjAwWmU1SEZLQkRadW1EdEpuRmFpMVNhTHhIVi1hRUVrZEZmMl9lS2FITXo5bHN6WVhwdjREOVhSZw?oc=5",
+   "source": "Boston University",
+   "published": "2026-12-19T18:24:10+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Education",
+   "title": "In focus: LeTourneau University president discusses AI in education",
+   "link": "https://www.msn.com/en-us/money/general/in-focus-letourneau-university-president-discusses-ai-in-education/ar-AA2jXOGW",
+   "source": "msn.com",
+   "published": "2026-12-19T18:09:49+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Education",
+   "title": "UCSD committee’s report spurs concern over ‘steep decline’ in students’ math readiness",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOU1FtRGxqMTRVTENHU2RMRm41Wi05TVlaNGVqVmZzRWRyY3h1X0o4aWItMmVORFVJNVJ1aTZGZ3g0RjBST241MUFKbjBJUXB6bEYxQlU4Y0VEYWtyRTFHY01FU096aElKMEI5U3h1ZzBKSmV4N1VobU9DMHhKUno4ajNNazdsaFlQN1NPSXZFVTVDbGRvcmt5eEhqekFvXzV2NTczUEtTTHFvZzdEUF9OM00tZUQ5eENxSTN3UldyMHF3bmVZTHhkeUFCSzY?oc=5",
+   "source": "Times of San Diego",
+   "published": "2026-12-19T17:00:00+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Education",
+   "title": "Tiverton Weighs PFAS Soil Test With No State Standard",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQc3E3aXlrNlJJSG1McVNXT2xmWGpwdGJwaHR2aExLenRSbl9QOXlLZ2pWM0RmaHFqUDBNREZwLTdYN2tUdG1ubmpQSjlIWnpLR2h1WDc0RElSeDlyc1NYeXY5eGFJdDdHNnh5X3Z5enVaUjZMM1UwNlNmQ1JLZ0pxX3dyekt1U2gwWTQ3RzVJUzNQbDlVbW4yT1gzZw?oc=5",
+   "source": "Uprise RI",
+   "published": "2026-12-19T16:35:56+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Education",
+   "title": "Gadsden State Surpasses 6,000 Students, Marks Fourth Consecutive Year of Enrollment Growth",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUkItU2piNkJtei1WQlllYmNMSlljbkNkTC10eGNvYV9LdnhOMTNjU3lLTXBpVXBkZ013bnotbGZhTTR5WGVVMVNYS0xTdVlyaHc4VHB3WlJxUEV0QlpkMFNNUmlYNTUwUEVXTHJ4OTlOOTQ2dkV3OE5fcUctN2hEb0FGMktTa21GTGVfZ3M2d1hxVDVfcnpvcHV3MmNqczc5V1FrdTg5dU5iNk8zUGJDaGxnNFR5c1Nhc2hUV0pwMTEwZEF0ZHRqZUYtb0wxby1LdXE5U2FmekpsWnRXTmNqU0NYU3IxRmpK?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "published": "2026-12-19T16:13:33+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Education",
+   "title": "Why might one intelligence test measure different abilities in different cultures?",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVXNXN3RYTFFmWk5zREZtRnlCenA4Y0xXclFoTmNtWmtoYTFFdk5femM3QVllWTJzVVFYbzZPVmdZMWhQZkVPWHVwc3hJa1JETjRkYlJQdGcwTldKeXVCNmg0SG9EVHl6dUdWcGRlQWRJMjN0em1UcXJkZDdQTkQxNkFUeVkzTlRWZ1BPSnJMcTAtM3RaajlZemNldll4dy14bjMyMWJwWjBfRmNRUHRQXzYtZ242MVk?oc=5",
+   "source": "Britannica",
+   "published": "2026-12-19T14:00:25+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Education",
+   "title": "Why did critics object to the testing requirements of the No Child Left Behind Act?",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTGlsZjNqNFpWMzB1NWFPUHRxWTZJU0JNX1ZTNmNwMEhMWFdwbXBCSXNjSnB3d3BWbkUxRFVVb3VoeVJ1MHYwMVNBSmM4Z3pLQkZnRzNGclNGR3JhM0RhTDUyUFhfNTAxNVpMa2ZuOGpDaHc2Tjc0Zlk4S1R1bHhndE1DWTBhcF93WjlHbkVMVkxzck9LQnUwVjVQYjdCLUt0X1ZqeEtGeFAwRHBMSEEtWGxncTZGQi1TMFRV?oc=5",
+   "source": "Britannica",
+   "published": "2026-12-19T11:30:34+00:00",
+   "mentions": []
+  },
   {
    "area": "Education",
    "title": "ANSACA DEEPENS HIV SELF TESTING DRIVE WITH CAPACITY BUILDING TRAINING UNDER UCARE 2.0",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeWxiTmI4eEZUWXFWMXdYWGtiZTYyU1E1b3FWeUZVVS13Mk1pdDB5VXFWdEtvX1FReU43RkFzQWtveXhKd0JEcDROQkNRNFVNRk04QTc0SDJzN1FNTHNGaGc4b2VSNGtpTnJpd1cyOFljdHNLMG56Qm9NTTBJTDZaS3lROERhS2Q1ZVZzaVFFMy1vRzM4NGVXa1lGeHRZd0FVWVRSTTlNWVpNTVY5RkROVkxUcTQ?oc=5",
    "source": "Anambra State Government",
    "published": "2026-12-19T04:51:19+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Education",
+   "title": "AcademixDirect - Inside the enrollment handoff",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9zdjFaRlQ1MVdYNXFsUU9wNGxYTFVRVlBpaGV2V0V3cnVid1RHRktCMzJZU28yVGFzVC1DNmF6V3VzVGNlcEMtTG9B?oc=5",
+   "source": "yespress.io",
+   "published": "2026-12-19T03:34:36+00:00",
    "mentions": []
   },
   {
@@ -334,10 +474,10 @@
   },
   {
    "area": "Education",
-   "title": "KU pursues its first AI bachelor’s degree, citing growing market demand",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVkx2OXF1OUxqMURGVEtNTHF0aklpdWhjZjdtM20zRjNybTBnS09yQXE3ZG05ZDBtVVphVTJLcTVGclVtOTNxck9GeWJ2N2cwODQ5RHd1Y2NWT1hyMlYtUVZmTWlMbXJpd0FHUENXa0RpQnEtdHRjYTA5cnZJbEtqc3I2czZHR21mOWd3ZVdwcTIta1NVaWRJSnk5b0NnbHNaZEd3?oc=5",
-   "source": "Lawrence Journal-World",
-   "published": "2026-12-19T00:55:00+00:00",
+   "title": "AI making staff and students ‘doubt own abilities’",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR1paeFBfeDRDa0tpdEplTGhWcFpDdTdmaDZtVnhKNW5LUVJRLXc1NnVibU9PYXdPUmdyV2xPRDRrQkRNZndRaEdwUng3TmllVExzNGNHWkYyQ1liU1M4Z0pESFRqYUZwc0lTOVhlLW9kc2stNzN1RHp1QVlzMWpCUTBFYnNOeXNLUl94aThkUkswSVRP?oc=5",
+   "source": "Times Higher Education",
+   "published": "2026-12-19T00:11:48+00:00",
    "mentions": []
   },
   {
@@ -390,14 +530,6 @@
   },
   {
    "area": "Education",
-   "title": "Organic Grower Summit 2026 Brought Growers and Industry Leaders Together for Education, Technology and Field Demos",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNU2pYZVZpeHJZTnNhTS1kRWxTSnh1Mmp1ZUtfd3VXU0VJVE5ROGVsM1hCZ2xwck02eWNmd2JFVGRTMWhCWmRwbXIxMEpuS05Ia2UwMHZPOEg3UFlWRGo1MVdBQ2FjZ3AxY28zaFlxT3pVNjQzNkpsd2pDdl9uWFlVeVl5cVlId2llcGd4TE5IX3FNb3pvWlk0OTJOeGQ0NG94TkhPYVBRalZOR080Qmt3RFA0LTJWbDZPN29LaVFrQl9JUQ?oc=5",
-   "source": "AndNowUKnow",
-   "published": "2026-12-18T19:56:14+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Education",
    "title": "Schools That Invest in AI Tools for Teachers See Gains in Student Achievement",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUWdhVzh4QVNLUmNhODlYWlg5ZHp2b1h6QjcxVERmdlpkTi0wdWNwb2t2QnZzX19fQkFBRnc5QURHZFphSzY3N0FfZzZFVXBqY3cwSjNoZ0hVU3Z2UUoyejRWbVBZVEIteC0wOVFmRGtjdGhnSTIxb3RSSTZrYWVjMnY3SnlnY3pQMkd0ZnZfRVpPTkRnS2loSU45ZE5tblpRY2JBTC1TWS05R2pqejl3Rlo0LTl0anZleWVWclhQZFEzeE9CbFE?oc=5",
    "source": "Governing",
@@ -430,10 +562,18 @@
   },
   {
    "area": "Education",
-   "title": "University to launch bachelor’s degrees in AI in business and computer science with a cybersecurity emphasis",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOblVzREVyUmV1ejVlTXJmVUNBX2p2Y21URU9sV0xGSGVXR25kM0pPU291amJsMlpLamJrbHBycEZaSS1QYWowcmNTSWVORF9ia2l3R3pFeXNSRndodXVHa2FrVkRvX05neXRxRTdvSnh5N3dQMkVCbnNqaG1xeEg0Qm1jLVZiQkRkTl9zTXpRc0FFOVhpdlphRFJIckR6RWdiRDR6Z0ZXNk1OM2t1UDMxZC12WEZ5bVZrOWRhSmZJcERwN2N4NmlPeFpNbUlQaE0?oc=5",
-   "source": "University of Lynchburg",
-   "published": "2026-12-18T19:00:00+00:00",
+   "title": "University of Phoenix research chair leads peer-reviewed study exploring AI-assisted empathy practice in counselor education",
+   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQSXk5WDdBelgxUExmdTFkUk1rZHVoT1hwRFRPR045aXhHc09BdDQ0RFhOTlRCa1dvck14eEhEd1Y3Z0ZYZWpDSlpxQlFBbjhTUXBrQmpPVkhHUU5lOHpJQW45ekF0MS1ralViejREajZ2Q05kVHVCMC0wMVVMd0lmVHRnd1pzalVYTW9XcXFocXBDakxNUjFBYWhXSEZCX2tZeWFyVFluLS15azI5RDhtb1FGVzkzSDE3MS1MVGo1TXZBa1ZFc0dJVjdOWWJ1TzRReGFjY3VfblhCSjVSREhYUVlCMXl4TThVdzlKYnlCb1Q5QkNQd1pTaWNvWVZ3WFVlNGZadW1DeW15SnFTeXEwVzg0UQ?oc=5",
+   "source": "Morningstar",
+   "published": "2026-12-18T18:46:00+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Education",
+   "title": "Ex-student accused of creating AI images of gunman at Quinnipiac University due in court",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcmZzRWZPTExDXzNvU0laa1ZQOWFaWm5EMWEzTnEyQjhaRUVpNFFvZ1FNWE4xVERHdU1tMHY4UnJndFR2Q3Q2QUNrdnNKZjZBdm1zVUVqb3JSTDBsVHYtM00zSWFyZnVPWXRPSnJuT2VFUmxoYkNBODR5Wm40NHd0LVhYUFNIcXdLQ2lGaHpvVkkzLU5EY2RTenBtLTRta2dQbzh1X1FtZzZfd2xpZC01R19BNkRGSFlhbFdLaDI2QThid9IBxwFBVV95cUxQVXJCY2M4NklNY1d2NGtjSTJTRkpuakRDLUZHSGdjSnh3T3BUVXctSXprMGQwbS1HeHIwWnpKYndNUnNBZF9yZV9rS1NmeGIyWm9GakpvUUNLaV80VWtGWXJ6LWlUYnZBSXp6S21BZTZGcS1sa01oZmg4V0l0OGQ0ZE40ODh2RHNXel93eWU2c2VqdEhfNXNjM0VMTThNMVo5SVduVlZ4dlU1WTFLeXR2X0xiWnpLMmlhcjZ3WllEWmMxVVdDWTlR?oc=5",
+   "source": "NewsNation",
+   "published": "2026-12-18T18:24:39+00:00",
    "mentions": []
   },
   {
@@ -442,14 +582,6 @@
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRzdzT25CUC1fUEZ6U3BuQVc4NG1nU3BBbXJvVng3RzRXa2pGWG52QmlWRGtNSmVpT0ZMaW1ESmYyVmFFVlEwUGhjTzR3UUdkSHc1UTdtcGxPYnBhMi0wM2ZhNXdBTTAyUVNJdjc1VmJDQ05YX1BwZ1pqSHpaN2Y1U1N3dlRHYllkXzlTa01tNXlLRHdVcDhDY2FQbVNXSzlGdUt2eXdxWQ?oc=5",
    "source": "WV MetroNews",
    "published": "2026-12-18T17:35:59+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Education",
-   "title": "What Will Happen in AI in 2027? Eight Predictions from Stanford HAI Experts",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQjdxaU9UVC1XZVg3ZEF5blZoSTFlUHZFNjRlSWJldlBLU0d4cklsaTVlclZoaURxUWhJU3VMM0lPY19EUF9yS2tTVG1oSmcwc3NIR2FTclVTRjdxODhYWkJpbERadXFNdUtmRlkyTFdMWlFJLThXSmJ4OFh4UG9WLTg4ZTk2YUUzeGlCZXpBMV9PUDRkMXZSX2lhcUVROWFBNEw1MWI5TQ?oc=5",
-   "source": "Stanford HAI",
-   "published": "2026-12-18T17:30:23+00:00",
    "mentions": []
   },
   {
@@ -478,6 +610,14 @@
   },
   {
    "area": "Education",
+   "title": "University to launch bachelor’s degrees in AI in business and computer science with a cybersecurity emphasis",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdGdmd3YzRmpPWEhkTTRUT2lxWVJfMGhsV1NpbEFTd3pKMEpkWnl1c3ZkV2p1ek81by1TVHB0cy1zN3dpb2RTSjVpY2VUeDNtcUVwbEFxU2llbUpadTZjYmY2TWpKdDMwNWZ3RG1wY29MdzdHYXpZblY0VjEzcGpuOG1KMU9KSEN5TnFoaVpURDVJVlRk?oc=5",
+   "source": "The Daily Progress",
+   "published": "2026-12-18T16:25:49+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Education",
    "title": "Stony Brook University, OpenAI study how people and AI work together",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeTNhSy0wRS05SG5BUjVxU2VZai1zNUhjeE9NMWhLSklqcFluSUJrSV82Zm1DaWdEVm85WXpjQmVPdE9JaWZIWEVuVE1Xd1pFRTk3NFhONHBsdy1MM21WOExfajlIMHVJOGJ2SEhvLWhvVksyc0x1SGZydENSM0NkNDRsRy14SnJFSXJrQl92WjIweVh1VjByektYQVM?oc=5",
    "source": "Long Island Business News",
@@ -502,10 +642,10 @@
   },
   {
    "area": "Education",
-   "title": "Mizzou brings AI expertise to global banking leaders",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQ1dpeW4yR2FhcFJRR3dicWIwZ3pRUl9iM1g5b1I0cEhhX09ZMlViOEtvZVRGOW92dzk5Z2tiMGo0WXh6amVNRk54V2E1QU1DZHM0cXNIZy1VMlRZbWNZN3pabmtJb1BhQW1KV0tfYkktcGFXWndadmVRSWNVdFVXRW92MnFGQjNVUTV4eWV3MHdwMURvUVE?oc=5",
-   "source": "Mizzou Engineering",
-   "published": "2026-12-18T14:50:31+00:00",
+   "title": "Former Quinnipiac University student accused of creating AI image during lockdown due in court",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQU3NCS0VTOXBaeTJBd1hrMGE5VHNyamFtMFlBVUE2Tk9NN3VPa1V5VG1MY2IxWnlTeFhaSjBmQkZLWGxySUMxb1pjM1BmY0p4Q2dwUXZVM0Z1Q2R0aHdkbDR1WTZ2MHdzUkJzZTZQRHllMVQtaEJSS1k3TGxQV0N1aS1KdjRBWU15RFNqZVZQbDdmVTVVS1N6UkpGU3o3YkZxQnhjTUhrYy1Db1RIUmVXMEY3bjd4alBsRlZFVjRTcWtVZFV1TWc?oc=5",
+   "source": "WFSB",
+   "published": "2026-12-18T14:19:53+00:00",
    "mentions": []
   },
   {
@@ -530,6 +670,14 @@
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQekY0ZE93dU1EajZTdVByUWs4bThnTFZGY1Q4TzRsc1VYejNxQVdKYmxIekJlSnQwS3JNVmdzWXBETUR1UGZxZFR3QUtYX2hMb3J2bVItNDdjWGZDRXd5NTVXbnNxTEJyMDh3ZWJ3VGdjenF5cFpBVGZmN1o3VEVYbFB3?oc=5",
    "source": "Time Magazine",
    "published": "2026-12-18T13:14:36+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Education",
+   "title": "London South Bank settles dispute over ‘two-tier workforce’ claims",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOGctZWhhVkVQUkc1cF9sVFRBRHpXcldSaUt2UTJfSFgxN1NUSzhOd3J4cDZ6eHRfc2RYTFZCcV9YbGljc0ZCRzFpNF9DTEdzT1lfX3dQbWdDemQyOXpnUU5ZaXNHMVItNXNyNmdPQUFCQV8zYk4wUnBFdmZITVJGUmROckNXMjRXaVltcFc3UFY0SVQzSHZqQ3pvNUNxYUFQYWdzQ2hlakxvQQ?oc=5",
+   "source": "Times Higher Education",
+   "published": "2026-12-18T13:07:41+00:00",
    "mentions": []
   },
   {
@@ -614,18 +762,10 @@
   },
   {
    "area": "Education",
-   "title": "University of Phoenix research chair leads peer-reviewed study exploring AI-assisted empathy practice in counselor education",
-   "link": "https://finance.yahoo.com/technology/ai/articles/university-phoenix-research-chair-leads-184600927.html",
-   "source": "finance.yahoo.com",
-   "published": "2026-12-18T10:46:00+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Education",
-   "title": "Study of 18,000 students links psychological resilience to better grades and life satisfaction, but not higher test scores",
-   "link": "https://www.msn.com/en-us/news/other/study-of-18-000-students-links-psychological-resilience-to-better-grades-and-life-satisfaction-but-not-higher-test-scores/ar-AA2jT20N",
-   "source": "msn.com",
-   "published": "2026-12-18T10:00:52+00:00",
+   "title": "How the spectacle of college football is drawing college students to the South",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWGdkUnhjNEY3eWRWOHp1eDNRdHdvNWNfLVIwVUhUdmRTZ0RnMEpJZUJYU3NiTFdLeTJNRWtrcWNyN1NEZjN3eHRtbTlUcUJzcnVYU25kMGltMmlibGVKdXlyUWYtSGl6QndCTnVGOW50TFJhcnRybXVlbWd4WW4tYXh0SmExMzBtXzJxa0otV0E3Z1F5dFE?oc=5",
+   "source": "The New York Times",
+   "published": "2026-12-18T10:00:21+00:00",
    "mentions": []
   },
   {
@@ -634,14 +774,6 @@
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSFphNGg4TFZtaV9YcXp5U0FWay1odW8tSk5jSkVGTGY4QlBNTVJIQ1Q2eUU5Q000ZUY4Q0RPZ2dVUXpWWmpLOXJYR1ZlR1B0c1ROcmRkalRhWVFCV1h3SjNJd3BBempiUTQ4cGp4R1RqdVlLYWpZQXFNS0lwb2pNS05VUlBUOGRLWTE1SEFZOEJxSmpKMi05aUYzODdsamkyRUhJTWZhX010aW1BeVN4R1BsZUJNQ2F0OGZndVJSbUUxVDE1ZXd2VEVhUTZMdkxpQTNzRW9nWl9FNW13TVHSAeMBQVVfeXFMT0VYWVRQZlJnWHBVajgwb3NhU18xbE1KMk02WVBHODYwVnhkYmFaWEtqUVNVVG16V2R5RnF0dXlvUDdVYVNrM2lIRm5oZjdNZTdjbGdTMEZxZHFvUDBtTURfVzRYNUN1TmthX243eC1nUDRwVWlwa084YXF0bTlCWWZXN1gxd1psVlpGNllrTUpTeTA1eXJTMGVNUU9waEFmUWFHSV9pbnhQNnlFaEItVW1abFpsY1FjSGdha0lmOEhWVHZkMnQ2alpmUGxnbkNwUVdBT09ucUdMOG05dUdEcGE4azQ?oc=5",
    "source": "WTNH.com",
    "published": "2026-12-18T09:55:04+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Education",
-   "title": "Emtec TSA method recognised in China's national textile standard",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMDNxNTZRb3IxcFJrN1NWOG12TDViaEx0X3owQmg5V2c4S0xfc3FuaE53VVMtcGMyS1FWZWdDXzU2aDdfa2xBTEktdkFrVl9HYThtenN3MVZLUHBhOWV4ZWw5ZU0wMkJHSE9pZWF4dFUzd1BBNTJvMXZRazJiaFktbElSSDZ1WVE2M1N3VUFrUmNOVkN4eGp1Z1V1UjRuQ0pEeUREVHBueXNYOWgwbTFseG50ZWZkc2hUUFNzQWxMWGJJeWI0WGo5WnVkckNTVzNGQWxTQ1VyYkJqQWdpWVE?oc=5",
-   "source": "Fibre2Fashion",
-   "published": "2026-12-18T08:33:06+00:00",
    "mentions": []
   },
   {
@@ -726,6 +858,14 @@
   },
   {
    "area": "Education",
+   "title": "A Professor Discusses the AI Agent That Passed Her Class",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSUFFVE9TQ0FiLW14MUVhblEtY1c3ZXg5aWpDVTBHYjRfWlF1STJZb0h6WVNsdzZJYWowdUlYOW9VbE5EdFZiZHVOTHJyajVEVlNOVFIwbkRlTnA1cURWZzRuQlE0UW5Gb2dMR0pSdGRrWkZGMVZ3cmpOWDhSX2w0WGZWMmxoMmhrV0lWd0xRTkh1Yi1OUy0tUzZnOU9WVmpVUUNGYkVfSjlIYU9BaDRuX3IzbWJpcDdQU1ZLMHROLVB2Y2FX?oc=5",
+   "source": "Inside Higher Ed",
+   "published": "2026-12-18T08:00:00+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Education",
    "title": "University Responds to Workforce Needs with AI Degree",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMW4wQkMyNml0SGNhZlJ4MEZVa2VKSTE4eHBXTkdkdGZYYS10SVpCdGdHRzRvcjlIb3VSdkh6MlVuTXZKTHhEOV9FTFExcVh1NWxDY2hUU1hMQkNuTGZ5QldFMDVEWnpwWjVDZVNVMy16cnMyRUJTZUZaVVJ2bjRfVXpTOEFQc2hIbXU0amtXU0pJdTJDRGtWeHZPb2tsUQ?oc=5",
    "source": "Labcompare",
@@ -761,7 +901,7 @@
    "title": "Harvard Accepts Early Action Applicants to Class of 2031",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBOeTdfNWFzdGU1ak15ZEU3MWgxeTJvdE9EMzAtNDExb2s5aUU2UGZlbTFBZ01YZTV5d1Vra2V6OEJVMG53S0pCM1ItWW5nTm5NV0dvbTFpdUphODVhaHkyWDBzbmhiOHpLRFpaSjg2UlhNRUhSaEJILWM0eDQ?oc=5",
    "source": "The Harvard Crimson",
-   "published": "2026-12-18T04:08:56+00:00",
+   "published": "2026-12-18T04:10:24+00:00",
    "mentions": []
   },
   {
@@ -802,6 +942,22 @@
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOY0VaX2JvTmd1Tm41Z0dOb2o5OGJNSEVaQU9jM2xIckN1c0xZOUIxR2ppS3JqY3NqU2VIMVZQd2tXb0Q1aVY5TWlvTkpGZVJxbDRNV25NX3NkaE5nM3VMWHNsZ3lEcWhJcE5yWmx1VFJoNGVyU3lYSkFLcXJ3WTZHZFM1V3NHbHo2cDBHeXdwV1hKbU5FMzBqc3ZYZENJVWNYSXBBVXNtaGpXaDhxU2xILW9ZdE5ORmczSy1OTm8zM1lJRjRIakNrOQ?oc=5",
    "source": "KJZZ",
    "published": "2026-12-18T01:29:43+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Education",
+   "title": "Haines enrollment higher than expected, Klukwan enrollment down during state student count",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMDhXYVUxbHcwN2JZTVVpeEl6U2NCZ2FtNF8ybXMyNjZfRmlnY2YzQWtfRldMMV9BbG1xRHQ2NG5kcWx3cmpWT0tUNjllVlg2Z1gxMERzazh5UGRZcXF5bW1ZSHY2TmFlam1xQUhTclB3djVabDNuZWMzeURxOWQ3TUUwUm55UkZ6eGFvd3hNcWdSMjNUdE1jSnRsZzFJZUxPS2otYkFtMWdocU5NWlFvTHhUUjRzTmN5YmN3ZzlKcUhKcVEtczR2U2FHd3VTMEtQ?oc=5",
+   "source": "Chilkat Valley News",
+   "published": "2026-12-18T01:06:20+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Education",
+   "title": "Institute for Digital Safety plans free course for school counselors and youth workers",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYnViX0VsbVQwbE05MXBTNC0wUmVHeGFjV00teFM0azFLUG9EYXg4UDNEMVdvck1LOXI3V0stdnUwdXFaM19Uek5YREZBZU01LVNVOUloUE5vSU1aTkpSVDRQcmpkbkdHUC1KTVI1UnRXOE9haFVoWDB4Mm9BS3NsQTB3RzRCQ1EyV0Q0dV9NUzBRdjVBZnZkVVZPNjFsT1RFTDU4clRjSzQ5clpIczZrOE1zaEVhdnVvbUI2emVsQ2lHckgtUGc?oc=5",
+   "source": "EdTech Innovation Hub",
+   "published": "2026-12-18T01:04:55+00:00",
    "mentions": []
   },
   {
@@ -878,18 +1034,18 @@
   },
   {
    "area": "Education",
-   "title": "Former Quinnipiac University student accused of creating AI image during lockdown due in court",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQU3NCS0VTOXBaeTJBd1hrMGE5VHNyamFtMFlBVUE2Tk9NN3VPa1V5VG1MY2IxWnlTeFhaSjBmQkZLWGxySUMxb1pjM1BmY0p4Q2dwUXZVM0Z1Q2R0aHdkbDR1WTZ2MHdzUkJzZTZQRHllMVQtaEJSS1k3TGxQV0N1aS1KdjRBWU15RFNqZVZQbDdmVTVVS1N6UkpGU3o3YkZxQnhjTUhrYy1Db1RIUmVXMEY3bjd4alBsRlZFVjRTcWtVZFV1TWc?oc=5",
-   "source": "WFSB",
-   "published": "2026-12-17T23:56:18+00:00",
+   "title": "Geology, Environmental, Earth & Marine Sciences jobs in Oceania",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbUZCTUQwWjJ6ODFxU3lHZUF5eE5ZOEphUHoyM1FES25UVjNFU0VfUnRZWU1vbl9SS0VkNmVaU2lMUGRUN1NxdkRlZjB5X2JXRUIxQjhNT3A2UjdxMy1DQkw0dzk2Yl94WElSS082eExMTDEyY2JWdXhmdW54WnNkbEFRVWs2a01MeWVfT2dlZU4yd0pKWjRGc2tJbVl5Z1FnYmxrMHBKVmJHV1ZOT2R3?oc=5",
+   "source": "Times Higher Education",
+   "published": "2026-12-17T23:37:21+00:00",
    "mentions": []
   },
   {
    "area": "Education",
-   "title": "University & Academic Jobs in New Zealand | THEunijobs",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XcDRtb0lxZUtXcGtNOUxiNEExbUxxTFJRcHpUTlpMc0JKb3VUaFZORkxGdklkaVh6RFkyZnk5YkQtRXJrcDlqbGlYNzF5V29IRGNrZ2JZaVlldmZXcHlBSWltWHp1SWpyZ2ZqNDk1R21PVmRH?oc=5",
+   "title": "Business & Management Professional Services jobs in Macau",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPV2kzaVB4bTdTUE9EOUNYam5jUHRST3FxZk9QODhNckZSbW53YmdjWFVNeWFOSExjQzZVXzZzMW50VVVCVTVUZzBPQUN1elRmTUhxcFpyNGh0Ty1MZjd0OHE0amJFWWhtZG50TlVxNFN3eFppS01QcjdqX0p0V1NpdDNfZWRsOEZmY0ZPWGhZMDlIT0JKWGprRENTekF1bXNZMnRKVWxRTWVNUGUxV2dz?oc=5",
    "source": "Times Higher Education",
-   "published": "2026-12-17T23:40:48+00:00",
+   "published": "2026-12-17T23:35:13+00:00",
    "mentions": []
   },
   {
@@ -942,6 +1098,14 @@
   },
   {
    "area": "Education",
+   "title": "Engineering & Technology Postdocs jobs in Africa",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaEFlenFvZW5CT3FyamlVanh3Vl9ZUzlFR3RwSDJzLWU1czRmWjFzTVhaZVRVTEhYVjFpV0VWWUZMN3ZueDZ5WldMRmtpaVBnbjgycVZEbndvU1hNX3VDcnRRMEhMVHI0T0hDZkJMNDJxSDV1WEJJSUJuWjZqSEtMMkNONzNRSDVtZlhWbnluRnFMRFZuRUlxTC16aGs5Zw?oc=5",
+   "source": "Times Higher Education",
+   "published": "2026-12-17T21:44:31+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Education",
    "title": "Legal hurdle blocking Michigan’s $4 million marijuana testing lab nearly cleared",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdHhlbm1ISHpfeV9RTzFaT3psS0Y5c0p0bHBWX3VvOTVVYWdfc2pWUkJtUzNDR0FiVGhfa1ZiN0hOLVh4MDVFNlVLX2NXamJLcjllRkcwU1VTdk8tSFBybW5Rc0JBSGdPY2ptVHkySnRlQ2hySDJWQ2dVUnJXRURVT0g3SEJ5dTZpQkhLWjZmMWVJN2FKMWtaWk1Jem9uRnBUQ0xHOHQtVGRNX3NPQ09YRU5tR3RqZ2xUYnJwS251bw?oc=5",
    "source": "MLive.com",
@@ -954,6 +1118,14 @@
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRkVnUXpLV2VrY2xEYW5OR2szUVRrWkI0Qjl0TDJ5ZHl5VmltOU90Y1pJM1o0QjRvdTVTMmpydUxCVkdFZVh6NzVLVVNXNm1XQVZocjdwYzhIUGNQbzJXMVBCQmdhclFXWXBfVTZmZW5SWmw4amdWQkZwMzBkN2dieUpvZmJvT19Uc2c?oc=5",
    "source": "Walter Bradley Center for Natural and Artificial Intelligence",
    "published": "2026-12-17T21:15:29+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Education",
+   "title": "Physical Sciences jobs in Narrabri",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNU2ZGY2Ribi1WOFR2bDF5T0s3NG8wdllWQmd0bmtNQ21hcl9xSTFrOHJnaEtzX3hUVFhhMGhjanpxSktYZ2lKOW9ZM2Q0N2tuUzZ0NjBtQjNJNjFpaUVPS3pKa3pKaTVobEZxMmhsVlVpUzNfeDJ6a0x6YkNPc3VrR1g5Zm9nRHIwdEJzaWMzYUNTNEF5YmRhQi1aLVM1Zw?oc=5",
+   "source": "Times Higher Education",
+   "published": "2026-12-17T20:53:23+00:00",
    "mentions": []
   },
   {
@@ -978,6 +1150,14 @@
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SRERjdUFEN1JCVDZjT1pDWjExWmxBYlZoc3BEOWdFa1lIbDlqb2Z0LWRUZ2VESlNxdUZyQXlPbEZFdi14ZzNTbkMwM0tPUF9BMFJoTVk3dU16QQ?oc=5",
    "source": "University of Waterloo",
    "published": "2026-12-17T20:03:36+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Education",
+   "title": "Lecturers / Assistant Professors jobs in United States",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdFYzOXo4azZJQmh3YkpfbnlITVBJZms1dmFZMUhBeEtGR3Q0QXRrSUJZNjZCemJfcEVRVlJTM1ZiMGNRNXl4cm1hT05aaExaNzlQUDNHSmhIbUZrVGk2MVBSaGZVTzFIdXZzTXZmM252QzdKN0Q5T09PTE9KeEwxVXNvX3Q4MzFNcktwUEZSNndTZHZRQlRScUFyZTRxNGhU?oc=5",
+   "source": "Times Higher Education",
+   "published": "2026-12-17T19:55:32+00:00",
    "mentions": []
   },
   {
@@ -1022,14 +1202,6 @@
   },
   {
    "area": "Education",
-   "title": "Elizabethtown College Partners with Harlem Lacrosse to Expand Access to Higher Education",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZllHMTFPQm1OcHZ6bHZyMlp2Q0VRUi1lOWJqbW0yMlA5RXM2S0FqWlVacGk3RmNkSnpGQXR1bjRvMmU2bC03akg3NFZSN2c1aEhVQ0gzcVJ2RnV0ZHlCcUs0QXJjY3V4WTZ0R29qQXhCR1VMY2EybG9lZkI2QW5oQU5yaUpndVowalFhYlRFLTBCaGNHZEtLcFNpb1lFZ1c2SGVqTTFyYkxHUUtRZzBSY3BuYUk0cnRsX2llWFV1aTdsM2FDY2lGcTVWZWtpUQ?oc=5",
-   "source": "Elizabethtown College",
-   "published": "2026-12-17T17:55:59+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Education",
    "title": "UNH Student Earns National Recognition for Research on AI and Wages",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUWExUUFndFBqVW9UbTdCMlM1V2hzUWFMZW1UelZXU3Nla1poMlRZckZRODE0NHVjSlNHMFRsOFNxOEF5cjY5enNTSFhWZzRERkY4V2hxc1Z3aXEtNFlPdk5faXJvaUNBY0lJZGJCRkV1VzJmTFQxbTMyTzBNWHkyQURnc3ZLeHlv?oc=5",
    "source": "University of New Hampshire",
@@ -1054,6 +1226,14 @@
   },
   {
    "area": "Education",
+   "title": "Pennsylvania lawmakers ask why student test scores are still delayed",
+   "link": "https://www.msn.com/en-us/news/other/pennsylvania-lawmakers-ask-why-student-test-scores-are-still-delayed/vi-AA2jOeOg",
+   "source": "msn.com",
+   "published": "2026-12-17T16:37:03+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Education",
    "title": "Irish EdTech Terminalfour invests €4.5 million in AI and global growth - Irish Tech News",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1XUFp5X3BmZHNrQVlqTTRweEZVQzQwb1FORGJQUEdPT3l2aDVSWHlzNEhxTndEaGd0VDMwNTg3RmFLVldLYV94QW9pQjFVRXlTeWRsVlZVRThNUmU1OVJUU09BYXcxQ3BTeGtIb2h2QnA2N3lkWF94ME5IaFTSAXxBVV95cUxNV1BaeV9wZmRza0FZak00cHhGVUM0MG9RTkRiUFBHT095dmg1Ulh5czRIcU53RGhndFQzMDU4N0ZhS1ZXS2FfeEFvaUIxVUV5U3lkbFZWVUU4TVJlNTlSVFNPQWF3MUNwU3hrSG9odkJwNjd5ZFhfeDBOSGhU?oc=5",
    "source": "Irish Tech News",
@@ -1071,9 +1251,9 @@
   {
    "area": "Education",
    "title": "Edmentum CEO Jamie Candee Named EdTech Leader of the Year in the 2026 CODiE Awards",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPb25vYWhLQmNKbWp1NE9uS2RiYVZGZmJGZEdrSHdDMXQ1ZkZsVWVRMGtWWjZmT1VZc2V5VWxlWDlTdEtNYlZmdVRkZ2xPZFdDN3liVmNEQjR5dC11TDhRUXloMS1iNmE5NjlWWUJsRUQ0NlpYbExyQlVpRDgySFlxbVJpRDZ2eGdqaUxtWW9sTl9saDFVX3h6QTVkQ1I0ZzZfNzVjZENNYXB0VGV3b1Z1WlMwWGtYRVNFMkZXdTdoN01jRGN1UUhyVVdSYmpCUC1DeHhtRTcxb2FldnIyS3NmVlZET1lCTTJJNUE?oc=5",
-   "source": "GlobeNewswire",
-   "published": "2026-12-17T15:35:57+00:00",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQV0FRbk5zQnVibU5qaWhmZ2F0dlNxdnhwZTlzQTc1M1VHT1h3WDFkZUFZUUoxYWJRaWIxNy11STczb19iWGJtS1NOZTBtYzJNMTVBZkg4RGZxeTY3c0RRZzN3WURBQXc2S3JjcjhuaGtEb1BpcnU0S0xlNlhNbk9DSmF3RW1GLXdOM2c5X24zVm5oMjFJUWMw?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-17T15:35:00+00:00",
    "mentions": []
   },
   {
@@ -1102,10 +1282,10 @@
   },
   {
    "area": "Education",
-   "title": "Postdocs jobs in Europe",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5LSjRsaUtZdUp6YWl3TjUxUlViZEkydXlaRzZtUnpuMVMyaGhmakF3Y2FzQlpYeUQ0TWNXcUpMaHV2bG9pYUtTVktOd0lmQ2pEYTlxOXRjQWg3dVc1dW5xSHAzWkI0aHdMbElWakhXeEJrNlVlZDRCaHJB?oc=5",
+   "title": "History, Philosophy & Theology University Jobs | THEunijobs",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVzVXeF83WHdfZ0pLYnF5SDAwLXhoTDMyWkRtTEszLVhtT2c4Q0N5a1hsUlBNaGh1Z2Nkd0NDTjFEU0NyTHZNU0VlYXBUWHpGREJ4X3lERmtpWEVsN2d6SUJDa1dYZlNxVW55ZWJZVXhmN3JhalVoT01YYVRnMWdqdjgtWWhDNnQzTkRmVTNCZw?oc=5",
    "source": "Times Higher Education",
-   "published": "2026-12-17T14:36:57+00:00",
+   "published": "2026-12-17T14:54:35+00:00",
    "mentions": []
   },
   {
@@ -1125,155 +1305,99 @@
    "mentions": []
   },
   {
-   "area": "Education",
-   "title": "Why 2027’s AI economy will run on university-trained skills",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQV3dzaXNoNW83aEZGaDZGR20zOXQ3QjFCQk1vVU52YVBIMm5FdlFzSHdpUjZZSHVLWFR4cDV4UFFYWGRsMEJBcHhlR0pZQUVadk1OandVUW5zcTU1dTQzQW80d1RldHhsSWdhM2xXTTlPZ0U2Wkxyekc0OXBGZlotaVBnY1UyWmViVUxnOUF0eE1FTVNwR2JpOHNjcw?oc=5",
-   "source": "Fast Company",
-   "published": "2026-12-17T13:17:28+00:00",
+   "area": "Publishing",
+   "title": "$17.3-billion HR company offers 'layoffs as a service', gets slammed; CEO responds",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNU2g3T3RoQlVtZHdtLWZYNU1yaDJKNzgtNW4ybXhaeTJlUXltNTNtRloxX0c5M1FvZDM0VTBkRm1QcUVDLUVnVGM2aXZCQ2JtWGJNczVMSjBFaU42bVdWd0tUOERSaGQxSFplcGRmWDBwcHhCTFJnZ0FrLWJEWGJmZ3o4T2hlNlN5b05IV1h1WFZBWkFjMWdiV2szN1dHWUFYVl9vSWRfc1YwbWN3Y3VTcEZaaEF4dUltTVFIdnRSZ0JycmhWUkZwQXJPbER2WmZxam43cHN30gHbAUFVX3lxTE1iU09hV0tlQk1zbW1VWkFyM0FYM1g0c2FEMk1tU2pJR3pPblI2OGxTSGY3U1RUUDBPZFI1Rm9ubU9FYUVmeEtJQm1KU2J0MmFOT0FmS0hCZUxsSUUteGFjU1paWVF5MmV4SW9sX2M3MU9fdjBUTUphcVBtWEN0VG9GWjhDZWtHdHB0WFVNY0xwYkQ4eWlDVXQ4RVZYREhaVGxBbkR5c1J5aUpVdTNobDJPanRBS0VlTHJXVmhkal9VYk9LRXZLR2tZNVhCdTBhR0ttVjNKRWlha2Rmaw?oc=5",
+   "source": "Moneycontrol.com",
+   "published": "2026-12-20T09:03:58+00:00",
    "mentions": []
   },
   {
-   "area": "Education",
-   "title": "New children's online privacy rules change how tech handles kids' data",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaXVBcWxuMFZjTXBHNFU2a3dQcmVWbldVbkkxWWZ0d3VCMjUyMDVWa1hzZFBiOWFOTzMyTWFqSmJlTW85TnRqTFVCTU9uU0ZaQ001MjgyMkVXSzl3MU9nVGRlMGtmeXhtdW9XWnlNYmJZQU10T19BZTJGZ19BT0lwU3RRb3FCZzdOc3p3U01zdEtQMkxuM0p3Y0NUVWNFa1MwSW5vWGtNc1VsOEhUekgxNnQ3dVlaNl9MeUE?oc=5",
-   "source": "The Educator",
-   "published": "2026-12-17T13:00:00+00:00",
+   "area": "Publishing",
+   "title": "Previews - Moneymania",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBhVTBCSjE0TFJzS29aZHh4elZwbkVzWmdNMHhGQVV2TDlnRDVkZXN4YTVGNEZlRWVpUndtNHJPc21JQThzemJFUWRBanhVU3AyRzFLcnFaNlFacTZaOVE?oc=5",
+   "source": "The Bookseller",
+   "published": "2026-12-20T05:00:34+00:00",
    "mentions": []
   },
   {
-   "area": "Education",
-   "title": "GapMinder leads $3.5M seed in Serbian edtech Prepia to give every exam candidate a personal AI tutor",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZUkxYWNoV2VxQm5mdFcwaUxJeUFkTmVrSWRFb05zOGJEekd1REhxZVlSREN6aENMalVFMlJ4YkQzT0ZrelNLOTVZcEhRMmxvZ3Nyb0oxSUZjblBsa3B0Y3QyOFI3Ry1Bamo1Y1pKSFc4OFlnQW5Pb0RxbEVBdDY3Q0o5eXgtOVBGTkUteExldGpsV3laRU43R0o5QTB2RnZxX0ZTdnpGcldSUDNQRDB4dXNiSXhQcFZYejdmcHVldkFOclFSVUcyUHpOcElQaDBtN0NyYnNVMk4?oc=5",
-   "source": "Business Review",
-   "published": "2026-12-17T12:38:48+00:00",
+   "area": "Publishing",
+   "title": "Previews - Hieroglyphs",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBLUVlDdjYxUE1pVHpvNEtKVkpCd1FXTmJNWFlQclpqRHZ4VGh0REN2V2g1UE02MUJaZ3BvN3FiQm5Xd0Q2Smlwdjh1NXoxNnJHb25Ma2hoVy1CM2dITFdV?oc=5",
+   "source": "The Bookseller",
+   "published": "2026-12-20T04:36:09+00:00",
    "mentions": []
   },
   {
-   "area": "Education",
-   "title": "International graduate student enrollment drops over 7 percent for Fall 2026 semester",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMlVzcmdmX21IUzU2YTdVcUoxdDlOajVNM0YxSVFwMGtLanVOOUJFS1Y5bWZrZm9xTkNocjZTS2NadVpzQ1BEZFlCbFdJbnBIQWtJMmNURVNMbXd0QUFPS0F3YXZ3MmxySjhlc1l2czBnazBFQ2pYQ3hIMXpqNTJCVjZ4ZndZLXR0MXNBYTdHOW1NUmE4THJYd2pVd1Y1bEhIbkpfN2lkNjhMXzNnVmNsck9PdVhuc2VGNGhNcWJoLUZZTzdPOExodGwwVQ?oc=5",
-   "source": "The Cavalier Daily",
-   "published": "2026-12-17T12:36:41+00:00",
+   "area": "Publishing",
+   "title": "Previews - A Family Affair",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAteHEweU9zX1BiWFpQNVVySEpPdHg4d0hMRHA1clFmRFNWVk1ZeE1obHE5TGJFbTJ4VlR1ZGtDWWF1ZVI1d215RHJvcHBVWF82S1ZUWFl3Q0F6UDFKckI3S3BYeW0tdw?oc=5",
+   "source": "The Bookseller",
+   "published": "2026-12-20T04:35:38+00:00",
    "mentions": []
   },
   {
-   "area": "Education",
-   "title": "Harvard Law student group pushes for race-targeted recruitment after Black enrollment declines",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWUhhZENkU1ZBeUVYMTJkenhiY2dlYkg2WHM1Vl9vMzJxa3hoTVMwX0ZaT21qTEFXbnF6ZVd5RG8tdjFsRVMzcy1NRHZmNHNLekUxX1lBZUFVOEt6Z3diWVFyREVPLWJGNGtGS3UzdllwYXUySTh4ZDQ3UnZhaVN5T2g3UDdqdE9Vdy1wWFV0MlVZakprQ0c1NkVOZWExZVNYWHVOMjZZZ2x0Wjl1Mi13cEFDLVhCaWR2VjNDTi1tYlp4Z1ZNa3c?oc=5",
-   "source": "Campus Reform",
-   "published": "2026-12-17T12:19:00+00:00",
+   "area": "Publishing",
+   "title": "Previews - The Age of Wings",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uT1lkbmNqek03eVVUcy1GNWc4Q0t6RTlIdWJwSjdiN0VSaGZtRERJVTBSaE44bTFFTzNaNXNPWkRzbGhxaU45NWtWVm5va0tTcnJrZjBDZWlydGxZcmU5aUhING52UQ?oc=5",
+   "source": "The Bookseller",
+   "published": "2026-12-20T04:02:23+00:00",
    "mentions": []
   },
   {
-   "area": "Education",
-   "title": "National University Expands AI Research and Workforce Development Through $15 Million National Science Foundation Grant",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRVR3Sjc4ckZlVnlpVll6ZFljUUlRekh0SV8waTVCMVR1TGViZ05icE5pYXlaRlE5eGxSMHdJSmNUc21qdU8tN2lrQnlHZ2ItaHJsODRSemdSMlEyWmczb0U1RTVWZGd2WlJkSnpYLVlYZEVJQnhqQkliZ1FDb1REdTRVRlFjeVBqQmtZWXRXc005dkhPbEhOMDV2U1N5cDY2XzlnVUtn?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-12-17T12:03:00+00:00",
+   "area": "Publishing",
+   "title": "Qualcomm’s global job cuts could affect 7% of its China workforce: source",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZGlkVFlhWmVRdGkyVmQwYjVieEJCVTViaXdUZ0pJLWR5Ql9yVmNHY0ZQM1VkNUNqNkVUVjN1QVUzN1FkWDlRbk14MkZQQ1JrM2xBT0pkdkhpTVk2VFhRVUF4WGxKZWwtdHpFLUxpRVdLSnJQejNpOGVoVzZ1RFAyYjY1NF84WjV6X0k5RmNIb3dwRTM3RTlyMUYtUndBUjFudUxJakc0LUlWVG8?oc=5",
+   "source": "联合早报",
+   "published": "2026-12-20T01:54:33+00:00",
    "mentions": []
   },
   {
-   "area": "Education",
-   "title": "Vanderbilt Poll: Economic anxiety drives widespread view that country and state are on wrong track, unites voters on affordability and AI",
-   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPNWxJN1otQlhQaXBHSVN1UmFqTTV5cU5GS2JBMWp1QTBra0lRTjN6WTFMS3o2emVwZHViYmxlQUY4WmFaZ0pHYXVjZkpELVB3RnN6emp3MEYxcll0NG1sOXZUN1ZNYzI3eFdwOXNNczhBUkpxOThrMGE0b0pKYnVpOEx6eVNoU3NEbWlfSlVQNTBydlNRN3lvYjZoNVNiWjZ0RlFYeWRVRkktdkdXMmN0U0xpOVpSX0JwdEh5Q2UtRUZpaHF0a1VTdFB0b21oNzFFd3pWbEdPZDBTbmNNOWxySm8xMklmdjEtM3d0ejRvR1N1UWtkTFJBSzlOblZLWXg0WHNLdTZn?oc=5",
-   "source": "Vanderbilt University",
-   "published": "2026-12-17T12:00:00+00:00",
+   "area": "Publishing",
+   "title": "Animal Doctors: Animals Save Us. True Stories from the Doctors Who Save Them",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yRHUta2l2NjBRSlN3TS1Dalp6X0Q2RkZBN1JLNGF5ekxuVXVIVjVteTZYQlRxNUlhRlNtMVp1TzNlMmxIcFdmb0g4enFwY1l4RUFONUFpeUhvZw?oc=5",
+   "source": "Publishers Weekly",
+   "published": "2026-12-20T01:17:17+00:00",
    "mentions": []
   },
   {
-   "area": "Education",
-   "title": "Romania's GapMinder leads $3.5 mln seed round for Serbian edtech Prepia",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWVFidkZwU3VxaFdHRzdzNVV6dllLazVqY3VtdExvRjhvckM1TnNuNW9kdTNJNzdLNVlaS3FIU1l1ejVTU2lHMGItczZTN2NKd2lLRnpMakFpTXpzSXR2bHJZUW93UG5BMmxfbHNSM25TdjdSM1lrRl9RSnRLNVptNHV6NWNNb0M1bU1OelQxTnlWU2J1V09wS0NmNGZNcC15TkVFZg?oc=5",
-   "source": "SeeNews",
-   "published": "2026-12-17T11:44:19+00:00",
+   "area": "Publishing",
+   "title": "After Google’s R688 Million Deal With South African Publishers, Dataphyte Launches Platform to Help Nigerian Bloggers Get Paid by AI Companies",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOMHZud2QxbFpnMXNRNm9sX2wxdUlxT3FHNmhYU3NmMzZ5VFlmNHNnSEd2cEw3aWxCLUlmNDM1OE5IeWZXRGJjVDJRS0NFTDBhZ2dCenI1SzMxd01ORmVMWlltVnF4d0Rod05DdnNQZzdfbktWZlFTUlczblJtd1VPdmpPal9nT1BWakpITm9ERXV0MFhMUWdlUzQ2TXNPLS1Dd2VEQWR6MmJIR3BBZU1yODQ3VkJ0TmNEb2s4a0ZreWF3c08tMmNfQmdfRnF6cDJjNjh4UV9GaFlQQTZnYUxhMVJ2dENYNVJEN3lZRDR4cHdHNXlGS18yM3dzanR4cHE0NWNhUw?oc=5",
+   "source": "Nigeria Startup News",
+   "published": "2026-12-19T23:44:34+00:00",
    "mentions": []
   },
   {
-   "area": "Education",
-   "title": "Data shows a 9% fall in international student enrollment across U.S.",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbXlXSjlPRkltblUtRzV0dmhDZ2tFMDFaVDhMbS1zYjNGVFRDOUNWSUZOSl9PRHdDSjhIaHA3MkJrZnNpYTJCOXZHVktESFhSd05aZmJYQUctdkdMVzJoQWNvcTRYWkxZeHdvdVhGZVhKTUJrTmpwMElyT1BEWnVaR3BtQUVwM1lYaVZWa1dkNUlGbTNTT0l3bnc5VHRibHhXemNmeVB0bFRXLXc1LWc?oc=5",
-   "source": "The Mesa Press",
-   "published": "2026-12-17T11:44:04+00:00",
+   "area": "Publishing",
+   "title": "Sunchild by Rebecca Balcárcel",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FdFZ1Ui0zUENZLXpPcm9HZnY2MHZwcFZFd3BRUDlNV1hOZk1TUzF3THBrLVJyazIyUnZ5ZndRTFNWajk0WEM3MTZHaWlSZnZwTnNBcm12a2xKZw?oc=5",
+   "source": "Publishers Weekly",
+   "published": "2026-12-19T18:48:14+00:00",
    "mentions": []
   },
   {
-   "area": "Education",
-   "title": "OSU hits record high full-time and online enrollment",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBxZENhQU04b0VfWmJuczVFWjZBSERfcW40LWtPc0JHaDR0RHFxM2txcnFOMXB2QmpkRDhaMWRDdG1lX3ptZ2VYUUlsVkxkOW9MR042RkltdmpLNHVQc2Fj?oc=5",
-   "source": "Oklahoma Farm Report",
-   "published": "2026-12-17T11:30:26+00:00",
+   "area": "Publishing",
+   "title": "The 5 Greatest Books That Were Originally Rejected by Publishers",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNm5kV2JlRGxDclhUSElyN0EySHdLc2FOdVA2c1pqbVlNLUlMbkg5a2NhbDlfMVluZ3lyd3pZaFljOUdkMWNKcmJZQXktSXRqdjVFN2NPQ00wSHg3SUNibGFJLW9uRVJHeURYR1RjTGNpRURLV3Q0aktyR2o4LXZZd1FFOGE?oc=5",
+   "source": "Collider",
+   "published": "2026-12-19T18:11:12+00:00",
    "mentions": []
   },
   {
-   "area": "Education",
-   "title": "AI is reshaping classrooms, but higher education institutes lag in assessments & faculty training: Report",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNTAtbGNLdncxcjFtSEJJdnJyc2lrQ1o5bGZUWmJEdlA2dXMyblJPTEk4alZ5UVp3M1QxZDl0SC1tamxqWEc5SjhRMFQ0VTVOTHpDMXlZVmFoVk91RzV6SVhPSlRTc2dmSUxSbkY1Y2hpb090Xy1GYnNqVWRwR2YtVXBiTTlXTDBTOUlqQXZ3UUFFRDQ0SGV4eXNMV19ueXpvNUJ1OXd3ZlllaUE0d0gwNmJGR1hMdTFGdXRFdVEzcEl0NXd3VmplNXJpam9zMzl5Rm9JeW8xM3NyZVJfOS1F0gHkAUFVX3lxTFBLZDB0N0h0YnI1ZnpCOFBPTkpudE5lX0ZyMTgzREhCMDdnSFBxLWhJLXdTVzJaYi1VN1g4SVBQVDhxRkxfZUNId09XS05aZUNfamNXM2dJblVGRVMyTlY4M0s1WXRnS3pBNDU1T29vX3pkYnprQWtmMFdsMFRpRWdab3pibzZDaHJxR19rTGtOY3NrT2g2b1FvNzhVbjVYa3JweUJkV2d2SnUtSnZycVMzcTdTdFh1emRfY2N4OHJXLV93alRNREdJMVFWNnJOZk5Gd04wM3VCc2t0TG1McE4xNVhMWA?oc=5",
-   "source": "ThePrint",
-   "published": "2026-12-17T11:29:58+00:00",
+   "area": "Publishing",
+   "title": "The Pro and the Con by Nikki Payne",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DTEtZZ1NzT2hfRXN6YlRDMlBJU01NSG1ibEExOU8yNWRrV3l3TFZvaXB4ZF9NWjBQM1lXWFFSM2VXU1l5TkJJQWN0QkI5eV92NU9yTHhTS3BFUQ?oc=5",
+   "source": "Publishers Weekly",
+   "published": "2026-12-19T17:18:20+00:00",
    "mentions": []
   },
   {
-   "area": "Education",
-   "title": "DSU Teacher Education Enrollment Surges 74% as University Expands Pathways to Teaching Careers",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSFhqS3plSlBLbUhzWG04enItTmRkSDNjeGZhRlN2UmtkNnVYSVB1SEZJSkNIcnFqUDB6dFVMTUdvLWdCUWlURkF4c0hmcWkxWXVZNm5sSTgyWWg5TTl1dTlOVjY2S2RpRmFVTDczU3lLMmhtT0s3MUFmTThQckMycjlrbUlUQjdpVTk0aXR6QTRLdGR0amh3V2xxcW5ia1IzNWxQOXpYR3hXMmJoUmhqMEg3RXlJRHJsYXJYOWxIcw?oc=5",
-   "source": "KWSN",
-   "published": "2026-12-17T11:22:46+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Education",
-   "title": "University admissions: STEM becomes a prominent choice.",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbnlMZG5Ob0tqS1JfRC15T0J1QVJUNWlad2hEWTdKRktFamJWWGJMTWZjQzk3ZHhkOWRNd0FHMXJjTXh5aXdoakpoQ1lBS25KNjV2blltSzhOUGVacVpYd3pCLVAyRVpZTlNPcUoyOXRxZUFSU01VMWZPT2FLWDNaRVRR?oc=5",
-   "source": "Vietnam.vn",
-   "published": "2026-12-17T09:58:33+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Education",
-   "title": "US schools seek Google Search AI controls by grade | ETIH EdTech News",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLW4xY0kwWnFCeUcxMW5EcHNOU0Y1S3hyd05uWElLSU1EN0lxZU1wR05qc3p3em1xSHRpS1lmdUVPT245NXh4RnZISnlPUGM1amlmSEZmQVF2dXJ3YzRLQXNvVHFHMlh5c2xvQzE2M0dCTkZGdFBCT2VJTlNuWE9kOVRMUHEtNjNPRHFaYmxKbXo4V21rSGI1eDdjNVE5WmZPcXFiRkU0N1I?oc=5",
-   "source": "EdTech Innovation Hub",
-   "published": "2026-12-17T09:40:56+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Education",
-   "title": "Serbian Edtech Prepia Raises €3.27M to Expand Its AI Tutor for US Professional Exams",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRDdGclN6aGpuRDZJQzFvRHRUb1hnamM3NFFpTXUwXy1FMGM3SjYxRU5kMXB5Z0R6eXY3V3lETUxpNldnV2pHMW5IZmhtaFhRRWRzQzFvQWRENFlZMlcyR21MLW1OdHg3eTdWSS1qeEw4aE5BR280cHZUbXFaYXB5MzNoUDlTTEN4cmxjVlpVX2pucEN4V0kzLXg5VVFMZjU4Z0pxYjNYN2pONzB2SWhUQWdxdENuTEE?oc=5",
-   "source": "The Recursive",
-   "published": "2026-12-17T09:40:53+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Education",
-   "title": "Business dean making many moves to ensure students master AI",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0ySUpPOVc2dGRXMlB1Z3pTcGhEUzI4eTdEbHZRWER0REpadGkxdktNdzlGM093N3lwOG1LLTlEWG5rOWVfaDUwZEkyWm1ENmZUcnBkQ2diMWdVcGtJcExRd2JoR1BDWGN2ZEE?oc=5",
-   "source": "University of Pittsburgh",
-   "published": "2026-12-17T08:00:00+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Education",
-   "title": "The smart way to assess edtech",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUYjFkNlRfWG9RRnRodkhfeGlIQ0xjR1ZocV91bmdlZ0tYOTBqMUVjMU5OYjF1a2NKam85ckZmVjNkSlQ1MnI3Y0t2c1kzdnhER01sZW9LdnozeHZlY1JuY01SSmZ1aEpZbmN4LW9meFJPZWVzbEFJQVg1aDcxQ2M?oc=5",
-   "source": "The Royal Society of Chemistry",
-   "published": "2026-12-17T06:10:59+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Education",
-   "title": "The Trump administration promised to fix the student loan system. Borrowers say it’s getting worse",
-   "link": "https://hechingerreport.org/the-trump-administration-promised-to-fix-the-student-loan-system-borrowers-say-its-getting-worse/",
-   "source": "The Hechinger Report",
-   "published": "2026-12-17T06:00:00+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Education",
-   "title": "Online conference to implement the 2027 student enrollment plan of the Ministry of Education and Training.",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcktDRWFMQ0dvYXMtQmRyMTNrWEFuTUFldnVIVVRreTlPOWR6ejE0emEtVEJ2dm5nY0xNUUtYcU5RWVdnVl9kSnV4aTRJTzBDdHJQQnE5cEtuMjhJZ0RxSEFQcEo0aHo3ckNfd0RTNjlyLTlyNWtENzU1eWYtdHhaTTB4Tm8zZEw3RThZQzE5bENqRmhCYzYydHBjX2RFeVFMTkRTdlJGM3ZOQkxYeXduRkdB?oc=5",
-   "source": "Vietnam.vn",
-   "published": "2026-12-17T05:06:43+00:00",
+   "area": "Publishing",
+   "title": "Spotify Cuts 400 Jobs, Meta 8,000: Tech Layoffs Tracker",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQUhsc0x5bEh3QlFjS2pGdWVyRGdnbTZld0hEWnFteHJrekNmV0wwb1pmc0ZFWTBCeXViTGluLUlSenhPMFRiVVNLRFhRdWZydlJ0SDVlRzZPbE9PZW1PR29vUUY5WGgzYTVUb2p2WTVqRGVkbjlWaXYwaFl3ZzJaMTRSbTRabU5wZ0JVa1lqMlFVbk54dUo2NlA5cXk4UQ?oc=5",
+   "source": "shattered.io",
+   "published": "2026-12-19T17:03:13+00:00",
    "mentions": []
   },
   {
@@ -1281,7 +1405,57 @@
    "title": "When journalists locked up Jang offices over job cuts",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNU01KazFzYWpBVm5HeEphdmdoSUNxZW9HXzhkM2NyMjlhRHBPUlRnemRXcXhyLUVSczRCZzhHZFBQM1J5V2UxV1FQOXF3QjFrdDBlYU01dFJxLWVDaTJKTG1XOUVoNlJlb1R3MTZtWmxOQUtwbi1pSy1QT2I0UVFid2llSENiaGo3RUlScWxUd0Ytdw?oc=5",
    "source": "Journalism Pakistan",
-   "published": "2026-12-19T10:26:37+00:00",
+   "published": "2026-12-19T16:21:28+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Publishing",
+   "title": "Literature, Publishing and Translation Commission Honors Riyadh International Book Fair Award Winners",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA5bUllSEh5SVppMllveVByaVprQll4QnlhblVBYTZnVTV5dXNsbDdYNS0tUExRZFhHcE1LYnM5ZDJobGlEekR1OTRR?oc=5",
+   "source": "وكالة الأنباء السعودية",
+   "published": "2026-12-19T15:45:20+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Publishing",
+   "title": "PW",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rWG9VUlpzMkc3c0hBekFSOWdia1B1S0t4ZENDeVBDakN2ZThScE1Bc1RyS1hUZ3FPRzRKMzZZZEZhQVFtcjlyZTZQUzVCYlFyUFctemtJS0ZsZw?oc=5",
+   "source": "Publishers Weekly",
+   "published": "2026-12-19T14:48:46+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Publishing",
+   "title": "The Light Keepers: Black Women, History, and the Long Fight Against Empire by Jessica Marie Johnson",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1EcjNkMDNzbkNuWHNpTHBKYUF1M1lNRlNyMkh2aVZqcW1XejNlMmE4LWczOVlRZG1GMzVONUtjZmJScjdjQ2N5ZG4wTmkyZ21aZnZHMmFLdXJaUQ?oc=5",
+   "source": "Publishers Weekly",
+   "published": "2026-12-19T13:49:30+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Publishing",
+   "title": "Skydance delays raises and bonuses, plans layoffs from February",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQR2Rxd3Bxd0w1dUcyODd1S21qbDNDQ0RrSUMzbEFFVHRhY2dHUVp4X18yM0pDRkVNcmpjV2ltTHZ2MlVaS3puM0V3X2h3eThqRkdLMUJ5VHNRSmdMSXhGdGR5Q1NQNlZCM1ZSMkxNb21HRGZvb2l5WVd4MGIyWWs3TTBxVl9wRTk1bDF4blZyaGZJbVVJQ21nVUc1aUVWXzhBWHJzcGx6TXFVTDhHMUNLMng3THlDLWZOTkHSAb8BQVVfeXFMUE5udjZXNE5YcVRoMjl2OUlhdlRhQ3k2ZW9BLW0yYi01akJ0QVhYaVdzb3puUnNXSzJkUkdyQnl2MlVYNWNqTVF4a2p3SUJ5c0hTdlBOMlM5SW80UWQxamV1dmlmTU9saTJ5WmJ5QTMzYzJFbTkyTkE3SDFUQ01oOUxDVGlJQ0piR09ucU5rN0N6b3J6em1YU21KMW1hVVFWZFVDcVVLN3lPblFMVFh0NnFrWm4tSkpxeWN3WmRNMGs?oc=5",
+   "source": "Storyboard18",
+   "published": "2026-12-19T11:01:02+00:00",
+   "mentions": [
+    "WBD / Skydance"
+   ]
+  },
+  {
+   "area": "Publishing",
+   "title": "The secrets behind Quebec’s popular book-publishing scene",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOd01sR2R3bllHOWVKeVB2eloyQVk0bm5jNGhhb2xsSmpOdnBGR2xuTm91QzlJYnhzYkVWbFlNbUZSSDFHR2hSSWdaRDBkWXJ5S18zSmw3aEFUaF9GUi1uT2ZPZXhDOWZzU2NlQkpRU1NqeXVxYkRSUmxDcTlNcnBNalVpUkFqclNpb1JYVmx5T2pXZWZPdDZj?oc=5",
+   "source": "The Globe and Mail",
+   "published": "2026-12-19T11:00:00+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Publishing",
+   "title": "New textbook policy threatens Nigeria’s publishing industry",
+   "link": "https://www.msn.com/en-xl/money/general/new-textbook-policy-threatens-nigeria-s-publishing-industry/ar-AA2jWqqb",
+   "source": "msn.com",
+   "published": "2026-12-19T07:10:30+00:00",
    "mentions": []
   },
   {
@@ -1297,7 +1471,7 @@
    "title": "Meridian by Patrick Ness",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE42aVhPckk4ZmxLSGZoNDloaHFXczBUWmFyVUJyMmZIUzdzWGNKNEswUU1iN25xTS1MTGRtQ3RJQ3lhem1TTG9aajBvaW9hb3J5R3pQczJiMks?oc=5",
    "source": "Publishers Weekly",
-   "published": "2026-12-19T04:07:50+00:00",
+   "published": "2026-12-19T04:07:51+00:00",
    "mentions": []
   },
   {
@@ -1312,6 +1486,14 @@
   },
   {
    "area": "Publishing",
+   "title": "Deel CEO draws backlash after including a party emoji in new layoff service announcement",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQakp3WDRqR1ZySGZIMjFQbzJNcEplUWtUU3lkLTNvUlpuaHZDTWtBcXF0OThpZDZCZ2tISDhYbHM3SmxOQ1FKS0ZEM0x3RU0xR21IaVhfTzdBUGxjSFE2cEI4anhNSV9aUGlNTUxEUzBxemZTaDAzS0F6S1Q4UEMtNGZxUG5pYl9zQVNOQnJ5OGQ4Q2M?oc=5",
+   "source": "The Cool Down",
+   "published": "2026-12-18T23:53:00+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Publishing",
    "title": "SNY makes major leadership change after massive layoffs",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMEw3VUdmWmw0M2FIb0dWdzJkZEJqNGJ3VG5qQzFDMUFaNXRiT0JoS0NtZDBMeTJ4d1Z6ZGRBVDl2SnRyZS0yZjZwdVF2cFB3clhkMmJETWFvVXc1XzkyNUF2VG9ESHhhSk0yQVVsWHBQS2p6V2M4bUM4VmlaNGxoOVNROXF2TlNyV1pUMG5JeTczRThfRzNZSA?oc=5",
    "source": "New York Post",
@@ -1320,10 +1502,18 @@
   },
   {
    "area": "Publishing",
-   "title": "Music Industry Moves: Grammy P&E Wing to Honor Jimmy Jam & Terry Lewis; BMG Announces Publishing Leadership for Americas; Warner Unveils Unified Sync Team",
+   "title": "Grammy P&E Wing to Honor Jimmy Jam & Terry Lewis",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdmRpM1FLX3JnbEF6a1lNbnpqcmc5cDYwbHE0ZjNTYkhMNS1LSWYyNkVyNHUyS0UwOTlwZzc3ck1LeUtSSzU2SUhfZEk5SEFmd1EwV0dJeDNhZFRrV0tySVlLYlAtZVAydlpwZlEwUGFOV3owcFh2WTdqcjJKaExfZnlTREg4VkpRR3Jja09xQlNOdUo5blNRQw?oc=5",
    "source": "Variety",
    "published": "2026-12-18T21:52:00+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Publishing",
+   "title": "Waterstones Children’s Book Festival adds Preston to 2027 roster",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaGxiaWxiR0w3eWtoR01ZQTZRX0taMnlkNXVnR25GaFFEZUZoeHlCZGxiQkJ4U212U3FOREVZOWlWZFBWOU1Ib0kyWG1kZ0lMbjZKTW0yTkUxam9TZjY4eEpnbmxPSjhOYThBUzFLekYzVWY0eXlIcmFfaUwybXdyMnZIZDFQXzBoYlh1ZFg1NkR3QURTMnlGdQ?oc=5",
+   "source": "The Bookseller",
+   "published": "2026-12-18T21:48:10+00:00",
    "mentions": []
   },
   {
@@ -1362,9 +1552,9 @@
   },
   {
    "area": "Publishing",
-   "title": "Skydance is expected to start layoffs in February",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOXZfLVFHR2RqTDdLVU5nSFk2WDhUR3Q3VUFKNFBQdmJnYlBCb19QWHliZ18tdUtYZjA5d29wNzhWM0lyUXEtNHZSZFZmeVB1bjFKNzU3ZmVnOVlaRm1aa00yWVRkS2JaTkpTQUU3Tl9Pc1JJanJVQlNlODdQODJ0SExRZDg5ZC1kbERDV01ZOWc4aFBjc3hzM3MzdWx0ZFMxVlJSa18wVmJDM1ZocWJvLTFn?oc=5",
-   "source": "TradingView",
+   "title": "Skydance is expected to start layoffs in February (SKYD)",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUUpTOWpmSWhtajNoY0w0cXdEZ0JEdXZndjJja0IzYzBCN0k3emJ0Tm5aSjE5SGZ1a3B2YWF2YmE2RUdJdzhNTjN3MjlRcjJRdzhXM3JubUt2RFQwOTBfYkVHV0U4d0xCWktaa1RmNDg3SkYwRVMtaGpwQ2dtSDhuQzJYZkxLWEwwVGdpbUFFTG8?oc=5",
+   "source": "Seeking Alpha",
    "published": "2026-12-18T19:33:35+00:00",
    "mentions": [
     "WBD / Skydance"
@@ -1398,6 +1588,14 @@
   },
   {
    "area": "Publishing",
+   "title": "Salt",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5KVmlJUkNIRnFjcDlmWlhGbVI0Um1fTjVkLUhaVVdIMFBJdGN4T2VTWV9CV09IR1YzM0tFVWFkRnVpREVLQ0tWb2NjeW15V29DVmJV?oc=5",
+   "source": "The Bookseller",
+   "published": "2026-12-18T17:16:56+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Publishing",
    "title": "Guggenheim to cut 36 New York jobs in another round of layoffs",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5sNzlodW9MWHNfbENDcGwtMUFiamdQRGo0Mm42aGh6U3F0eGd3X3R1X3RrMXhhV0pCT0FRd2lFd3BUUmFKQWE2ZEtOQ0JON1RwYWc?oc=5",
    "source": "Digg",
@@ -1414,10 +1612,18 @@
   },
   {
    "area": "Publishing",
-   "title": "PW People of the Year: Maria Pallante and Mary Rasenberger",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNeFRWeDRzSFZ1c3lZSExjUUlhbm5GQmVBeEp2Y19ZRmt0aHhmM3Q3RzlNeVl6ZEpfYmVpRGtZQWVmaTNTdHBseHFKbWxCbVJaMnJ6NTNkQUMyNXV1Z1lWY3ptbXZ0bTEtekdfV0kzTVBjNTJJRXBZcU40eW9fSkEwejBDQjA3dVRxZldlOUdjeHJUN0VIT0dCOGdBQ2V1M24ydnB1bl8zb1c1cFJxNHBmNGxielVnSDI1c3NXZEtSX0JoTGdQUmtRSzhMQ0JVQ3FFWnRIY3RMM0NtRVE?oc=5",
-   "source": "Publishers Weekly",
-   "published": "2026-12-18T15:41:05+00:00",
+   "title": "SoA calls on government to urgently outline plan for protecting creators’ rights",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUVY4dm16N3ZfNkZHVXpJZmJLUWYtUTg5Tlh1TjBUR0p6dmdVdTFaRTFBRE0tRmtOQURTcmlhMjduTVdmYnVja1dRb2pNSGNvem1PaFJUQVJGUmVyZjV4RVZRSTJGVlRxT1FRWGtVejA4emxCN0t5dWJYNFpXaUU2di1ObnlGSzQ4SmdOckZ6VDlLam5JSHN0amhxUEwxMzc0dGx1TlAtQjJDZXA5MC13MkdDTm0?oc=5",
+   "source": "The Bookseller",
+   "published": "2026-12-18T15:59:20+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Publishing",
+   "title": "Previews - The Fullness of Time: Tuning Out of the Clock and Into the Rhythms of Nature",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORkZ4TkdDcTNyb2NiWnAwRkEyRzd5cDBEd043QVdCRDdRV3l6bU1ZRnhNSVJsOGRkamEwZzZ6enMxdmtCQVpNS1c0YnVBdTVXTXMyTXNaMWJ1RjVRWVVubHRKMTVWM2syV21RQ3NYSW9wNEF2bDdWbk1wVVJ0d2ZiV3p0S2I0bTctbG92alhxYzBRQ2lRU1k3d2FSS2pDeHhOVGVncl9nMVczanB6eXFEUFRCbFc?oc=5",
+   "source": "The Bookseller",
+   "published": "2026-12-18T15:44:15+00:00",
    "mentions": []
   },
   {
@@ -1429,6 +1635,22 @@
    "mentions": [
     "Scholastic"
    ]
+  },
+  {
+   "area": "Publishing",
+   "title": "PW Notable 2026: Molly Stern",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcFdJWE9KdXBadWRvaTlNNkZEV2ZlV3JLMkstZVdsa2NXYmlZWGFtS2lPNFBBSmc5YUpDTVJTZVRJWHNYVHlZbXJlcmlLUU9CdTdocjhlTFZJOFAyTmNLTVhiOVRTODRabW1zTE91ZFREZS1CNEs0UW1zTXoyNGJsNDI5cURSMnNFSUZvSUx6X0FfaTRnU2VQVkZpMGpjX3ZTVklvLVBLODlzQjhsTVNiYXZhMA?oc=5",
+   "source": "Publishers Weekly",
+   "published": "2026-12-18T15:41:05+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Publishing",
+   "title": "PW People of the Year: Maria Pallante and Mary Rasenberger",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNeFRWeDRzSFZ1c3lZSExjUUlhbm5GQmVBeEp2Y19ZRmt0aHhmM3Q3RzlNeVl6ZEpfYmVpRGtZQWVmaTNTdHBseHFKbWxCbVJaMnJ6NTNkQUMyNXV1Z1lWY3ptbXZ0bTEtekdfV0kzTVBjNTJJRXBZcU40eW9fSkEwejBDQjA3dVRxZldlOUdjeHJUN0VIT0dCOGdBQ2V1M24ydnB1bl8zb1c1cFJxNHBmNGxielVnSDI1c3NXZEtSX0JoTGdQUmtRSzhMQ0JVQ3FFWnRIY3RMM0NtRVE?oc=5",
+   "source": "Publishers Weekly",
+   "published": "2026-12-18T15:41:05+00:00",
+   "mentions": []
   },
   {
    "area": "Publishing",
@@ -1648,18 +1870,10 @@
   },
   {
    "area": "Publishing",
-   "title": "SBA expands publishing cooperation between Arabs and Turks",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EbUFmaGFqWjhrV3lLTlVNVy16MEJnY3ozQnpnTTM5Q3ZLdFB6X0RUYWJrLWRpQl83MGVQUDdBRXRkaGtnSmU2dDNpOC10aUJEWmtLcThBRVYwWkU?oc=5",
-   "source": "Sharjah24",
-   "published": "2026-12-18T14:56:30+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Publishing",
-   "title": "Writers Talking Writers: Abdelrahman ElGendy on Radwa Ashour and Illia Ponomarenko on Nikolai Gogol",
-   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPZUN1VHBMTW5Jd2NTcmVKVi0yWllWQk9UcVFnUEd2dEFIOWJqeERkT3gxN2h4RC1BV0laS2pzekRxNEJGZllkZ3dQMFpWSUcwc0otcTJnbkxyalFOWk9uRkxabFdheTE3cVdrUTlfZldnekZIZmlESi1vQ29LcmhWQXNYRzJWTC1Ga2VUVGZFYmN5bHZjOXRUZ0Q5MHphZTl5UHpuekJxQ1dmUmJMLXU1WFU3NUtqX0I3QWFPUUYxUWdwSXUwU3FzQWJyTmhHM3dRZnVibXhpMDl5ZS1faC0yNWFGdTBYN2NDYlVvbUN3SDl2YnRqQ3FxaTJlZUtRTlpPMDZxa3RmWmJNdlhVbE1TV3BRNklidw?oc=5",
-   "source": "Publishers Weekly",
-   "published": "2026-12-18T14:48:55+00:00",
+   "title": "Apple partners with People Incorporated to bolster Siri AI general-knowledge answers",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeFBtTTVDb18wcS1rc1M0ZEVacnR3RldWYmdZcUpLbHNVT2tLa09uNUJGbnRMQTNFR1JzcTBFdzdZSlFZMldpRmhJS3BLVE41RGwzWkIxMVVKMFdDb0Zwa2NURnNRYVZ0T1NOZ05nTkd2M2VobkRlTEJtaVhCR0NPRmhYQnRybWxLcGVsWHdNdkF3U3oxdU5mVlRjZU1HcU1qaEVSdTEwY3FtNXlWNUlHUXNGY0V5bW9wZW5takRR0gHDAUFVX3lxTE5XQ1lkOElIYkNCQmloUzVrQjE2cUY4UTNXa2Y4YTdWWE5QeUhtS3lIZ0JtVzdfS0xDRFJiNWtvdzhQZFB3U2pLRHBna08tN21DUlBkSWEzRmlRWi1Kd1otQXA4VTdKYkJMbnJHMFpUal95S2lPbDk2TGxxbnNZMG80RlJtWURIRTI1UXhfRmRBNzUwREYyMnRaOVZRXzJBMlpNOThRTDVVZWlJWXFHQm1ZQ2RDQUpDWXZvdFR3aFA5NGZrUQ?oc=5",
+   "source": "MacDailyNews",
+   "published": "2026-12-18T15:10:41+00:00",
    "mentions": []
   },
   {
@@ -1668,6 +1882,14 @@
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSEdIbVFSamFDWGliZUVyUTdFWUFVdXBFelhlVFVoZDBoN0t6NUdGUWh0WVp5VkZsbTlVMUFic1hUMUhQekFpV1FXTWZVejVmOXlIOTdkSktLZ2Z6NjkzOThBQ3IzRS1RVmI3bmxKZ0pabFFqSVFQakZyOElyaERkQU8wNXhBck1WZWc1bFRLSTcyRUdYU1ZYYXEzcGNrNnVIU21oQ1BJX2x0RURYVXN1X29JNzBWYmRLclBFY0Ruc3k4UTZVWWFXRVd3?oc=5",
    "source": "Publishers Weekly",
    "published": "2026-12-18T14:48:55+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Publishing",
+   "title": "Previews - A Kingdom and a Village: A One-Thousand-Year History of Moscow",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ0NzQnVPRGV6WmI3aFhxdEJUZkNBWlB1cV9uY2hQYlFvOTNaSXdzRS1aSTQtMVZnWEFTcWdnOExfUTdaM212ZEphalNfN0s4bm9DNVVMc01oTm5DdkYydlIyOFFZU1dTLW1ySDhkdk5mSDRyeWFxaDhPLThFdWtCT1FmVnlXRldlVDRoWlZ3MGFNcFBBLW5JZVRxUUluWnZYV2tn?oc=5",
+   "source": "The Bookseller",
+   "published": "2026-12-18T14:31:55+00:00",
    "mentions": []
   },
   {
@@ -1688,6 +1910,22 @@
   },
   {
    "area": "Publishing",
+   "title": "Mark McGinlay appointed Guildford Book Festival’s new festival director",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeEJOaVNSaWFLQzJRWGdVY3kyTkhkSW9KR2FsalhrRE1QdUV0SExfLWFFRmZDczUzbXNwdVVReXlFbEd5S2VvVW9wSUhQT2FQeWNXUXJLS3lia2llNi1rTWNjaFhhcDNCWXlMWk00aVAxZ25iZGpPbkdWQ1BxWHlEZ0RXT2RkNG1jVEtoRnNJR1NyS0ZXaXM1RHktZHl5OUd1d2RvSUROMnk?oc=5",
+   "source": "The Bookseller",
+   "published": "2026-12-18T14:19:46+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Publishing",
+   "title": "SBA leads efforts to expand rights exchange, translation opportunities between Arab & Turkish publishing markets",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQkZwZVBtVUJWcExQTG9KSDFVaUQyQ2RuUEs5TTB3VnRQR1ZETURpbUJEMlBmbm5RVlptYUhUZllWZXdIV0xOTGtMN2RWX3IxaFh3dEhmVHJQSUIweWJLTVVCY0dxakpDeVVxY1JwYjJRVHUyTU9KWkJvUmRkVlNsbVl3c3M?oc=5",
+   "source": "www.wam.ae",
+   "published": "2026-12-18T14:00:46+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Publishing",
    "title": "Previews - Look What You Made Me Do",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBhWDBWY3V0WDUxNThKeENPamhTVWtZaFZ6aFJKU0xKejljalZnWV9PVlpRUG1aTldqMEZfRm9OckZ4WWtlaU9WNDFzM1RpdDVmeThiZ3Bmc3ViVS1RNEpNc1YxcGtPVzkwSmdqR3U2MlZJdw?oc=5",
    "source": "The Bookseller",
@@ -1700,6 +1938,14 @@
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVk5ycjA5c1VreWo3eFNqdG9BUG9RWmVMaDJIQ3lrLUlLQkI2UW85VURPMDhTdlBKSTZpTXFNWjZkeVVXeWg5SmVuZVpseEZnUUtHTzFPRkdmU096TF9uNVJGTmhyRkNwcVJDR3hQN1UtS1BzNTBYc0RuZTFRSkJmbWg1M19OOVpEdWF3Zw?oc=5",
    "source": "The Bookseller",
    "published": "2026-12-18T13:51:07+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Publishing",
+   "title": "The Hat Club by Michael Rex",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1vNk9YSDRJSDJCWEU5T1Y4aUp0SzFKbHVXV284c3k0Mm1WeWNfNklzeUpUUUdYOGFyY3VBZ21UN083NXFHWEd2UnlSZXZ3MEV5QXpZOE9wY1Q?oc=5",
+   "source": "Publishers Weekly",
+   "published": "2026-12-18T13:17:26+00:00",
    "mentions": []
   },
   {
@@ -1776,6 +2022,14 @@
   },
   {
    "area": "Publishing",
+   "title": "Qualcomm confirms job cuts amid smartphone chip slump",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVUVObDNqZU51ckliYnJEbWRiWW9SZVc4SUtxeDNxTlc2VGthT1BOeWxUaW9FMDNMSTlpWW1lRXd4NzFxMm9hbURZcEVkZ0FvZ3V0MGE3NHZkM0M0SkhybEtXVmlaMzhUUXEwRHJJemZNcU1wWHgwZEdsY0p0UWM0d1ZyTlB4b3VFb1Q2LUJ3dEJYazFBd2g0VGVXZDY5VXZYSzB1X0tRQkJsVjJqSGJSeHYwWHpOejdpMXdtV2Q2cw?oc=5",
+   "source": "The Business Times",
+   "published": "2026-12-18T09:22:00+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Publishing",
    "title": "Books - Patrick Radden Keefe and Emma Cline top books of the year lists",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUDdsTEh2d2oyUzNvRGlrcS1KTWdnMm5nMGszWXJqaFo4N1RwTExVSGFKbnJwaVltMzcya0ZfZ1hoTFcxTndGdDB6LUVfS0lHVEdCbGZvQUp3Vl9hUUdlX3NjOEd4R2liOVBjWUU5c0ZjY0lhUTIyTGlUcm95R0I3dGhZTVBfSW5yRzh5cUI2X3pSQ1RxeGZmOGl2X2p6YWx4?oc=5",
    "source": "The Bookseller",
@@ -1784,10 +2038,18 @@
   },
   {
    "area": "Publishing",
-   "title": "New textbook policy threatens Nigeria’s publishing industry",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQajlQa182eUhUZmhDcVVYRVhBV1NsYkFCOFBQQXNWamp0NktCZWFLc21ZOFVmZDRka3NicGpUMHFRbkRVdmdzZGtPdUFEU3FrTDNHWFN3dmptd0txQi1hanpfcjl4bGMtaUxMdUxDZlZGNUlpcFRQZi1Udk5tUDFFZHlBdFh1UV85X3c?oc=5",
-   "source": "Daily Trust",
-   "published": "2026-12-18T07:56:41+00:00",
+   "title": "More to Come 734: 2026 Year in Review",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdGtLUy0zTUROSE1GWDZ6eGs1ZnY5eDhkUnJrU2JQdENnOFI0N2RQNGtYVVhUVTkzcV92OEdMOXgtemVjUVIzS05tdUFqMllTVjlQYzdvcXE4WU82bHY5cWpidGZpc0dER3A1Q3VtQm5NVDNsRjNwS25XVDZXaHc0U085Q3A?oc=5",
+   "source": "Publishers Weekly",
+   "published": "2026-12-18T08:00:00+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Publishing",
+   "title": "Senior Editor - Inspired Selection - County Dublin",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9HeFNZSXd3bU04UkJfOV9NMDhLZ0RCcXNtMzY1TXd3ano4QXpSeGhIOEZmSUgxYUtZUUJLNVY3RWN0djRhLWtEenZsUWMwRk1qdzV2UW41eTRWczctNXFxT0hUMlBZSklYRG1OLXFKbFphMEp1d1IzOWc2Yw?oc=5",
+   "source": "The Bookseller Careers & Jobs",
+   "published": "2026-12-18T07:59:59+00:00",
    "mentions": []
   },
   {
@@ -1800,6 +2062,14 @@
   },
   {
    "area": "Publishing",
+   "title": "Four magazines. One industry moving forward",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5aN2VHbUhNdmRvT0kxSzl3T0ROdEdWX09Zc1c3QmlDUnQ0aWNrTVJ0MUhZNEFxZEE4SklzS3owSlFXcUpEajFObDNtbFZPeEk2YlBjMmpLazlMMDQ3UWNvdVdhaFhXVWNoRTJHeE1rbw?oc=5",
+   "source": "The Media Online",
+   "published": "2026-12-18T06:15:13+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Publishing",
    "title": "IBM layoffs: 230 employees laid off in a 10-minute meeting, work reportedly shifts to India; What happened at the tech giant?",
    "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNODltem1reFZLM0RtUWREbUszWnpsUlBqRUhwa3RLb2IyZFJkNU9YSjduYUUteENDdnpramxEMHlmcUpUanRqNmpMMEJhbjBrVUVMN3hlX1ZsVGVmT1hnNTBTZy1SeTZYRThPeTNueERMOHMyNFdmQXM4XzA0M2Z6RVZET1RnWko4RVU2dlFwQlQ2NWJLeTljNXhyMXdYVHh1MUN2ckllVUtqeTRLVlZ2VzU0Smh6SmdaZFFfREVRajhwdkhoZzdwZy02NU9CZnluSG56aU5uMGlYWXFJVndObzFSajI4T0hUblVPN0VucXdlUkJaX0c0RWE0YkVJT0E1MWRjckVxN3o5LVpMWTRZa9IBlgJBVV95cUxPQkkzV0Nqd0kxdDZWR0pFS29mbHZSMkdyMDFrVzVEZEhlNGNtaTdfUXhiN0ZWSkpqWUtQVVJrcjV3c0tUa0hIZ3ZuYkpJM0F0QXJNQXZOZkVHN2dqZGIyR1dmcXJrbGFGV0NBVVBzcnZxNUxDV01abXozWDlXTGtWSXFrVmQ0MDVuSVRRM0ljSENwTThBWWR2WXcwb0M4R2NuRktnZHFQaEhGbjZpQTRaV24xeVRwSnh0ZGRTMFVIZDlSUnlDYWVKaUhPem5LcHFCakJJd0o1OVhOelI0MFZjN1JGRXI3aFdRak1lQ2J5NXQxUTZkMWp3VlBnWUdUV3p0Z0Jva3NQbjk0SGJ4RjRYUWh0bWpWZw?oc=5",
    "source": "Education Times",
@@ -1808,26 +2078,10 @@
   },
   {
    "area": "Publishing",
-   "title": "Senior Editor - Inspired Selection - County Dublin",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9HeFNZSXd3bU04UkJfOV9NMDhLZ0RCcXNtMzY1TXd3ano4QXpSeGhIOEZmSUgxYUtZUUJLNVY3RWN0djRhLWtEenZsUWMwRk1qdzV2UW41eTRWczctNXFxT0hUMlBZSklYRG1OLXFKbFphMEp1d1IzOWc2Yw?oc=5",
-   "source": "The Bookseller Careers & Jobs",
-   "published": "2026-12-18T05:22:07+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Publishing",
    "title": "Pangram chief Max Spero suggests writers are ‘underdisclosing’ AI use",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONXFBWTJEcjRUNS15d25tbG5vNzRWOHpkcTRUOWhFdjdpc3RhblNScEpXX3lKcGRHbUhfOVhwNVRkMk1ybzZHTGtxYVgxZ2M2bnlBdkx5V2Q5TUxtUW1CQkxOZXNaU0xQQjhPa3Uxa0w4V01nSVBvS0lxcWNjS24yTzc5NEhTZkxjQWo2VGhuRTVTWDc5Y2VXQ3NZcUtuOU9mbjEtUw?oc=5",
    "source": "The Bookseller",
    "published": "2026-12-18T04:12:46+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Publishing",
-   "title": "Report: WTA laying off employees as losses mount",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNlc5ZzU5aGxYSlRYZlY3UXBvSTZ0SVVOUUJKREdsMjlQY1o3eGwxem5XQzJDNzVPVEdaZHhQUV9veC0zV1YtRmhxLVh3cGlWczVpS1hkdFFsb0xoZ0g2LTFnOFFsZmRnNUtCLTNOaFVEa09CYnR4NUthWUhaMUlKa19jRTc?oc=5",
-   "source": "WTVB",
-   "published": "2026-12-18T02:35:22+00:00",
    "mentions": []
   },
   {
@@ -1848,26 +2102,26 @@
   },
   {
    "area": "Publishing",
-   "title": "Boleyn Traitor",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOFh3ZjhOeTJsM2xMMWpKdTFIRGFjQWtkNzN5c1MzdVNjZTlmOW1iTmlhR0N6S3FpVkNWQU1ILWxMRng2dkpBdzlHM1U5ZnpLajdGTFU0T19sMElPTmpqZ3hJYUd2WUZTNng0a09DNjFFb1ZxYnFDREFoMnN5VzduYkY3aDI?oc=5",
-   "source": "The Bookseller",
-   "published": "2026-12-18T01:26:56+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Publishing",
-   "title": "The Names",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE56V0Fkc0tVSVJJR3lDOHpGOWRSQVNwWndWQ3lpVkQ1bnp0MDdaa2RYby1pSmxwalNjQThrOHBkT0V3dlZSa0RCdFFEME9zMnZoMUhJSHhZcnhNQ1FpUVJEZ040VzhDUnRkVUN3dDVtNXIxXzE4U0ZmdWhFaw?oc=5",
-   "source": "The Bookseller",
-   "published": "2026-12-18T01:26:56+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Publishing",
    "title": "Great Big Beautiful Life",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNenVaZGp6aEFJMzFPdWMtUHNwMFRWTEJtQlBTX2JKQ0U5M25HelZGUGFuNkNTb0JrMWtUcmtLWUQ3MUJBVzNSU1JCVEVNNWdyQkpscW8wS19FblNFV1dVV2lhZ2FwRVE2TlVTeDIxQTZVV0hGLWZYdDBSV2lIenFqdGNpQ3l0cVMzRUJWdlFDaEdjMmNrYlNpZ2pjV1hrZw?oc=5",
    "source": "The Bookseller",
    "published": "2026-12-18T01:26:55+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Publishing",
+   "title": "The New York Times and Google Strike an AI Content Deal: A New Chapter for Digital Journalism",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5wR1Z0SURXVUFQSG1mV3NXWHJjaHRxUHE5WEZnVmlvMjhGZEU4LXFqb2YzRGRPV0JxVG1XTVZKdXVmQWJpbzYyMVc5VWs1RHF3YVlNYzVOaFBTdE02YnVPUG5fSVdCRU5PaHFZZGRMUkRxTi1SNmtkZ3JR?oc=5",
+   "source": "Kingy AI",
+   "published": "2026-12-17T23:55:09+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Publishing",
+   "title": "Report: WTA laying off employees as losses mount",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KdFlLRWZ6RXlJTlZWUVF0QlBQVzhXMFhaWDJIVXZ5MFF2TzVDQjQ0N3NoSzVjZ3FiSGpsUE01Qmk5V3NPejQ4THFpOW5rbGlYcU0xY1FKdzZjS0ZOQ1pfMUJrVEo5d2RROEVYZXJB?oc=5",
+   "source": "Bradenton Herald",
+   "published": "2026-12-17T23:50:06+00:00",
    "mentions": []
   },
   {
@@ -1928,14 +2182,6 @@
   },
   {
    "area": "Publishing",
-   "title": "AF Steadman | Author of the Year | The British Book Awards 2026",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObGFJeTJZX3BGd2RJS0VBRlhoNnU3UEdZdEk5eWZVdzBSTEt3WFlwbEljaldTNTBNbkVSRElvUm4wSjlkRFhnanZmWTZ5N2U2V21WWEk3Wk40ZUtnbW5Hdnk4SXdwSnZYbW1BY2k4TDJhNjBJZjIxN0s0bnlhLWxDTGl2b3d0dGJ4bWNjMzdlZWRIYmVVUmc?oc=5",
-   "source": "The Bookseller",
-   "published": "2026-12-17T20:26:15+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Publishing",
    "title": "People & Profit - The publishing industry's next chapter: How AI is transforming the sector",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWGFnb1kwakkzRnFZT2hKWFpDZGJqZkE2OHByRGplVldWdms0Q09rOHk3TTlKSHdEUDZTallxcGhtUklWcno0a01LWmxhU2dBemNCZWJkTVVzcFNDZG9MbkRRWGh2TFBMbjFhWmF5NWxJbVBwYlpwZl9rUDlfV3V2ZDE1X2xmc2x3NVlDMl9HRS11SEtSOGt4clRORDU2M0FHbmdKNEk4V09TYWR0UmozaGw3VDF5dVFsM1Bqazctd3pUa2JONVdJRm1kRDY?oc=5",
    "source": "France 24",
@@ -1952,18 +2198,18 @@
   },
   {
    "area": "Publishing",
-   "title": "Previews - Our Later Years",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5SZ1FDa1FiMHZNZ2o3cXBTaVpadUlfelBUc2t0cUNpRFFhXzI2eDczMUVmYkJ3MDdxQkV4N0FIRWdXemVfVjNsa2VoMlM5b3E5Y0ttSE9aU29mRlZCa0oxczVVbHc?oc=5",
-   "source": "The Bookseller",
-   "published": "2026-12-17T17:31:43+00:00",
+   "title": "Newsweek sues OpenAI on behalf of publishers left without a licensing deal",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdTlJam1EZmpFUU93S1c4bHktajVIa2VEdFNuT29WSGxfNzY4OE5ucWtiME1RV2xUUWtMY0VuQ0pHY3BUazk0c28xeWdoWEFaR081YVZhTEFMQVVRd1F2VTliQWFiMEVPVFprRndhXzU5MFlpSklsQ08yR05YN2NUT1V1ZVVGOUswcEFCQkZ6U1otLUFPTWE0?oc=5",
+   "source": "PPC Land",
+   "published": "2026-12-17T19:10:40+00:00",
    "mentions": []
   },
   {
    "area": "Publishing",
-   "title": "Everything Dolly Alderton Knows About ‘Pride and Prejudice’",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVE9FdVd0Tl9iT1o4Qno1Ml9naTltRG1IUkZIRWFkVjQ4NDcxcjRsX2poREdMZkV0QWVkN3FxVzMweG1yTmQ4TnZoVm5LS1gyZGEwRThtNkVpb3VvR2FsS3VFNl9XanlRM2FJUjBYbDJmVkZUOWFuU25kZFlJSlREUWpoMUlyVWlNRFZsTnE1NHliUjZxWkwwVV9NeVl4Q01yRE1kSl9nZjhQbnFwUnhIb3hkeWoyNXVjS1FiZzhVVXpoR3NCcFoxZGxYRnQ3aGxNLWY3OER2V2o2dmgyV2VnYzI2b0hBQQ?oc=5",
-   "source": "Publishers Weekly",
-   "published": "2026-12-17T16:35:34+00:00",
+   "title": "Previews - Our Later Years",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5SZ1FDa1FiMHZNZ2o3cXBTaVpadUlfelBUc2t0cUNpRFFhXzI2eDczMUVmYkJ3MDdxQkV4N0FIRWdXemVfVjNsa2VoMlM5b3E5Y0ttSE9aU29mRlZCa0oxczVVbHc?oc=5",
+   "source": "The Bookseller",
+   "published": "2026-12-17T17:31:43+00:00",
    "mentions": []
   },
   {
@@ -1988,14 +2234,6 @@
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZHJJUnkxRmhaZGdETlloXzZ1ZjQ1WFIxNWZUUjYzS1B6TTRwT3RQLWEtSHJEWFhnTVdfbUxKMF9GR1lQYkprYzhkT0xZZUlDN3M3X1VmUjNQME1NUjVSaWZiMEF2UXJnRTVBRmVhNDFJMXJ6b3hvdG1HbWRWMVZxOGVuNDVwaHEtNWRwRVhIN0JXaUtxSjFRNnhn0gGfAUFVX3lxTE1wVlY5QWYyMUYzSlo3bFNoV241LVRPS0ZLcVRydHZnRnBuLU1URnluUy1pTDJrZDNYQnFUS2liMjVrMWV5dm5jQTFKNURUdjJ0aU5MdE1UTnRMY1gwVHplZURjQnNCS2RfUXVBSmlDWlU0ZmFxOERzbjM3OE5UX3pITS1sdGNwUk1SRHpEYWlqZmplemV2YnpQTW9ReGpScw?oc=5",
    "source": "WFRV Local 5",
    "published": "2026-12-17T14:01:29+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Publishing",
-   "title": "Isabella Tree’s White Stork takes flight with Bloomsbury",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdzJTREFOZ0NWZVV0cmFBU3h1ODNreEVjTEdSRl9GNS1XRnpmYnNuaWdhbDV2T1lLUWhpNWJ3NFVJckxTSVpOQ3AxOVItbmZxb1hpVmRqU3pRUkNDeFZrQ1pGSDV5VTZiYWtfTDBoaEZVRXZFeUoxdlJFMUZUajNsYS1YUm5lZnJQdkY1d1U3dHNyYlVtcm1R?oc=5",
-   "source": "The Bookseller",
-   "published": "2026-12-17T13:47:58+00:00",
    "mentions": []
   },
   {
@@ -2039,219 +2277,27 @@
    "mentions": []
   },
   {
-   "area": "Publishing",
-   "title": "Deel gets roasted for launching a product the internet dubbed 'layoffs as a service'",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOY3RCeE5wVXJ1cEYtSVlOUTd1WnJiQ0xaYlZUYUNQd3oyMFFFWC1uQzJqekFJay00bDJha2hjMENtTGpkOURNNE1LOXB4NDJvdkJDTVVsQWd5VVl1X3FTVURWU2hrXzVYLW85aVBfalJIT25Uby03N2IwWTVrbkN5NUFlTGdhalNsZzR3RkNQTjRBQW8tRlRzbzJZb29LRjFwRUQyY2pGZ3pOcGktX0JBOFhSVTZrYTZsMVRPb1BrVFFDVFdtNllqSGdIUkJSZw?oc=5",
-   "source": "Business Insider Africa",
-   "published": "2026-12-17T13:43:05+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Publishing",
-   "title": "Indie Bookstores Go All In on Genre",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSlBzUllDZy1UQ0pPMlR2QVFkSm91SzdxOWdkYUc2c3NVWW13SFo2dElIbnljZXB4Y3dMMnM2UkFlT1JTYlZiQW52QklqMXBBX3VLZ1Y2QVF4UTg5SjhSeXRaUlBTV3NZQXhKZlRHaDBxTVhBX3I2ZjlRNThLTlBNMmMwYndCZ2pkeVBmT3RESWoyZkFta3ZSZEptbUFaOFg3bnFfQ3hveC1UQjNTVnNYc05KM0poM0VnQWMydy0xSEZ5VGRT?oc=5",
-   "source": "Publishers Weekly",
-   "published": "2026-12-17T13:36:34+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Publishing",
-   "title": "Previews - One Morning in March: Dunblane and the Shooting that Changed Britain",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRjdETERYMWlObFp5Tnl1LVU5bDFCOHh5LWdWaFFxNmdzYVpHeTktaGpPNFN2SGFSVUtkcloxSGtyRTdVVl9FTnY0UXdOcFVkbHJkV2ZhWTZfZjRLbDBPczZzQkVjWGl2MU0wZGNjMWw5Z0lvdUFwQ2JoNG9RaTFwVzlIaThXc0dFZTJmODZQT1pfcXNyc3dPYUlXYnJoMFRXTGtreUM3aUVGLXc?oc=5",
-   "source": "The Bookseller",
-   "published": "2026-12-17T12:29:52+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Publishing",
-   "title": "Award-Winning Author Raffaela Marie Rizzo Celebrates 2026 NYC Big Book Award Win, Christmas Appearance on The GAB TALKS",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQX3dFVEVIVDd6alBtOWhoOExCZDJ4Qi1IN1U1TzdOdktDdkdYXzc4cmwyOExvdWpjU050OVR4WUFQNzhPTG82U0Jka2w3S2c5WVFVMHYzQWR3WkdyU1U2dGZxaDBBZkk1UTRVUmQ0dUFzclRUYWdmTWVfNHh3Z2x2bVFQbkRESjFnSWhrQmZUdE1oblA2VDdGWGMzMmx2c1NOVDNJS2NrSlV1MHkxd0hmc0loQUFRNGhFYzV5Sk0yOFhXU1pEeHZodTQ5aklXWG1faVlmMWQyajlqZU1WdWdhVDNjVmlja296d1Q5S3BGQzNIZEdLYjVoMmM4ZHo?oc=5",
-   "source": "Detroit Free Press",
-   "published": "2026-12-17T12:23:05+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Publishing",
-   "title": "PRH CEO Nihar Malaviya says ‘society becoming less literate’ but book sales remain strong",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVjUzUmMzZDkyN3hKS3hZS003VjVvb0piY1Y0R0NlcnFHVlMxYzRITUl5N2JzMllqYkdJWE5HbUVPQzlFLXhldWtDME9zaHByR0F5OWh5QkhhbFhiS2kwbUJxVjM2SGxpeUZIOEZiQnR6YUpRUy1JdEF1NW03b3otU0NzaFAzc2VLbHhscERGOTdNVnVlR3I3ZnBmUy1HdExoWXZYM3hvZEJWdGNwU3gwNV81MUFId0xmd3lWTDBBcw?oc=5",
-   "source": "The Bookseller",
-   "published": "2026-12-17T12:20:45+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Publishing",
-   "title": "Larissa Lambert Signs Global Publishing Deal With BMG",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNekl5WlhwbEVfaWs3aG9QcHBpbnVpdmZLa1loOTM0bGY3QlJUaFBKRmtWZjhkb05XXzgzNXNHRG9hNkhpSnBMODZIb1dGR2Rib3pBSF9JUkljR29ITVh4VDF0RnNiSnR1Y1J6SjlpM2hCa1NFY1h1ejhKMGZ4eUZmVTRSQVNYWVIzbnBSdGxmWQ?oc=5",
-   "source": "Music Industry Weekly",
-   "published": "2026-12-17T12:20:40+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Publishing",
-   "title": "An interview with Publishing Society: A new avenue for book lovers?",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUHJmLVlQR3lGajViRk1GV2o1bDBLcVk3V0t4ME5DNkpzaWhXclY5TWZtYU5JYW1NREZ0MmtNMTgxbGowUU5nZm5ibWtzNnRJcno5el9YRllsOXg2M1RQYWsxcFJMNnZXbDNKa0IyTHlKWFM5dVJPSHhDblVzUm03WFVhOE9tM1F5cVkyMW9KZUtrYllsVHRBSWJ3?oc=5",
-   "source": "The Boar",
-   "published": "2026-12-17T12:02:03+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Publishing",
-   "title": "The British Audio Awards Supporters",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRE45OEszOHlLUnhYdUFfMWFXemVJZmlZSDFwcXNPd000N2t3aktQdTlpdXJuYmVBOHFXSk9hQWRSUFZKZkRFRHZLOVgtNEFrMmhoaTJmb0pSUTB5emxWOHJXUy1jZHpJWGxHVF9GLV9udkc1UEtIY3NqZGdnTlNZcDBuR3V5dHg1T0M2SEZ6MXVicTIy?oc=5",
-   "source": "The Bookseller",
-   "published": "2026-12-17T11:28:27+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Publishing",
-   "title": "Previews - The Unknowing",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwYVJOcU5fRW5GSDJ6b0dvU0pYR3VKYUE4eS1sd3ZJc3lOV0FBcG9PTU9Kd3J0MzlKbmJsN1pLRnFOcU44R21falhsV0xqSmNadHBqb0wzZWxhblY4RVlOWEtR?oc=5",
-   "source": "The Bookseller",
-   "published": "2026-12-17T11:13:27+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Publishing",
-   "title": "Notting Hill Editions signs Will Self’s meditation on cuddling",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTFFvWWk0dG9JNGlMZ1dfOUFONDZHRUlwVFdXTVBBbHVwdGp0bXZnSHdWSWhLTTd1MFB4T29DZDJjWlh1WU8yaUFHWm9iSDd2ODIwVG55UldvZExmd1hEdzhTYlRubGZhckJxeXR0WlYzc090TnNmbDgtZXZWZ0VJQWNuSHBwN0c3aWo5RTBUaV81YllCNGtPQkpkQWl3aUk?oc=5",
-   "source": "The Bookseller",
-   "published": "2026-12-17T10:33:06+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Publishing",
-   "title": "A Look Back at Another Big Year for the Audiobook Industry",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN0lVb2FJU3B3UDh0U1Etd1NwWW95bGNEYng4VFBwTkN2QkE2OENXem16a2FqWm9RT1VGQ0hFWVh4alF6cEpUdTJtbW9vaUNWbEVXQ0hHTUhfNUtpOVJpVzFobGt4SjBQSFpfZ3hfQm9LSXVNNkRMMlZ2ODhhbk1XR3UxTmcxeGc2S09zekhzZk5Xa0x1M1lqSkhPVGJfcW94NGdKYg?oc=5",
-   "source": "Publishing Perspectives",
-   "published": "2026-12-17T10:27:09+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Publishing",
-   "title": "Previews - A Home Is a Nest",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBnTkl3bzcxWHAxbXdHOFlaUFk0c1dOVW5aLXlDRXlXLUNxaEdpckF2LWZTa2ZOMHd2bEU2YTJ6dm9ZNXAyQkI3NEpLTnFnY09aOVZjTHN2MHhLXzFQa2VwWUw1RFJLYms?oc=5",
-   "source": "The Bookseller",
-   "published": "2026-12-17T09:08:59+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Publishing",
-   "title": "HarperCollins snaps up two LitRPG fantasy novels from Stewart Hotston",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVzlHZFdPbVZLcVh1aHFqSjhUXzlxX19WRmZZbkswVTZ6LU9SY2pFZ1dkaDR3NEVUX19UUFhncE5OalRSY1dGRUV3ZzR2eVM0VU42QTA5VmpFcExDa2VpdWUteGZ5YUZtUFNpMlpPSjg0ZDZ3Yjk3Ym5uMHNZNDFtWVZjT1N1WEx2YVNuMFZVVWdiMnhzR0JJcEdzeVdkVjdEVVZlcFBuOUJpZw?oc=5",
-   "source": "The Bookseller",
-   "published": "2026-12-17T09:07:44+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Publishing",
-   "title": "‘Writing is thinking’: founders of Marker on their AI word processor that ‘won’t write for you’",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQME14c3E2SUdXTThtV0pCaGg1SFlCNTI2M3FZZE5VeVF5Q0g2a0M2MmtPOHVrR0cyU1Q0ZHFTc2t4T2FWMEdNY2ZWVE9ucUk4NGtBWlcyZ0YtaV9MazNXV0hoem9yYUpJVzJLUzVzelRJdm4xd3hXeEJUaTlVVnZ1ZUc0UHEwR3ptbHlyTmZ2alhoX2Nxa1dJbW1kb09rMEdZdzd2cmozLVdDTG41XzFFVkVyMWlXMXJ0UWlEcGstWEVDZ1Y4bjJOdG9CXzhUN0UwaWc?oc=5",
-   "source": "The Bookseller",
-   "published": "2026-12-17T09:06:30+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Publishing",
-   "title": "Comment - Why is publishing ignoring South-Asian kids?",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTkd0cC1MVUFtNzdseTlHbDM0WmpPQTRBQTFuSHExYzczMTM5aW8zelVfUnZ3NVVHdkIzaThneGlzTk8zd2FkZW9NQ25hclE5ZFFDamVpaUJSNXFWSVZBVUtUaHhEOV9nRUdqRl9hODFXLVBYTG5qTlhsRC1kclp5ekJfejA?oc=5",
-   "source": "The Bookseller",
-   "published": "2026-12-17T09:05:44+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Publishing",
-   "title": "A 10-minute Teams call, then layoffs: How IBM's 230 employees lost their jobs",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWlhxLUVjaFFsbkxwNjJfT1hPaS1NYk5UWnNhYThFYi1KdlR3VUdIaERYSjY3MUdaUEkyY20xZEJENXJmVXIxMDNDaGxvYmVwNU0zY2RtalJvSGpoR2pZTnZNSVRaX2djRDZ6Y2FYMnRCTkhQYWpqLUpyZ1dDbXdvdVZOZDI1SWNCMWFOSzd3d0tlaXJFajhRSGlGbUhwRzBPeFZEbzVKTUpiaTNFd1h4a0VycGh2VW15WXhIYkhEblVabDU2elA4dUhIaDBMb0g1VmM3R1Vn0gHWAUFVX3lxTFBaWHEtRWNoUWxuTHA2Ml9PWE9pLU1iTlRac2FhOEViLUp2VHdVR0hoRFhKNjcxR1pQSTJjbTFkQkQ1cmZVcjEwM0NobG9iZXA1TTNjZG1qUm9IamhHallOdk1JVFpfZ2NENnpjYVgydEJOSFBhamotSnJnV0Ntd291Vk5kMjVJY0IxYU5LN3d3S2VpckVqOFFIaUZtSHBHME94VkRvNUpNSmJpM0V3WHhrRXJwaHZVbXlZeEhiSERuVVpsNTZ6UDh1SEhoMExvSDVWYzdHVWc?oc=5",
-   "source": "India Today",
-   "published": "2026-12-17T08:50:45+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Publishing",
-   "title": "To Be by the Sea by Cynthia Rylant",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xU3dIdTY1YVYxY3RzU2FseW9IN0t6Tzg5SVFqcldWUm1nVWhXUGlPZjNmZHZwYVlfY00tUzhVTVVZdDhRczYwdW01UHN2LVNfZUZSdW5ZVmhQUQ?oc=5",
-   "source": "Publishers Weekly",
-   "published": "2026-12-17T08:00:00+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Publishing",
-   "title": "Chip’s Long Shot by Sujean Rim",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByMFVSNV9jNXRmS0RHaVFvWlk0QzMtYmVWbF96VGMxR1IwSUM1cXBpSjRHV1J5MnU3dFA3YVZ0dDl5UHJtNFlxNU5uUWRDTUQ1eS0yYmJmZjFPdw?oc=5",
-   "source": "Publishers Weekly",
-   "published": "2026-12-17T08:00:00+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Publishing",
-   "title": "AmeriCorps Union Settles With Trump Over Layoffs, Grant Cuts",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUVdZbDU4b2V4cVlTekdKWjEwb0x3ZlJ5Smdkc2huT3JIRFFGS1dPSG9BRTAxMlFramNteVZxYjY4YV9Zb215QjY0TjV0aDROMFlLOFJDM01Fbjg1VkFGZ2pTVS05Z2IwanI1X05ZNTZQZHVnWkI1VjlYbjYxOVFHa3pjd1BpdFdWbzNSbDBpM2Y3ZTRNTlBSdFM0Q3lobnF2b1VwOHlFclFjQm1vb3RSNVJOMy1VQQ?oc=5",
-   "source": "Inside Higher Ed",
-   "published": "2026-12-17T08:00:00+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Publishing",
-   "title": "IBM News Today, Layoffs 2026: 230 Employees Lose Jobs As Company Shifts Focus To AI And India; How Will It Affect The Indian Job Market?",
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOY2hEdjFndXk2MU02WTl2a2xheUItMGpUTmRjZUF5M2R6cVgxWkZUVVRITWpxRllNQnNqdjNsQ3V1NDNVNHk2UWVLZHg4Q2JDZWpmbWdlQzhRbHZ6ek9RekFtb2R0c1E5dGF5dGxrWGFJcWUxMjhWZ2Y4QkVnY0xYWk83cE5lOWZzSmFkR3JIMnpvclVHeUZ4amxnanZWZmxqZlo4OFdHc2Y4MWJMN2RMNExualFvUF95dWI5VzZqT293S19BZ3NPNTVhdHVvQ21XRGtVb2JFWnR5ankyYmh3aWJlenB4UFhhYTFRakd6RjZkOXZya0J6ekg1NE9kQUZZOW91c0hGMkx1XzTSAZICQVVfeXFMUGJHdjduSUtqS0lDbTJNb001QWQyeGZ3eDlpWDMyN25EMG9ocjlhNHo1blpxZnlJMGJaTmx3akNwODRBRU9OSk9yTzIxX0VLN2Q3LW52YXo2a0VMaWlDVWl3ZTF6ZlJIaVR0ZmxrMWhMb001NkxrX0FLeU5CX21fU093aF9FeFNsZTNKNnI1SS10SEhIYk5KT0FyM2xibEFMUTV2bDBnaXV1eFVJTkJZZlNYcXZ3QktzYmVsbEpsZWUxZEJwc1R0eVFhU0NWUVRwNzZJQXF6a1ZiSDNrTEQwMkJkSE1GcWMzWkpBUTM4QWRxM3R2eHNvbXhhdC1nVHBvNFBlTERpUVJxeWNwLU90eFBQZw?oc=5",
-   "source": "Jagran Josh",
-   "published": "2026-12-17T07:24:02+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Publishing",
-   "title": "IBM Layoffs: Employees Shocked As Tech Giant Announces 230 Job Cuts In 10-Minute Teams Meeting",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNV0pKUjh0VjlqXzgydlFINUU2VU9uaGI4RTR4SE4yTkhWM2dNOWNhTmV5RzlvdTd5UXRwcWhQcFlrQ2RIbndtQnZpaWx1emRCT2ZUSHBXWmkxVy0yVGVKOTZ5cVVkOGZFbjNVczFVb3RXYkpFbW1hSzR5VWpFcFdfeU9tYk44enNzN0s2UDJVTHZJRjZrVUF2enZZUHlOMy1wbW42MkdDemFqcV9JUDJsVnFaQ3RlcjVVRkxGVkQ4dmxhTHhTY01NQzItNjdjdTIyQnBkeTVKaTJQd0Y2M05v0gHmAUFVX3lxTFBUenpENFk4NlRaeW1nWWVKVHItOThZRHE3UFR6NWRSRVNoVGJJeExjVDhmaGM2dE5ZYmNQZVlkekJfLVp6MDZPZnRwQUw1aTd0eHg4aHdDOWQ3N3hLUVY0X1ZaYXdsNG1wUTk5RGNsTnlNMzdGTkFGT216a2xhdGk4TzAwbVFZVU1uY2c4RlFqQzExM0NfbDBRaFROdlp2NWdLbE9fanlRRXFTTWM2Wnd3RWtjLU9zeDIzZnBjbTZ3b2ZMN0w2U242eTNDUU9UdkJINDNBcjl6dW12ckNVT2wzaEkxUDdB?oc=5",
-   "source": "The Daily Jagran",
-   "published": "2026-12-17T07:24:00+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Publishing",
-   "title": "The publishing industry's AI turmoil and a 500-year-old lament",
-   "link": "https://www.msn.com/en-xl/news/other/the-publishing-industrys-ai-turmoil-and-a-500-year-old-lament/ar-AA2jMomP",
-   "source": "msn.com",
-   "published": "2026-12-17T06:44:00+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Publishing",
-   "title": "Media Briefing: Google Zero, AI licensing, consolidation – 2026 in review",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNekdwWFVpUXVxcHFLLXFleFh3WVA5NURUTThQUmZ5bjRmRTM1NEhOYURXdURzLTJGUzd0WDdwMVRsVnJyNGNoOXRKbUMyTHNoN0l3aHhobVBOUXpVU3d5eEJWMHhob3lGOXQyWkZwbWlBakVHZUFUVl9KVUUtNS1kakRtSkJfckJfNTgyNUdkSkZsS01GZ2E3dnh6WQ?oc=5",
-   "source": "Digiday",
-   "published": "2026-12-17T05:06:33+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Publishing",
-   "title": "Previews - We Need to Talk: How to Hold Space for Love, Trust and Lasting Connection",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUkVMVFdSS0hBVmVyVjhOdHlka1RKQTljMDB4QmdkU2tqbmIwUnVqWEJNMnRHalRIQ0lYQll0a3hPckJpMVloX2V2NjhvWmFfdDNWU3RyRlhCRTZZSkpiTGZkam5NY2l0MlZtNmV2TURGaUF2NTVhVDRUVnRHZENKcnlrZXJMRENNaVNkbXBXQzBjZUh0U0o3bXpIc2pEbFp2UXIzYUJvOUtNMHV1dms0?oc=5",
-   "source": "The Bookseller",
-   "published": "2026-12-17T04:30:29+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Publishing",
-   "title": "Previews - Every Day I Read: 53 Ways to Get Closer to Books",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOb3NQekQxSmpkVUNwU1JOdVRDYnZwX0lyN1kxYUxqNVdFckQwX3Y5akxpS1RvREVqU1hWaXlHcHBYMW1EbVRZZ2I5OWw5S0M1N0NaQjJPV0ZCRnZwdHFZRkZnMUZra3JFcGN2QW1qSXBvY3BvbHczQVBzWHAzNXNJRllMdEVETzNsTzg3Z0VBc0Q?oc=5",
-   "source": "The Bookseller",
-   "published": "2026-12-17T04:24:54+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Publishing",
-   "title": "Previews - Little Boat Sails On",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE11a3JfZjhIUE1sN1Vna25lZnIzU1ZXeU9OYnBwZC1HbkNTRURGQ25CbW14TmdoaHZqOTJ6UU1HcUJ1bWZUUVNjVXdudDl5YjBRTnFwYjRBcWZ1ZHE3M3dJVEVDSmVkTkRFOVZ3?oc=5",
-   "source": "The Bookseller",
-   "published": "2026-12-17T04:19:38+00:00",
+   "area": "Lottery",
+   "title": "Bruising lottery litigation looms in new year",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdnpFWm8wR1hjUExPc0Z3bTNNcjNsamVLbGRrYWRIal9SdWxKUl9BQ0ZaeUxfVTNYaDN6bGRJSkxQTGdIMHFqR2RZXzRzU3c3VGZFcXU1NlphVGxZSzVNaDBuQkFYMDByNXVRUzFQaGdNcU9pRVFJd3BmX0hFMGgwNGp6OXpIa2M2QXhaWnBzblNid1p6UHFkdkRQUDBzOGVyZ2hLQ2YtR3BCbFN6R1Vwbg?oc=5",
+   "source": "Business Day",
+   "published": "2026-12-20T05:23:37+00:00",
    "mentions": []
   },
   {
    "area": "Lottery",
-   "title": "National Lottery Board appoints Martin Talian as CEO",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVUtwZVhCeDB4VndBYjRLNEVRS2xGOVR6cUdfZ1FxanhBTVdhYUtxVUN4a1BsT2N6OW92OExUbFBRaVh2djVnVl9zX0EwT1ppcEN6SXI5UWVEdldZckdSd000ejRLMEpnTlZ6c0Zicl9MX3BVd0ctMkJpaWRaOHRyc1NpLTE5MW9BcWxrTy1R?oc=5",
-   "source": "People Daily",
-   "published": "2026-12-19T06:04:00+00:00",
+   "title": "National Lottery future hangs in the balance as Parks Tau prepares legal fight over Sizekhaya appointment",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVk4yVWxKRU1reXo0TEFsRkhaMXZTczVfQlB3OHAwYWxYVFN0c0Z0WlFiWU0zeGZIVThyQVFXSGpncGVsNHVvaUVENXBBa3NhNTI1c3BKTzEzRl82UUw4U1VSZjBLR2FnT3ZBUTQxNnpSV3dNVGZHeGJHbndhWVZCRFFMYmM5cHhKRWQxZUZHMlJJQzZNWEphZG5Cd3hDZUxic1NZUTRXdnVwOHhpZHpHSEtFRTM4QmZ6M1BvVUxIck9UNUZSb1JjSQ?oc=5",
+   "source": "newsnote",
+   "published": "2026-12-19T22:44:25+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Lottery",
+   "title": "Hetmantsev committee's lottery amendment: AMCU sees a risk of monopolization",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZGJTeTdFRGszV0s2bzJEYjdpSlNkb2M0cXFFbkxVNW5uWFdqTzlVN1lmcTg3QS1CUmc5VGdYcFZWaVNrN3VjOXdoYm13NE96T29ERVFLUDBfY0dpN1ltZzU3Skp0Z0U1Y3NwajhqbUhkaVhhdTA2R3hvbFZzMVB1Zy1ZZFBvaHhWOUFUWUo3VjJCSEhJZDhjM2pWTXFMbVdWeG53RmtQa2NfejA?oc=5",
+   "source": "Spilno",
+   "published": "2026-12-19T09:09:00+00:00",
    "mentions": []
   },
   {
@@ -2259,7 +2305,7 @@
    "title": "Lottery Board appoints Martin Talian as chief executive",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9OV2RrUWJJZl9ybDlqemI1bGxIMG9GWGR5eWJyVDBBbFFwZkV4M2p1eVR6ODJNV0NEdTAwMkYyYUxmQVk2M01LWjU5bmhfZ0tWQ2dkRmh0MWVQX3hkRUUzTkNRZ3o0ODFMNlZLZUZsN3B0MzQ?oc=5",
    "source": "5050 Markets",
-   "published": "2026-12-19T04:07:28+00:00",
+   "published": "2026-12-19T04:07:30+00:00",
    "mentions": []
   },
   {
@@ -2272,34 +2318,10 @@
   },
   {
    "area": "Lottery",
-   "title": "PIXELTOTO Brings Six Lottery Markets Together in One Mobile Account",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOC02TXRIcmlmRHJfOFZ5dl9qNWZGbUtFd1pUaEFKcDJfYkN4RHZ1TjRhanpGS2RZSy1VOWl1d3NGS3Q5d3pjZ1JjTXZUR0pINXQ4M2xSWkx0STJ5Y1hSajJnb18yWldEWFQ1cnoxbW04MHYzSS1vTEZhczBPdmhia0lMN3o5Z1E5Z3hSU2NKY2VjVkVKNGhB?oc=5",
-   "source": "TyN Magazine",
-   "published": "2026-12-18T17:02:23+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Lottery",
-   "title": "Key Conversations Shaping the Future of Gaming in SBC Summit North America 2027",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeDJJa0xmQzk2MnhnVmpmbUQ4bmctd3NsT18tQTllUzBzVVdLblo2VVV5YnFaT21VSFFEOVlPb0FIMmdRUXBDcUw4SHJwcWxSS0dnbXdYX2NCT2hibFg0WDVWWklMSXM5Nk81bVhySXU1d3ZDcURNOEFUWGZRV3VXVHJFMjF2bVVxYzctRWZ4amdmbDlfMnZjdVJuS2NKc2M4Qm8tYTFxczYwbWVEbWlrNTluTFhRV1VJWDJDUGgxSWg?oc=5",
-   "source": "www.soloazar.com",
-   "published": "2026-12-18T14:51:43+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Lottery",
    "title": "Vermont's Wendy Knight on Online Lottery, Prediction Markets",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRFVDVDZpeFg4dnR2MEg2YmIyUzdPZTF5dkRSMmhpZ2l5ak9lX0lJM0xULTRuaTB4a2J4QzNUdkZVeEV6WkloR19WNUFkZFZNU3pwUGNmaVVQVkZKaTVSTjI1c3dISDJ0WGhaenVKSUR3dUN2UXZpTGNod2hZcmIxcmpSb2w0XzY5aXk3TU1YRHhxMWRrSnpVbjJsaHNucF94Yjhr?oc=5",
    "source": "RG.org",
    "published": "2026-12-18T13:36:33+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Lottery",
-   "title": "Betting industry takes legal action to demand evidence of supermarket sales growth after Bets Provisional Measure",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNRTlMZUY4UXhuMkt0TmJhc1NYZkY4djZvYlBoYkRpTFNHZ1RhSUFRcktUVlNPd01HcHpVcXFycmdPMGMwZDFyVzhhZGN5NHNLNXNYUkdhT09kTGZfM0UzYkRPN080RmtNaF9wSlZPSEVyNWt0dXM4WXY4blFlOXh5bVUyVVZSVVBVSnU4UURKZnFvYU1DWlpOQ19FU0NGWmQ5Y0V1QW5CcDZGUHJWRkJXTER4bDI5bFhLVUdBR09aWUNTbWViT2UtSmhlUE9PQW5NNVg4aW1NQ01ZaENYV0xxdDJKZGxqQlRycFVjNWVnSktSVzQ3T2N4Q1RR?oc=5",
-   "source": "iGaming Brazil",
-   "published": "2026-12-18T12:32:12+00:00",
    "mentions": []
   },
   {
@@ -2348,14 +2370,6 @@
   },
   {
    "area": "Lottery",
-   "title": "National Lottery Board appoints Dr. Martin Ndiwa as CEO",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTlBSZGZzWXlDSXA4a3VmWlhvd2FWV3lpZ2w1S1R2SnhzNmpIeFpoRldEeHlWNFplMk53aUF5M3lhbkVmRzRSbkMwQ0FwMEFSOEwxRmpFX3NadEhpaldTRGZjdlB3SlNydzJZUUUxREVNR0JzbG9heFQ5M2hkaXhnaFZUdw?oc=5",
-   "source": "KBC Digital",
-   "published": "2026-12-18T09:16:18+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Lottery",
    "title": "From Lottery Innovation to Prediction Markets: Inside SBC Summit Europe’s Four Educational Forums",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOV3VhYXlqWGJhcjNaczhMeGFxX2pLOHZmUUFXQnZfc3dKa1YxaGY5ck04eW1tZ1FORDdVUjdwSWFHdzdhekhnZ0xQTWlHMkVmOF9CSm1jWWdLTXdrLUlwbUVwNnZkbVZCQnU3VUlMOG9GRjV1OVhJclpjMHpHd1U1ZzcwWXBSbjhzRWRpaFR2YnROX1dGemp0Nm40Ul94b0YyNnFsM1hwdlVpVk5FOUUxczVMSHZ0WU9xc01WTUVlRQ?oc=5",
    "source": "iGamingFuture",
@@ -2398,36 +2412,10 @@
   },
   {
    "area": "Lottery",
-   "title": "Scientific Games Extends Lottery Partnership With Loto-Québec",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSEkzWjh0NG42Qk5FZ3YtQzYzbm45TlVJVWE4NGJJSGV3dmVsaDZpSW94UDU5QUQwSUxKRkhhUTRyREx5ZExXcUl3V01Zb1lzSUREdk92Ynh5UnJUcGNEd1dMVnE4ampvck9ONGJGYTVMY3V0TTdaanVCV2Z6U01teUE0RWp5eEhOVFQw0gGLAUFVX3lxTE5ISTNaOHQ0bjZCTkVndi1DNjNubjlOVUlVYTg0YklIZXd2ZWxoNmlJb3hQNTlBRDBJTEpGSGFRNHJETHlkTFdxSXdXTVlvWXNJRER2T3ZieHlSclRwY0R3V0xWcThqam9yT040YkZhNUxjdXRNN1pqdUJXZnpTTW15QTRFanl4SE5UVDA?oc=5",
-   "source": "iGaming.org",
-   "published": "2026-12-17T22:27:00+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Lottery",
-   "title": "Manitoba casino workers officially on strike after contract talks break down",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQ2ZmcVF0dnF2aExydXR3N0lzSDVDRmttbUE4aUFUTEdxOTVEV1Naem13a3FwdVJqckRUeUxkY3ZwV1MtSTVMeTBfVmVzWkJvdEM5XzdBZnJOVkQxczNRQmtwX3JaN2F5RGlHY05fNGhVZ1RJbk5RWEtMMWkxMTB6Q3k5TVhlRVNsZEtManBVMXhlMFMxNG5nN3AtUzhScm82N1plNHAyeTU3b1Nyd0VDOU83blg3TFFh?oc=5",
-   "source": "CTV News",
-   "published": "2026-12-17T21:34:29+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Lottery",
-   "title": "Brightstar Lottery's $289 Million EBITDA Quarter: Is Growth Finally Accelerating?",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONV9lclhweXN3bU9ZSW43TlNDazY4TWR3aklBR0V5eXJnRWJZbTV5eTk4elk1bHJWLTZ3SFVzR096dTZ0WGhfY2MtSzluUXhyNUFPb1gzX2h1ZHR4a2dIMEdkaklndVhlMXZ1c0w4bVIwZ3hRajhCNnhpdzhHMGFSNTAyN2V0bkd1MTkyOWt1dVlmbVpZbTA4OG0zYWxYY2xJS2VSalYzeUkya0pCajhLZW9UY08?oc=5",
-   "source": "Smartkarma",
-   "published": "2026-12-17T20:00:32+00:00",
-   "mentions": [
-    "Brightstar (IGT)"
-   ]
-  },
-  {
-   "area": "Lottery",
-   "title": "Sergio Scariolo will return to the benches with a million-dollar contract in Hapoel Tel Aviv",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdmRGZGEyWTQwOHllRlNzaGxHRE9ibDZQRVFFeHV6U2N0TTdIUkczREN5eTBWWlFENmhqUThsbVdXdHdiM3FTRW53T0liZmRqQzNkaFFnUG5uZUYwLVNoUWlLZFgyZTdpVF9uR1ZKQ0tUZ3llLTZjdEFXdmpSdmpqX1BybnZpRGUtTXNKMWlMeVhrQk44S19EZlo2V1IyZVJ0bVRmZTdPZWg5UXZ3cjF4N3ZBRDlxZjlVdHVSMk1aZnAwN0hVWE9z0gHMAUFVX3lxTFBpUmZURkFBNkRrNXduY0NNVzk5UFR5MGFmSDROV19NN1psSExFN1MzQ1V6cFhQNVVOWnlMOWVrMzRyT3k4S2hUQjFEWFZ3U0c5WTMwR01ldjVHaFdreE50S3BoX0NFMmtDaEsydktRSzhJdFB6MkRZU0syOHUtTWlsclRIYjludF82LWV1ZnU4RDVMTzBnWWwwT3JKTG9iOEQ0U0swR3Bua0s0a2lVdEEtRnJmUnBKWlpQWWZvZDBVZWRYdHpZdmFSdmtHUg?oc=5",
-   "source": "Demócrata",
-   "published": "2026-12-17T19:04:24+00:00",
+   "title": "Rivermen beat league leader Quad City in front of record crowd Thursday",
+   "link": "https://www.msn.com/en-us/news/other/rivermen-beat-league-leader-quad-city-in-front-of-record-crowd-thursday/ar-AA2jQfZ4",
+   "source": "msn.com",
+   "published": "2026-12-17T21:45:35+00:00",
    "mentions": []
   },
   {
@@ -2448,42 +2436,10 @@
   },
   {
    "area": "Lottery",
-   "title": "Aristocrat Interactive launches digital content with Svenska Spel",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeEcyeHlXdGd4N2pkRUI2c01IWXlvZVBMRFNCYjRPNEwyQUxnRENVSXdyRHVFMU1Ea2Z4VFZDVUhnS0ctcWpwMGhXeFltYWVHdUhfR216Vl9oZHlEc0cyblJYTHpTZDFqZ1JUanEzbHBiZ3ZycVRuODNjWW9sYm5xQkUwY2dyT2NGRkRKVEZZbnRLdw?oc=5",
-   "source": "CDC Gaming",
-   "published": "2026-12-17T16:49:39+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Lottery",
-   "title": "Data Macau 2026: Official Gaming Revenue, Tourism Figures and False Lottery Claims",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRThsSmQtMEdRdk5WT1ktUkRhdkhTajZIX1NMNHJKVWNUX3BuVzlBZDFMYi1NQnlmblFCVXdYZElid3ZacmlzTnA3N0VuekdnS1RzTlRQM0RDb2RnMDJFREptZDMtcUd5WWtoQ2RiNUVGdGgzWkg2Nm9sUV9LbVZ6R2NsUERnYlE?oc=5",
-   "source": "Aktualita.co",
-   "published": "2026-12-17T16:48:51+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Lottery",
-   "title": "Cherished Pet Helps Virginia Lottery Player Win a Million Dollars",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdGpXTS1yWm9ycFF2dlNNZEpidkl6Ull2ZmRnd2lWaTYxMWNfTWhSckR6MkdqcHlUZnVGTHItUnNWS0JEaG1Mb2w4NTJ6NUd5WTBFMlNfZWdJdGJvQktnOWRFZTNMRlZIV3pkVUphOGlNb2tVY3o1VDF5RUpMRUF0QlN6LXhOUWxqVjNQb1U3ZjJnd28yWWYtQWZBTTFuQ3V5ZEE?oc=5",
-   "source": "Gambling News",
-   "published": "2026-12-17T16:19:31+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Lottery",
    "title": "bet365 Sued by Canadian Lottery Groups for Alleged Illegal Gambling",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcDBfcHAyUk1YRi1sMFFySWJBa0JFT3NHM09qVHdQNUdWZVpNcEpZcGtBTWVjSWJ5WENJR3BRSXpyS2pxV2dWR2trVmVOUEIzWDVINTBmZWRKRVJtbVhBZWJMUUhCN0xTd25BY05FNWxBLVEyZG1iUTU2a3FBRzRoajJfLW1jQlZONE1oY1otbDZXMkItVU1kZjZKOWtjU2liZUpJdC15RGZweVBsVjVtWA?oc=5",
    "source": "Covers.com",
    "published": "2026-12-17T15:42:00+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Lottery",
-   "title": "Illinois iLottery player wins $3M prize while playing $30 FastPlay game",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNnR5UkJtRlBoVEpPNFBlZlBJb3Zsd2NUV3lobHJnZUxXUnVnR0FDUG9YdlZkdWhrQW41VHJwZ1Qzdk5ZSzI5MTVodXVLMkR6c0ZnSnRmc2g5ZHFPNVQtbHFvS05zTWRTTlcxYU9oWHgyaE84WXpJZUY0VXVPNHhHeERqTWg?oc=5",
-   "source": "AOL.co.uk",
-   "published": "2026-12-17T13:50:19+00:00",
    "mentions": []
   },
   {
@@ -2509,8 +2465,8 @@
   {
    "area": "Lottery",
    "title": "Brightstar Lottery to Upgrade WestLotto Central Lottery System in Germany Through Contract Extension",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNSUpvRGNiUXUyZEpUNU16ekM5bzJnbTFhMTk3OXdhT2lHdDhrb0MxRFR3REdIQXM1dTZnMkpJNWFJWF9Kajc3V2FtSi1KYU9kRE5vYjNCdWNGS2RiMFYwZ1lzdTZuZWQybGkwLUFOSGx5M2M1RnFnRnNlQkExZmdJN1Y0Zmp6N09qWUo2dHhFb0REWnoxYnVuNTZJY0NSTFZxbUY1TmFsalEybkxSdUZ2LWpsQXFQSXNIcFJYUFZDRXUzdlZJR2NaNk14dXZSS2pOSXg3LUJhYWFWOWhGUHAtVWhZVEZzUkFCRzY5YVZ4MFlReGM?oc=5",
-   "source": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxONjNxWlB0WmJYWnBBNTZUSzFoZ1o3UzM4RWVNZHlwOEVuNDBMWlpGSnk2NXc3dGJPaXVPVHFFclFhZWRDc0ZIZFlsWThRc3pzSWF2dU1WUWMxX0g0R0NNX1RMaW51bk8yclFQbDNrV1EzcHJDWDU5Mk51amEwUC1VS1lrUmM3M18xQjc1QlVZXzdzRWhCT0duemhxNWNoTlBfOFJ3bzJNUi1mdm1yMXJRTkxyVVZsdi1TUGhDVl93cG9VNGhuQnltN3o5bEtFVFpQNDVZb0hJT2VnWWEwZGNpT29oT3NRdVNacmVZZEpEQlNyamM?oc=5",
+   "source": "Morningstar",
    "published": "2026-12-17T11:45:00+00:00",
    "mentions": [
     "Brightstar (IGT)"
@@ -2552,10 +2508,18 @@
   },
   {
    "area": "Lottery",
-   "title": "Without lottery tax, Kerala ranks 12th in GST growth; don't boast falsely, says Thomas Isaac",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPamNfNWVJbXBHY1h1WTQ0UFRmcXNhREJKMGZsc2dwQ0taRzRORFhueC1PUllrMGpwbEFNSVZMLWNKOUlhVGJsR05COVpDMnNZSVNSY0pGZEpPLU1Kc0RCWTRFTW9SS2RTU0lDMS0xMDJwQll1RmU5X0t3Z0pRazMzSDFMOVJMOFZHUFFjU2RncE9uanZTTGxiT0RR0gGfAUFVX3lxTE1nU3R0Z0YzZVM1SUVDUzRkTWR1TTh4WndRNkhTQlNBU0drbDlHa1g5U2wtaVZacjhxZWtpSVVydzF1cWxLbGNmeWhDZGxOdmtUc1EzUDlPOWNpbHJUaWpPM1V0VTNCM084UlpmRmphNFd5QmhrWHJDSHY0U01FQXFrUUZ2TFdIV3htak5adnlrdlBlNmRLbGMwS3ZGOVo2UQ?oc=5",
-   "source": "Mathrubhumi English",
-   "published": "2026-12-17T10:14:25+00:00",
+   "title": "Four Conversations Shaping the Future of Gaming in the US and Canada",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBfSmVjdTZXNmpiTU0wV3V5SWhBUzJKSzlMZGstQUNzRDBRa2gxU3FTUFdfUzZyWVY5MEtuM0lrY1Iwc19FYU1KU25MXzdqY29Nb2FvTFI1aVIwdmw3SkxwUjVmVW5JNmFQRjRSOWtxUWpRdkloZmVWaVVqOA?oc=5",
+   "source": "Knup.com",
+   "published": "2026-12-17T08:00:00+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Lottery",
+   "title": "Illinois iLottery player wins $3M prize while playing $30 FastPlay game",
+   "link": "https://www.yahoo.com/news/articles/illinois-ilottery-player-wins-3m-135014816.html",
+   "source": "yahoo.com",
+   "published": "2026-12-17T05:50:00+00:00",
    "mentions": []
   },
   {
@@ -2572,62 +2536,6 @@
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBhclItQjlXSlJ5dkVhb1V0Nk9hTWxEcGZFR2NOczFCc3FmbUZYMlNfSDB6c3ZtZHo4SmhPOW10R2hMUXRRSzBmbUR5eFFmTmNER3VnWTUzam5HeVJ2WmNRWk1FRVFwQUl5dElzQUNkelgyYThGa1UyVi1n?oc=5",
    "source": "Focus Gaming News",
    "published": "2026-12-17T04:11:14+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Lottery",
-   "title": "Illinois iLottery player wins more than $3M FastPlay prize",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSEswaXZEMWpEUVZnSFY5SnlrR3lDVFBpc1Byai1RTWNxeGdYdmVvbXdYLVByOHhlY3VsUHVMYl9tRlBBLU1pM1hfWFY1M0trMjlEMmwzS0VGSDJlWkVMLTZVRnFGbHQyWHVtZFU3YWMyNTVtRzFvNG8xMjdNRFg2cEVrY2FLaW1WSXFpSFVBRHd4MGxJdThjUGZn0gGfAUFVX3lxTE42bll2ME5xSVU4Nkdvb0xzNXFvMTdnOVZMSHkteGgwUk5ScGJCTVFzRWU0UlpJWWZKci1BQmV5UExCYWRxZkhWSDVmQmhnRThpVzA0OFpyVWJhVDF1eTV2WFVFekJZOWFTNXJBaDlieTMyb1J1YUFTa2phWEZIMGVqb0N2STQyX2g4THBqQW5aU0NhUUlSOUI3cXIxM0VEOA?oc=5",
-   "source": "CIProud.com",
-   "published": "2026-12-16T22:15:58+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Lottery",
-   "title": "Illinois player wins $3 million, second-largest FastPlay jackpot of the year",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcGl1NXpLZnF1MHpUemJpdWdfbFRXRmxtVzZLcXVobVNLUld3blRrcFNpWmNuZFlLUzdRV3p2czhkVExpeHpkR0pPYlVONENMaFNCcEtRTHY0amVfMmNmWjZtTm5NMmVxTTd4MEdTUWNZd2pfY09HM192eGRtVF9kbUtCWVRpa2c0R1VTVzF4TjNoRDQyTlp4ajBRYjJvcnlRZ3fSAbYBQVVfeXFMUFpQclJ0Ym1CNWFKMHFSNnZ6TkhnWXB0RnNFc29RUWtKeTFQSFM2N09fMldfQ1o5dmU3T0phQ1c3Y1N5Qmh0T0J5dlpWNE9QVUhPR2xaU3E5ZVM3OFlicTdySHoyNUtOcnB4WllfMTRteUNFeEpWOHRtVmlRU0ZtZXFUcS1tOGNHZlcxeWt4TmQ4RHdQVTNudWdhUGVNSnpObHUyUkZhdllMZlR2SWVDTUR2ems0bHc?oc=5",
-   "source": "WTHI-TV",
-   "published": "2026-12-16T21:43:00+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Lottery",
-   "title": "Illinois iLottery player wins over $3 million",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVi16ZU9Fb1NJZTZQaEJoY2xjSHJzR085Z1liYmFTYVNuSnlqaTlBWW1FbWgzcnluRXdHOWhYWlpQZkdPZjNhOXdCcG01aTVGZWx6YWJkNGdqY0dpcXBBNWh3OXJOaW5TMmdvSlFpdTFuNjZUSXA4Q1ljeG94Y1BBcDcwYm5lMHlyRVNjZFNVTFNYTm8wX1ZvaWcxQWRuMjhDcFJocWg3eXRtRzRYRDF1U24xdzE0QUJOU1JlVGlrV1lmNzNFRlJEMHpCS2R4Wm9D?oc=5",
-   "source": "NewsChannel20",
-   "published": "2026-12-16T21:26:00+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Lottery",
-   "title": "Decatur school board approves tax levy, new custodian contract",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMnBZdlhlenZUa25kdnFCcV9WWUIwOEVOc1B1RTZTUjM3VTFvYkViSTlQQTJxZElEZ0U2WTYwb3Z4dkdua2sxNHdoM1ZpVFJxMmZRb091MEVuNi1QS0Y1V3h5c0k2NzAwRmlIRXE0SGQyTnNOeXZWcDRsc1V2bktna29VZ0M2aVFldFFRRGFzREo3d0p0MlR2SGRMdU5xMVEtaXV4NA?oc=5",
-   "source": "Decatur Radio",
-   "published": "2026-12-16T21:25:27+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Lottery",
-   "title": "Illinois iLottery Player Wins $3M In Second-Largest FastPlay Jackpot Of 2026",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUWs0QUhVb3A2d2psT2N4aG9QR2poY3ZsdE5YY2VnZ1NfY2FTcnZSbnNtZm93VGItanpERTh0blBEclhJR0otY3h0MEJzd3dLZENFUWV5dlRzUm9kZWtOcVl5Y016Q2taZnRFNlZveXB2UU5nUlNQVENMcmdndi03UXVHOFU3aTl2dGEwWDU2MEw5LTFTN2RiMUQyZWVxVXV5bTBEOVM4LVZjUdIBwwFBVV95cUxQYzNuOEhiX2IzWTBTTGlDWEtkdTl6czJDXzJsYzFvaUhXOVFmbUtYVF82T2RGbmowbXlSbFd0MW5kd0Y5bEtYTTNfOUw5eWwzSlYtdlJsTE5kWlBwUEdXSFlQdVVyVHhobmliQU44SEtrV245c1lFVTNwZ3lzMkdfSHhDbWk4ZUt1U3BUTHlTOV9naFZiempYQVpRVnlPN3BuYW8wVDJrREt0S0JKVXYxQzZMMmY4WWpPQlNZN2N4MGdpU0E?oc=5",
-   "source": "Patch",
-   "published": "2026-12-16T20:55:55+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Lottery",
-   "title": "Online casino is king with Play Alberta customers: AGLC annual report",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9sbHYtZnhmQURSRC16U0hxdjNYaEFpS1d6clBoUDU5cUFFUU9PWEVCVDlFcEZMWGpYUnE3UFloRXBBTzIxNmdIYVBWZjJlUkNvcFgzdFVtU0dvOExCbmZGRmpYV0lhWnJYajdNbHFqZEpSeVJHTkhVZ2hjc3Z4dw?oc=5",
-   "source": "Gaming News Canada",
-   "published": "2026-12-16T19:40:54+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Lottery",
-   "title": "CAF will supply trains to Saudi Arabia Railways and will maintain them for 12 years",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaTFfdkIzSVFOT1lXUE1Bcng3M20zYVVsTUdCR0RHbnZyLTFTMGJwbkRCaWxSbURHZURzcFdmLThCU0JvTFJ6cFdGbU9Iam5XU1ptZ3c0c3JQSmk1Q3JvVVN0YndjTjNtU0UyRW1iTmZpV0VjZVZkdGl0X0JUWVpUUkVBbXotYTJDb0ltcXItY2xRNE9vMGxZOHk2a1MwNVJWbDM0WDFxYjB1ODZPR2gyeVZoRXFCRWZTeFZCYtIBwgFBVV95cUxOdUdtei1YYUFHcGpDbVFSODdCZXhtTlRVRU05MEVvOXg1ZjdUNzNZa01EOG9jN1BsWUQxWHZrblA1czRnV2RUS29jeDUtRDNIN1J1WTJBcy1BX2tfLWk2SDEtelNNd1NOMkJVN1pEdlNEZ3haU1ZXcm5nLWtPS3Z2VnNpUFBVS3RMRk1EX01Pb2dOelNjU3VRSy0yNDhRNTltUEVfcnM5ZE5RZXA2bHkzMkRBTWg1WUpOZjZjOE1jbURKUQ?oc=5",
-   "source": "Demócrata",
-   "published": "2026-12-16T15:36:45+00:00",
    "mentions": []
   },
   {
@@ -2656,18 +2564,10 @@
   },
   {
    "area": "Lottery",
-   "title": "Turning collaboration and game design into award-winning lottery games",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcTZTNlFpS3ZyREZKN3NNUTIxa2k2OTRpMUZBVVhEcmw1V3FHdFptNVBTZE5PV2RoeG8xTUY4dFJOM2tJSHNwaVFnSFB2dUMzMGJNLVhtT2FjdDJ2ejdVaUNfeWkyblBRdk53V3hkZGhwYXBYQTFRanNRQU1qQ0VPN3B0LXJBWVdGcTY4MXN1NXhXQTJ3N1JKV2w3UkJsVGVJTUNDU1VsdGlCNVpVRmlhLWx0czI?oc=5",
-   "source": "Gaming Intelligence",
-   "published": "2026-12-16T14:30:20+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Lottery",
-   "title": "Virginia Lottery's Kevin Hall: Interview on Gaming Oversight",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYXhzM3BMa2gybUV4U0VwejNQYnFzMkRTVGNGa0Q3UVVIM2ZVSS1BNFZnb1N1NnNBQXYya0tfOVJ4MEhnb3FkY0pXYXppcnl1M0ZmNVUza0M5ZzkzbVNlUUxKZzdDbHdaY3NSN19uZW9RaG9Bc21aaUplRkNvZlRlR1ZfZHJ4dllHbUJPM3VYV2VFeWpsbVZ3dFNnUVlWVHU3N3ltbmpEaTdTd2pGQUNDYkdfcG5GM1o0b2EzSG9ybEE0akh6eHJKLTFnbWU?oc=5",
-   "source": "RG.org",
-   "published": "2026-12-16T13:14:59+00:00",
+   "title": "Illinois iLottery player wins over $3 million",
+   "link": "https://www.newschannel20.com/news/local/illinois-ilottery-player-wins-over-3-million/article_54f30a33-fddc-42fa-a4a7-d2a243b0164e.html",
+   "source": "newschannel20.com",
+   "published": "2026-12-16T13:27:00+00:00",
    "mentions": []
   },
   {
@@ -2692,22 +2592,6 @@
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdy1CYVU1eEFURHNGbElEbUlOSHBiSm1mU2ZFX0kzVWZPcjhDNHh6eC1CZWtrMVh4MlR6RlNibnoyczdvRmRfdHJJYzI5RnJJdjFWaGxtNTlCTC0wbml1QmVET05VTWQtelMtX2QtU1FUbHhFVjZ1ZC1zOVZCcEpsRWRuMHdyUmpYTlJBbGI1N195TV9tQkRyWg?oc=5",
    "source": "New Haven Register",
    "published": "2026-12-15T23:29:27+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Lottery",
-   "title": "Idaho Lottery's $1,000,000 Raffle sells out",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMXF2VVlOSEhoSFMzNlFJMU5NQ1RsdWsxb0JLNE44STU0dXZYUnN1R205SktVc2FWcnpCTWUtZjlGVkFGZHViYWZyVkRtTG1RMGh3VUNoR3pEVWFmR2JOQjIyZHliRm12bWt1ZnMyZFl0LVlmWFZTbktaM3NVWHZrTXE1REZuS2JhdzFISDVXMFVCUTNKX0IwdnRQXzdXa2xZZEVwWHktanFwZ21IS0ZuRlZ0UG1oQ0lTMEk3djZud2M?oc=5",
-   "source": "KTVB",
-   "published": "2026-12-15T18:48:00+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Lottery",
-   "title": "$850K in Illinois Lottery prizes go unclaimed as deadlines near",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ0JLbkFsQV9PbDFsMExWUEZQS1dLM0pveWhBWS0zUUZXSGRtZ3Y2aXBOSlRwTEhfd2lUWkFrd2w2OE8tZllvTkFGWWpXUGFDVGt6QmVENjBOdXk2Nk9hdkZ3R2pleExwb3JyZDJ4T19EeXZkTWdydnZJT3Y1d01HZi1mR3NHZTFWWVE?oc=5",
-   "source": "AOL.com",
-   "published": "2026-12-15T17:06:34+00:00",
    "mentions": []
   },
   {
@@ -2746,14 +2630,6 @@
   },
   {
    "area": "Lottery",
-   "title": "Jumbo Interactive names Michael Williams as CFO",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSHFYSWt6b29oY3ZvajZpUVdmYlZ5ZkhKYi0wVWcwMU9icVhSMGRkclZaWnYxdEF5ZEFmQ24xakNTcEQybXMzWm00bEJPV045amJtWURCZFUyMDU4MHFzX3gzRHJzb2tmanFIelF2c1ZTMFN1NjdNWFNCdEZHd014b0RqSmJnMzd6WU9MX054SjBGdUxmUE44X0d4TDlaUQ?oc=5",
-   "source": "Gaming Intelligence",
-   "published": "2026-12-15T08:59:12+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Lottery",
    "title": "Brightstar Lottery appoints Thomas Warsop as CEO, effective Jan 2027",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSGZpQW5DbkpNWGNUaEtWTEF3ZVA5Wlc1NmV1TjhoZWRNbHZENTU5c1hVdkY3MEg5bFNmSllVbDJCV19YXzNCZmdRUlRWTkh6ZWhOX1ZZUFpSMHVGNEFVU0hFeW5ybE1rQ0plaEFQV3VkMFh0UjZNNFFjcEIteU9EcWU4R2ZPWnZtQ1VTWDJXTHdhODFlaVR4b0hGRjg1b25PSWJYcVA2Y29BTEtqdkY3bDYyclVnR25WRmJNQjBB?oc=5",
    "source": "scanx.trade",
@@ -2764,18 +2640,18 @@
   },
   {
    "area": "Lottery",
-   "title": "Scientific Games and Hasbro Celebrate 20 Years of MONOPOLY Lottery Games",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9LdWhHM3AxX1FZTk9FWWdEaGlDQ1J1cnJFcUdFYlFNYTU3d3VpclB1WmhWTHhWc0N1UGpoU3dXVHBDQjZXaHNXOTdyWGYyWDgxVzFZVU9nRlk?oc=5",
-   "source": "Webull",
-   "published": "2026-12-15T08:00:00+00:00",
+   "title": "Sáenz de San Pedro says that the new industry plan will boost businesses and employment",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbkU4S2NOT0U1WnNhU1hxbmYyemVmRUh4VDRkWE9QUTFJRmdoc2N4R0paSWlrYVltQ3gxdFgxdnI3bThvNF8yNUtwMmVBRXk4Mkg4dFpxZGpma2dESk5Bb3NGZXllaFpYQ0xWcDR4N1FmQVFOcXY3X3ducXMxb3JDaFJRM2lvSmxsdjIyTzZBOFkyRl9COUs5MVJ6R0FOb0ItMEtVVS1vWVNiYnZFUXZGZTJZTzNPa0czLThnTHhoWm1VZ1N5T2Fya2RB0gHPAUFVX3lxTE5XdzJEc0FvVkJ6NmFxQW9tOWR2N3FyUmo2VFJIc2FsaEpiMGRtZGllSDFWb1BuRlhMbmVCZHphMHZSQ194QnkxM1RuRHlVcmYwNXRFbmo0N3V3cGxiWldxaXd0WlVIeUhJOFBEN0ZTYV95UEt4M00za0FldWVkVlNudVZWZjgwZ0NjVjlBZkMyWkVKZXk1UnVBME5qSG4talUtbVVCVU9JdW1ET1JidzhjWVQ5dktURXpJX0VIQjFIVXhnM3IzQmdwVzB5eEpFRQ?oc=5",
+   "source": "Demócrata",
+   "published": "2026-12-15T08:44:24+00:00",
    "mentions": []
   },
   {
    "area": "Lottery",
-   "title": "Class I lottery: 6.79 applicants per govt seat",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE10YThoRENUbXp2MTNjVW5MNXg5Vzd5Z1hxaWVmd01QVF9ZVDF2cDgwcTJDM0lOc2dsYjczWTNHTl9Zd3VKRDNRMU9B?oc=5",
-   "source": "Daily Observer",
-   "published": "2026-12-15T05:05:14+00:00",
+   "title": "Scientific Games and Hasbro Celebrate 20 Years of MONOPOLY Lottery Games",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9LdWhHM3AxX1FZTk9FWWdEaGlDQ1J1cnJFcUdFYlFNYTU3d3VpclB1WmhWTHhWc0N1UGpoU3dXVHBDQjZXaHNXOTdyWGYyWDgxVzFZVU9nRlk?oc=5",
+   "source": "Webull",
+   "published": "2026-12-15T08:00:00+00:00",
    "mentions": []
   },
   {
@@ -2800,14 +2676,6 @@
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTXlLTTNBcWpOakppTi03cldPQldzYTFvY1dsdXJaYXF1RFRRTUFKNUpLZ0hRSnhDVEtUcmJnN1NaZGpfRVhpa3JVWC1falZxUzYxam1hODJoUjFScXhGMVgzWExrai1qci1mZllVSzhFYkctaHlNOGRkNGxzZFNGdHREMWg1UTk3QW4zclNQaW1zWGh1WlFfcEdCNVJWR192d3N1UDNsdS1HbVFM?oc=5",
    "source": "Laodong.vn",
    "published": "2026-12-15T01:00:00+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Lottery",
-   "title": "Lottery execs contend at NCLGS iLottery grows retail sales",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2cHJBUXdQdDd5bHZsdzVrLUJ1c2dMaE1jMkJWSVY2ZktkaHpsaXFKUFYyLXdHdTZsZHdGVF9CS0lZbnlkRmtUWjZJQ0puU2N2cmhTVUc2WGpRMTV4U2FYdXlXRm9kRUtVT0JWMTFObkp0ZkdyV255Ym9Fbll3Y1nSAYQBQVVfeXFMT1dHZE5Ed3c3WVhnSnRoT2syX2ZZNnhhSHRyQkVxam9sb1RkSUQxRGVGZXpObVB4eFpfdjU5TF9vS3E2MlhvWFhHbTNhUFA3eHVZUi1YR0FDbmxrRUxQSkZFTnJkc0pwVnpQV3M5c0xodG5UT09veVBFeXhwSmVJT0dVak1n?oc=5",
-   "source": "SBC Americas",
-   "published": "2026-12-14T20:30:53+00:00",
    "mentions": []
   },
   {
@@ -2846,10 +2714,26 @@
   },
   {
    "area": "Lottery",
+   "title": "New Hampshire Sports Betting: Legal NH Sportsbooks & Legislation Updates",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9hZkl1QTFaNG5LOEJZSGxnZHlNNVBwTTg5ak01U2lxV180S1l0eDhtUVItcEdfLUJ5UWcyc3oxTmwxekI1WTlmbVBnQVBwd25rcDVlcm1wMnh2RUZXRFhrbnV5VzNPMjl4WXVkNEVubVJpejBTT2o1emhB?oc=5",
+   "source": "Legal Sports Report",
+   "published": "2026-12-14T08:00:00+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Lottery",
    "title": "Nagaland State Lottery Results - 14th December 2026: Dear Morning & Evening Draws",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOFNmT2R1U252UUduY1pzYXM3R3laZmQwZThVYWVIS2lqMTRDMVdXUW9aLVRhUDZKYjBPa3BXQmtHQ1ZrR2V3WGtCY2tqS2NCc1pnTE1DWkF0aFlxUzZOQWVOYktjRjAzYnBjbVJPbjc5ZkJ5bk9XbExOSU5LdlJITGphUW50MDRyRkNsSjdhOWpWVVN2MFpCcWpMVkF1ckYyQTIyU29EVUtjWXVNY2tDYXJoS2U1Z9IBwwFBVV95cUxQb1pweDBGOWN0MUs1YlFZNFBoQUxzUTRtcm9oQWFSUm5TM3NzR0VtV2RHYXlpLThCTXdnTFM0aEYtckJ3SjAtVlNReFJQd0ZwRUF2QUpESmpkdkJFYU43RkctU0ZhRm5yNXhFN1pFNl83Ml84Z2ZqWEY2bUNCMndWb2RYSU9NU2FnMEQ2OFNxYk9GaTI3VGNUdjMyUHRjQXR6S1ZpTnFhakpGQ1JLSTJEckIzQUEya3hYNFc4WXJrRDRmR2s?oc=5",
    "source": "The Sentinel - of this Land, for its People",
    "published": "2026-12-14T07:48:03+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Lottery",
+   "title": "What happens if a female football player from the Liga F gets pregnant in her last year of her contract?",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMjdadHdkQnA3SEo2RW5TdnhaaVMtS3pSVFNkY0E4V1psb3Q5TEVRSXFPdUZWakRFaFNtZV9GZXlhNnljR0pTRXlSQTB2X3d3VUpkR3laTUpNbmVEeFd4TEk5X3p1S3RkaGtrN3NINjladmFCd3ZaTHBnM0pLRWRGY0dLOUx0XzFhY1VoMHJxeGlEaDNyZFpEam5fam5nUmNFT0Q0a2ZVcXNrSDlldmo1WjRvcWRXWGV3ZG9sZExBaDV6TWoyekl3WG1IRUxxcG5yR3NsZ3BheU8xRVh6dTBrbEJ30gHnAUFVX3lxTE9ucFFUQWFUZW9XWi1wUFhJMGtPMGxFMGZCbXNBSEJTSTRTZFhobnhMOUtYelAxdXNRY3RqaHM2eTJDSnNyOG42cU5tbF9icFVGUVVYMjhOTDMtZTZBTTg0MVc2STh5VFhXaTJrMGZEYVRoTG9nWC12VHU4MmZfWkVTT0ZNTEdGb1FpT3NHd051Sk5MT3BlSXdGWF9Idm5PR0VhNTZOV20yTDdvemZhZTQ1aHRuOGhZNGFXQ2JPWW9neTYzY0hGSjRqUXcyQUhJVF81SVFkMlVHMEgtTERjWDFsMWN4WEVxOA?oc=5",
+   "source": "Demócrata",
+   "published": "2026-12-12T18:34:29+00:00",
    "mentions": []
   },
   {
@@ -2890,30 +2774,30 @@
   },
   {
    "area": "Lottery",
-   "title": "Brightstar Global Solutions Corporation Signs Contract for Texas Lottery Operational Services",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPS05Yc2FfRkZvMDZyTzdwYVpmd29ZemZnMXlFSUtHSzRPTm11WEFSMGJlVFFZLVRveFlSOWxXQ0pFS3RpYl9leWtqRXhnZ2h2NjRGMnYwb2duU29ZY1N0ZHRiMlNGUEJmWlZJVHZYTHctdWRMYjQxYmlhcE5tWFdjRjNwN1dDNVIwWDZWTG05X1p2WmswcW9KRk9LVFhYeW81dEZxSUhweF9Kby1TX3pQMGpXa25Zdm8wV2gzMVVB?oc=5",
-   "source": "Nasdaq",
-   "published": "2026-12-12T00:58:00+00:00",
+   "title": "Brightstar Lottery (BRSL) Wins 10-Year Texas Lottery Contract Starting 2028",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSnRfbEJoWnZPeE1pb3l1R3NMM3NBay1ad18wWGR1YldocVVWWjduR3VkV1k5WlJJSHpTeVpaWUlYVXpzOG5Zc1dsNGE3X2tkdEcydzJJOVB6RlVaVU0xRS0zZF9oNzlBcjdNVklUTXcwSkFkNENWckU3X0V5NFZXM2hlVUt5clBPbXJhUldUWW45WG94dVdCMHBYVjkteVpwcW55ZndlMDlaVnl1Tzd4Qw?oc=5",
+   "source": "GuruFocus",
+   "published": "2026-12-11T23:08:14+00:00",
    "mentions": [
     "Brightstar (IGT)"
    ]
   },
   {
    "area": "Lottery",
-   "title": "Brightstar wins Texas Lottery tech contract through 2038",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZTYzR3FzQmlKTGpmQVdSWm4xUGhIUUE5X3pOR1FicUthMlpabkt0ek50aC1oeHdyVjRlZjVNUDRWMHo2b2tDekktdG5WVUkyU3hwYzh0TF9wYVFyclpqZGZwV3NwcldtNEhOcUhFSUxkMXg5SE1zeTc2SXNvMTRPS25BM0pvR2pQckxBZHdJaTlNUkhlU1BXX1M4X0E4OXd1X1A1anR1X3EwcnhicjduOGUwVQ?oc=5",
-   "source": "Investing.com",
-   "published": "2026-12-11T21:51:09+00:00",
+   "title": "Brightstar Wins Texas Lottery Tech Contract Through 2038",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOM3VqN3VqaGxKTHE1Z3RmcXVwd0pNcEdVVEN4cmdMdTRpdTZuV3NseTlJY1BqRTVxdi1zaS1zV2RxakZLYS1zMTFYODk0U282R29tVXEtYnNDd3Jua0MzX294NlBtVXUxWklOWU5yZWRhUGozM19QSDl5NUF0MUVMRzJNZ2dCZm9jZ2FQMWtlVkt0NFRKOUJ4Wnk5TQ?oc=5",
+   "source": "kalkine.com",
+   "published": "2026-12-11T22:10:36+00:00",
    "mentions": [
     "Brightstar (IGT)"
    ]
   },
   {
    "area": "Lottery",
-   "title": "Brightstar Lottery Lands Texas Lottery Contract Through 2038 | BRSL SEC Filing - Form 6-K",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRU02ZndKdklXV1BVelJuc2lnQWxZWmhYMWNrRFA5TWxKcEtEU2hZTnFGUGZHbXIyOUxrdlBBa3VhYzMzRzVEVldmOGFPMWdoQXZHNm5JYl9qaUlScFdQR0hZUmN0Z00wdEdCQ01RS2xrMXZvclZkeXBsakJSVWtsZnNOWkZEck1qQlVkWUVBOC1wLXNWWFR6a1lUUm1DUXpnSV80UGJCSDFVem1IQzM5TmxUODJJUzBJX0E?oc=5",
-   "source": "StockTitan",
-   "published": "2026-12-11T21:34:31+00:00",
+   "title": "Brightstar Unit Signs Texas Lottery Services Deal Through 2038",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdERHX1VCZXM3QmotOWFJLVlsRlN2YlU5WHBTQmgwOWh6SGl5VzlQVzAxRWRDRGdJRlJYVnJtSDdJSWZyOWhWNmZiZG1CUHhMRHo0OG1XcF9nMU9tLTc0a09qbHNHaGl6bFRKTnF3blhya2wtZ1dJcS1JQXZrLTAtRWFjMlpJMnB0djdaQ0hiWTdDemM?oc=5",
+   "source": "Securities.io",
+   "published": "2026-12-11T21:59:02+00:00",
    "mentions": [
     "Brightstar (IGT)"
    ]
@@ -2930,29 +2814,21 @@
   },
   {
    "area": "Lottery",
-   "title": "Illinois Lottery Player Wins $781 Million Mega Millions Jackpot",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTlVfMDRxUlZra1JSUWJIemFkOTE4cDFSTFREODNVN3lRMDY1VlBmcjJGZHNXRXg2Z3FmbHZKN1FmcGpDN00zcWRGYlNkam5vMnhsbVJva21SU01SZTY4a2dYMDRkQ1cweFFHOVNtQU5uUmw4ZEJVQkxwaldzM2pjT0VlczFOck5tVy05RWlBSjdJUmJpX2c?oc=5",
-   "source": "The Chicago Crusader",
-   "published": "2026-12-11T15:14:45+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Lottery",
-   "title": "Butler National Revenue Rises 48% to $34.3 Million in Fiscal Q2 2027",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbEpHdl9xWUxQZEZwOHBiakdEMUYtRGx5T0hzYWxZRXBKSWlqTzI2X1BmRmdCdlVHVGxFUi1SdzA2a2xzalNCQUxpa2x5TnFzeEd6MDZhcW5ISUdkOVQ3UE03MUtxTHAxZTNjZUZPWUduRFpfQ1JOYjFacF85aEZLOG9RV1R0RUFMSExJMUJyNmpSYk9XZHlEU0I0b2ZTQlhNMGFaM2hsZ3BHd3djR2dxdFM2RlZzVGRhbGNDSVdFY1AtZE9RVU5Z?oc=5",
-   "source": "TradingView",
-   "published": "2026-12-11T14:03:00+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Lottery",
-   "title": "Brightstar Unit Signs Texas Lottery Services Deal Through 2038",
-   "link": "https://www.securities.io/brightstar-unit-signs-texas-lottery-services-deal-through-2038/",
-   "source": "securities.io",
-   "published": "2026-12-11T13:59:00+00:00",
+   "title": "Brightstar Global Solutions Corporation Signs Contract for Texas Lottery Operational Services",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaVZoMmh1eEJyQk81TXBUbC1pajdBUm9TQkxHeUlRekQ3UFV2dlBsUjhHSURzb0lkNGRDaV9ZMmhlTV9oT2trY2NuNmdiS3JMT1Nzd1hKWkN6SnAyNVpPYTV0QzhYNGwyQ0pRclRRNFpfNy1qVTZNUVVVSm1UdDQ0WURVT2xCdDBTX2NER2NiZ0NRWEIwME9DUXd1V0pwZXBrSjJjVjFWQlZzb19SaDY4MmtzQS1FMU5Bc19laURyMlZ3YkR0WFg2SWp2ci1WT3EtZXBFN2hOQ1dYOVNtVzlqZkcxbw?oc=5",
+   "source": "PR Newswire",
+   "published": "2026-12-11T21:31:00+00:00",
    "mentions": [
     "Brightstar (IGT)"
    ]
+  },
+  {
+   "area": "Lottery",
+   "title": "Rural Environment allocates 280 million from 2014 to 1,453 agricultural industries in Galicia",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVzAySE8zaXJsUjV5UVdCU1UzZW1qM21UajdpWUk0UmpKdng4SGVaWWN3bkk5WE83b3RaT2ZJV2gteWp6S01kQlJJR1Uzc2gxZkdvMjFVRnAyQ0tmTDB6cEhnQ0s2aUtOazdYNzlveUJsbTFqSk0yZEFZTk9jRXdGVE5pbGwySXdndGdmc0lCQkdLUk1UMzhmQ3hQa1c3NUIwcWxQYjVHNUh1MnlrSWFEWjJIbUx6cDkzXzdvaC03SFhGVDU2ZWpiSFdEaGxuemxKLWpJb1R30gHbAUFVX3lxTE5jTzBCZEVTS0kzVi1lb3hReTlRS1lRQjdGVWdNeV8za2dYb0xBVDB4ZWRQTUN3am5pczRXdGM1Z2JFRmEtSmwycVZYcHdKbXl6cTlYQU1FYkltbHNsTkx6eXJ6RmJQalZKRXB1YTVuTVJWdjFOdzRqZXFDS2RKT1B6a0t2Sk8tYXcyTE8xbEw4UXM4WnBDRlFibmc3OGZRRHF3TE81SmZYbWZCQVU0OWl3YUwta1p2ZXpnUVRBRHhyWkl5WlBsSGRnc1Y5NVdYMVVmZDRqWUxDdjhkNA?oc=5",
+   "source": "Demócrata",
+   "published": "2026-12-11T17:34:19+00:00",
+   "mentions": []
   },
   {
    "area": "Lottery",
@@ -2964,10 +2840,10 @@
   },
   {
    "area": "Lottery",
-   "title": "Fuel price postcode lottery creating 'competition blackspots'",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTFN1aTVkREZQY3RWYnpxRUliMzNxZEpWTm5SakJpMVNmWkVZQ1RlRkRDZUVHelUwSnFYRTJOaHZaVnVXZUtKQTEwMjYyd2NJMkR6MDg1ZUxKYnhwNHNjZXhBSjhEZ3VFLXFLRkhVM3ZqblNKUDFMWF8xVFo4blpPaW10bUktMVk1UHhGVEdha0phdTJDTms4aG40MUN0QQ?oc=5",
-   "source": "Radio Royal",
-   "published": "2026-12-11T10:39:03+00:00",
+   "title": "BAE Systems signs with the British Government a contract worth 4.6 billion for the Typhoon",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcjlIN09QM0VMSjZyM3p5RzlaSlcySi1mcFEtSTJieGFLVm5LaEZiMWFaeGVpMlZFenFpVDFGckN5eWZ5Ym5WUUJxM0R1UzhGZUwzaTllY0F2VU9WOEwxSnloUEd3MkR2bzR1SHV2cnoyMVFEZ0dLN3VheEdqMjZRZEhteVFFRWFtRUNvamVFVWZtZGZnNmFtdGwyaXFFZ1ZaS1RSbEVyQWd2ck83U2wtLWZLdnlOeGVQNE9IOUhqeFpMdnlfekHSAcsBQVVfeXFMUEFzYXdJSmY5UUhGbkRjUmMxUW1fYm52YXhvSkhwOWJ0a25DaVZ1UDA4bHk3RV9hZTN4VGxrNDlFQ081c3JSNGRPVmhhYm1GUVUwcnUzcG1MY2t6cG9MUElvdUtlcnBNY3FsRnFvWlZ1cEdzRmdVdUJMTUxuYnpWUWZnTTBKblY4bnI1ZWdCT0FPeHlRRTJMc2FkZk9sSnRVZUhscGlsMGZzcWZlXzN1dDZ1WWoxbUxxeGptRW1DM21qUHhpNkZMTy1xZEk?oc=5",
+   "source": "Demócrata",
+   "published": "2026-12-11T11:15:02+00:00",
    "mentions": []
   },
   {
@@ -2980,10 +2856,20 @@
   },
   {
    "area": "Lottery",
-   "title": "Techlott (LOTT) Stock Price, News & Analysis",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1aWllYREZiS2pwZ3pCRndBSmVtVjZVLVAwQ18zUDhwSzNRZWM1Y29HU1EtSDY4MENlR3N4VGFKUVV1T2dzVktuQkdQOWtFNGZRN1hN?oc=5",
-   "source": "StockTitan",
+   "title": "Brightstar wins Texas Lottery tech contract through 2038 By Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeWludnpGN2RBdjlFTkpfMEg0SWM1TFZtM3d5TjdJNFdvS056VG1WV092QjUwTmRtUmx1VTdXUWZiT05TdzREUUNHVVJaLVpqTEQ3V3l1Rko3ZDlVQ0lmbU84ZXM0N1ZxSFg1YnRxdDNta2UySDctUmhRa05EMFA4VldZR3dFNUs5d3pSMWU5MXJCcmV0YUdWbUlSY2JJTnRtWUNadE16NlVKY3RMMXpaZlY4UG40OVds?oc=5",
+   "source": "Investing.com UK",
    "published": "2026-12-11T08:00:00+00:00",
+   "mentions": [
+    "Brightstar (IGT)"
+   ]
+  },
+  {
+   "area": "Lottery",
+   "title": "LONACI finalises 2027 operational roadmap in Côte d’Ivoire",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9fUzMyYkV2bV9YWWE2dUlURGVMdTJGY29oMnYzYlM4UEJKaU5KNE50b3pObzlPajFtTDIyVzM3NGp6V2JSWTgwdk0yVXBJNkhvTFVtS2dGejI3b3VHbU1MWjdkZnM2THpEMGhseWVQYlRUODQ?oc=5",
+   "source": "Focus Gaming News",
+   "published": "2026-12-11T04:14:44+00:00",
    "mentions": []
   },
   {
@@ -2992,6 +2878,14 @@
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeTVGeDBwbWYyVkllVUZEMmN4dDl4NHVzTUxHVlhkMW9oVm9SZ3dLZFV1NTU3SWxqY0xEX18xNTRNWE02cy15Yml0QXpEUXhJbEI0UnRhcERqMjN4RUV1X2lJTzdZRy10eXpScWQ4LVctMUYtc1lpYjlWUDZ1XzhZR1RR?oc=5",
    "source": "iGaming Business",
    "published": "2026-12-10T16:24:16+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Lottery",
+   "title": "Dr Razak Kojo Opoku Questions Digital Lottery Monopoly; Challenges Agongo Over NLA Caritas Licence",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOLWdGV2Q2cFVTQ3Q0OUhtY0ppcEFQOUVDSG5Nbkc5SXFha3FUczZyUVhkTU1MMWg0QVhsMjZTY2dMM2tPZ256eUdXM0NRRFROenFya0prcjRuREotMnpZaWRBTXlqVUE0azJWU3FoT2N3Q2M2MXhraXBrM3lVQjAwTDlxS3N5ZzZ4LXNNY1ZwN2s3QThEemxQTVYxbTZJU0w2aHV2bmdKRWVnOXRkTDhyVXVMb2FsOGtjVXl6UThTZ1lYV1BRdG5ZbXZocUNQaFJFNFJIczV5dmFndw?oc=5",
+   "source": "Peacefmonline.com",
+   "published": "2026-12-10T16:01:22+00:00",
    "mentions": []
   },
   {
@@ -3020,22 +2914,6 @@
   },
   {
    "area": "Lottery",
-   "title": "Lottery trifecta in Illinois: Billion-dollar Powerball, record Mega Millions wins",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE04YklFUWxrLUt1OUZXNkFET0d5YUtrWWViOE5wOXA3TExKT3lad3JCYUdld1R2a21vMERRMlFTTHhubVFLWjNwYUlkSENCV20tTlV1VDZwLWZscDdrUXMyV1MzTWRwRktXX3p1VVpTd3pCQmVL?oc=5",
-   "source": "Bradenton Herald",
-   "published": "2026-12-10T00:04:07+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Lottery",
-   "title": "One Illinois player hits $781 million Mega Millions jackpot before holidays",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBWdjNUdm1CZ0ZKSW5Qb05Pa2RMZTFMT3lxN3Vwc3AzSzlvZ2JBUzdQeTg0dEN2Wk5kWFAxWE5rUFUxMGVWUXEtY25Za1lqSmhJUFllNlMydE95ZE4tZlhUMUJFVUFWNFpqMXA1V0FROF9SRGFOS3FSX0lQMEs?oc=5",
-   "source": "AOL.com",
-   "published": "2026-12-09T17:25:10+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Lottery",
    "title": "Ukraine proposes free receipt lotteries to fight shadow economy",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTU1tOEdZZ0RfR1BVSzZTeTBzZGpJWnZCajNUUXVZbUhqREFodzUzUF9qMW0xSHZzSy13dWMzcWU2WlJKODFXVFVlWGpTYTU2WG1Nb1oxNVo2eWg5UmNkRGhVamxkM0tselhPZ2E4WVJBWlRGOHdLeDlYakZpSi1JbA?oc=5",
    "source": "UkrMedia News",
@@ -3048,22 +2926,6 @@
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb0JxTU1nZXRzNVR5Q09aVTE3Wm51ZU82V1lfblhJMG1zRHNjZU5oY1M0SE5udkpIakVKX3VET3JRQzJTREZOX042TjJqMEZ6RmwxRnJqdlQyWWlUSFFqem9fWExkRFBmUUx2MEQ0MEw4X0hJeG9iSmVSbUN0c1BjLXQwZWYzaWhsVFA0ZU1CMFhnWDJUUHc?oc=5",
    "source": "Find More Africa",
    "published": "2026-12-09T10:44:54+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Lottery",
-   "title": "Another big multi-state lottery winning ticket bought in Illinois –Illinois Lottery",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc3J6NjFZVEJaOTVONnJlVlBKUktPRWNJeVI3dlNsOWlQOHJPYUVwYWNTYjlZdThpZXZMOU8tZExmd1V5eEViNXdNcDRLX0pMMkZObHd5YWdWbUg1OWgxQzl5NVY5SUdBRnlzWmFRUzFrTEQ1V0Y0OFBGcTVxM0Nsb3RVNUE0TGFLdGhvQUVJSG4tdHB0emJYY3d1ZUxfeWVfbTIyWFdZbm1VMVJNQ3Iyalg5Uk5zMXpTTzNwU3Rjcw?oc=5",
-   "source": "Capitol City Now",
-   "published": "2026-12-09T08:00:00+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Lottery",
-   "title": "Wood River Store Sells $781 Million Mega Millions Ticket",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaEIzQV9xWDc2MnFmSkFhLTVwWEhMdVVpZzZXMFU2WlI5YTkxR056b21icGRpR3VzcVRZWUg5V2ZRSEVWS0UxMlpJMVVzX0dZSHg1WElrY25fQ3ZGcEUwYWdUMUlLVUtqOER2ZUlHeVBVaFIwZEtLZHZ1Ri0xc05oTDdqYmZNZ3lKSzE5S0liaERVd3hwcEJWdTBEa0tEd0FacFNCdnFhNDZ2dw?oc=5",
-   "source": "RiverBender.com",
-   "published": "2026-12-09T08:00:00+00:00",
    "mentions": []
   },
   {
@@ -3088,6 +2950,14 @@
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYnp0dGxMSGZRUy0yWmc1MGhiREdXbUJ0QzVzMkp0OG1iLXhsMWlGLVJ1MEgzRnZ3bFc5MjJmRDJHSVhSWkRZM3JNOGJCcmhVUGRuWml1VFV2S0VPS3dxb3hTSkJMSm9VeUt3WC10cFdReHBIUjdxY04zZmVQNFJmYjZOVmtvM0k?oc=5",
    "source": "Wimberley View",
    "published": "2026-12-09T06:00:00+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Lottery",
+   "title": "Macau Clears Way for New Wing Hing Chinese Lottery Contract Before Concession Ends",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOM01ZcVN6TjNPbHhKX2thVVduWmZFOXJQaWtWLTRpd2pGeVpLWUNERnZQTVBDQTZCajVMMDlYcm96TjZtdDhHMnNmMnNiZUhrbWFIV25kLUdSY2dIVVQ1LXhnWkdJX3M1QTdRQS1wRXhUY0xrS2F6UVlGN0Q3LUhMUFQ0ekNSTkRwcHhrUVdnc2ZMMFFqVUxqQWxjRWFJYWkydDc3TnlKS1Y0VGxCUkVKN0lB?oc=5",
+   "source": "iGamingToday.com",
+   "published": "2026-12-08T22:39:25+00:00",
    "mentions": []
   },
   {
@@ -3140,14 +3010,6 @@
   },
   {
    "area": "Lottery",
-   "title": "How Old Do You Have to Be to Gamble in Pennsylvania?",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE16ZmpiNnl3NEk0LTV5bXphbnE0MDFiQTM2aEpmSlp1WEdSOVFTc0VMM09YcW1JQXpRN25fLVlRUlhUUlhlMEFmMnhOVW9MWFNHNkxINTJWNEJmY3lla0VZMXgzYWJQTFJTVTlFYktjSFI1NzQ?oc=5",
-   "source": "South Philly Review",
-   "published": "2026-12-08T07:11:48+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Lottery",
    "title": "Bally’s Intralot Launches PlayerX Lottery Platform in British Columbia",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMy1RU0hTd1E3OW5DOUpoWmVxeUhEdnB6MGtTYVlfRm9LcjhHckU1Y0xfZUNtZ3RtanU3dWo4aG1CYXJTZDV0Uy1iYnJHUWhnNF9ZT19iWV80WTVzM21RdkpjcnQ2cWRJdEdJUWlrMHZqS19BNXNVM3RHTzJNNzY5ZUlHUG9wLWFuTnc?oc=5",
    "source": "Casino.org",
@@ -3174,13 +3036,19 @@
   },
   {
    "area": "Lottery",
-   "title": "Bally’s Intralot launches PlayerX account management platform with British Columbia Lottery Corporation",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZnRySDJYeXN3VkRKNXVBLXBaczBYeG5Fa1QtUllCQ0tldzNOOFlZQTJCYUdFNUhkaFIwRGplc1BhdUJEXzBoRGs4Z3V6VEtaS2dGcm5QSTRwdnZIQ19PRThnTFFGUXVhdWhiZm54YU1RdnpELUFRNFVHWU9sZkZhNWRJcE90N25vUVA3Xy1kUXAtRUxDU25tbUVPdl9zZ3l4NXh4bUtQSkJpcG9ycVlHZFJhOVlFcE1sYVYyamxac29adTdsWmVMdjJPZDI4OXpmU1VWaGZkNnpFRGJxM1daMWRFejRLb0RDeHdfUEdmS3FCb055ZVE?oc=5",
-   "source": "Yogonet",
-   "published": "2026-12-07T12:19:21+00:00",
-   "mentions": [
-    "Bally's"
-   ]
+   "title": "OpenBet completes OmniLogic acquisition expanding global WLA customer base - Lottery - iGB",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdldKdU0zNzJCZkt4bzdzU1k5UHlVdWVLVlBENjBVWjRlQmdseWNyVnFvRjFYeS1yaU9MazMydDIyMldwNU9TM0c2NXJsV29CLXN0ZUJEdzA0Z2hQUEc4Ync1RkFNWW5uTTF6dFA0VEEzMDBfT2p2Y1d3YWZoSEcyMWFkNjE2Y2xMd1F4dmFkVnQ0Z0dwcGhqM2FfaFBOUUJkNTZQdTBMSEJkSUx0ZlhCOXJEdWIwTW8?oc=5",
+   "source": "iGaming Business",
+   "published": "2026-12-07T09:13:44+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Lottery",
+   "title": "OpenBet completes OmniLogic acquisition to bolster sportsbook tech",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbDY1SUhHMG1fNTEyc3BYTW1jUWREQzcyTEgyZ0lXV3djT0xxX3B4anFyVXlSZU4wLWQxbjlqMEJ6R1g0eDZUekxiV3JjTS1MRlJmcnNPY3FMbWZKUXd4dlRYSWFYb2p0b0RBZVY5S0RGOGRiZTgtNUFFRGdIeENKZzRKd3VFenFQYmVuZ3c5LTFmckZUWEE?oc=5",
+   "source": "InterGame Online",
+   "published": "2026-12-07T08:00:00+00:00",
+   "mentions": []
   },
   {
    "area": "Lottery",
@@ -3191,35 +3059,107 @@
    "mentions": []
   },
   {
-   "area": "Lottery",
-   "title": "UK Woman Finally Collects $16M Lottery Jackpot Six Months After Clerk Trashed Winning Ticket",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNmJTc0xYQ3BsVDNaTDcwOTRpaUZUaWtSdEFSU1RBYmtWT3VnSDNGdHEzWV9RRnhkN2U0V3J6Um0wdFlLY01xZDNfcFBMd2lfeUl0d1o1ZVozNXVvckdqWE82VEVoY2l2U1ZncVlweUNEaHNYYzAzZ2N0UFk4bWt5QV9aVXo3SnhsRGhIYWJHd1dJRXFzbGxBZXVtSnJtSVR1TndQRWJxdHFEald2WVVaSXU4T2YyM1lOalRGOA?oc=5",
-   "source": "Casino.org",
-   "published": "2026-12-06T08:00:00+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Lottery",
-   "title": "Chainlink price: Lottura launches a verifiable on-chain lottery with Chainlink VRF",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdDNoNmVlZjBnSWlnV2JYM1Bva2c5bkxRMnRQM0RSZWFBcnpxLVNDVEtOdmZockRxX1V4clZDclZKOEZzUUJVcTlxX09XSnNONmMxX21KSmVIYlVYNllxUk1qMTRJRHl6bW9ld3FPamhTSmNVT1NKTXplN210MHBoUkd0SWdKUkZwblBhbjQxN0t5Uy1mWnczUThZaGo0bXdsX3BwblZObnBWX2JDOTRaQmY5SHlKaFRROW5QV21SOC01MUEta1cyZEd6ek9DQ0pXc2FEUHl5N0FvLTg?oc=5",
-   "source": "AD HOC NEWS",
-   "published": "2026-12-06T08:00:00+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Lottery",
-   "title": "Lottura launches on-chain lottery across six blockchains using Chainlink VRF for verifiable draws",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mMFItZW5XTi1DY0oteExoYV9DMTNraGIwYjA1VldBOUhjUjUzR1Q3SWpHb3NCUVo4c2NRSDN0ZENlZmhFcWdscWdRNURuZUVyQXdLN3FKa2ppUGta?oc=5",
-   "source": "Cryptonews.net",
-   "published": "2026-12-05T15:58:34+00:00",
+   "area": "Gaming",
+   "title": "Online Gaming Numbers Rise In Key States In November",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdjMtdjYyalpndXlIYThxakdvaUMtczEwV05uSlgzUWF1Sm1zODZtUnR2NVl3WVVwQUoyMTZsc1ExU0RGcF9PWVZjblFtRUtfaDRDUG84N2Y5bVZKRUpPdEtEUkR0T0xiVjQ5TzZTaWRGdWN3SUV5ZkJxVWtJM2tCV1BHZ1ZxVFR2UndpOXNlX05TN2VJU1NYcTNncWtJZ1k?oc=5",
+   "source": "Card Player",
+   "published": "2026-12-20T03:33:25+00:00",
    "mentions": []
   },
   {
    "area": "Gaming",
-   "title": "Casinos' sportsbook revenue tumbled in November",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX3RfcUlNdldJVzNxWWdyc2RiTXRxR3ItRmRveVNSN2FCTllMMlpyNGRtb1RqVnhuMXF5dE92a21iOVV4R3RpdFZvTzBFVkFmc1BiZENnUng5UE5DbUJvZHMzQ09aTkFsNmFWdXFVQnBRWmprd1c5OFlYNmtDUl9hSnU0WGI?oc=5",
-   "source": "The Day",
-   "published": "2026-12-19T02:51:21+00:00",
+   "title": "Mike Florio: What is the cost of sports betting?",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUldlcnBRb1JZR3lvaDQxbUNlYXFkYWJjcE9yVnlGSGo2QXNCOTVmdVdjay1XUDNCZzgxUzBtQl92UUItWGpyUWlONXQwT3d5dXUwUFdqa1ZtSVVDaEhaUEUwN2t1c0xPdTlmM3U2WDhHVFFqeWIyRGZVTTZaNnA0bWNOcGc0bWNtS0J4UlgwWVFVTmFIUmFGWTFpaTlmWVl6NVZQVGhCZEo?oc=5",
+   "source": "NBC Sports",
+   "published": "2026-12-19T23:01:06+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Gaming",
+   "title": "Exclusive BetMGM Bonus Code CUSE: Get $150 sports betting deal for Bears-Bills!",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMnBzVXJyN0JRbWZ5YWtZZU0tZDhIdXRGR1hmZVZyMnB5ZG1zU09fYktZWGVNdDZodlpqallndnJrM3o2T0RIUEdVNFhvNzFaWEl6aTE5anhnbUdvRWotalpZdTFYaUUxZDVibVhZOTFDb3ZoNl9CWTU3U0t0c1A5UnVydWFvNVZ6aWd4Mk54TWxyRlVoTENTVFB0Q1RvUXQ3anFYQWVFYU5XbGNfTE1nZ092M0ZzNDNnRGZFTTViRQ?oc=5",
+   "source": "Syracuse.com",
+   "published": "2026-12-19T21:45:00+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Gaming",
+   "title": "CBC to ban sports betting and online gambling ads starting April 2027",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdzFDRkxkUEtMZlFyRzNtTlFXQ09Jd3JFejFvbGFyWTYzR1hLdXFzNTlZU29NM2RVd1RGVzdIeXpCaWlBR0pia2hGV0M4cDlCVC1ZSlFYUzNZNG1uNlptZFYxelVOOHBZcThtZGRhdjBrNE1PS3lsejMycF9RclE2X1RJNExoVEJ6UGt4TTVEUEpsb1ZIUTRhMVBB?oc=5",
+   "source": "Awful Announcing",
+   "published": "2026-12-19T19:00:55+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Gaming",
+   "title": "Pennsylvania iGaming rises 10.7% to $268.8 million as sportsbook revenue drops 53.6%",
+   "link": "https://readwrite.com/pennsylvania-igaming-rises-10-7-to-268-8-million-as-sportsbook-revenue-drops-53-6/",
+   "source": "readwrite.com",
+   "published": "2026-12-19T16:00:00+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Gaming",
+   "title": "Canadian Lottery Coalition Sues bet365 and TSN",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9UbVBuX0JYaTZuU1V4QTJtSkZYancySGtnT0ZSTGVjY1VfMXJULTFaQml1U1FqVDNWNVZMbWFUVDBsaDBabVcxRG1PUHhZcUhicnFFejRBXzd1Q2Q4MFdvdDdwU2kyVHVVSFNEY0JSVE9UQQ?oc=5",
+   "source": "Casino.org",
+   "published": "2026-12-19T14:57:33+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Gaming",
+   "title": "Where are Online Casinos Legal in the US? A 2026 State-by-State Guide (2026)",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmLVBvRG1DTWxxZGtLQkp6ZW9MemcxaFJRcU5TNkFPZ29SMlkyMTBjQ1R4cDhLZkZiRHB6LUNwbHV5V2VyMjh1RG42R3huVGhjSElHRWRaRlpJTkFrU0ZnNHFBSm8wQ21wNXBhdXJxdTI?oc=5",
+   "source": "SportsLine",
+   "published": "2026-12-19T14:00:25+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Gaming",
+   "title": "Bitguruz Casino Review 2026 - Our First Impressions",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9LdWNiRUJoczU0NW5GZkdmbnRzZ2tIT3pXM3F5czh2LTl0V3Fnb3VCaDQ1TEhubGowRnprUVRaWlZfT2JLdmtLdTgxWmxMU3Bza3pRbGdmYkpkcGM2cGVQdktR?oc=5",
+   "source": "Casino.org",
+   "published": "2026-12-19T12:40:09+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Gaming",
+   "title": "Booming Slots Casino Review 2026 - Our First Impressions",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE84X0JHUUlVSGQwellHYWxuNkNFNmdzb21tb1hxSFJ4WElLTFQtcVdVNU5rcktPVVo2TWlpN2QtSllqR3hLU1E2VTNIY0Y4MnVuVlRPVWFmSmlBODU1c3MxRGVGMlhCVk1E?oc=5",
+   "source": "Casino.org",
+   "published": "2026-12-19T12:40:09+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Gaming",
+   "title": "SpinBob Casino Review 2026 - Our First Impressions",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuLVJJOFdndC1jd0VpekxxUGhyalFzb1Jxd3BoY1p5R3JfWmdkSDN1UHk1VnlVTkxhaWxaR1ZHUi1PeHF3amk2NjNfS0k2MWU5WWV3WHAwWWhRaUphRXoxUQ?oc=5",
+   "source": "Casino.org",
+   "published": "2026-12-19T12:40:08+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Gaming",
+   "title": "Sports Gambling Is Destroying America",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZ1huQWJKelJIYkFWWGlFMTQ5RVZNZUxHa1NzRDhhczJBdzdTb2lzbXljQVBvOWdTTGgyWjUzN0pVTTFYWV9ma0FQbUFSdnU2MzdEeWpqTC0zdWxqUE1Hc0tqUVAwTThhVXVhNms0eHFMWEpidkpySHVmd3g2R2Z6UEVLWQ?oc=5",
+   "source": "The New Republic",
+   "published": "2026-12-19T11:00:00+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Gaming",
+   "title": "White Label Casino Providers: What the Contract Really Costs",
+   "link": "https://finchannel.com/white-label-casino-providers-what-the-contract-really-costs/145741/reviews/2026/12/",
+   "source": "finchannel.com",
+   "published": "2026-12-19T06:32:00+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Gaming",
+   "title": "Virginia iGaming Bill Prefiled for 2027 Legislative Session",
+   "link": "https://www.thelines.com/legal-betting/virginia-igaming-bill-prefiled-for-2027-legislative-session/",
+   "source": "thelines.com",
+   "published": "2026-12-19T05:02:00+00:00",
    "mentions": []
   },
   {
@@ -3232,8 +3172,16 @@
   },
   {
    "area": "Gaming",
+   "title": "Atlantic City PILOT extension bill heads to governor after quick trip through legislature",
+   "link": "https://igamingbusiness.com/finance/ac-pilot-extension-2/",
+   "source": "iGaming Business",
+   "published": "2026-12-19T00:44:00+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Gaming",
    "title": "US soldier convicted on wire fraud, but acquitted on 4 charges in first-ever prediction markets insider trading case",
-   "link": "https://igamingbusiness.com/prediction-markets/mixed-verdict-verdict-for-us-soldier-in-polymarket-maduro-case/",
+   "link": "https://igamingbusiness.com/prediction-markets/mixed-verdict-for-us-soldier-in-polymarket-maduro-case/",
    "source": "iGaming Business",
    "published": "2026-12-18T23:50:53+00:00",
    "mentions": []
@@ -3244,6 +3192,22 @@
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWWxSTzkxVnRYWW56WVFtbHUyUzZ1by0tMnN0ZS1XN3BvbUI2N3FkbXZ6MUIyUjN0b3haeHprTk8zS0xhU3ppcEdiSE42WXdWOHBkY2NYSmViT1hoR1RDX2RkUE84NEZRZHE0VWRETW53OUgza1EwcnU3MzVLYUZQNWVqZlcwbXp4ZGRrMVNWeUl1Qjk5SlVkOFo4TEh6c2gzX3NrTWZpNzdDTUNtWHo5ZjE0Vi1sbjFWZ21CY2JR?oc=5",
    "source": "Winnipeg Free Press",
    "published": "2026-12-18T23:47:56+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Gaming",
+   "title": "U.S. online casinos: Here is where all 50 states currently stand on legalizing internet gambling, casino play",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQi1oR3QwT1BuX1BEQ0dYR3ZzaGN4ajhHa0J0bUg5UVkxb2NpOUc3SEJBV2t4ZkJTSkw3YTNNOG5rMjVwVlJoLVNwUi1EVjVlYW5zNEtVTlhxTTNGWDNlbThPT19UOWtjbEl5WjZXX28zSEV1MnoxR1d2aTItYm1zc0NCSFRVZHFLR3NsY21lV2ZXemZLYzE3VVhYcTUwOGUtdjcxbGlfWjAtaHY4dXR4N1dQSU5kN2pYNEZyclRWLTJtTjA0TnFSTWUyWjdobzdUeU9HdVlTZFZpZGhQaU0w?oc=5",
+   "source": "CBS Sports",
+   "published": "2026-12-18T23:42:51+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Gaming",
+   "title": "U.S. sports betting: Where all 50 states stand on online sports betting sites",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSnNmUnpnLS13WlEyY0xBMnhHQVFtNUNhazlON0JaMTFvZzJ5UVR1MjdLa3dvOHVOSnhQdTJNSkFkNjlCTy1Ra096TFdCQUZjX21XOEQ3QnhvMVdMa2dZUW1jVVNPRmc0alkwQmZxV0ZWTFRWSm5MYzY1Wkp6TVRuRC1VWU9YOUVJM05wV2Q3TWZWYXZLRnNsSnp6NGVyZFBveTZaT3JZeXIxN3RsQlNnN0VNeTkzTzFaWTBEUDZUZjIyT0JMRmQ2Y1J0RWRCTm1NNWl4S09YNm90YnlFNjE2Ug?oc=5",
+   "source": "CBS Sports",
+   "published": "2026-12-18T23:41:44+00:00",
    "mentions": []
   },
   {
@@ -3312,10 +3276,10 @@
   },
   {
    "area": "Gaming",
-   "title": "Gaming M&A: 2027 Could Be Vibrant, But Don’t Expect Mega-Deals",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdnNGWXEtemQ3bV9sWWlkMW53X2V6NFAwQVFaSnZhV19xTklQWVVPd2ZlY0wycW16aVhPRDVKSlhZeFBYLXk5SGpjZ2UyZl9lcFdCVjhtTl9iMW9xaGtZNUFrSS1BNGhsandfQk9xYk1maXJ1SEl5czlUYlpZaUxLVnBCRFM4LU84c3JkWUdJQ1M?oc=5",
-   "source": "Casino.org",
-   "published": "2026-12-18T21:15:48+00:00",
+   "title": "Casinos' sportsbook revenue tumbled in November",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX3RfcUlNdldJVzNxWWdyc2RiTXRxR3ItRmRveVNSN2FCTllMMlpyNGRtb1RqVnhuMXF5dE92a21iOVV4R3RpdFZvTzBFVkFmc1BiZENnUng5UE5DbUJvZHMzQ09aTkFsNmFWdXFVQnBRWmprd1c5OFlYNmtDUl9hSnU0WGI?oc=5",
+   "source": "The Day",
+   "published": "2026-12-18T21:13:22+00:00",
    "mentions": []
   },
   {
@@ -3328,18 +3292,18 @@
   },
   {
    "area": "Gaming",
-   "title": "ABC7 Chicago Sports Overtime: Bills-Bears game, fantasy football, sports betting, Fighting Illini basketball's Andrej Stojakovic",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZUhELVZibnF6b0UtRlU0Q19wZE5EWDE0a0JpWEVYRWFGbFdMWjJEbTJUdTBVcTBaRDEwMTg5Z1EwZVkzRzN1UjkxTXRoUEx0NzVsWExQZXBPczFnRFFIUDhOSmpEa0pUSm50Z1lkUlVCaVhVZEdzdEtJM2syNW1JLTRweUhJMW8ybWNNelp3eVlaR2VkamV0czFGeGNmcHZLOHlESkZ0S3lXR3JhQ01rVmFJdm44TUQ5WU1TWWdxc3NsLU5UWVVGS3dabjA0U1UzRnZDb1ZXRjFtbzBadGpCaFl3ZlRHZU85eENF0gHwAUFVX3lxTE5ZVmRHWEF0c2JMcTZFOFRsSUZSYjJocU5EUUYzZmdZR0xjQW01Z0ZyWWZRaHBPOVlCWG41NVowSDA2UHJzaEMzN2ZFdUpLMFk1aGJvdHhDS09Qd1JkMHB0UGdIQVE0bVdNaUgzb0JzN29lNURuVFBaQ1BXNzYza1BwRnJoT05hSjNYbmtmbDhOSjBnN2ZBY2tvSkM3c201THRuZnd2cWFabUlQMWFoOFlkYmRkbHJBSFZhV2oyN19YUVYyMXlTZEZvcm82emlkSkhCelVkNElFOU83dGVvaXljOUhsVnR2YUc1VFF2VXZLNQ?oc=5",
-   "source": "ABC7 Chicago",
-   "published": "2026-12-18T21:02:27+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Gaming",
    "title": "Massachusetts Regulators Consider Reforms to Sports Betting VIP Programs",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcXZ5M3hqSFhYQWdhT1FjazZkZkxZM280TWktTzU2YmpBaG01M25oNWpwVjhQSHpWbm1pdFRUTHBmeXZpV0FKOFBYT2NBUFUxcnByejJfMVNRNXh4czYtU2p0WEhLLXNxeTQwTHk2VHh0Vlk3UTVJX3JpUmtuZXpmY1NxblpRNG1nTzE3Wmpfc3NSQ05hTTV6dzdXYzFMdw?oc=5",
    "source": "ProPublica",
    "published": "2026-12-18T20:50:00+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Gaming",
+   "title": "ABC7 Chicago Sports Overtime: Bills-Bears game, fantasy football, sports betting, Fighting Illini basketball's Andrej Stojakovic",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZUhELVZibnF6b0UtRlU0Q19wZE5EWDE0a0JpWEVYRWFGbFdMWjJEbTJUdTBVcTBaRDEwMTg5Z1EwZVkzRzN1UjkxTXRoUEx0NzVsWExQZXBPczFnRFFIUDhOSmpEa0pUSm50Z1lkUlVCaVhVZEdzdEtJM2syNW1JLTRweUhJMW8ybWNNelp3eVlaR2VkamV0czFGeGNmcHZLOHlESkZ0S3lXR3JhQ01rVmFJdm44TUQ5WU1TWWdxc3NsLU5UWVVGS3dabjA0U1UzRnZDb1ZXRjFtbzBadGpCaFl3ZlRHZU85eENF0gHwAUFVX3lxTE5ZVmRHWEF0c2JMcTZFOFRsSUZSYjJocU5EUUYzZmdZR0xjQW01Z0ZyWWZRaHBPOVlCWG41NVowSDA2UHJzaEMzN2ZFdUpLMFk1aGJvdHhDS09Qd1JkMHB0UGdIQVE0bVdNaUgzb0JzN29lNURuVFBaQ1BXNzYza1BwRnJoT05hSjNYbmtmbDhOSjBnN2ZBY2tvSkM3c201THRuZnd2cWFabUlQMWFoOFlkYmRkbHJBSFZhV2oyN19YUVYyMXlTZEZvcm82emlkSkhCelVkNElFOU83dGVvaXljOUhsVnR2YUc1VFF2VXZLNQ?oc=5",
+   "source": "ABC7 Chicago",
+   "published": "2026-12-18T20:37:26+00:00",
    "mentions": []
   },
   {
@@ -3368,14 +3332,6 @@
   },
   {
    "area": "Gaming",
-   "title": "Where are Online Casinos Legal in the US? A 2026 State-by-State Guide (2026)",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmLVBvRG1DTWxxZGtLQkp6ZW9MemcxaFJRcU5TNkFPZ29SMlkyMTBjQ1R4cDhLZkZiRHB6LUNwbHV5V2VyMjh1RG42R3huVGhjSElHRWRaRlpJTkFrU0ZnNHFBSm8wQ21wNXBhdXJxdTI?oc=5",
-   "source": "SportsLine",
-   "published": "2026-12-18T20:03:35+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Gaming",
    "title": "Record sports betting pushes North Carolina past Virginia",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPX2pJbGIyNnIyelEyQUp0X01uZlNnTTQtc0FnQ1p5cFBuOUlBRm1UU1pBSVYwNUdGZ0FwWkpndV83SjZneHk3NjJGWXpqZVZTaTNTYUtOb1NHNHZHQkdKWldyWDI3dDd6ampFYVRuM24tMWpSSFBhd0VBRDZnY1E1X2hsVXVTbDFL?oc=5",
    "source": "Business North Carolina",
@@ -3384,10 +3340,26 @@
   },
   {
    "area": "Gaming",
+   "title": "CBC/Radio-Canada to stop running ads for online gambling, sports betting",
+   "link": "https://www.msn.com/en-ca/news/other/cbc-radio-canada-to-stop-running-ads-for-online-gambling-sports-betting/vi-AA2jU5TU",
+   "source": "msn.com",
+   "published": "2026-12-18T19:02:01+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Gaming",
    "title": "Wynn Resorts Stock Drawing Praise Ahead of 2027",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVG4wTnNrdVk1aDNNODB0RGdkVFVES0xISWo0Vk9xTWRGTVFtNGJPME1sLU9Sa0gya3B0WDIwRVVXamNXZFd4OTBPMl8xRVVrT2RNaU1ud0J6SnRTQ053elVqSGg0V1pLQWN5SWk5bENBTkh4c0h6aUVHcGhPbVg2ZVlR?oc=5",
    "source": "Casino.org",
    "published": "2026-12-18T18:51:49+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Gaming",
+   "title": "Underdog Draws Criticism Over Casino-Style Rips Games",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdUE4LS1jNUZGS29mLS1lWEJLb1JRdEppamVkR1BSYmFlMEdZWklIZkpzSXZxTVVYZjZ3cXg3MFdlOTZWb0xheGx6am4ySXJIRi11MDl6Mjc2OC13ZjNaeTJFZFRURExYRlZUMHh2ejVPX203ODMyU2FPVU9VN3V1S2NMaGZxaHJ1SkE?oc=5",
+   "source": "Casino.org",
+   "published": "2026-12-18T16:21:41+00:00",
    "mentions": []
   },
   {
@@ -3408,10 +3380,10 @@
   },
   {
    "area": "Gaming",
-   "title": "Virginia casinos post $93.1 million in November revenue",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNN1NJWHhob2Z6eDEyR0FwWUlMLWt3aEhYVUtkVV92Y0VxUVRxd2VJVXZPdlluUTI2Sk1PRGxPMkZkNEhuTXZHVVVVTEYwdWtJTlpIWXRyUmZ3d3ZiS3hSbUxwajFLVUVmNUlSNVJob2N3c0x6Z0pzOXBodUcyd0JZWjNiWElINFRta2RN?oc=5",
-   "source": "CDC Gaming",
-   "published": "2026-12-18T15:20:27+00:00",
+   "title": "NJ Online Casinos Close In on $3 Billion for 2026",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQazI1SWR5THMxeTdyYjV2bXVsS0FFNFZWaTZmMjExdUVzUy1mekNfSHZBbmlha28zRXNaTzBmdTVEQU9PcVQ2LWJIcDc0R1hwS25LaHZ4UnFvZEJkUHpfdlUxUFdwa0o5YnkxY0EwMzF3M3E1Y0tWeEU5VU1iMjR1amZKVm9paGdBME9zMA?oc=5",
+   "source": "PlayNJ",
+   "published": "2026-12-18T15:59:30+00:00",
    "mentions": []
   },
   {
@@ -3634,26 +3606,18 @@
   },
   {
    "area": "Gaming",
-   "title": "Lights Out: Las Vegas Lights FC (a Pro Soccer Team) Is Leaving Las Vegas | Vital Vegas",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ1huMzFCY1lIV0FBc2dKVXh3RUd1by1BMDVDRHNpMWVaeHIwWmc0YWZEV1Y3NlVybTVYS1prWlQ0d1VmbTJiMW5rUFhyNEFYTHZJRnpMSmQyaDhuUEJFazlwR1M3cXFsRUs4R01QU1B6S05ERTA0QjVDTFA2S2drMzdkWWtVVFNmdk9uM05WUXhtaG9mX1U1Y0FTeUc0TjJZM19BSUloaw?oc=5",
-   "source": "Casino.org",
-   "published": "2026-12-18T09:47:20+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Gaming",
-   "title": "Regulators Approve Fifth Street Gaming to Take Over OYO Casino in Las Vegas",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeGpoNEJjcWxNMUFkYVVQeHhLZ25HSW9oY0dpaF9Eb2dCa2w2RjZNSjdtX2VSWkJkUlo1MGQ5Z0NxWDFzRFJIdlEwSjJ3TXJySE5QcXZjVmVoNHMzbGl0TUJnZFF6VlNSSTdsMFo3cTBmMUlFbXdqNHY5Sy0tZklOcmwwUERHbEdnSldaVkNMdlhkbjlRcnZPMTlLR2NMSHBVeTF5SGdBZw?oc=5",
-   "source": "Casino.org",
-   "published": "2026-12-18T09:01:13+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Gaming",
    "title": "Italy plans €20,000-per-platform fee for online gambling suppliers",
    "link": "https://igamingbusiness.com/gaming/italy-plans-e20000-per-platform-fee-for-online-gambling-suppliers/",
    "source": "iGaming Business",
    "published": "2026-12-18T08:29:29+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Gaming",
+   "title": "Fast Withdrawal Casinos Canada 2026 | Instant Payouts ⚡",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GdDF5OVphaEZVcGRvVmliTUR4aEN1TXNkVXdxT0xYUjhWQndPYi1jOVVIVXhQeGxfYWp5eFVmUTJqTXNJR0hOYnRvaDhNdkNiOXgtSUt5U2ZWRnljOWVtTHNtbm1kZk54R0E?oc=5",
+   "source": "Casino.org",
+   "published": "2026-12-18T08:00:00+00:00",
    "mentions": []
   },
   {
@@ -3682,10 +3646,10 @@
   },
   {
    "area": "Gaming",
-   "title": "AcesClub Casino Review 2026 - Our First Impressions",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBrdXJYdVVobHZLeWxYeVNZa0h2NE5wZUFMZkFCTkQ1dllVNHp5MFFnc1pvZGhUUWRobHpkSjduLVRJenV0dWJWNlM4YVBlUmoxVXE2ZVUxdnUwY1VZdVlkZUJn?oc=5",
+   "title": "Fifth Street Gaming Gets Approval to Run OYO in Vegas",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeGpoNEJjcWxNMUFkYVVQeHhLZ25HSW9oY0dpaF9Eb2dCa2w2RjZNSjdtX2VSWkJkUlo1MGQ5Z0NxWDFzRFJIdlEwSjJ3TXJySE5QcXZjVmVoNHMzbGl0TUJnZFF6VlNSSTdsMFo3cTBmMUlFbXdqNHY5Sy0tZklOcmwwUERHbEdnSldaVkNMdlhkbjlRcnZPMTlLR2NMSHBVeTF5SGdBZw?oc=5",
    "source": "Casino.org",
-   "published": "2026-12-18T01:07:28+00:00",
+   "published": "2026-12-18T03:56:41+00:00",
    "mentions": []
   },
   {
@@ -3754,14 +3718,6 @@
   },
   {
    "area": "Gaming",
-   "title": "Ex-Congressional Candidate Who Spent $1M at Casinos While Dodging IRS Gets Prison",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPc3dLWGhHdHNZb2JjamdLYXlVN2lBUTFMTng0STNFX3NjSGljeFRWM2ZFY1BNeVlEOVhMeUhNMjN1MndDUnhtaVhKMjBPaU9DRlFTM0tDX0JjTERXSGFpdTQxLXh6TzB3MmE0U2FaX3hmSFpKTi1sMHUxOHRsY3hfbFNPY3VILVlpQ0lLZ0w0NmM3Mm12VHRGeVVCaDAwRFNwSEh0VEJ2a3ZsbThoc1E?oc=5",
-   "source": "Casino.org",
-   "published": "2026-12-17T21:13:04+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Gaming",
    "title": "Louisiana gaming revenue reaches $201 million in November, down 3.8%",
    "link": "https://cdcgaming.com/louisiana-gaming-revenue-reaches-201-million-in-november-down-3-8/",
    "source": "CDC Gaming Reports",
@@ -3783,24 +3739,6 @@
    "source": "Toronto Star",
    "published": "2026-12-17T20:48:14+00:00",
    "mentions": []
-  },
-  {
-   "area": "Gaming",
-   "title": "Virginia Senator With iGaming Lobby Backing Revives Online Casino Bill",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOajBKcUdRRHhtN3Jta3M0OWdnM3lRQXppVnJDZHNpamxrTFBBQVdMM1E0a0FNNjB5YklUcm5jcmx1NDVzZWYyOFlwOEwtczJaV0lmaDU5VU9uVW0ybHQzSkMtWkJkSm5jMGxZMjhwTk81TjhuYUVHWDFUWTZDa25hMGd2Z1c3ZnVNdHo3cUJPTUFyaDltLUZoNEg2SE9SSXhI?oc=5",
-   "source": "Casino.org",
-   "published": "2026-12-17T20:45:40+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Gaming",
-   "title": "Caesars Sportsbook Opens at Buffalo Thunder in New Mexico",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZmNWaFdrWjl1bzZ5OTRmekdNX3ZkX3l2Y2ItZXQyYm15eW1CYWF0NGxXSlJfNWlYcFh3LW9GZ0doVWxaejVTZkdTTXNLdC16STRvaDhlWjRkOVM5TF9ibWtLLW0xQmpCUzR2SEpyMGtJbkNQR2R6dXpCR1ZFcVZXWUtGMmNqVjJpLXVILXJMYw?oc=5",
-   "source": "Casino.org",
-   "published": "2026-12-17T20:20:38+00:00",
-   "mentions": [
-    "Caesars"
-   ]
   },
   {
    "area": "Gaming",
@@ -3950,14 +3888,6 @@
   },
   {
    "area": "Gaming",
-   "title": "New Jersey iGaming Revenue Surges 8.5% to $274.6M in November | Reports & Data - SoloAzar International",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOXzBkbDFsanMtT2U1WTJkaFI3VTdsUXFzT0tLU0x3d0tnQ0JrZEtKcTZ5cG05WVJENWZjajRXTTBySjBqeXUyS0tic05mbjhPUmtkdU5fcW1GX1JubGw4RlNZeWZOT2ljQlh5WjVpQzRodkdSRExzQmJENVZZVkJkY3F3V3ptQjF1SkY5M1AzcXlsRmxKQU9vd2ZQaXR2cG9DOF9mb1M1eGdtaWRiSDNpRQ?oc=5",
-   "source": "www.soloazar.com",
-   "published": "2026-12-17T14:51:30+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Gaming",
    "title": "CDC Gaming announces 2027 events and trade show program",
    "link": "https://cdcgaming.com/cdc-gaming-announces-2027-events-and-trade-show-program/",
    "source": "CDC Gaming Reports",
@@ -3990,14 +3920,6 @@
   },
   {
    "area": "Gaming",
-   "title": "South Carolina Casino and Sports Betting Bill Faces Long Odds",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVXllNXBiTjR2T2UwWi1rQ3FxMklLSDh6aVlKMzVJb0ZEZEZUN0czQ05MX190T01RakJoemxvWFVBV0xXd0hQWVR1UFFPaTVrVGdVZzA2dGhrZEEyMnhTY1FYbm5TekNyS3Fualg1NWN2bGI1aFkyTEJZaW5OLTN6aDdSQ1lodUM3WHh1eXVndnNIMzYx?oc=5",
-   "source": "Casino.org",
-   "published": "2026-12-17T13:55:13+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Gaming",
    "title": "NJ gaming revenue falls 13% in November as sports wagering plunges",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE41Nzl2bDN3MTVtSGdTU200OWNOYkp0N29RN2F3YXNhTGN3S2JUbVVmXzJTNDJlajNWSjJ4RnpvMG1YdjE2QjhfUktDWUlSV3d4cDlIZFhwdFJGOHFaQ0hXMXctSVV1bXFzUDJPejBBTTBnNzRKSy1zMEhTU0xkdnc?oc=5",
    "source": "NJBIZ",
@@ -4010,6 +3932,14 @@
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSXpYTDhFM3dqSkdNZmdJMGl3UDRZZ2FIeU9jSTcwajU4UFR4X3l5S1JHbzN3NlluNEc1WGgtUUl1ZmU4aW92MVlERThOZnh0U2hDV2xZVm5wQmRiZVg1bC1KQ3pOWi1Ud0FpZjZhV0VKbkQtcjRNemJBUkpHeWRyVDJJbTZnV3pUUjhyZlQxUWVmM2RvTU93ZFIwZVZzdW9UbFR4WDY4bUNIY1VSUHJCUzdFUHNSSXU4?oc=5",
    "source": "iGaming Business",
    "published": "2026-12-17T13:14:45+00:00",
+   "mentions": []
+  },
+  {
+   "area": "Gaming",
+   "title": "Crazy Time A 4000X Crazy Bonus",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdkI1LS1DYlZUOW9UVUhHMUduLW9LbU9FNUxDNGN0Vk1semswVmdQMU5VNklsZjlvY1BvX1UwOTYxYW5pVFpxdmpPR2J3TzdrdDNkOWtBeGduZjNZcF85cVBDZjdlOWd2Tm9rZi14VTRQR2xORVl2cy1YcVdJYkxrNF9abS1JUDI3ZnJxdVdDSlU?oc=5",
+   "source": "Casino.org",
+   "published": "2026-12-17T12:41:22+00:00",
    "mentions": []
   },
   {
@@ -4091,97 +4021,7 @@
    "source": "Gaming Intelligence",
    "published": "2026-12-17T10:13:54+00:00",
    "mentions": []
-  },
-  {
-   "area": "Gaming",
-   "title": "Bally’s Chairman Soo Kim says The Star now generating AU$5 million in monthly EBITDA, outlines phased development plan for Las Vegas",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPN3dlQVhtYmZ5WVVXLTJESUZHaXNRdG04M2ZkX1FFb1BiajJvRlR4eDJUb29SUWVOTDNvdUVzQU8xY0plNVRtLUtEWXBXcFdKcjVTOE1GOTdnTGt6ZmVuY0J4YVRicVppNjBac1gycUU3RENxaHRvUmRibGV2YU1hTGtwUkhRc092a0FuRkFtemxuNHk1bE5tbVl3Q0UzeVl0bkwtbmJzUmZsM1JLX1hCcnBXbmVJcW1tNThoUjdpLXF6ZXlkM0taX3Jwa1BjSDZoTF9nNFB1ZGlJbnN4Mi1WSWVzOS1qM3hyeFR4a3FMUU4?oc=5",
-   "source": "IAG – Inside Asian Gaming",
-   "published": "2026-12-17T10:04:27+00:00",
-   "mentions": [
-    "Bally's"
-   ]
-  },
-  {
-   "area": "Gaming",
-   "title": "Loto-Québec H1 revenue rises 1.5% after casinos, gaming halls uplift",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS25oeDZEVWhaeVhJS3kwaDM2TWtzMUJfbzVVYjJhZERTZlM4WmFva3hhQ3V0OERHeUlTMjBESENPMXFyYU9OSkswNFd0amFlb2kxVDlLb0tiNlNWdk54S0UtWVhGakpDbmVBaDFtOTUtSWU0OU1ZY2hXdks1ZHVIQ1VlcU5sZEtjOS1PeWV2ZGRLUXhUaFVRZlZNN0MyVUN2X1pNOUxja0I?oc=5",
-   "source": "InterGame Online",
-   "published": "2026-12-17T09:25:07+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Gaming",
-   "title": "New Jersey gaming revenue down 13.1% in November",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeVhCN1pwZzVMc2pMNGtiR0MyREsxaHduUnZmMWlzNU5DTHN5T1lDdGlCazdNTjNqRzFXclhidHp5ek5LNWh4d3lxQ2p3dXJqVGhxbEY3Uld6TmxhbHVOLUdEWFA4d3FDTXBiclprTFcxOURlOF95VlFCTHlQRnF4UkZYTmo4VzNBTzgzZ3ZsMU5GYzE1WlVmNkJfOGdhWXFFdlhLdg?oc=5",
-   "source": "InterGame Online",
-   "published": "2026-12-17T09:25:07+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Gaming",
-   "title": "Isle of Man regulators gain power to shut down gambling operations in new Act",
-   "link": "https://igamingbusiness.com/legal-compliance/isle-of-man-regulators-gain-power-to-shut-down-gambling-operations/",
-   "source": "iGaming Business",
-   "published": "2026-12-17T09:12:03+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Gaming",
-   "title": "Spain online gambling revenue rises 14% in Q3 2026",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTnBmWlk1LTVDdEl2SEpKdXM4Z3lYUm5GRFN6MVdKSDBZU05iZEtuZ2hsbVRNVklSYkY2LWdKTDB0cmk2LUdvcFJKakVMam5nS2t6Q21lUHFlei1MM01KeXV3RWVacUdYQWd2aEJKaVZUTUMwaGpVNXFKMlF0R0Q5a1lNdzBIcGdDei15dEtndmx1cmhFMjBMODFiRE5zeWpwUkE?oc=5",
-   "source": "Gaming Intelligence",
-   "published": "2026-12-17T08:58:31+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Gaming",
-   "title": "COLUMNIST: Pro sports betting rules have a major flaw",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOR1NnUG1NbEdiWXdYZkFzVVNYUXhEQnVJeHhWcHBMVVNJT1FDek40NnpTamM4Um5ZM3FtN2J2bU9DTlM2cFJ4cC1ENElCeXNfSWR6cUswOExoSEpXX1BHU284cGxQd09QWlZzWUdMSXhVX3R1a0s1aGdqeklmVnNXQlF1ZU9HcmhpY1M5Rkg0SkxySkJMdEE?oc=5",
-   "source": "Northwest Arkansas Democrat-Gazette",
-   "published": "2026-12-17T08:48:00+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Gaming",
-   "title": "Austria’s online gambling reform clears final parliamentary hurdle",
-   "link": "https://igamingbusiness.com/legal-compliance/austrias-online-gambling-reform-clears-final-parliamentary-hurdle/",
-   "source": "iGaming Business",
-   "published": "2026-12-17T08:31:14+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Gaming",
-   "title": "Pennsylvania’s online casinos just posted another record month",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQV1N6eTRMVmdmTk9VN245RUlxdmR3R3RZaGFSVi04blZMVEJDclZvaS1GYjJRcXVucFJvRkZlZUstcVg4SG8xRDdlNml5bG9iVlNUN2xndXdwZF8tSll5bkZRN3V0YnVta2dJS2ZfOGczYkkzSDRlTkJIaUo3aHMxZTZkdWZ6eDAzZE9MbjE4ZEVYN1dBSTE2WjBlMndMc0J6cUtYTmJUa0NzNU9zdEFN?oc=5",
-   "source": "Herald-Standard",
-   "published": "2026-12-17T08:00:00+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Gaming",
-   "title": "Poland raids alleged illegal gambling network across 14 regions",
-   "link": "https://igamingbusiness.com/legal-compliance/poland-raids-alleged-illegal-gambling-network-across-14-regions/",
-   "source": "iGaming Business",
-   "published": "2026-12-17T07:35:00+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Gaming",
-   "title": "Lucky Riches Casino Review 2026: 100% up to $5,500 + 300 FS",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MbldOaTZhc0VhMWdTaDFJWXQ5dlpfbkN6M3cwakdwLU42NWVRVGEtU2NMeVNYeHJsTzlZRlBqSEE3UzhPU3p3ZGRVMU9EYzVwMUU1MTFmVURDU2NQMlhXVw?oc=5",
-   "source": "Casino.org",
-   "published": "2026-12-17T05:03:06+00:00",
-   "mentions": []
-  },
-  {
-   "area": "Gaming",
-   "title": "Tennesseans spent more than $6B on sports betting in 12 months, state reports",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUGFNMjZWVmJQNExOVnhFMFpZRGp6Rkg3dmNZZkFpaTJ0YlRyMTJtRFBVTEM5V0UxUkJlRzlzWmVNZzljRUdIbFl6T2l6ZTEyYURfRzFRNVRsWVNCdnF4Zlk3Z3hfbHVwakkxY05DdEI1eUNaUEVFS0NYMnhFWEUyNWY4TGpBYXJKdk1zaUJLOE50ajVIWVB6TGtNaVZXTENVM0MxZ0dNTWtsWG8?oc=5",
-   "source": "WVLT",
-   "published": "2026-12-17T04:18:00+00:00",
-   "mentions": []
   }
  ],
- "updated": "2026-12-19T11:00:19+00:00"
+ "updated": "2026-12-20T11:11:04+00:00"
 }
