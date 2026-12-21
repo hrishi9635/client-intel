@@ -94,7 +94,7 @@ date,company,close
 2026-05-04,Disney,99.7646
 2026-05-05,Disney,98.9472
 2026-05-06,Disney,106.4116
-2026-05-07,Disney,107.0025
+2026-05-07,Disney,107.0024
 2026-05-08,Disney,106.3722
 2026-05-11,Disney,103.1226
 2026-05-12,Disney,104.5406
@@ -1259,8 +1259,6 @@ date,company,close
 2026-12-16,Bally's,5.56
 2026-12-17,Bally's,6.53
 2026-12-18,Bally's,7.39
-2025-12-18,Light & Wonder,146.45
-2025-12-19,Light & Wonder,152.25
 2025-12-22,Light & Wonder,157.0
 2025-12-23,Light & Wonder,157.46
 2025-12-24,Light & Wonder,158.0
@@ -1514,6 +1512,7 @@ date,company,close
 2026-12-16,Light & Wonder,120.0
 2026-12-17,Light & Wonder,120.0
 2026-12-18,Light & Wonder,119.47
+2026-12-21,Light & Wonder,119.41
 2025-12-18,Brightstar (IGT),14.7565
 2025-12-19,Brightstar (IGT),14.784
 2025-12-22,Brightstar (IGT),14.7013
@@ -2316,7 +2315,7 @@ date,company,close
 2026-02-16,Pearson,9.0378
 2026-02-17,Pearson,9.2957
 2026-02-18,Pearson,9.2757
-2026-02-19,Pearson,9.2318
+2026-02-19,Pearson,9.2317
 2026-02-20,Pearson,9.2777
 2026-02-23,Pearson,9.2817
 2026-02-24,Pearson,9.3337
