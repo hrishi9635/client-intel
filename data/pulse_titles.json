@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T11:11:04+00:00",
+ "updated": "2026-12-21T13:33:49+00:00",
  "titles": [
   {
    "key": "movie-1003596",
@@ -19,9 +19,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
    "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-   "popularity": 1780.7,
-   "tmdb_vote": 6.704,
-   "tmdb_votes": 754,
+   "popularity": 1801.8,
+   "tmdb_vote": 6.662,
+   "tmdb_votes": 931,
    "imdb_id": "tt21357150",
    "tmdb_url": "https://www.themoviedb.org/movie/1003596",
    "tmdb_reviews": [
@@ -57,21 +57,42 @@
    "box_office_usd": null,
    "trade": [
     {
-     "title": "‘Avengers: Doomsday’ $533M Global Cume Already Ahead Of ‘Force Awakens’ Opening; ‘Dune 3’ At $92M+ WW – Box Office Update",
-     "link": "https://deadline.com/2026/12/box-office-international-avengers-doomsday-1237253293/",
-     "source": "Deadline",
-     "published": "2026-12-19",
-     "snippet": "SATURDAY AM: ‘B’ CinemaScore? 84% Rotten Tomatoes audience score? It doesn’t matter because Dr. Doom is laughing all the way to the bank and fans around the world are rushing to see what happens as Marvel superheroes en masse are put into peril. Already, the Russo Brothers-directed Disney/Marvel Studios movie, Avengers: Doomsday, is counting a […]"
+     "title": "Korea Box Office: ‘Avengers: Doomsday’ Captures 75% Market Share Ahead of ‘Dune: Part Three’",
+     "link": "https://variety.com/2026/film/box-office/korea-box-office-avengers-doomsday-75-percent-market-share-1236981164/",
+     "source": "Variety",
+     "published": "2026-12-21",
+     "snippet": "Marvel Studios’ tentpole “Avengers: Doomsday” stormed into South Korean cinemas over the weekend of Dec. 18–20, claiming a massive 75.52% share of theatrical receipts in a blockbuster pre-Christmas showdown with “Dune: Part Three.” According to data from KOBIS, the tracking service operated by the Korean Film Council, the superhero event grossed $13.9 million from 1,725,246 […]"
     },
     {
-     "title": "Box Office: ‘Avengers: Doomsday’ Earns Record-Breaking $75 Million in Previews",
-     "link": "https://www.indiewire.com/news/box-office/box-office-avengers-doomsday-record-breaking-75-million-in-previews-dune-3-1235238067/",
+     "title": "China Box Office: ‘Avengers: Doomsday’ Storms to $119 Million Debut as ‘Dune: Part Three’ Faces Release Uncertainty",
+     "link": "https://variety.com/2026/film/box-office/china-box-office-avengers-doomsday-1236981162/",
+     "source": "Variety",
+     "published": "2026-12-21",
+     "snippet": "Disney’s Marvel tentpole “Avengers: Doomsday” stormed to the top of the mainland China box office during the Dec. 18–20 weekend, grossing RMB442.8 million ($66.1 million) over the three-day frame, according to data from Artisan Gateway. Following its Wednesday, Dec. 16 opening, the superhero crossover event has already amassed a cumulative haul of $119.6 million, instantly […]"
+    },
+    {
+     "title": "‘Avengers: Doomsday’: Who Dies in the Marvel Blockbuster",
+     "link": "https://www.hollywoodreporter.com/lists/avengers-doomsday-character-deaths-who-died/",
+     "source": "The Hollywood Reporter",
+     "published": "2026-12-21",
+     "snippet": "But is anyone ever really dead in the MCU?"
+    },
+    {
+     "title": "New York Cinema Hilariously Re-Creates ‘Avengers: Doomsday’ Post-Credits Scene After Disney Draws Backlash From Moviegoers",
+     "link": "https://www.hollywoodreporter.com/movies/movie-news/fake-avengers-doomsday-post-credits-scene-disney-backlash-1236781028/",
+     "source": "The Hollywood Reporter",
+     "published": "2026-12-20",
+     "snippet": "Fans were upset at the revelation that the official post-credits scene would be shown only at Infinity Vision screenings, so one theater came up with an alternative."
+    },
+    {
+     "title": "Box Office: ‘Avengers: Doomsday’ Shattered Records With Massive $975 Million Global Debut. But Did It Solve the MCU’s Problems or Expose Them?",
+     "link": "https://www.indiewire.com/news/box-office/box-office-avengers-doomsday-breaks-records-975-million-debut-mcu-problem-1235238331/",
      "source": "IndieWire",
-     "published": "2026-12-18",
-     "snippet": "\"Dune: Part Three\" grosses $20 million in previews and early screenings as cinemas brace for a busy weekend."
+     "published": "2026-12-20",
+     "snippet": "With a B CinemaScore, bruising reviews, and a skittish reaction on Wall Street, why does a box office phenomenon seem like a cause for concern as well as celebration?"
     }
    ],
-   "input_hash": "7052a461c42a",
+   "input_hash": "6bd4974ece27",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
@@ -79,22 +100,22 @@
     "critics_vs_audience": "Unclear",
     "gap_note": null,
     "praises": [
-     "cameos from the past",
      "bold unexpected leap",
-     "cinematic culmination"
+     "cinematic culmination",
+     "incredible visuals"
     ],
     "complaints": [
-     "less heart than it should",
-     "hard task with unmerciful expectations",
+     "less heart than expected",
+     "overwhelming expectations",
      "killing beloved characters"
     ],
     "buzz": "High",
     "box_office_verdict": "hit",
-    "summary": "Reviews are split but the film broke domestic records.",
+    "summary": "Divisive reactions but strong box‑office performance.",
     "unverified_dropped": [
      "key"
     ],
-    "analysed_at": "2026-12-18T11:37:58+00:00"
+    "analysed_at": "2026-12-21T13:32:57+00:00"
    }
   },
   {
@@ -117,7 +138,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/ixcfyK7it6FjRM36Te4OdblAq4X.jpg",
    "overview": "The World's Fakest News Team tackle the biggest stories in news, politics and pop culture.",
-   "popularity": 421.3,
+   "popularity": 417.7,
    "tmdb_vote": 6.436,
    "tmdb_votes": 692,
    "imdb_id": "tt0115147",
@@ -151,9 +172,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
    "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to",
-   "popularity": 372.2,
+   "popularity": 360.7,
    "tmdb_vote": 8.03,
-   "tmdb_votes": 11262,
+   "tmdb_votes": 11266,
    "imdb_id": "tt0096697",
    "tmdb_url": "https://www.themoviedb.org/tv/456",
    "tmdb_reviews": [
@@ -188,30 +209,30 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "4b9242ca90a7",
+   "input_hash": "0b0da76e4554",
    "ai": {
     "key": null,
-    "audience_sentiment": "Positive",
+    "audience_sentiment": "Mixed",
     "audience_score": 30,
-    "critics_vs_audience": "Aligned",
+    "critics_vs_audience": "Unclear",
     "gap_note": null,
     "praises": [
-     "right amount of heart",
-     "wacky but not over‑the‑top",
-     "relatable family dynamics"
+     "fun family dynamics",
+     "heartful nostalgia",
+     "relatable characters"
     ],
     "complaints": [
      "humor feels stale",
-     "past best seasons referenced",
-     "use‑by date vibe"
+     "past seasons preferred",
+     "outdated jokes"
     ],
     "buzz": "Medium",
     "box_office_verdict": "not stated",
-    "summary": "Fans enjoy the new episodes despite some feeling the humor is past its prime.",
+    "summary": "Fans love the classic feel but note the show’s aging humor.",
     "unverified_dropped": [
      "key"
     ],
-    "analysed_at": "2026-12-18T11:37:58+00:00"
+    "analysed_at": "2026-12-21T13:32:57+00:00"
    }
   },
   {
@@ -233,7 +254,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/y4fGncqELtnvRQuwSpuH8LncZqU.jpg",
    "overview": "From murder and espionage to terrorism and stolen submarines, a team of special agents investigates any crime that has any connection to Navy and Marine Corps personnel, regardless of rank or position.",
-   "popularity": 298.5,
+   "popularity": 289.0,
    "tmdb_vote": 7.6,
    "tmdb_votes": 2645,
    "imdb_id": "tt0364845",
@@ -294,9 +315,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/fstEe6RsyNyPUnMwNcL20iNl0nE.jpg",
    "overview": "A regularly scheduled, live, year-round program featuring some of the biggest WWE Superstars.",
-   "popularity": 291.3,
-   "tmdb_vote": 6.7,
-   "tmdb_votes": 394,
+   "popularity": 287.1,
+   "tmdb_vote": 6.675,
+   "tmdb_votes": 395,
    "imdb_id": "tt0185103",
    "tmdb_url": "https://www.themoviedb.org/tv/4656",
    "tmdb_reviews": [],
@@ -306,7 +327,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "16f629b6f35a"
+   "input_hash": "7833cfafe019"
   },
   {
    "key": "tv-1416",
@@ -328,9 +349,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/gO8Fo47KV1opiutRDdBS5jclTQB.jpg",
    "overview": "Follows the personal and professional lives of a group of doctors at Seattle's Grey Sloan Memorial Hospital.",
-   "popularity": 262.4,
+   "popularity": 258.6,
    "tmdb_vote": 8.197,
-   "tmdb_votes": 11172,
+   "tmdb_votes": 11173,
    "imdb_id": "tt0413573",
    "tmdb_url": "https://www.themoviedb.org/tv/1416",
    "tmdb_reviews": [
@@ -359,7 +380,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "cfd12e834315",
+   "input_hash": "71f32d32d0ad",
    "ai": {
     "key": null,
     "audience_sentiment": "Negative",
@@ -400,9 +421,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
    "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to",
-   "popularity": 246.6,
-   "tmdb_vote": 8.4,
-   "tmdb_votes": 7715,
+   "popularity": 257.6,
+   "tmdb_vote": 8.408,
+   "tmdb_votes": 7760,
    "imdb_id": "tt22084616",
    "tmdb_url": "https://www.themoviedb.org/movie/969681",
    "tmdb_reviews": [
@@ -437,30 +458,30 @@
    "metascore": 66.0,
    "box_office_usd": 954994964.0,
    "trade": [],
-   "input_hash": "be38234b428f",
+   "input_hash": "36578f3370a1",
    "ai": {
     "key": null,
-    "audience_sentiment": "Positive",
-    "audience_score": 40,
-    "critics_vs_audience": "Aligned",
+    "audience_sentiment": "Mixed",
+    "audience_score": 10,
+    "critics_vs_audience": "Unclear",
     "gap_note": null,
     "praises": [
      "emotionally mature story",
      "personal Peter Parker arc",
-     "Tom Holland carries franchise"
+     "Tom Holland carries"
     ],
     "complaints": [
-     "title is a misnomer",
-     "drags and feels boring",
-     "excessive runtime"
+     "title misnomer",
+     "dragging runtime",
+     "repetitive plot"
     ],
     "buzz": "High",
     "box_office_verdict": "hit",
-    "summary": "Praised for its maturity and performances, though some criticize its length and lack of novelty.",
+    "summary": "Polarized reviews despite blockbuster earnings.",
     "unverified_dropped": [
      "key"
     ],
-    "analysed_at": "2026-12-18T11:37:58+00:00"
+    "analysed_at": "2026-12-21T13:32:57+00:00"
    }
   },
   {
@@ -483,9 +504,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
    "overview": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
-   "popularity": 229.2,
+   "popularity": 226.5,
    "tmdb_vote": 8.386,
-   "tmdb_votes": 2389,
+   "tmdb_votes": 2391,
    "imdb_id": "tt11691774",
    "tmdb_url": "https://www.themoviedb.org/tv/107113",
    "tmdb_reviews": [
@@ -514,7 +535,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "277b77e637d6",
+   "input_hash": "a8bd7f47773f",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
@@ -560,9 +581,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
    "overview": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
-   "popularity": 226.5,
+   "popularity": 213.3,
    "tmdb_vote": 8.3,
-   "tmdb_votes": 3026,
+   "tmdb_votes": 3028,
    "imdb_id": "tt16358384",
    "tmdb_url": "https://www.themoviedb.org/tv/153312",
    "tmdb_reviews": [
@@ -591,7 +612,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "780729afbb99",
+   "input_hash": "798d4379bdcf",
    "ai": {
     "key": null,
     "audience_sentiment": "Positive",
@@ -634,7 +655,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/pEUNIxCMh2jFjUj7u09f4O5CcR4.jpg",
    "overview": "ABC Daytime's morning chatfest, currently featuring Whoopi Goldberg, Joy Behar, Sunny Hostin, Sara Haines, Alyssa Farah Griffin, and Ana Navarro discussing the most exciting events of the day. Hot topics in the news, the best experts in their field, celebrity interviews and general entertainment are",
-   "popularity": 197.3,
+   "popularity": 193.0,
    "tmdb_vote": 4.3,
    "tmdb_votes": 120,
    "imdb_id": "tt0123366",
@@ -695,9 +716,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/70kTz0OmjjZe7zHvIDrq2iKW7PJ.jpg",
    "overview": "Starting over isn't easy, especially for small-town guy John Nolan who, after a life-altering incident, is pursuing his dream of being an LAPD officer. As the force's oldest rookie, he's met with skepticism from some higher-ups who see him as just a walking midlife crisis.",
-   "popularity": 186.6,
+   "popularity": 180.7,
    "tmdb_vote": 8.529,
-   "tmdb_votes": 3680,
+   "tmdb_votes": 3683,
    "imdb_id": "tt7587890",
    "tmdb_url": "https://www.themoviedb.org/tv/79744",
    "tmdb_reviews": [
@@ -732,26 +753,26 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "b7ef8eb1675b",
+   "input_hash": "e183a5c898ba",
    "ai": {
     "key": null,
     "audience_sentiment": "Positive",
-    "audience_score": 90,
+    "audience_score": 80,
     "critics_vs_audience": "Aligned",
-    "gap_note": null,
+    "gap_note": "",
     "praises": [
      "hilarious and kick‑ass",
      "well‑developed characters",
-     "fun procedural"
+     "balanced handling of social issues"
     ],
     "complaints": [],
     "buzz": "High",
     "box_office_verdict": "not stated",
-    "summary": "Enthusiastic audience praise for its humor, characters and entertaining procedural style.",
+    "summary": "A fun, idealistic procedural that many viewers find entertaining and well‑crafted.",
     "unverified_dropped": [
      "key"
     ],
-    "analysed_at": "2026-12-17T11:56:01+00:00"
+    "analysed_at": "2026-12-21T13:33:23+00:00"
    }
   },
   {
@@ -774,9 +795,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/14k9BfZ2p4rQBMeJ5crKTfUZVwD.jpg",
    "overview": "On a special inner city street, the inhabitants—human and muppet—teach preschoolers basic educational and social concepts using comedy, cartoons, games, and songs.",
-   "popularity": 183.3,
-   "tmdb_vote": 7.2,
-   "tmdb_votes": 307,
+   "popularity": 174.7,
+   "tmdb_vote": 7.144,
+   "tmdb_votes": 308,
    "imdb_id": "tt0063951",
    "tmdb_url": "https://www.themoviedb.org/tv/502",
    "tmdb_reviews": [],
@@ -786,7 +807,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "11c81d0175df"
+   "input_hash": "764c939e0a16"
   },
   {
    "key": "tv-22980",
@@ -806,7 +827,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/onSD9UXfJwrMXWhq7UY7hGF2S1h.jpg",
    "overview": "Bravo network executive Andy Cohen discusses pop culture topics with celebrities and reality show personalities.",
-   "popularity": 627.4,
+   "popularity": 625.4,
    "tmdb_vote": 4.886,
    "tmdb_votes": 105,
    "imdb_id": "tt2057880",
@@ -834,13 +855,13 @@
     "Universal Television",
     "Electric Hot Dog"
    ],
-   "release_date": "2026-12-03",
+   "release_date": "2026-12-17",
    "first_air_date": "2014-02-17",
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/1N4o5PmmqhlVDrcdJ2RlCFWbLGX.jpg",
    "overview": "After Jay Leno's second retirement from the program, Jimmy Fallon stepped in as his permanent replacement. After 42 years in Los Angeles the program was brought back to New York.",
-   "popularity": 441.0,
-   "tmdb_vote": 5.761,
+   "popularity": 442.2,
+   "tmdb_vote": 5.8,
    "tmdb_votes": 416,
    "imdb_id": "tt3444938",
    "tmdb_url": "https://www.themoviedb.org/tv/59941",
@@ -858,7 +879,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "d5634fda7d6e",
+   "input_hash": "aed3a490c5c0",
    "ai": {
     "key": null,
     "audience_sentiment": "Negative",
@@ -897,9 +918,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
    "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of hi",
-   "popularity": 414.8,
+   "popularity": 429.7,
    "tmdb_vote": 7.4,
-   "tmdb_votes": 385,
+   "tmdb_votes": 482,
    "imdb_id": "tt31378509",
    "tmdb_url": "https://www.themoviedb.org/movie/1170608",
    "tmdb_reviews": [
@@ -923,11 +944,18 @@
    "box_office_usd": null,
    "trade": [
     {
-     "title": "Zendaya Felt “Inherently Protective” Playing Mother Of Teens In ‘Dune: Part Three’: “It Wasn’t Hard At All”",
-     "link": "https://deadline.com/2026/12/zendaya-inherently-protective-mother-teens-dune-part-three-1237255102/",
-     "source": "Deadline",
-     "published": "2026-12-19",
-     "snippet": "With a time jump in Dune: Part Three, Zendaya had to get in touch with her maternal side to reprise her role as Chani. The Golden Globe winner noted that it “wasn’t hard at all” playing a mother to teenage twin characters Ghanima (Ida Brooke) and Leto II (Nakoa-Wolf Momoa), despite being only 30 in […]"
+     "title": "Korea Box Office: ‘Avengers: Doomsday’ Captures 75% Market Share Ahead of ‘Dune: Part Three’",
+     "link": "https://variety.com/2026/film/box-office/korea-box-office-avengers-doomsday-75-percent-market-share-1236981164/",
+     "source": "Variety",
+     "published": "2026-12-21",
+     "snippet": "Marvel Studios’ tentpole “Avengers: Doomsday” stormed into South Korean cinemas over the weekend of Dec. 18–20, claiming a massive 75.52% share of theatrical receipts in a blockbuster pre-Christmas showdown with “Dune: Part Three.” According to data from KOBIS, the tracking service operated by the Korean Film Council, the superhero event grossed $13.9 million from 1,725,246 […]"
+    },
+    {
+     "title": "China Box Office: ‘Avengers: Doomsday’ Storms to $119 Million Debut as ‘Dune: Part Three’ Faces Release Uncertainty",
+     "link": "https://variety.com/2026/film/box-office/china-box-office-avengers-doomsday-1236981162/",
+     "source": "Variety",
+     "published": "2026-12-21",
+     "snippet": "Disney’s Marvel tentpole “Avengers: Doomsday” stormed to the top of the mainland China box office during the Dec. 18–20 weekend, grossing RMB442.8 million ($66.1 million) over the three-day frame, according to data from Artisan Gateway. Following its Wednesday, Dec. 16 opening, the superhero crossover event has already amassed a cumulative haul of $119.6 million, instantly […]"
     },
     {
      "title": "Do You Really Need to See ‘Dune: Part Three’ in IMAX 70mm?",
@@ -944,7 +972,7 @@
      "snippet": "The \"Dune\" Oscar winner, who works at home, waited for increasingly detailed versions of shots to arrive on his computer."
     }
    ],
-   "input_hash": "033a2b28541e",
+   "input_hash": "0029ca14203c",
    "ai": {
     "key": null,
     "audience_sentiment": "Positive",
@@ -988,9 +1016,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg",
    "overview": "In the criminal justice system, sexually-based offenses are considered especially heinous. In New York City, the dedicated detectives who investigate these vicious felonies are members of an elite squad known as the Special Victims Unit. These are their stories.",
-   "popularity": 392.8,
-   "tmdb_vote": 8.0,
-   "tmdb_votes": 4451,
+   "popularity": 376.5,
+   "tmdb_vote": 7.961,
+   "tmdb_votes": 4452,
    "imdb_id": "tt0203259",
    "tmdb_url": "https://www.themoviedb.org/tv/2734",
    "tmdb_reviews": [
@@ -1013,7 +1041,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "b4a39b697a93",
+   "input_hash": "01f22c29dc35",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
@@ -1052,13 +1080,13 @@
     "Sethmaker Shoemeyers Productions",
     "Broadway Video"
    ],
-   "release_date": "2026-12-10",
+   "release_date": "2026-12-18",
    "first_air_date": "2014-02-25",
    "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/hZYQjSo7mHZ06w52mzfN8izFTwZ.jpg",
+   "poster": "https://image.tmdb.org/t/p/w342/u0ttHM5ZQCvnfL0lkueEgS4h2nI.jpg",
    "overview": "Seth Meyers, who is \"Saturday Night Live's\" longest serving anchor on the show's wildly popular \"Weekend Update,\" takes over as host of NBC's \"Late Night\" — home to A-list celebrity guests, memorable comedy and the best in musical talent. As the Emmy Award-winning head writer for \"SNL,\" Meyers has e",
-   "popularity": 333.3,
-   "tmdb_vote": 5.075,
+   "popularity": 337.7,
+   "tmdb_vote": 5.1,
    "tmdb_votes": 146,
    "imdb_id": "tt3513388",
    "tmdb_url": "https://www.themoviedb.org/tv/61818",
@@ -1076,26 +1104,26 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "b50a9fcc62c0",
+   "input_hash": "902af1bc53de",
    "ai": {
     "key": null,
     "audience_sentiment": "Negative",
-    "audience_score": -50,
+    "audience_score": -70,
     "critics_vs_audience": "Unclear",
-    "gap_note": null,
+    "gap_note": "",
     "praises": [],
     "complaints": [
-     "boring",
-     "predictable",
-     "poor interviewer"
+     "boring and predictable",
+     "poor interview preparation",
+     "self‑aggrandizing host"
     ],
-    "buzz": "Medium",
+    "buzz": "Low",
     "box_office_verdict": "not stated",
-    "summary": "Viewers find the program unfunny and lacking interview preparation.",
+    "summary": "Viewers criticize the show for lacking humor and preparation.",
     "unverified_dropped": [
      "key"
     ],
-    "analysed_at": "2026-12-18T11:38:25+00:00"
+    "analysed_at": "2026-12-21T13:33:23+00:00"
    }
   },
   {
@@ -1115,7 +1143,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/5x1HXqYqPyYw7oc7Isu1lvVmwRP.jpg",
    "overview": "The residents of Coronation Street are ordinary, working-class people, and the show follows them through regular social and family interactions at home, in the workplace, and in their local pub, the Rovers Return Inn. Britain's longest-running soap.",
-   "popularity": 320.9,
+   "popularity": 318.4,
    "tmdb_vote": 5.25,
    "tmdb_votes": 124,
    "imdb_id": "tt0053494",
@@ -1180,7 +1208,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/hmd2tEtjolLWpNLCTvXS2PO5VCi.jpg",
    "overview": "In cases ripped from the headlines, police investigate serious and often deadly crimes, weighing the evidence and questioning the suspects until someone is taken into custody. The district attorney's office then builds a case to convict the perpetrator by proving the person guilty beyond a reasonabl",
-   "popularity": 308.6,
+   "popularity": 293.2,
    "tmdb_vote": 7.277,
    "tmdb_votes": 752,
    "imdb_id": "tt0098844",
@@ -1227,7 +1255,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/ETFWCToRFx45vNAsNexh31ufSE.jpg",
    "overview": "The everyday lives of working-class residents of Albert Square, a traditional Victorian square of terrace houses surrounding a park in the East End of London's Walford borough.",
-   "popularity": 264.1,
+   "popularity": 260.3,
    "tmdb_vote": 4.371,
    "tmdb_votes": 237,
    "imdb_id": "tt0088512",
@@ -1260,7 +1288,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/jMpBQr2aNOFAI6wsC47zsOG6qOh.jpg",
    "overview": "Two \"Internetainers\" (Rhett & Link) go far out and do the weirdest things, giving you a daily dose of casual comedy every Monday-Friday.",
-   "popularity": 239.8,
+   "popularity": 239.9,
    "tmdb_vote": 6.9,
    "tmdb_votes": 102,
    "imdb_id": "tt4087032",
@@ -1289,13 +1317,13 @@
     "Jeopardy Productions",
     "Merv Griffin Enterprises"
    ],
-   "release_date": "2026-11-25",
+   "release_date": "2026-12-18",
    "first_air_date": "1984-09-10",
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/11rWvQOEZBouD7wet0sWHwu7NDs.jpg",
    "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
-   "popularity": 205.1,
-   "tmdb_vote": 6.922,
+   "popularity": 200.5,
+   "tmdb_vote": 6.9,
    "tmdb_votes": 172,
    "imdb_id": "tt0159881",
    "tmdb_url": "https://www.themoviedb.org/tv/2912",
@@ -1306,7 +1334,64 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "0bb066ab3a36"
+   "input_hash": "b576c07db24b"
+  },
+  {
+   "key": "movie-1623160",
+   "kind": "movie",
+   "tmdb_id": 1623160,
+   "title": "Proxies",
+   "studio": "Juanita Films",
+   "parent": "Juanita Films",
+   "group": "Rest of industry",
+   "companies": [
+    "Juanita Films"
+   ],
+   "release_date": "2026-12-11",
+   "first_air_date": null,
+   "upcoming": false,
+   "poster": "https://image.tmdb.org/t/p/w342/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
+   "overview": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
+   "popularity": 195.3,
+   "tmdb_vote": 7.9,
+   "tmdb_votes": 278,
+   "imdb_id": "tt38973703",
+   "tmdb_url": "https://www.themoviedb.org/movie/1623160",
+   "tmdb_reviews": [
+    {
+     "author": "Dean",
+     "rating": 10.0,
+     "text": "**An Absolute Masterpiece** Every once in a while, a thriller comes along that doesn't just keep you guessing—it completely hijacks your brain and refuses to let go long after the credits roll. *Proxies* (2026) is that rare, mind-blowing film. If you're a fan of Harlan Coben's signature brand of tightly wound mystery, hidden secrets, and jaw-dropping plot reversals, this hits every single note—and somehow elevates the entire formula to an even higher level. Where lesser thrillers rely on cheap s",
+     "url": "https://www.themoviedb.org/review/6b27fdb347c0c7f14f8a9932"
+    }
+   ],
+   "imdb_rating": null,
+   "imdb_votes": null,
+   "rt": null,
+   "metascore": null,
+   "box_office_usd": null,
+   "trade": [],
+   "input_hash": "3246deb857df",
+   "ai": {
+    "key": null,
+    "audience_sentiment": "Positive",
+    "audience_score": 90,
+    "critics_vs_audience": "Aligned",
+    "gap_note": "",
+    "praises": [
+     "mind‑blowing thriller",
+     "tight mystery",
+     "jaw‑dropping plot twists"
+    ],
+    "complaints": [],
+    "buzz": "High",
+    "box_office_verdict": "not stated",
+    "summary": "A highly praised thriller that keeps audiences guessing until the end.",
+    "unverified_dropped": [
+     "key"
+    ],
+    "analysed_at": "2026-12-21T13:33:23+00:00"
+   }
   },
   {
    "key": "tv-224",
@@ -1326,7 +1411,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/tVFCu0jE9m5QHmHM4rzEFGs1kUI.jpg",
    "overview": "BBC's football highlights and analysis.\n\n\"The longest-running football television programme in the world\" as recognised by Guinness World Records in 2015.",
-   "popularity": 183.8,
+   "popularity": 187.0,
    "tmdb_vote": 7.667,
    "tmdb_votes": 54,
    "imdb_id": "tt0135733",
@@ -1339,36 +1424,6 @@
    "box_office_usd": null,
    "trade": [],
    "input_hash": "aa238d4b05e2"
-  },
-  {
-   "key": "movie-1623160",
-   "kind": "movie",
-   "tmdb_id": 1623160,
-   "title": "Proxies",
-   "studio": "Juanita Films",
-   "parent": "Juanita Films",
-   "group": "Rest of industry",
-   "companies": [
-    "Juanita Films"
-   ],
-   "release_date": "2026-12-11",
-   "first_air_date": null,
-   "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
-   "overview": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
-   "popularity": 175.2,
-   "tmdb_vote": 7.9,
-   "tmdb_votes": 239,
-   "imdb_id": "tt38973703",
-   "tmdb_url": "https://www.themoviedb.org/movie/1623160",
-   "tmdb_reviews": [],
-   "imdb_rating": null,
-   "imdb_votes": null,
-   "rt": null,
-   "metascore": null,
-   "box_office_usd": null,
-   "trade": [],
-   "input_hash": "14e0388d7736"
   },
   {
    "key": "movie-1260649",
@@ -1390,14 +1445,14 @@
    "upcoming": true,
    "poster": "https://image.tmdb.org/t/p/w342/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
    "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
-   "popularity": 41.5,
-   "tmdb_vote": 8.0,
-   "tmdb_votes": 3,
+   "popularity": 46.9,
+   "tmdb_vote": 8.5,
+   "tmdb_votes": 4,
    "imdb_id": "tt26735127",
    "tmdb_url": "https://www.themoviedb.org/movie/1260649",
    "tmdb_reviews": [],
    "trade": [],
-   "input_hash": "ad8777eb7387",
+   "input_hash": "d6a92c217a2b",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
@@ -1408,11 +1463,11 @@
     "complaints": [],
     "buzz": "Low",
     "box_office_verdict": "not stated",
-    "summary": "No audience opinions posted yet for the upcoming release.",
+    "summary": "Anticipation surrounds the upcoming release with no concrete audience feedback yet.",
     "unverified_dropped": [
      "key"
     ],
-    "analysed_at": "2026-12-18T11:38:25+00:00"
+    "analysed_at": "2026-12-21T13:33:49+00:00"
    }
   }
  ]
