@@ -1,10 +1,6 @@
 {
  "Education": [
   {
-   "date": "2026-10-21",
-   "mood": "Mixed"
-  },
-  {
    "date": "2026-10-22",
    "mood": "Positive"
   },
@@ -238,15 +234,15 @@
   },
   {
    "date": "2026-12-21",
+   "mood": "Mixed"
+  },
+  {
+   "date": "2026-12-22",
    "mood": "Mixed"
   }
  ],
  "Publishing": [
   {
-   "date": "2026-10-21",
-   "mood": "Mixed"
-  },
-  {
    "date": "2026-10-22",
    "mood": "Mixed"
   },
@@ -480,15 +476,15 @@
   },
   {
    "date": "2026-12-21",
+   "mood": "Mixed"
+  },
+  {
+   "date": "2026-12-22",
    "mood": "Mixed"
   }
  ],
  "Lottery": [
   {
-   "date": "2026-10-21",
-   "mood": "Positive"
-  },
-  {
    "date": "2026-10-22",
    "mood": "Positive"
   },
@@ -723,13 +719,13 @@
   {
    "date": "2026-12-21",
    "mood": "Mixed"
+  },
+  {
+   "date": "2026-12-22",
+   "mood": "Mixed"
   }
  ],
  "Gaming": [
-  {
-   "date": "2026-10-21",
-   "mood": "Mixed"
-  },
   {
    "date": "2026-10-22",
    "mood": "Mixed"
@@ -964,6 +960,10 @@
   },
   {
    "date": "2026-12-21",
+   "mood": "Mixed"
+  },
+  {
+   "date": "2026-12-22",
    "mood": "Mixed"
   }
  ]

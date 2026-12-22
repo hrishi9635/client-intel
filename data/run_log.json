@@ -1,5 +1,17 @@
 [
  {
+  "started": "2026-12-22T12:58:41+00:00",
+  "part": "daily",
+  "steps": [
+   "audience pulse: 26 titles, 19 with AI notes",
+   "industry news: 474 stories"
+  ],
+  "errors": [],
+  "finished": "2026-12-22T13:01:10+00:00",
+  "ai_calls": 6,
+  "ai_tokens": 12259
+ },
+ {
   "started": "2026-12-22T06:55:33+00:00",
   "part": "results",
   "steps": [
@@ -659,17 +671,5 @@
   "finished": "2026-12-15T08:56:12+00:00",
   "ai_calls": 3,
   "ai_tokens": 10541
- },
- {
-  "started": "2026-12-14T23:28:10+00:00",
-  "part": "daily",
-  "steps": [
-   "audience pulse: 27 titles, 18 with AI notes",
-   "industry news: 472 stories"
-  ],
-  "errors": [],
-  "finished": "2026-12-14T23:31:07+00:00",
-  "ai_calls": 7,
-  "ai_tokens": 13662
  }
 ]
