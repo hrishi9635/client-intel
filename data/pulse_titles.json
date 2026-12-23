@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T12:59:25+00:00",
+ "updated": "2026-12-23T12:42:21+00:00",
  "titles": [
   {
    "key": "movie-1003596",
@@ -19,9 +19,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
    "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-   "popularity": 1651.3,
-   "tmdb_vote": 6.616,
-   "tmdb_votes": 1042,
+   "popularity": 1570.8,
+   "tmdb_vote": 6.613,
+   "tmdb_votes": 1166,
    "imdb_id": "tt21357150",
    "tmdb_url": "https://www.themoviedb.org/movie/1003596",
    "tmdb_reviews": [
@@ -57,21 +57,35 @@
    "box_office_usd": null,
    "trade": [
     {
-     "title": "New York Theater Employee Reveals Himself as the Brainchild Behind Hilarious Re-Creation of ‘Avengers: Doomsday’ Post-Credits Scene",
-     "link": "https://www.hollywoodreporter.com/movies/movie-news/creator-funny-avengers-doomsday-post-credits-scene-revealed-1236781870/",
-     "source": "The Hollywood Reporter",
-     "published": "2026-12-22",
-     "snippet": "\"What began with a few pieces of paper has become a remarkable reminder that even the smallest theaters can make a meaningful impact,\" reads a press release distributed on behalf of Crown City Cinemas."
+     "title": "‘Avengers: Doomsday’ $355M+ Promo Campaign Sets Record, Surpassing ‘Spider-Man: Brand New Day’",
+     "link": "https://deadline.com/2026/12/avengers-doomsday-marketing-campaign-record-1237255848/",
+     "source": "Deadline",
+     "published": "2026-12-23",
+     "snippet": "Cut back to late July 2024 in Hall H at San Diego Comic-Con. As Disney executives watched the mic drop unveiling of Iron Man thespian Robert Downey, Jr. as Avengers: Doomsday main baddie, Victor Von Doom, it became immediately apparent that the stakes for this Marvel Cinematic Universe tentpole would be more epic than any […]"
     },
     {
-     "title": "‘Avengers: Doomsday’ Post-Credits Scene Added to All Showings After Fan Pushback",
-     "link": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-post-credits-scene-added-all-screens-plf-1236781767/",
-     "source": "The Hollywood Reporter",
+     "title": "Chris Hemsworth Reflects On Playing Thor Amid ‘Avengers: Doomsday’s Box Office Success: “It Has Been An Absolute Honor And A Privilege”",
+     "link": "https://deadline.com/2026/12/chris-hemsworth-thor-avengers-doomsdays-box-office-success-1237257060/",
+     "source": "Deadline",
+     "published": "2026-12-23",
+     "snippet": "Chris Hemsworth is expressing his gratitude after Avengers: Doomsday‘s box-office success. The actor reprised his role of Thor and reflected on playing the superhero across the Marvel Cinematic Universe over the years. “Just wanted to say a massive thank you from the bottom of my heart, with my entire soul and being,” Hemsworth said. “Thank you for […]"
+    },
+    {
+     "title": "Box Office: ‘Avengers: Doomsday’ Ties ‘Spider-Man: Brand New Day’ as Second-Fastest Film to Cross $1 Billion",
+     "link": "https://www.indiewire.com/news/box-office/box-office-avengers-doomsday-second-fastest-film-to-cross-1-billion-1235238675/",
+     "source": "IndieWire",
      "published": "2026-12-22",
-     "snippet": "The record-breaking film's final moment was only included for Infinity Vision ticket buyers over the weekend, but Disney has changed its plan: \"We've heard the fans.\""
+     "snippet": "The superhero adventure is the 13th Marvel movie to hit the benchmark."
+    },
+    {
+     "title": "All the Money in the Multiverse Can’t Fix the VFX in ‘Avengers: Doomsday’",
+     "link": "https://www.indiewire.com/features/craft/why-avengers-doomsday-vfx-looks-so-bad-1235237845/",
+     "source": "IndieWire",
+     "published": "2026-12-22",
+     "snippet": "“Avengers” movies have specific demands, including spoilers, that make it difficult for VFX artists to do their best work."
     }
    ],
-   "input_hash": "60d7dccdeeb2",
+   "input_hash": "1e379571cecf",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
@@ -117,8 +131,8 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/ixcfyK7it6FjRM36Te4OdblAq4X.jpg",
    "overview": "The World's Fakest News Team tackle the biggest stories in news, politics and pop culture.",
-   "popularity": 377.7,
-   "tmdb_vote": 6.436,
+   "popularity": 303.2,
+   "tmdb_vote": 6.4,
    "tmdb_votes": 692,
    "imdb_id": "tt0115147",
    "tmdb_url": "https://www.themoviedb.org/tv/2224",
@@ -129,7 +143,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "e660193f040f"
+   "input_hash": "97e877e54c7b"
   },
   {
    "key": "tv-456",
@@ -151,9 +165,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
    "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to",
-   "popularity": 325.0,
-   "tmdb_vote": 8.03,
-   "tmdb_votes": 11270,
+   "popularity": 278.6,
+   "tmdb_vote": 8.029,
+   "tmdb_votes": 11272,
    "imdb_id": "tt0096697",
    "tmdb_url": "https://www.themoviedb.org/tv/456",
    "tmdb_reviews": [
@@ -188,7 +202,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "864fe917770d",
+   "input_hash": "4b442743523e",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
@@ -215,100 +229,6 @@
    }
   },
   {
-   "key": "tv-4614",
-   "kind": "tv",
-   "tmdb_id": 4614,
-   "title": "NCIS",
-   "studio": "CBS",
-   "parent": "WBD / Skydance",
-   "group": "Tracked companies",
-   "companies": [
-    "CBS",
-    "Paramount Television",
-    "Belisarius Productions",
-    "CBS Studios"
-   ],
-   "release_date": "2026-12-08",
-   "first_air_date": "2003-09-23",
-   "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/y4fGncqELtnvRQuwSpuH8LncZqU.jpg",
-   "overview": "From murder and espionage to terrorism and stolen submarines, a team of special agents investigates any crime that has any connection to Navy and Marine Corps personnel, regardless of rank or position.",
-   "popularity": 262.7,
-   "tmdb_vote": 7.6,
-   "tmdb_votes": 2645,
-   "imdb_id": "tt0364845",
-   "tmdb_url": "https://www.themoviedb.org/tv/4614",
-   "tmdb_reviews": [
-    {
-     "author": "drystyx",
-     "rating": 1.0,
-     "text": "Written to depress young men. It seems that Bellisario writes mostly the same depressing and predictable story each time. Everything is contrived to kill women with dark hair and dark eyes. I don't know if he was jilted by too many brunettes as a kid, or if he's just into worship of Hitler and the Nazi ideology. Either way, it makes for a depressing show for any young man. I watched about five of these shows, and it was always the same. He bent over backwards for the Nazi ideology, for whatever ",
-     "url": "https://www.themoviedb.org/review/643eef19aad9c205419f39e9"
-    }
-   ],
-   "imdb_rating": 7.8,
-   "imdb_votes": 178368.0,
-   "rt": null,
-   "metascore": null,
-   "box_office_usd": null,
-   "trade": [],
-   "input_hash": "b7f2a8e77cae",
-   "ai": {
-    "key": null,
-    "audience_sentiment": "Negative",
-    "audience_score": -80,
-    "critics_vs_audience": "Unclear",
-    "gap_note": null,
-    "praises": [],
-    "complaints": [
-     "depressing storyline",
-     "predictable plot",
-     "contrived female deaths"
-    ],
-    "buzz": "Low",
-    "box_office_verdict": "not stated",
-    "summary": "Viewers find the new NCIS season overly bleak and formulaic.",
-    "unverified_dropped": [
-     "key"
-    ],
-    "analysed_at": "2026-12-20T11:10:13+00:00"
-   }
-  },
-  {
-   "key": "tv-4656",
-   "kind": "tv",
-   "tmdb_id": 4656,
-   "title": "Raw",
-   "studio": "USA Network",
-   "parent": "Versant",
-   "group": "Tracked companies",
-   "companies": [
-    "USA Network",
-    "Spike",
-    "Netflix",
-    "The New TNN",
-    "WWE Home Video"
-   ],
-   "release_date": "2026-12-07",
-   "first_air_date": "1993-01-11",
-   "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/fstEe6RsyNyPUnMwNcL20iNl0nE.jpg",
-   "overview": "A regularly scheduled, live, year-round program featuring some of the biggest WWE Superstars.",
-   "popularity": 261.4,
-   "tmdb_vote": 6.675,
-   "tmdb_votes": 395,
-   "imdb_id": "tt0185103",
-   "tmdb_url": "https://www.themoviedb.org/tv/4656",
-   "tmdb_reviews": [],
-   "imdb_rating": 7.7,
-   "imdb_votes": 11088.0,
-   "rt": null,
-   "metascore": null,
-   "box_office_usd": null,
-   "trade": [],
-   "input_hash": "7833cfafe019"
-  },
-  {
    "key": "movie-969681",
    "kind": "movie",
    "tmdb_id": 969681,
@@ -327,9 +247,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
    "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to",
-   "popularity": 253.8,
-   "tmdb_vote": 8.404,
-   "tmdb_votes": 7794,
+   "popularity": 253.9,
+   "tmdb_vote": 8.4,
+   "tmdb_votes": 7825,
    "imdb_id": "tt22084616",
    "tmdb_url": "https://www.themoviedb.org/movie/969681",
    "tmdb_reviews": [
@@ -365,14 +285,21 @@
    "box_office_usd": 954994964.0,
    "trade": [
     {
-     "title": "Tom Holland Recalls “Horrendous” ‘Spider-Man: Brand New Day’ Edit After First Audience Test Screening",
-     "link": "https://deadline.com/2026/12/tom-holland-spider-man-brand-new-day-edit-screening-1237256288/",
+     "title": "‘Avengers: Doomsday’ $355M+ Promo Campaign Sets Record, Surpassing ‘Spider-Man: Brand New Day’",
+     "link": "https://deadline.com/2026/12/avengers-doomsday-marketing-campaign-record-1237255848/",
      "source": "Deadline",
+     "published": "2026-12-23",
+     "snippet": "Cut back to late July 2024 in Hall H at San Diego Comic-Con. As Disney executives watched the mic drop unveiling of Iron Man thespian Robert Downey, Jr. as Avengers: Doomsday main baddie, Victor Von Doom, it became immediately apparent that the stakes for this Marvel Cinematic Universe tentpole would be more epic than any […]"
+    },
+    {
+     "title": "Box Office: ‘Avengers: Doomsday’ Ties ‘Spider-Man: Brand New Day’ as Second-Fastest Film to Cross $1 Billion",
+     "link": "https://www.indiewire.com/news/box-office/box-office-avengers-doomsday-second-fastest-film-to-cross-1-billion-1235238675/",
+     "source": "IndieWire",
      "published": "2026-12-22",
-     "snippet": "Tom Holland reprised his superhero role in Spider-Man: Brand New Day, a box-office success, but to get there, the studio made some “horrendous” cuts. The actor recently recalled the process director Destin Daniel Cretton and the studio went through to get the Sony and Marvel movie to the cut audiences saw in theaters over the […]"
+     "snippet": "The superhero adventure is the 13th Marvel movie to hit the benchmark."
     }
    ],
-   "input_hash": "74458f69fddd",
+   "input_hash": "d3f413dde60c",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
@@ -399,76 +326,63 @@
    }
   },
   {
-   "key": "tv-1416",
+   "key": "tv-4614",
    "kind": "tv",
-   "tmdb_id": 1416,
-   "title": "Grey's Anatomy",
-   "studio": "ABC",
-   "parent": "Disney",
+   "tmdb_id": 4614,
+   "title": "NCIS",
+   "studio": "CBS",
+   "parent": "WBD / Skydance",
    "group": "Tracked companies",
    "companies": [
-    "ABC",
-    "The Mark Gordon Company",
-    "shondaland",
-    "ABC Studios",
-    "Touchstone Television"
+    "CBS",
+    "Paramount Television",
+    "Belisarius Productions",
+    "CBS Studios"
    ],
-   "release_date": "2026-11-19",
-   "first_air_date": "2005-03-27",
+   "release_date": "2026-12-08",
+   "first_air_date": "2003-09-23",
    "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/gO8Fo47KV1opiutRDdBS5jclTQB.jpg",
-   "overview": "Follows the personal and professional lives of a group of doctors at Seattle's Grey Sloan Memorial Hospital.",
-   "popularity": 241.3,
-   "tmdb_vote": 8.197,
-   "tmdb_votes": 11173,
-   "imdb_id": "tt0413573",
-   "tmdb_url": "https://www.themoviedb.org/tv/1416",
+   "poster": "https://image.tmdb.org/t/p/w342/y4fGncqELtnvRQuwSpuH8LncZqU.jpg",
+   "overview": "From murder and espionage to terrorism and stolen submarines, a team of special agents investigates any crime that has any connection to Navy and Marine Corps personnel, regardless of rank or position.",
+   "popularity": 230.1,
+   "tmdb_vote": 7.6,
+   "tmdb_votes": 2647,
+   "imdb_id": "tt0364845",
+   "tmdb_url": "https://www.themoviedb.org/tv/4614",
    "tmdb_reviews": [
     {
-     "author": "Heloisa",
+     "author": "drystyx",
      "rating": 1.0,
-     "text": "Worst show ever. Shonda needs to stop right NOW.",
-     "url": "https://www.themoviedb.org/review/5e1d27a012b10e0014947f4d"
-    },
-    {
-     "author": "GenerationofSwine",
-     "rating": 1.0,
-     "text": "Yeah, it's like ER meets China Beach, and, as my dad classically said about China Beach \"I don't remember Vietnam being anything like that.\" It's really who is dating who in a hospital setting and we have seen both before in a myriad of different settings. Unfortunately, sexual tension is really all the tension here, it's the only source of actual drama. And after a season, it gets too much.",
-     "url": "https://www.themoviedb.org/review/63bf77e98efe7300a0e9f748"
-    },
-    {
-     "author": "neal1414",
-     "rating": null,
-     "text": "I agree it was good for like the first 10 season but it started going down hill after that",
-     "url": "https://www.themoviedb.org/review/67a008190d19f30ac19581ab"
+     "text": "Written to depress young men. It seems that Bellisario writes mostly the same depressing and predictable story each time. Everything is contrived to kill women with dark hair and dark eyes. I don't know if he was jilted by too many brunettes as a kid, or if he's just into worship of Hitler and the Nazi ideology. Either way, it makes for a depressing show for any young man. I watched about five of these shows, and it was always the same. He bent over backwards for the Nazi ideology, for whatever ",
+     "url": "https://www.themoviedb.org/review/643eef19aad9c205419f39e9"
     }
    ],
-   "imdb_rating": 7.6,
-   "imdb_votes": 378600.0,
+   "imdb_rating": 7.8,
+   "imdb_votes": 178368.0,
    "rt": null,
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "71f32d32d0ad",
+   "input_hash": "8b42bf4efd06",
    "ai": {
     "key": null,
     "audience_sentiment": "Negative",
-    "audience_score": -70,
+    "audience_score": -80,
     "critics_vs_audience": "Unclear",
     "gap_note": null,
     "praises": [],
     "complaints": [
-     "worst show ever",
-     "excessive sexual tension",
-     "decline after early seasons"
+     "depressing tone",
+     "predictable story",
+     "contrived female deaths"
     ],
     "buzz": "Low",
     "box_office_verdict": "not stated",
-    "summary": "Audience criticism centers on repetitive drama and weak storytelling in the latest Grey's Anatomy.",
+    "summary": "Viewers find the new NCIS season overly bleak and formulaic.",
     "unverified_dropped": [
      "key"
     ],
-    "analysed_at": "2026-12-20T11:10:13+00:00"
+    "analysed_at": "2026-12-23T12:41:55+00:00"
    }
   },
   {
@@ -491,9 +405,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
    "overview": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
-   "popularity": 215.7,
-   "tmdb_vote": 8.386,
-   "tmdb_votes": 2393,
+   "popularity": 219.3,
+   "tmdb_vote": 8.387,
+   "tmdb_votes": 2397,
    "imdb_id": "tt11691774",
    "tmdb_url": "https://www.themoviedb.org/tv/107113",
    "tmdb_reviews": [
@@ -522,7 +436,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "4adbd17c6b8f",
+   "input_hash": "7794877e0b72",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
@@ -549,6 +463,113 @@
    }
   },
   {
+   "key": "tv-4656",
+   "kind": "tv",
+   "tmdb_id": 4656,
+   "title": "Raw",
+   "studio": "USA Network",
+   "parent": "Versant",
+   "group": "Tracked companies",
+   "companies": [
+    "USA Network",
+    "Spike",
+    "Netflix",
+    "The New TNN",
+    "WWE Home Video"
+   ],
+   "release_date": "2026-12-07",
+   "first_air_date": "1993-01-11",
+   "upcoming": false,
+   "poster": "https://image.tmdb.org/t/p/w342/fstEe6RsyNyPUnMwNcL20iNl0nE.jpg",
+   "overview": "A regularly scheduled, live, year-round program featuring some of the biggest WWE Superstars.",
+   "popularity": 215.8,
+   "tmdb_vote": 6.669,
+   "tmdb_votes": 394,
+   "imdb_id": "tt0185103",
+   "tmdb_url": "https://www.themoviedb.org/tv/4656",
+   "tmdb_reviews": [],
+   "imdb_rating": 7.7,
+   "imdb_votes": 11088.0,
+   "rt": null,
+   "metascore": null,
+   "box_office_usd": null,
+   "trade": [],
+   "input_hash": "f8ca7debfdf9"
+  },
+  {
+   "key": "tv-1416",
+   "kind": "tv",
+   "tmdb_id": 1416,
+   "title": "Grey's Anatomy",
+   "studio": "ABC",
+   "parent": "Disney",
+   "group": "Tracked companies",
+   "companies": [
+    "ABC",
+    "The Mark Gordon Company",
+    "shondaland",
+    "ABC Studios",
+    "Touchstone Television"
+   ],
+   "release_date": "2026-11-19",
+   "first_air_date": "2005-03-27",
+   "upcoming": false,
+   "poster": "https://image.tmdb.org/t/p/w342/gO8Fo47KV1opiutRDdBS5jclTQB.jpg",
+   "overview": "Follows the personal and professional lives of a group of doctors at Seattle's Grey Sloan Memorial Hospital.",
+   "popularity": 214.0,
+   "tmdb_vote": 8.196,
+   "tmdb_votes": 11176,
+   "imdb_id": "tt0413573",
+   "tmdb_url": "https://www.themoviedb.org/tv/1416",
+   "tmdb_reviews": [
+    {
+     "author": "Heloisa",
+     "rating": 1.0,
+     "text": "Worst show ever. Shonda needs to stop right NOW.",
+     "url": "https://www.themoviedb.org/review/5e1d27a012b10e0014947f4d"
+    },
+    {
+     "author": "GenerationofSwine",
+     "rating": 1.0,
+     "text": "Yeah, it's like ER meets China Beach, and, as my dad classically said about China Beach \"I don't remember Vietnam being anything like that.\" It's really who is dating who in a hospital setting and we have seen both before in a myriad of different settings. Unfortunately, sexual tension is really all the tension here, it's the only source of actual drama. And after a season, it gets too much.",
+     "url": "https://www.themoviedb.org/review/63bf77e98efe7300a0e9f748"
+    },
+    {
+     "author": "neal1414",
+     "rating": null,
+     "text": "I agree it was good for like the first 10 season but it started going down hill after that",
+     "url": "https://www.themoviedb.org/review/67a008190d19f30ac19581ab"
+    }
+   ],
+   "imdb_rating": 7.6,
+   "imdb_votes": 378600.0,
+   "rt": null,
+   "metascore": null,
+   "box_office_usd": null,
+   "trade": [],
+   "input_hash": "b1dc1ddf1700",
+   "ai": {
+    "key": null,
+    "audience_sentiment": "Negative",
+    "audience_score": -70,
+    "critics_vs_audience": "Unclear",
+    "gap_note": null,
+    "praises": [],
+    "complaints": [
+     "poor writing",
+     "excessive sexual tension",
+     "declining quality"
+    ],
+    "buzz": "Low",
+    "box_office_verdict": "not stated",
+    "summary": "Audience criticism centers on weak storytelling and over‑reliance on drama.",
+    "unverified_dropped": [
+     "key"
+    ],
+    "analysed_at": "2026-12-23T12:41:55+00:00"
+   }
+  },
+  {
    "key": "tv-153312",
    "kind": "tv",
    "tmdb_id": 153312,
@@ -568,9 +589,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
    "overview": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
-   "popularity": 205.2,
-   "tmdb_vote": 8.3,
-   "tmdb_votes": 3029,
+   "popularity": 197.3,
+   "tmdb_vote": 8.317,
+   "tmdb_votes": 3032,
    "imdb_id": "tt16358384",
    "tmdb_url": "https://www.themoviedb.org/tv/153312",
    "tmdb_reviews": [
@@ -599,7 +620,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "6f64149de983",
+   "input_hash": "908f274ada53",
    "ai": {
     "key": null,
     "audience_sentiment": "Positive",
@@ -626,6 +647,80 @@
    }
   },
   {
+   "key": "movie-940009",
+   "kind": "movie",
+   "tmdb_id": 940009,
+   "title": "Ray Gunn",
+   "studio": "Skydance",
+   "parent": "WBD / Skydance",
+   "group": "Tracked companies",
+   "companies": [
+    "Skydance Animation",
+    "Skydance Animation East",
+    "Skydance Animation",
+    "A113 Productions"
+   ],
+   "release_date": "2026-12-02",
+   "first_air_date": null,
+   "upcoming": false,
+   "poster": "https://image.tmdb.org/t/p/w342/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+   "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+   "popularity": 192.8,
+   "tmdb_vote": 7.882,
+   "tmdb_votes": 267,
+   "imdb_id": "tt18270542",
+   "tmdb_url": "https://www.themoviedb.org/movie/940009",
+   "tmdb_reviews": [
+    {
+     "author": "Manuel São Bento",
+     "rating": 8.0,
+     "text": "Check out my full review @ https://www.manuelsbento.com/ray-gunn-2026-brad-bird-builds-a-dazzling-retro-futuristic-world-for-kids-and-adults-alike/ Rating: B+ RAY GUNN shows that Brad Bird's long-held dream was worth waiting for. Metropia is a dazzling retro-futuristic playground, and the filmmaker fills it with the kind of inventive, joyful action few filmmakers can still pull off, carried by Michael Giacchino's swinging score. Tom Waits steals every scene he's in, while Sam Rockwell and Scarle",
+     "url": "https://www.themoviedb.org/review/6b1c1457dabba9977af8d527"
+    },
+    {
+     "author": "agent42",
+     "rating": null,
+     "text": "Loved it - a breath of fresh air, from that future past. Worth waiting for, The director's dream was absolutely a treat to watch",
+     "url": "https://www.themoviedb.org/review/6b26d652cce197f4364b316e"
+    },
+    {
+     "author": "Nick",
+     "rating": 8.0,
+     "text": "I’m gonna need Brad Bird to explain why he thought I could follow a murder mystery while I was busy looking at literally everything in the background. I absolutely loved the whole retro-futuristic look of Metropia, and Sam Rockwell and Tom Waits are such a fun pairing. I do think the mystery gets a little too complicated for its own good, and I felt those two hours toward the end, but I’d happily watch these two work another case.",
+     "url": "https://www.themoviedb.org/review/6b28dcf32f044bed8a74438d"
+    }
+   ],
+   "imdb_rating": 7.5,
+   "imdb_votes": 3300.0,
+   "rt": 90.0,
+   "metascore": 72.0,
+   "box_office_usd": null,
+   "trade": [],
+   "input_hash": "1d9c102e9859",
+   "ai": {
+    "key": null,
+    "audience_sentiment": "Positive",
+    "audience_score": 60,
+    "critics_vs_audience": "Aligned",
+    "gap_note": null,
+    "praises": [
+     "dazzling retro‑futuristic world",
+     "breath of fresh air",
+     "fun pairing of leads"
+    ],
+    "complaints": [
+     "mystery gets overly complicated"
+    ],
+    "buzz": "Medium",
+    "box_office_verdict": "not stated",
+    "summary": "Praised for its visual style and charm, with minor criticism of a convoluted mystery.",
+    "unverified_dropped": [
+     "key"
+    ],
+    "analysed_at": "2026-12-22T12:59:00+00:00"
+   }
+  },
+  {
    "key": "tv-79744",
    "kind": "tv",
    "tmdb_id": 79744,
@@ -640,14 +735,14 @@
     "Lionsgate Television",
     "ABC Signature"
    ],
-   "release_date": "2026-08-12",
+   "release_date": "2026-05-04",
    "first_air_date": "2018-10-16",
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/70kTz0OmjjZe7zHvIDrq2iKW7PJ.jpg",
    "overview": "Starting over isn't easy, especially for small-town guy John Nolan who, after a life-altering incident, is pursuing his dream of being an LAPD officer. As the force's oldest rookie, he's met with skepticism from some higher-ups who see him as just a walking midlife crisis.",
-   "popularity": 179.0,
+   "popularity": 170.1,
    "tmdb_vote": 8.529,
-   "tmdb_votes": 3686,
+   "tmdb_votes": 3687,
    "imdb_id": "tt7587890",
    "tmdb_url": "https://www.themoviedb.org/tv/79744",
    "tmdb_reviews": [
@@ -682,7 +777,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "64a23a73c99a",
+   "input_hash": "9345d1e2e2e0",
    "ai": {
     "key": null,
     "audience_sentiment": "Positive",
@@ -705,80 +800,6 @@
    }
   },
   {
-   "key": "movie-940009",
-   "kind": "movie",
-   "tmdb_id": 940009,
-   "title": "Ray Gunn",
-   "studio": "Skydance",
-   "parent": "WBD / Skydance",
-   "group": "Tracked companies",
-   "companies": [
-    "Skydance Animation",
-    "Skydance Animation East",
-    "Skydance Animation",
-    "A113"
-   ],
-   "release_date": "2026-12-02",
-   "first_air_date": null,
-   "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-   "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
-   "popularity": 177.1,
-   "tmdb_vote": 7.9,
-   "tmdb_votes": 217,
-   "imdb_id": "tt18270542",
-   "tmdb_url": "https://www.themoviedb.org/movie/940009",
-   "tmdb_reviews": [
-    {
-     "author": "Manuel São Bento",
-     "rating": 8.0,
-     "text": "Check out my full review @ https://www.manuelsbento.com/ray-gunn-2026-brad-bird-builds-a-dazzling-retro-futuristic-world-for-kids-and-adults-alike/ Rating: B+ RAY GUNN shows that Brad Bird's long-held dream was worth waiting for. Metropia is a dazzling retro-futuristic playground, and the filmmaker fills it with the kind of inventive, joyful action few filmmakers can still pull off, carried by Michael Giacchino's swinging score. Tom Waits steals every scene he's in, while Sam Rockwell and Scarle",
-     "url": "https://www.themoviedb.org/review/6b1c1457dabba9977af8d527"
-    },
-    {
-     "author": "agent42",
-     "rating": null,
-     "text": "Loved it - a breath of fresh air, from that future past. Worth waiting for, The director's dream was absolutely a treat to watch",
-     "url": "https://www.themoviedb.org/review/6b26d652cce197f4364b316e"
-    },
-    {
-     "author": "Nick",
-     "rating": 8.0,
-     "text": "I’m gonna need Brad Bird to explain why he thought I could follow a murder mystery while I was busy looking at literally everything in the background. I absolutely loved the whole retro-futuristic look of Metropia, and Sam Rockwell and Tom Waits are such a fun pairing. I do think the mystery gets a little too complicated for its own good, and I felt those two hours toward the end, but I’d happily watch these two work another case.",
-     "url": "https://www.themoviedb.org/review/6b28dcf32f044bed8a74438d"
-    }
-   ],
-   "imdb_rating": 7.5,
-   "imdb_votes": 3300.0,
-   "rt": 90.0,
-   "metascore": 72.0,
-   "box_office_usd": null,
-   "trade": [],
-   "input_hash": "9d954b58672f",
-   "ai": {
-    "key": null,
-    "audience_sentiment": "Positive",
-    "audience_score": 60,
-    "critics_vs_audience": "Aligned",
-    "gap_note": null,
-    "praises": [
-     "dazzling retro‑futuristic world",
-     "breath of fresh air",
-     "fun pairing of leads"
-    ],
-    "complaints": [
-     "mystery gets overly complicated"
-    ],
-    "buzz": "Medium",
-    "box_office_verdict": "not stated",
-    "summary": "Praised for its visual style and charm, with minor criticism of a convoluted mystery.",
-    "unverified_dropped": [
-     "key"
-    ],
-    "analysed_at": "2026-12-22T12:59:00+00:00"
-   }
-  },
-  {
    "key": "tv-2221",
    "kind": "tv",
    "tmdb_id": 2221,
@@ -796,7 +817,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/pEUNIxCMh2jFjUj7u09f4O5CcR4.jpg",
    "overview": "ABC Daytime's morning chatfest, currently featuring Whoopi Goldberg, Joy Behar, Sunny Hostin, Sara Haines, Alyssa Farah Griffin, and Ana Navarro discussing the most exciting events of the day. Hot topics in the news, the best experts in their field, celebrity interviews and general entertainment are",
-   "popularity": 172.5,
+   "popularity": 136.6,
    "tmdb_vote": 4.3,
    "tmdb_votes": 120,
    "imdb_id": "tt0123366",
@@ -857,14 +878,29 @@
    "upcoming": true,
    "poster": "https://image.tmdb.org/t/p/w342/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
    "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great ris",
-   "popularity": 35.3,
-   "tmdb_vote": 3.8,
-   "tmdb_votes": 3,
+   "popularity": 45.3,
+   "tmdb_vote": 6.188,
+   "tmdb_votes": 8,
    "imdb_id": "tt13918446",
    "tmdb_url": "https://www.themoviedb.org/tv/224377",
    "tmdb_reviews": [],
-   "trade": [],
-   "input_hash": "d20bbf4f2610",
+   "trade": [
+    {
+     "title": "Daniel Radcliffe Shuts Down ‘Harry Potter’ Return In ‘Cursed Child’: “I Just Don’t Have The Desire”",
+     "link": "https://deadline.com/2026/12/daniel-radcliffe-harry-potter-return-cursed-child-1237257044/",
+     "source": "Deadline",
+     "published": "2026-12-23",
+     "snippet": "Daniel Radcliffe doesn’t “have the desire” to reprise his role as Harry Potter in Harry Potter and the Cursed Child, unlike some of his co-stars. The question came up as his former co-stars, Rupert Grint and Tom Felton, reprise their roles in the Broadway production. “No, I’m good,” Radcliffe said on Sam Roberts’ Show. “Very, very happy […]"
+    },
+    {
+     "title": "Is ‘Harry Potter’ Arriving Just as TV Is Getting Over Its Big-Screen Identity Crisis?",
+     "link": "https://www.indiewire.com/features/commentary/harry-potter-premiere-tv-movie-crisis-mcu-rings-of-power-1235238063/",
+     "source": "IndieWire",
+     "published": "2026-12-22",
+     "snippet": "Hollywood may never stop making TV that resembles long movies — bloated, amorphous stories told with egregious delays between seasons — but 2026 showed signs the tide could finally be turning against these dreaded \"movie-shows.\""
+    }
+   ],
+   "input_hash": "1ace8deaa5a0",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
@@ -900,7 +936,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/onSD9UXfJwrMXWhq7UY7hGF2S1h.jpg",
    "overview": "Bravo network executive Andy Cohen discusses pop culture topics with celebrities and reality show personalities.",
-   "popularity": 570.7,
+   "popularity": 450.8,
    "tmdb_vote": 4.886,
    "tmdb_votes": 105,
    "imdb_id": "tt2057880",
@@ -913,6 +949,76 @@
    "box_office_usd": null,
    "trade": [],
    "input_hash": "c6d49329c8fb"
+  },
+  {
+   "key": "movie-1170608",
+   "kind": "movie",
+   "tmdb_id": 1170608,
+   "title": "Dune: Part Three",
+   "studio": "Legendary",
+   "parent": "Legendary",
+   "group": "Rest of industry",
+   "companies": [
+    "Legendary Pictures",
+    "Image Nation Studios"
+   ],
+   "release_date": "2026-12-15",
+   "first_air_date": null,
+   "upcoming": false,
+   "poster": "https://image.tmdb.org/t/p/w342/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+   "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of hi",
+   "popularity": 399.4,
+   "tmdb_vote": 7.448,
+   "tmdb_votes": 621,
+   "imdb_id": "tt31378509",
+   "tmdb_url": "https://www.themoviedb.org/movie/1170608",
+   "tmdb_reviews": [
+    {
+     "author": "Manuel São Bento",
+     "rating": 8.0,
+     "text": "Check out my full review @ https://movieswetextedabout.com/dune-part-three-movie-review-denis-villeneuve-closes-his-trilogy-with-its-boldest-chapter/ Rating: A- DUNE: PART THREE might be the weakest installment of Denis Villeneuve’s sci-fi epic saga, but it’s still a remarkable blockbuster from a filmmaker who refuses to play it safe. Watching the trilogy’s hero become the very nightmare he once feared is as haunting as it is compelling, and Timothée Chalamet makes every bit of that tragedy beli",
+     "url": "https://www.themoviedb.org/review/6b1b04d31cea7e06cf74875f"
+    },
+    {
+     "author": "Harish Napa Janakiraman",
+     "rating": 8.0,
+     "text": "The science fiction epic brings Denis Villeneuve's trilogy to a grand, visually staggering close, jumping eighteen years forward as Paul Atreides rules a war torn cosmos haunted by the consequences of his rise. Denis Villeneuve's signature filmmaking style remains undeniable, delivering towering visual scale, meticulous world building, and awe inspiring set pieces that demand the biggest screen possible. Linus Sandgren's breathtaking cinematography and Hans Zimmer's thunderous, deeply immersive ",
+     "url": "https://www.themoviedb.org/review/6b220177286557222c8e1547"
+    },
+    {
+     "author": "selfbuddha",
+     "rating": null,
+     "text": "In the fight of the holiness against the so called Peace of the evil Prophet, fear is a mind killer. See the path...",
+     "url": "https://www.themoviedb.org/review/6b2aed5632b4d81b5a747707"
+    }
+   ],
+   "imdb_rating": 7.9,
+   "imdb_votes": 38662.0,
+   "rt": null,
+   "metascore": 67.0,
+   "box_office_usd": null,
+   "trade": [],
+   "input_hash": "8eda261200b7",
+   "ai": {
+    "key": null,
+    "audience_sentiment": "Positive",
+    "audience_score": 80,
+    "critics_vs_audience": "Audience higher",
+    "gap_note": null,
+    "praises": [
+     "remarkable blockbuster",
+     "visually staggering",
+     "strong world‑building"
+    ],
+    "complaints": [],
+    "buzz": "High",
+    "box_office_verdict": "not stated",
+    "summary": "Viewers praise the film’s scale and visual ambition despite mixed critical scores.",
+    "unverified_dropped": [
+     "key"
+    ],
+    "analysed_at": "2026-12-22T12:59:25+00:00"
+   }
   },
   {
    "key": "tv-59941",
@@ -933,8 +1039,8 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/1N4o5PmmqhlVDrcdJ2RlCFWbLGX.jpg",
    "overview": "After Jay Leno's second retirement from the program, Jimmy Fallon stepped in as his permanent replacement. After 42 years in Los Angeles the program was brought back to New York.",
-   "popularity": 403.0,
-   "tmdb_vote": 5.761,
+   "popularity": 324.3,
+   "tmdb_vote": 5.8,
    "tmdb_votes": 416,
    "imdb_id": "tt3444938",
    "tmdb_url": "https://www.themoviedb.org/tv/59941",
@@ -952,7 +1058,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "d5634fda7d6e",
+   "input_hash": "aed3a490c5c0",
    "ai": {
     "key": null,
     "audience_sentiment": "Negative",
@@ -968,85 +1074,6 @@
     "buzz": "Medium",
     "box_office_verdict": "not stated",
     "summary": "Audience criticism focuses on lack of humor and perceived unfair continuation.",
-    "unverified_dropped": [
-     "key"
-    ],
-    "analysed_at": "2026-12-22T12:59:25+00:00"
-   }
-  },
-  {
-   "key": "movie-1170608",
-   "kind": "movie",
-   "tmdb_id": 1170608,
-   "title": "Dune: Part Three",
-   "studio": "Legendary",
-   "parent": "Legendary",
-   "group": "Rest of industry",
-   "companies": [
-    "Legendary Pictures",
-    "Image Nation Studios"
-   ],
-   "release_date": "2026-12-15",
-   "first_air_date": null,
-   "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-   "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of hi",
-   "popularity": 400.5,
-   "tmdb_vote": 7.433,
-   "tmdb_votes": 547,
-   "imdb_id": "tt31378509",
-   "tmdb_url": "https://www.themoviedb.org/movie/1170608",
-   "tmdb_reviews": [
-    {
-     "author": "Manuel São Bento",
-     "rating": 8.0,
-     "text": "Check out my full review @ https://movieswetextedabout.com/dune-part-three-movie-review-denis-villeneuve-closes-his-trilogy-with-its-boldest-chapter/ Rating: A- DUNE: PART THREE might be the weakest installment of Denis Villeneuve’s sci-fi epic saga, but it’s still a remarkable blockbuster from a filmmaker who refuses to play it safe. Watching the trilogy’s hero become the very nightmare he once feared is as haunting as it is compelling, and Timothée Chalamet makes every bit of that tragedy beli",
-     "url": "https://www.themoviedb.org/review/6b1b04d31cea7e06cf74875f"
-    },
-    {
-     "author": "Harish Napa Janakiraman",
-     "rating": 8.0,
-     "text": "The science fiction epic brings Denis Villeneuve's trilogy to a grand, visually staggering close, jumping eighteen years forward as Paul Atreides rules a war torn cosmos haunted by the consequences of his rise. Denis Villeneuve's signature filmmaking style remains undeniable, delivering towering visual scale, meticulous world building, and awe inspiring set pieces that demand the biggest screen possible. Linus Sandgren's breathtaking cinematography and Hans Zimmer's thunderous, deeply immersive ",
-     "url": "https://www.themoviedb.org/review/6b220177286557222c8e1547"
-    }
-   ],
-   "imdb_rating": 7.9,
-   "imdb_votes": 38662.0,
-   "rt": null,
-   "metascore": 67.0,
-   "box_office_usd": null,
-   "trade": [
-    {
-     "title": "The ‘Dune: Part Three’ Opening Battle Required the Largest LED Wall Ever Built to Bring Icelandic Beaches to a Budapest Backlot",
-     "link": "https://www.indiewire.com/features/podcast/dune-3-inside-opening-battle-1235237924/",
-     "source": "IndieWire",
-     "published": "2026-12-21",
-     "snippet": "Inside the largest and most technically complicated action sequence in Denis Villeneuve’s “Dune” trilogy."
-    },
-    {
-     "title": "How ‘Dune: Part Three’ Finds its Otherworldly Look",
-     "link": "https://www.indiewire.com/features/craft/dune-part-three-cinematography-linus-sandgren-interview-1235235727/",
-     "source": "IndieWire",
-     "published": "2026-12-21",
-     "snippet": "Cinematographer Linus Sandgren and colorist Matt Wallach talk about blending digital IMAX, 65mm film, and 16mm to find a new approach for the third film in Denis Villeneuve's sci-fi series."
-    }
-   ],
-   "input_hash": "d4b9ac75d742",
-   "ai": {
-    "key": null,
-    "audience_sentiment": "Positive",
-    "audience_score": 80,
-    "critics_vs_audience": "Audience higher",
-    "gap_note": null,
-    "praises": [
-     "remarkable blockbuster",
-     "visually staggering",
-     "strong world‑building"
-    ],
-    "complaints": [],
-    "buzz": "High",
-    "box_office_verdict": "not stated",
-    "summary": "Viewers praise the film’s scale and visual ambition despite mixed critical scores.",
     "unverified_dropped": [
      "key"
     ],
@@ -1073,9 +1100,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg",
    "overview": "In the criminal justice system, sexually-based offenses are considered especially heinous. In New York City, the dedicated detectives who investigate these vicious felonies are members of an elite squad known as the Special Victims Unit. These are their stories.",
-   "popularity": 344.3,
+   "popularity": 318.3,
    "tmdb_vote": 7.961,
-   "tmdb_votes": 4452,
+   "tmdb_votes": 4453,
    "imdb_id": "tt0203259",
    "tmdb_url": "https://www.themoviedb.org/tv/2734",
    "tmdb_reviews": [
@@ -1098,29 +1125,29 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "01f22c29dc35",
+   "input_hash": "e4e6b38108f8",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
-    "audience_score": 20,
+    "audience_score": 0,
     "critics_vs_audience": "Unclear",
     "gap_note": null,
     "praises": [
+     "long-running appeal",
      "compelling storylines",
-     "star-studded cast",
      "fresh cast changes"
     ],
     "complaints": [
-     "justice system portrayal",
-     "abusive broken system"
+     "portrayal of justice system",
+     "inconsistent quality"
     ],
     "buzz": "Medium",
     "box_office_verdict": "not stated",
-    "summary": "The show draws mixed reactions, praised for its compelling plots and cast but criticized for its bleak view of the justice system.",
+    "summary": "Fans are divided, praising its longevity and stories while questioning its justice portrayal.",
     "unverified_dropped": [
      "key"
     ],
-    "analysed_at": "2026-12-20T11:11:04+00:00"
+    "analysed_at": "2026-12-23T12:41:55+00:00"
    }
   },
   {
@@ -1142,7 +1169,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/u0ttHM5ZQCvnfL0lkueEgS4h2nI.jpg",
    "overview": "Seth Meyers, who is \"Saturday Night Live's\" longest serving anchor on the show's wildly popular \"Weekend Update,\" takes over as host of NBC's \"Late Night\" — home to A-list celebrity guests, memorable comedy and the best in musical talent. As the Emmy Award-winning head writer for \"SNL,\" Meyers has e",
-   "popularity": 304.0,
+   "popularity": 250.9,
    "tmdb_vote": 5.1,
    "tmdb_votes": 146,
    "imdb_id": "tt3513388",
@@ -1184,6 +1211,56 @@
    }
   },
   {
+   "key": "tv-549",
+   "kind": "tv",
+   "tmdb_id": 549,
+   "title": "Law & Order",
+   "studio": "NBC & Peacock",
+   "parent": "Comcast (NBCUniversal)",
+   "group": "Rest of industry",
+   "companies": [
+    "NBC",
+    "Wolf Entertainment",
+    "Universal Television",
+    "Universal Media Studios",
+    "Studios USA"
+   ],
+   "release_date": "2026-12-03",
+   "first_air_date": "1990-09-13",
+   "upcoming": false,
+   "poster": "https://image.tmdb.org/t/p/w342/hmd2tEtjolLWpNLCTvXS2PO5VCi.jpg",
+   "overview": "In cases ripped from the headlines, police investigate serious and often deadly crimes, weighing the evidence and questioning the suspects until someone is taken into custody. The district attorney's office then builds a case to convict the perpetrator by proving the person guilty beyond a reasonabl",
+   "popularity": 246.8,
+   "tmdb_vote": 7.279,
+   "tmdb_votes": 753,
+   "imdb_id": "tt0098844",
+   "tmdb_url": "https://www.themoviedb.org/tv/549",
+   "tmdb_reviews": [],
+   "imdb_rating": 7.8,
+   "imdb_votes": 52301.0,
+   "rt": null,
+   "metascore": null,
+   "box_office_usd": null,
+   "trade": [],
+   "input_hash": "2b6230ac0acf",
+   "ai": {
+    "key": null,
+    "audience_sentiment": "Mixed",
+    "audience_score": 0,
+    "critics_vs_audience": "Unclear",
+    "gap_note": null,
+    "praises": [],
+    "complaints": [],
+    "buzz": "Low",
+    "box_office_verdict": "not stated",
+    "summary": "Upcoming mid‑season return generates modest buzz.",
+    "unverified_dropped": [
+     "key"
+    ],
+    "analysed_at": "2026-12-05T14:43:21+00:00"
+   }
+  },
+  {
    "key": "tv-291",
    "kind": "tv",
    "tmdb_id": 291,
@@ -1200,7 +1277,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/5x1HXqYqPyYw7oc7Isu1lvVmwRP.jpg",
    "overview": "The residents of Coronation Street are ordinary, working-class people, and the show follows them through regular social and family interactions at home, in the workplace, and in their local pub, the Rovers Return Inn. Britain's longest-running soap.",
-   "popularity": 294.1,
+   "popularity": 246.5,
    "tmdb_vote": 5.25,
    "tmdb_votes": 124,
    "imdb_id": "tt0053494",
@@ -1246,53 +1323,60 @@
    }
   },
   {
-   "key": "tv-549",
-   "kind": "tv",
-   "tmdb_id": 549,
-   "title": "Law & Order",
-   "studio": "NBC & Peacock",
-   "parent": "Comcast (NBCUniversal)",
+   "key": "movie-1623160",
+   "kind": "movie",
+   "tmdb_id": 1623160,
+   "title": "Proxies",
+   "studio": "Juanita Films",
+   "parent": "Juanita Films",
    "group": "Rest of industry",
    "companies": [
-    "NBC",
-    "Wolf Entertainment",
-    "Universal Television",
-    "Universal Media Studios",
-    "Studios USA"
+    "Juanita Films"
    ],
-   "release_date": "2026-12-03",
-   "first_air_date": "1990-09-13",
+   "release_date": "2026-12-11",
+   "first_air_date": null,
    "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/hmd2tEtjolLWpNLCTvXS2PO5VCi.jpg",
-   "overview": "In cases ripped from the headlines, police investigate serious and often deadly crimes, weighing the evidence and questioning the suspects until someone is taken into custody. The district attorney's office then builds a case to convict the perpetrator by proving the person guilty beyond a reasonabl",
-   "popularity": 276.0,
-   "tmdb_vote": 7.277,
-   "tmdb_votes": 752,
-   "imdb_id": "tt0098844",
-   "tmdb_url": "https://www.themoviedb.org/tv/549",
-   "tmdb_reviews": [],
-   "imdb_rating": 7.8,
-   "imdb_votes": 52301.0,
+   "poster": "https://image.tmdb.org/t/p/w342/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
+   "overview": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
+   "popularity": 198.4,
+   "tmdb_vote": 7.87,
+   "tmdb_votes": 332,
+   "imdb_id": "tt38973703",
+   "tmdb_url": "https://www.themoviedb.org/movie/1623160",
+   "tmdb_reviews": [
+    {
+     "author": "Dean",
+     "rating": 10.0,
+     "text": "**An Absolute Masterpiece** Every once in a while, a thriller comes along that doesn't just keep you guessing—it completely hijacks your brain and refuses to let go long after the credits roll. *Proxies* (2026) is that rare, mind-blowing film. If you're a fan of Harlan Coben's signature brand of tightly wound mystery, hidden secrets, and jaw-dropping plot reversals, this hits every single note—and somehow elevates the entire formula to an even higher level. Where lesser thrillers rely on cheap s",
+     "url": "https://www.themoviedb.org/review/6b27fdb347c0c7f14f8a9932"
+    }
+   ],
+   "imdb_rating": null,
+   "imdb_votes": null,
    "rt": null,
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "b0e465ea3803",
+   "input_hash": "5325fe57342c",
    "ai": {
     "key": null,
-    "audience_sentiment": "Mixed",
-    "audience_score": 0,
-    "critics_vs_audience": "Unclear",
-    "gap_note": null,
-    "praises": [],
+    "audience_sentiment": "Positive",
+    "audience_score": 90,
+    "critics_vs_audience": "Aligned",
+    "gap_note": "",
+    "praises": [
+     "mind‑blowing thriller",
+     "tight mystery",
+     "jaw‑dropping plot twists"
+    ],
     "complaints": [],
-    "buzz": "Low",
+    "buzz": "High",
     "box_office_verdict": "not stated",
-    "summary": "Upcoming mid‑season return generates modest buzz.",
+    "summary": "A highly praised thriller that keeps audiences guessing until the end.",
     "unverified_dropped": [
      "key"
     ],
-    "analysed_at": "2026-12-05T14:43:21+00:00"
+    "analysed_at": "2026-12-21T13:33:23+00:00"
    }
   },
   {
@@ -1312,7 +1396,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/ETFWCToRFx45vNAsNexh31ufSE.jpg",
    "overview": "The everyday lives of working-class residents of Albert Square, a traditional Victorian square of terrace houses surrounding a park in the East End of London's Walford borough.",
-   "popularity": 238.5,
+   "popularity": 194.8,
    "tmdb_vote": 4.4,
    "tmdb_votes": 237,
    "imdb_id": "tt0088512",
@@ -1345,7 +1429,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/jMpBQr2aNOFAI6wsC47zsOG6qOh.jpg",
    "overview": "Two \"Internetainers\" (Rhett & Link) go far out and do the weirdest things, giving you a daily dose of casual comedy every Monday-Friday.",
-   "popularity": 219.5,
+   "popularity": 194.8,
    "tmdb_vote": 6.9,
    "tmdb_votes": 102,
    "imdb_id": "tt4087032",
@@ -1358,63 +1442,6 @@
    "box_office_usd": null,
    "trade": [],
    "input_hash": "4fa3fb024a69"
-  },
-  {
-   "key": "movie-1623160",
-   "kind": "movie",
-   "tmdb_id": 1623160,
-   "title": "Proxies",
-   "studio": "Juanita Films",
-   "parent": "Juanita Films",
-   "group": "Rest of industry",
-   "companies": [
-    "Juanita Films"
-   ],
-   "release_date": "2026-12-11",
-   "first_air_date": null,
-   "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
-   "overview": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
-   "popularity": 200.2,
-   "tmdb_vote": 7.9,
-   "tmdb_votes": 302,
-   "imdb_id": "tt38973703",
-   "tmdb_url": "https://www.themoviedb.org/movie/1623160",
-   "tmdb_reviews": [
-    {
-     "author": "Dean",
-     "rating": 10.0,
-     "text": "**An Absolute Masterpiece** Every once in a while, a thriller comes along that doesn't just keep you guessing—it completely hijacks your brain and refuses to let go long after the credits roll. *Proxies* (2026) is that rare, mind-blowing film. If you're a fan of Harlan Coben's signature brand of tightly wound mystery, hidden secrets, and jaw-dropping plot reversals, this hits every single note—and somehow elevates the entire formula to an even higher level. Where lesser thrillers rely on cheap s",
-     "url": "https://www.themoviedb.org/review/6b27fdb347c0c7f14f8a9932"
-    }
-   ],
-   "imdb_rating": null,
-   "imdb_votes": null,
-   "rt": null,
-   "metascore": null,
-   "box_office_usd": null,
-   "trade": [],
-   "input_hash": "4494adb35630",
-   "ai": {
-    "key": null,
-    "audience_sentiment": "Positive",
-    "audience_score": 90,
-    "critics_vs_audience": "Aligned",
-    "gap_note": "",
-    "praises": [
-     "mind‑blowing thriller",
-     "tight mystery",
-     "jaw‑dropping plot twists"
-    ],
-    "complaints": [],
-    "buzz": "High",
-    "box_office_verdict": "not stated",
-    "summary": "A highly praised thriller that keeps audiences guessing until the end.",
-    "unverified_dropped": [
-     "key"
-    ],
-    "analysed_at": "2026-12-21T13:33:23+00:00"
-   }
   },
   {
    "key": "tv-2912",
@@ -1436,7 +1463,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/11rWvQOEZBouD7wet0sWHwu7NDs.jpg",
    "overview": "America's favorite quiz show where contestants are presented with general knowledge clues in the form of answers, and must phrase their responses in question form.",
-   "popularity": 187.5,
+   "popularity": 164.1,
    "tmdb_vote": 6.9,
    "tmdb_votes": 172,
    "imdb_id": "tt0159881",
@@ -1451,80 +1478,83 @@
    "input_hash": "b576c07db24b"
   },
   {
-   "key": "tv-224",
-   "kind": "tv",
-   "tmdb_id": 224,
-   "title": "Match of the Day",
-   "studio": "BBC One",
-   "parent": "BBC One",
-   "group": "Rest of industry",
-   "companies": [
-    "BBC One",
-    "BBC Two",
-    "BBC Sport"
-   ],
-   "release_date": "2026-12-06",
-   "first_air_date": "1964-08-22",
-   "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/tVFCu0jE9m5QHmHM4rzEFGs1kUI.jpg",
-   "overview": "BBC's football highlights and analysis.\n\n\"The longest-running football television programme in the world\" as recognised by Guinness World Records in 2015.",
-   "popularity": 169.7,
-   "tmdb_vote": 7.667,
-   "tmdb_votes": 54,
-   "imdb_id": "tt0135733",
-   "tmdb_url": "https://www.themoviedb.org/tv/224",
-   "tmdb_reviews": [],
-   "imdb_rating": 8.5,
-   "imdb_votes": 2837.0,
-   "rt": null,
-   "metascore": null,
-   "box_office_usd": null,
-   "trade": [],
-   "input_hash": "aa238d4b05e2"
-  },
-  {
-   "key": "movie-1260649",
+   "key": "movie-1368337",
    "kind": "movie",
-   "tmdb_id": 1260649,
-   "title": "Jumanji: Open World",
-   "studio": "Sony Pictures",
-   "parent": "Sony",
+   "tmdb_id": 1368337,
+   "title": "The Odyssey",
+   "studio": "Universal Pictures",
+   "parent": "Comcast (NBCUniversal)",
    "group": "Rest of industry",
    "companies": [
-    "Matt Tolmach Productions",
-    "Seven Bucks Productions",
-    "Columbia Pictures",
-    "The Detective Agency",
-    "TSG Entertainment"
+    "Universal Pictures",
+    "Syncopy"
    ],
-   "release_date": "2026-12-23",
+   "release_date": "2026-07-15",
    "first_air_date": null,
-   "upcoming": true,
-   "poster": "https://image.tmdb.org/t/p/w342/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
-   "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
-   "popularity": 55.4,
-   "tmdb_vote": 8.7,
-   "tmdb_votes": 6,
-   "imdb_id": "tt26735127",
-   "tmdb_url": "https://www.themoviedb.org/movie/1260649",
-   "tmdb_reviews": [],
+   "upcoming": false,
+   "poster": "https://image.tmdb.org/t/p/w342/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+   "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
+   "popularity": 142.5,
+   "tmdb_vote": 8.0,
+   "tmdb_votes": 6265,
+   "imdb_id": "tt33764258",
+   "tmdb_url": "https://www.themoviedb.org/movie/1368337",
+   "tmdb_reviews": [
+    {
+     "author": "MovieGuys",
+     "rating": 4.0,
+     "text": "Monty Python couldn't improve on this. Suffice to say, someone doesn't know their classical Greek history/mythology too well. They have excavated remains from the site of Troy and undertaken facial recreations. Would it surprise anyone to know they look Greek? Would it surprise anyone, too, to know the main figures of Homer's work, are described clearly, as Greek? Upsides include reasonable if at times miscast acting, great sets, okay action and top locations. In summary, I wonder what actual Gr",
+     "url": "https://www.themoviedb.org/review/6a55abb707cf27ca7fcf26ba"
+    },
+    {
+     "author": "Manuel São Bento",
+     "rating": 10.0,
+     "text": "Check out my full review @ https://www.manuelsbento.com/the-odyssey-2026-christopher-nolans-most-faithful-epic-is-also-his-most-ambitious-one/ Rating: A+ (updated after second viewing) THE ODYSSEY is a maximalist, deeply faithful adaptation of Homer's poem that somehow ends on a quiet, contemplative note despite everything it throws at you along the way. Completely unafraid of its own scale and scope, it's ten years of war, myth, and horror (!) woven into the story so tightly that the whole thin",
+     "url": "https://www.themoviedb.org/review/6a57bb188acab94fa30511d1"
+    },
+    {
+     "author": "AlphaLucifer",
+     "rating": 1.0,
+     "text": "The hype was massive, the crowd was packed, but the boredom in the theatre at the end credits said it all. A 172-minute film felt like it was a 6+ hour watch. This isn’t a respectful adaptation of Homer’s epic; it’s a bloated, self-important disaster that butchers the source material, erases Greek identity, and rams woke DEI nonsense down your throat while delivering some of the worst big-name acting I’ve seen in years. Right from the opener, it was clear Nolan had zero interest in Homer’s actua",
+     "url": "https://www.themoviedb.org/review/6a5a45359163f0f6e3b855d8"
+    },
+    {
+     "author": "jwtx",
+     "rating": null,
+     "text": "This has to be the best movie theater experience I’ve ever had. I unfortunately couldn’t see it in 70MM IMAX as Houston doesn’t have one and didn’t want to drive to San Antonio. I watched it in standard IMAX at Regal Lonestar 12 minutes from home. I’m a Nolan fan but not everything he’s done has been great. The passing in this movie is amazing. I was waiting for a slow part in the movie to go the bathroom but it just kept going and kept you hooked. I’ve seen all the negative reactions of this fi",
+     "url": "https://www.themoviedb.org/review/6a5b38243e980640f259175c"
+    }
+   ],
+   "imdb_rating": 8.4,
+   "imdb_votes": 544815.0,
+   "rt": 94.0,
+   "metascore": 88.0,
+   "box_office_usd": 625595435.0,
    "trade": [],
-   "input_hash": "43ed49b9b3d5",
+   "input_hash": "767f2de7ae3b",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
-    "audience_score": 0,
-    "critics_vs_audience": "Unclear",
-    "gap_note": null,
-    "praises": [],
-    "complaints": [],
-    "buzz": "Low",
-    "box_office_verdict": "not stated",
-    "summary": "Anticipation surrounds the upcoming release with no concrete audience feedback yet.",
+    "audience_score": 10,
+    "critics_vs_audience": "Critics higher",
+    "gap_note": "mixed audience reactions",
+    "praises": [
+     "faithful adaptation",
+     "maximalist epic",
+     "impressive IMAX experience"
+    ],
+    "complaints": [
+     "bloated runtime",
+     "self‑important disaster",
+     "perceived DEI agenda"
+    ],
+    "buzz": "High",
+    "box_office_verdict": "hit",
+    "summary": "The Odyssey divides viewers with its grand scale and fidelity to Homer, praised for visual spectacle but criticized for length and tone.",
     "unverified_dropped": [
      "key"
     ],
-    "analysed_at": "2026-12-21T13:33:49+00:00"
+    "analysed_at": "2026-12-23T12:42:21+00:00"
    }
   }
  ]
