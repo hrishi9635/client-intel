@@ -1864,87 +1864,103 @@
   ]
  },
  "NYU": {
-  "headline": "NYU launches new AI for Learning master’s program and partners with AI tool provider",
+  "headline": "NYU launches multiple AI initiatives, including a new AI institute and AI‑focused academic programs",
   "highlights": [
-   "NYU Steinhardt introduced an AI for Learning master's program starting fall 2027",
-   "NYU Langone collaborated with an AI tool, though performance concerns were noted",
-   "A NYU scholar highlighted the university as a beneficiary if U.S. data‑center construction slows"
+   "NYU Steinhardt opened an AI master's program built around testing learning tools (source 5)",
+   "NYU Tandon published a guide for setting AI rules for each assignment (source 21)",
+   "NYU announced a Faculty‑led Artificial Intelligence Institute to accelerate research (source 43)",
+   "Space42, UAE Space Agency and NYU Abu Dhabi teamed up on iMawrth, an AI twin of Mars (source 35)"
   ],
   "risks": [
-   "AI tool partnership may face implementation challenges",
-   "New program success depends on student enrollment and faculty resources"
+   "Potential need for additional computing infrastructure and data management resources",
+   "Unclear long‑term funding for rapid AI program expansion"
   ],
-  "sentiment": "Neutral",
-  "sentiment_reason": "Announcements of AI initiatives balanced by concerns over tool performance",
+  "sentiment": "Positive",
+  "sentiment_reason": "Strong focus on AI research and education signals growth opportunities",
   "segments": [
    {
-    "name": "Education programs",
+    "name": "research & innovation",
     "trend": "Up",
-    "note": "New AI-focused master’s adds to academic portfolio"
+    "note": "Multiple new AI programs and partnerships announced"
    }
   ],
   "it_signals": [
    {
     "type": "AI & tech investment",
-    "detail": "Steinhardt opened an AI for Learning master’s program for fall 2027",
-    "source_id": 2,
+    "detail": "Steinhardt opened an AI master's program centered on testing learning tools",
+    "source_id": 5,
     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8tdi15bnFRUTZybzdwaTdrclZQSEJxQmJNN0EtekZNYm9KaC11UVdDUWRETEVKYmdtakRNY3pnM3Vzb09hUUZLcmJFRXdud01qWGY4akVqd3ZPcE51Y1NHZlIwMnJwb0hHRWNKZ3pKal9sMEwyVmpwd0YzTQ?oc=5",
     "source": "EdTech Innovation Hub",
     "published": "2026-12-16"
    },
    {
-    "type": "Vendor / outsourcing",
-    "detail": "NYU Langone partnered with an AI tool, but researchers said it was not up to par",
-    "source_id": 7,
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRmRUZFZvSm9BQzI2UjJSMHdvX2NMNHdFM1luZkhwTFRVa00yWEF2WUx5emJyeTlKd1gxa2hlYUhMbUxSeEQ2SHBPSUc1bDV1d1VDcFNHbkdYYlRlWjZYNEJaTm9aRHFNU1BoYi13Y2x2dnJjU1lUXzdyVXh3cjNzaHNsRWlhVE1acVE?oc=5",
-    "source": "Washington Square News",
-    "published": "2026-11-24"
+    "type": "AI & tech investment",
+    "detail": "Tandon published a guide for setting AI rules for each assignment",
+    "source_id": 21,
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbmJXMDZSaXFtcVlsakV6Z2prV1V2MUhHbDllWkFRT3pQczZXSDkwYnVEVlpxMG9scGNfMVlYS0k2YmExaDFqOXBMdHBBbzVxQV9wdm5Vb01WNE1SMnkzZ1FJZGZIWGZxX0ZROFFDVGZOWFA1VEN3TzJmN1F4a3lzU09GYl92dmw3cTB5S1NNa1d1VkowUjRnWm5HNkMyQTZaT3YyOElPcVMxcm8?oc=5",
+    "source": "EdTech Innovation Hub",
+    "published": "2026-12-07"
    },
    {
-    "type": "Cloud & data",
-    "detail": "NYU scholar cited the university as a potential beneficiary of reduced U.S. data‑center construction",
-    "source_id": 6,
-    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBnaGtXOTM1SUFXZ2pfdENMOHFZbXFrOGdyU3ZSbWVzOXkzWVhhU2M2dUpLV2E0a0FXcl9Yc2hrR2dQdkxxamlUZ256OA?oc=5",
-    "source": "매일경제",
-    "published": "2026-12-02"
+    "type": "AI & tech investment",
+    "detail": "Faculty‑led Artificial Intelligence Institute launched to accelerate AI research",
+    "source_id": 43,
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ1A5ZmtUNkdiTlNEVEZtUmNGb29EMDU1S1oyN29hSjV0OGhyZl9HUk9USjVOeElJaUg2aWxLd1NxeTlpV0NlQy1HQnc1TlVOQ05UOGdLZ1dXa3RXMnVveDJXb1Ixa2YydGNDV0tOeGlEd25sbFd1dGpwUmNFNjRVdEstWTEwUTdOaG42bGloRzU2ZWJEaDdLYkZKYnk3ZEtocmpsOGFaZWdiaTVya0dqdGFrOTFsSk9hQzQxQmVpeTM2bVFnOUZ5MUNLOWc?oc=5",
+    "source": "New York University",
+    "published": "2026-12-01"
+   },
+   {
+    "type": "AI & tech investment",
+    "detail": "Collaboration on iMawrth, an AI twin of Mars, with Space42 and UAE Space Agency",
+    "source_id": 35,
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV3RaLUxneFdnZzNfYnREdHd1X3VTT280cGpQNHR1bWZTMkpoUHk3bW90b3ppWUt6NHVLeEFMWkc0dzNEdUNSUlJCamdONGdvNFJHa2lISmlpcG9Uc0hxU1hlNWZkVi15TDExcXV0MFd4eUhoZGlpdG9pTWJPX3hEYUVmU0dCdlR2OThldVVGWjJUVnpkdTQ2bXJnLUltZkthTnY4NWt5OUhBTE0?oc=5",
+    "source": "أراجيك - Arageek",
+    "published": "2026-12-03"
    }
   ],
-  "it_spend_outlook": "Stable",
-  "it_spend_reason": "New AI program and partnership indicate continued investment without major budget shifts",
+  "it_spend_outlook": "Expanding",
+  "it_spend_reason": "New AI programs and research partnerships will likely increase technology and infrastructure spending",
   "talking_points": [
-   "Discuss how NYU’s AI for Learning program could create demand for learning‑platform services",
-   "Explore opportunities to support NYU Langone’s AI tool integration and performance improvement",
-   "Assess NYU’s data‑center strategy in light of broader industry construction trends"
+   "How can your solutions support NYU’s expanding AI research infrastructure?",
+   "What cloud or data platforms is NYU considering for its new AI institute and master’s program?",
+   "Can we help NYU manage the scaling and security needs of its AI‑driven initiatives?"
   ],
   "unverified_dropped": [],
   "sources": [
    {
-    "title": "NYU Steinhardt opens AI for Learning master’s for fall 2027 | ETIH EdTech News",
+    "title": "NYU Steinhardt opens AI master’s built around testing learning tools",
     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8tdi15bnFRUTZybzdwaTdrclZQSEJxQmJNN0EtekZNYm9KaC11UVdDUWRETEVKYmdtakRNY3pnM3Vzb09hUUZLcmJFRXdud01qWGY4akVqd3ZPcE51Y1NHZlIwMnJwb0hHRWNKZ3pKal9sMEwyVmpwd0YzTQ?oc=5",
     "source": "EdTech Innovation Hub",
     "published": "2026-12-16T01:17:16+00:00",
     "official": false
    },
    {
-    "title": "If the U.S. Pauses Data Center Construction, Does China Win? ... NYU Scholar Points to ‘This Place’ as a Beneficiary [MK Biz Review]",
-    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBnaGtXOTM1SUFXZ2pfdENMOHFZbXFrOGdyU3ZSbWVzOXkzWVhhU2M2dUpLV2E0a0FXcl9Yc2hrR2dQdkxxamlUZ256OA?oc=5",
-    "source": "매일경제",
-    "published": "2026-12-02T08:00:00+00:00",
+    "title": "NYU Tandon publishes guide to setting AI rules for each assignment",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbmJXMDZSaXFtcVlsakV6Z2prV1V2MUhHbDllWkFRT3pQczZXSDkwYnVEVlpxMG9scGNfMVlYS0k2YmExaDFqOXBMdHBBbzVxQV9wdm5Vb01WNE1SMnkzZ1FJZGZIWGZxX0ZROFFDVGZOWFA1VEN3TzJmN1F4a3lzU09GYl92dmw3cTB5S1NNa1d1VkowUjRnWm5HNkMyQTZaT3YyOElPcVMxcm8?oc=5",
+    "source": "EdTech Innovation Hub",
+    "published": "2026-12-07T08:00:00+00:00",
     "official": false
    },
    {
-    "title": "NYU Langone partnered with an AI tool. Its researchers say the tech’s not up to par.",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRmRUZFZvSm9BQzI2UjJSMHdvX2NMNHdFM1luZkhwTFRVa00yWEF2WUx5emJyeTlKd1gxa2hlYUhMbUxSeEQ2SHBPSUc1bDV1d1VDcFNHbkdYYlRlWjZYNEJaTm9aRHFNU1BoYi13Y2x2dnJjU1lUXzdyVXh3cjNzaHNsRWlhVE1acVE?oc=5",
-    "source": "Washington Square News",
-    "published": "2026-11-24T08:00:00+00:00",
+    "title": "Space42, UAE Space Agency and NYU Abu Dhabi Team Up on iMawrth, an AI Twin of Mars",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV3RaLUxneFdnZzNfYnREdHd1X3VTT280cGpQNHR1bWZTMkpoUHk3bW90b3ppWUt6NHVLeEFMWkc0dzNEdUNSUlJCamdONGdvNFJHa2lISmlpcG9Uc0hxU1hlNWZkVi15TDExcXV0MFd4eUhoZGlpdG9pTWJPX3hEYUVmU0dCdlR2OThldVVGWjJUVnpkdTQ2bXJnLUltZkthTnY4NWt5OUhBTE0?oc=5",
+    "source": "أراجيك - Arageek",
+    "published": "2026-12-03T20:36:43+00:00",
+    "official": false
+   },
+   {
+    "title": "NYU Launches Faculty-led Artificial Intelligence Institute to Accelerate Research and Lead in Development of AI",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ1A5ZmtUNkdiTlNEVEZtUmNGb29EMDU1S1oyN29hSjV0OGhyZl9HUk9USjVOeElJaUg2aWxLd1NxeTlpV0NlQy1HQnc1TlVOQ05UOGdLZ1dXa3RXMnVveDJXb1Ixa2YydGNDV0tOeGlEd25sbFd1dGpwUmNFNjRVdEstWTEwUTdOaG42bGloRzU2ZWJEaDdLYkZKYnk3ZEtocmpsOGFaZWdiaTVya0dqdGFrOTFsSk9hQzQxQmVpeTM2bVFnOUZ5MUNLOWc?oc=5",
+    "source": "New York University",
+    "published": "2026-12-01T08:00:00+00:00",
     "official": false
    }
   ],
   "company": "NYU",
   "mode": "signals",
-  "analysed_at": "2026-12-17T17:20:49+00:00",
+  "analysed_at": "2026-12-24T20:08:34+00:00",
   "guidance_change": null,
-  "signals_at": "2026-12-17T17:20:49+00:00"
+  "signals_at": "2026-12-24T20:08:34+00:00"
  },
  "SLU": {
   "headline": "Saint Louis University reverses planned cuts to African American and Gender Studies departments after protests",
