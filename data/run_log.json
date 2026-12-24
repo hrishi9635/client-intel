@@ -1,5 +1,23 @@
 [
  {
+  "started": "2026-12-24T06:33:15+00:00",
+  "part": "results",
+  "steps": [
+   "market data for 10 listed companies",
+   "news updated",
+   "AI analysed: Wolters Kluwer, SLU",
+   "Wolters Kluwer: 0 documents from the company's results page",
+   "account updates written: none"
+  ],
+  "errors": [
+   "yahoo WBD / Skydance: a period seems missing between 2025-06-30 and 2026-03-31",
+   "yahoo Bally's: a period seems missing between 2025-09-30 and 2026-03-31"
+  ],
+  "finished": "2026-12-24T06:36:07+00:00",
+  "ai_calls": 3,
+  "ai_tokens": 10086
+ },
+ {
   "started": "2026-12-24T01:40:20+00:00",
   "part": "results",
   "steps": [
@@ -653,23 +671,5 @@
   "finished": "2026-12-16T16:20:03+00:00",
   "ai_calls": 1,
   "ai_tokens": 759
- },
- {
-  "started": "2026-12-16T11:52:01+00:00",
-  "part": "results",
-  "steps": [
-   "market data for 10 listed companies",
-   "news updated",
-   "AI analysed: Disney, Versant, Caesars, Brightstar (IGT)",
-   "Wolters Kluwer: 0 documents from the company's results page",
-   "account updates written: none"
-  ],
-  "errors": [
-   "yahoo WBD / Skydance: a period seems missing between 2025-06-30 and 2026-03-31",
-   "yahoo Bally's: a period seems missing between 2025-09-30 and 2026-03-31"
-  ],
-  "finished": "2026-12-16T11:55:53+00:00",
-  "ai_calls": 5,
-  "ai_tokens": 15624
  }
 ]
