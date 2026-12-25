@@ -50,7 +50,7 @@
    "rt": 90.0,
    "metascore": 66.0,
    "box_office_usd": 954994964.0,
-   "_at": "2026-12-21"
+   "_at": "2026-12-25"
   },
   "tt9288030": {
    "imdb_rating": 8.0,
@@ -650,7 +650,7 @@
    "rt": null,
    "metascore": null,
    "box_office_usd": null,
-   "_at": "2026-12-21"
+   "_at": "2026-12-25"
   },
   "tt38973703": {
    "imdb_rating": null,
@@ -683,6 +683,14 @@
    "metascore": null,
    "box_office_usd": null,
    "_at": "2026-12-24"
+  },
+  "tt36408401": {
+   "imdb_rating": 7.7,
+   "imdb_votes": 8527.0,
+   "rt": 77.0,
+   "metascore": 68.0,
+   "box_office_usd": 7040977.0,
+   "_at": "2026-12-25"
   }
  }
 }
