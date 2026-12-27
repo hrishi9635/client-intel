@@ -194,7 +194,7 @@
    "rt": 94.0,
    "metascore": 88.0,
    "box_office_usd": 625595435.0,
-   "_at": "2026-12-23"
+   "_at": "2026-12-27"
   },
   "tt3513388": {
    "imdb_rating": 6.4,
@@ -707,6 +707,14 @@
    "metascore": null,
    "box_office_usd": null,
    "_at": "2026-12-26"
+  },
+  "tt26735127": {
+   "imdb_rating": null,
+   "imdb_votes": null,
+   "rt": null,
+   "metascore": null,
+   "box_office_usd": null,
+   "_at": "2026-12-27"
   }
  }
 }

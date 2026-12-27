@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T11:57:14+00:00",
+ "updated": "2026-12-27T12:07:54+00:00",
  "titles": [
   {
    "key": "movie-1003596",
@@ -19,9 +19,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
    "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-   "popularity": 1120.1,
-   "tmdb_vote": 6.591,
-   "tmdb_votes": 1375,
+   "popularity": 1070.7,
+   "tmdb_vote": 6.564,
+   "tmdb_votes": 1439,
    "imdb_id": "tt21357150",
    "tmdb_url": "https://www.themoviedb.org/movie/1003596",
    "tmdb_reviews": [
@@ -62,39 +62,32 @@
      "source": "IndieWire",
      "published": "2026-12-25",
      "snippet": "IndieWire's Editor-in-Chief Brent Lang joins this week's episode of \"Screen Talk,\" where we also duke it out over \"Werwulf,\" and welcome FilmNation CEO Glen Basner to the podcast to discuss how the Hollywood sausage gets made."
-    },
-    {
-     "title": "Christmas Eve Box Office: ‘Avengers: Doomsday’ Leads With Sizable $24 Million, ‘Jumanji 3’ Scores $5.6 Million in Previews",
-     "link": "https://variety.com/2026/film/box-office/avengers-doomsday-christmas-eve-box-office-jumanji-3-previews-1236984418/",
-     "source": "Variety",
-     "published": "2026-12-25",
-     "snippet": "“Avengers: Doomsday” dominated at the box office on Christmas Eve, with Disney’s Marvel sequel unwrapping $24.2 million on Thursday from 4,020 North American theaters. It’s the second-biggest Christmas Eve haul after 2015’s “Star Wars: The Force Awakens” with $27.4 million. “Doomsday” will easily tower over the competition on weekend charts with projections of $120 million […]"
     }
    ],
-   "input_hash": "495d6811a1fa",
+   "input_hash": "5320dca28dd3",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
-    "audience_score": 20,
+    "audience_score": 10,
     "critics_vs_audience": "Unclear",
     "gap_note": null,
     "praises": [
-     "bold narrative leap",
-     "strong visuals",
-     "ensemble screen time"
+     "bold unexpected leap",
+     "cinematic culmination",
+     "incredible visuals"
     ],
     "complaints": [
-     "over‑ambitious scope",
-     "less heart than expected",
-     "mixed reactions to Doctor Doom"
+     "less heart than it should",
+     "steamrolling expectations",
+     "killing beloved characters"
     ],
-    "buzz": "High",
+    "buzz": "Medium",
     "box_office_verdict": "not stated",
     "summary": "Divisive reactions to a sprawling, visually striking MCU finale.",
     "unverified_dropped": [
      "key"
     ],
-    "analysed_at": "2026-12-24T12:48:46+00:00"
+    "analysed_at": "2026-12-27T12:07:28+00:00"
    }
   },
   {
@@ -117,9 +110,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
    "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great ris",
-   "popularity": 519.3,
-   "tmdb_vote": 7.2,
-   "tmdb_votes": 159,
+   "popularity": 598.4,
+   "tmdb_vote": 7.699,
+   "tmdb_votes": 249,
    "imdb_id": "tt13918446",
    "tmdb_url": "https://www.themoviedb.org/tv/224377",
    "tmdb_reviews": [
@@ -128,6 +121,12 @@
      "rating": 10.0,
      "text": "I went into this reboot with a healthy dose of skepticism—the original movies are practically sacred to me, and I wasn't sure we needed a remake so soon. After watching the first two episodes, I’m happy to admit I was wrong. What sets this series apart immediately is the pacing. Having eight episodes to cover *The Philosopher’s Stone* gives the story room to breathe in a way a two-hour movie never could. The early scenes at Privet Drive actually let you feel the weight of Harry’s life with the D",
      "url": "https://www.themoviedb.org/review/6b2e9b62ea66d93a75825242"
+    },
+    {
+     "author": "kai.bun168",
+     "rating": 10.0,
+     "text": "It’s incredible in every way imaginable! It’s like seeing the books coming to life!! The castings were on point. The three trio couldn’t be better casted. The world is vivid & whimsical. The details throughout will make the arc and plot feel earned. It shows takes you through so many emotions. I can’t wait to see more. Fantastic adaptation!",
+     "url": "https://www.themoviedb.org/review/6b309d5c7e184de382dc2fca"
     }
    ],
    "imdb_rating": null,
@@ -137,42 +136,42 @@
    "box_office_usd": null,
    "trade": [
     {
-     "title": "‘Harry Potter’ Review: HBO’s Sumptuous, Detail-Rich Series Adaptation Is Exactly What Fans Have Been Begging For",
-     "link": "https://www.hollywoodreporter.com/tv/tv-reviews/harry-potter-review-hbo-series-jk-rowling-1236783996/",
+     "title": "‘Harry Potter’ Voldemort Hand Actor Teases Makeup Process In Behind-The-Scenes Post",
+     "link": "https://deadline.com/2026/12/harry-potter-voldemort-hand-actor-makeup-process-1237258940/",
+     "source": "Deadline",
+     "published": "2026-12-27",
+     "snippet": "Although HBO has yet to cast “He Who Must Not Be Named,” Voldemort made a brief appearance in Harry Potter‘s first episode. Following the show’s Christmas premiere, British actor Ashley Bagley revealed that he stood in for Voldemort’s hand in the opening attack on Godric’s Hollow, sharing some behind-the-scenes photos and videos from the makeup […]"
+    },
+    {
+     "title": "‘Harry Potter’ Divides Critics: HBO’s Series Is Both a Reboot ‘Worth Embracing’ and an ‘Emotionally, Artistically Empty Void’ That ‘Never Once Justifies Its Existence’",
+     "link": "https://variety.com/2026/tv/news/harry-potter-divides-critics-hbo-series-reviews-1236984662/",
+     "source": "Variety",
+     "published": "2026-12-27",
+     "snippet": "Christmas Day brought the unveiling of the first two episodes of HBO’s highly anticipated “Harry Potter” series, which, as one might expect, has also drawn a mixed bag of opinions, analysis and praise from TV critics. The show, touted as a more book-true adaptation that will dedicate each season to one of J.K. Rowling’s seven […]"
+    },
+    {
+     "title": "‘Harry Potter’ HBO Series Reviews: What Critics Are Saying About the New Adaptation",
+     "link": "https://www.hollywoodreporter.com/tv/tv-news/harry-potter-hbo-series-reviews-roundup-critics-1236784074/",
+     "source": "The Hollywood Reporter",
+     "published": "2026-12-27",
+     "snippet": "The first two episodes of HBO's adaptation of J.K. Rowling's books premiered on Christmas Day, with Dominic McLaughlin, Arabella Stanton and Alastair Stout taking over the roles of Harry, Hermione and Ron."
+    },
+    {
+     "title": "J.K. Rowling’s Family Gives HBO’s ‘Harry Potter’ Series a 10/10: “This Time, We Did It Right,” Calls Snape Actor Paapa Essiedu “Phenomenal”",
+     "link": "https://www.hollywoodreporter.com/tv/tv-news/j-k-rowling-rates-hbo-harry-potter-series-praises-snape-1236784044/",
      "source": "The Hollywood Reporter",
      "published": "2026-12-26",
-     "snippet": "Dominic McLaughlin plays the title character, with John Lithgow, Janet McTeer, Bel Powley, Paapa Essiedu and Nick Frost in key supporting roles."
+     "snippet": "The author also praised the young actors taking over the roles of Harry, Hermione and Ron."
     },
     {
-     "title": "HBO’s ‘Harry Potter’ Series Splits Critics: It’s Either ‘Spellbinding’ or a ‘Cash Grab,’ as Reviewers Grapple with J.K. Rowling’s Anti-Trans Views",
-     "link": "https://www.indiewire.com/news/breaking-news/harry-potter-hbo-series-splits-critics-jk-rowling-trans-views-1235239462/",
-     "source": "IndieWire",
+     "title": "J.K. Rowling Praises Paapa Essiedu for ‘Perfectly’ Embodying Severus Snape and Defends His ‘Harry Potter’ Casting: I Only ‘Created the Character… but What Do I Know?’",
+     "link": "https://variety.com/2026/tv/news/j-k-rowling-praises-pappa-essiedu-snape-harry-potter-1236984567/",
+     "source": "Variety",
      "published": "2026-12-26",
-     "snippet": "Here's what critics are saying about the cable network's hugely expensive boy wizard reboot."
-    },
-    {
-     "title": "J.K. Rowling Responds To Comments About HBO’s Harry Potter Series Cast",
-     "link": "https://deadline.com/2026/12/j-k-rowling-harry-potter-series-critics-1237258678/",
-     "source": "Deadline",
-     "published": "2026-12-25",
-     "snippet": "Critics have weighed in on HBO’s new Harry Potter series, and now so has Potter author J.K. Rowling. Rowling said her family just watched the series for the first time. How did they rate it? “I got 4 10/10 and one 12/10,” she wrote on X. The author also replied to fans’ comments, including one […]"
-    },
-    {
-     "title": "J.K. Rowling Says Her Family Gave HBO’s ‘New Harry Potter’ Series a 10/10: ‘This Time, We Did It Right’",
-     "link": "https://variety.com/2026/tv/news/j-k-rowling-harry-potter-series-this-time-we-did-it-right-1236984474/",
-     "source": "Variety",
-     "published": "2026-12-25",
-     "snippet": "“Harry Potter” creator J.K. Rowling appeared to shade the beloved series of movies based on her books in her Christmas Day assessment of HBO’s new series about the boy wizard. “I said to my family before we pressed play: ‘This time, we did it right,'” she wrote in an X reply to a viewer who […]"
-    },
-    {
-     "title": "‘Harry Potter’ Star Nick Frost on Reimagining Hagrid, His 7’5” Body Double and Finding the Right ‘You’re a Wizard, Harry’ Delivery",
-     "link": "https://variety.com/2026/tv/news/nick-frost-harry-potter-hagrid-body-double-youre-a-wizard-1236981679/",
-     "source": "Variety",
-     "published": "2026-12-25",
-     "snippet": "SPOILER ALERT: This story contains plot details from the first two episodes of “Harry Potter and the Philosopher’s Stone,” now streaming on HBO Max. In the first episode of HBO’s “Harry Potter” series, Nick Frost’s lovable half-giant Hagrid delivers one of the franchise’s signature lines: “You’re a wizard, Harry.” It’s up there with some of […]"
+     "snippet": "HBO’s new “Harry Potter” series has officially debuted, and J.K. Rowling has taken to social media to share her thoughts on the reimagining of her book series — and specifically to praise actor Paapa Essiedu, who took on the role of Severus Snape. Rowling responded to several X posts on Friday from users skeptical of […]"
     }
    ],
-   "input_hash": "db447ffb7689",
+   "input_hash": "3dab393128f1",
    "ai": {
     "key": null,
     "audience_sentiment": "Positive",
@@ -215,9 +214,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
    "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to",
-   "popularity": 245.2,
-   "tmdb_vote": 8.4,
-   "tmdb_votes": 7889,
+   "popularity": 248.8,
+   "tmdb_vote": 8.398,
+   "tmdb_votes": 7916,
    "imdb_id": "tt22084616",
    "tmdb_url": "https://www.themoviedb.org/movie/969681",
    "tmdb_reviews": [
@@ -252,30 +251,30 @@
    "metascore": 66.0,
    "box_office_usd": 954994964.0,
    "trade": [],
-   "input_hash": "fe11e63f8715",
+   "input_hash": "473c9d761402",
    "ai": {
     "key": null,
-    "audience_sentiment": "Mixed",
-    "audience_score": 0,
-    "critics_vs_audience": "Unclear",
+    "audience_sentiment": "Positive",
+    "audience_score": 30,
+    "critics_vs_audience": "Aligned",
     "gap_note": null,
     "praises": [
-     "emotional maturity",
-     "personal Peter Parker story",
-     "strong fan service"
+     "emotionally mature story",
+     "personal Peter Parker arc",
+     "entertaining despite length"
     ],
     "complaints": [
-     "overlong runtime",
-     "repetitive plot",
-     "marketing feel"
+     "title misnomer, nothing new",
+     "drags and boring at times",
+     "feels like marketing prospect"
     ],
     "buzz": "Medium",
     "box_office_verdict": "hit",
-    "summary": "A polarizing Spider‑Man entry that earned massive box‑office despite mixed fan feedback.",
+    "summary": "Fans praise its depth and character focus, though some find it uneven.",
     "unverified_dropped": [
      "key"
     ],
-    "analysed_at": "2026-12-24T12:48:46+00:00"
+    "analysed_at": "2026-12-27T12:07:28+00:00"
    }
   },
   {
@@ -298,9 +297,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
    "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to",
-   "popularity": 228.1,
-   "tmdb_vote": 8.029,
-   "tmdb_votes": 11282,
+   "popularity": 230.4,
+   "tmdb_vote": 8.03,
+   "tmdb_votes": 11287,
    "imdb_id": "tt0096697",
    "tmdb_url": "https://www.themoviedb.org/tv/456",
    "tmdb_reviews": [
@@ -335,65 +334,31 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "892803bd28de",
+   "input_hash": "72167417028d",
    "ai": {
     "key": null,
-    "audience_sentiment": "Mixed",
-    "audience_score": 10,
-    "critics_vs_audience": "Unclear",
+    "audience_sentiment": "Positive",
+    "audience_score": 40,
+    "critics_vs_audience": "Aligned",
     "gap_note": null,
     "praises": [
-     "nostalgic humor",
-     "character moments",
-     "fan‑favorite Lisa"
+     "classic humor still lands",
+     "heart and wacky balance",
+     "relatable family dynamics"
     ],
     "complaints": [
-     "stale jokes",
-     "feel past prime",
-     "episodic unevenness"
+     "humor feels stale",
+     "not the best season",
+     "episodes seem past their prime"
     ],
     "buzz": "Medium",
     "box_office_verdict": "not stated",
-    "summary": "Long‑running series shows both beloved charm and signs of fatigue.",
+    "summary": "Long‑running show remains beloved, but opinions note a decline in freshness.",
     "unverified_dropped": [
      "key"
     ],
-    "analysed_at": "2026-12-24T12:48:46+00:00"
+    "analysed_at": "2026-12-27T12:07:28+00:00"
    }
-  },
-  {
-   "key": "tv-2224",
-   "kind": "tv",
-   "tmdb_id": 2224,
-   "title": "The Daily Show",
-   "studio": "Paramount Pictures",
-   "parent": "WBD / Skydance",
-   "group": "Tracked companies",
-   "companies": [
-    "Comedy Central",
-    "Comedy Central",
-    "MTV Entertainment Studios",
-    "Ark Angel",
-    "Busboy Productions"
-   ],
-   "release_date": "2026-12-10",
-   "first_air_date": "1996-07-22",
-   "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/ixcfyK7it6FjRM36Te4OdblAq4X.jpg",
-   "overview": "The World's Fakest News Team tackle the biggest stories in news, politics and pop culture.",
-   "popularity": 213.9,
-   "tmdb_vote": 6.439,
-   "tmdb_votes": 694,
-   "imdb_id": "tt0115147",
-   "tmdb_url": "https://www.themoviedb.org/tv/2224",
-   "tmdb_reviews": [],
-   "imdb_rating": 8.3,
-   "imdb_votes": 49905.0,
-   "rt": null,
-   "metascore": null,
-   "box_office_usd": null,
-   "trade": [],
-   "input_hash": "4319a32dc343"
   },
   {
    "key": "tv-1416",
@@ -415,9 +380,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/gO8Fo47KV1opiutRDdBS5jclTQB.jpg",
    "overview": "Follows the personal and professional lives of a group of doctors at Seattle's Grey Sloan Memorial Hospital.",
-   "popularity": 209.5,
+   "popularity": 219.3,
    "tmdb_vote": 8.196,
-   "tmdb_votes": 11182,
+   "tmdb_votes": 11185,
    "imdb_id": "tt0413573",
    "tmdb_url": "https://www.themoviedb.org/tv/1416",
    "tmdb_reviews": [
@@ -446,7 +411,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "25c13ddd9736",
+   "input_hash": "a23cf4a0e0df",
    "ai": {
     "key": null,
     "audience_sentiment": "Negative",
@@ -487,8 +452,8 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/y4fGncqELtnvRQuwSpuH8LncZqU.jpg",
    "overview": "From murder and espionage to terrorism and stolen submarines, a team of special agents investigates any crime that has any connection to Navy and Marine Corps personnel, regardless of rank or position.",
-   "popularity": 200.6,
-   "tmdb_vote": 7.595,
+   "popularity": 213.5,
+   "tmdb_vote": 7.6,
    "tmdb_votes": 2649,
    "imdb_id": "tt0364845",
    "tmdb_url": "https://www.themoviedb.org/tv/4614",
@@ -506,7 +471,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "5aa720d1dc16",
+   "input_hash": "9199c86848a9",
    "ai": {
     "key": null,
     "audience_sentiment": "Negative",
@@ -548,9 +513,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/70kTz0OmjjZe7zHvIDrq2iKW7PJ.jpg",
    "overview": "Starting over isn't easy, especially for small-town guy John Nolan who, after a life-altering incident, is pursuing his dream of being an LAPD officer. As the force's oldest rookie, he's met with skepticism from some higher-ups who see him as just a walking midlife crisis.",
-   "popularity": 196.5,
+   "popularity": 213.3,
    "tmdb_vote": 8.53,
-   "tmdb_votes": 3697,
+   "tmdb_votes": 3700,
    "imdb_id": "tt7587890",
    "tmdb_url": "https://www.themoviedb.org/tv/79744",
    "tmdb_reviews": [
@@ -585,101 +550,64 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "0e83217596b6",
+   "input_hash": "c898e421f615",
    "ai": {
     "key": null,
     "audience_sentiment": "Positive",
     "audience_score": 80,
-    "critics_vs_audience": "Aligned",
+    "critics_vs_audience": "Unclear",
     "gap_note": null,
     "praises": [
      "hilarious and kick‑ass",
      "well‑developed characters",
-     "balanced handling of social issues"
-    ],
-    "complaints": [],
-    "buzz": "High",
-    "box_office_verdict": "not stated",
-    "summary": "Enthusiastic viewers praise its humor, character depth and timely drama.",
-    "unverified_dropped": [
-     "key"
-    ],
-    "analysed_at": "2026-12-24T12:49:12+00:00"
-   }
-  },
-  {
-   "key": "movie-940009",
-   "kind": "movie",
-   "tmdb_id": 940009,
-   "title": "Ray Gunn",
-   "studio": "Skydance",
-   "parent": "WBD / Skydance",
-   "group": "Tracked companies",
-   "companies": [
-    "Skydance Animation",
-    "Skydance Animation East",
-    "Skydance Animation",
-    "A113 Productions"
-   ],
-   "release_date": "2026-12-02",
-   "first_air_date": null,
-   "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-   "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
-   "popularity": 179.6,
-   "tmdb_vote": 7.895,
-   "tmdb_votes": 390,
-   "imdb_id": "tt18270542",
-   "tmdb_url": "https://www.themoviedb.org/movie/940009",
-   "tmdb_reviews": [
-    {
-     "author": "Manuel São Bento",
-     "rating": 8.0,
-     "text": "Check out my full review @ https://www.manuelsbento.com/ray-gunn-2026-brad-bird-builds-a-dazzling-retro-futuristic-world-for-kids-and-adults-alike/ Rating: B+ RAY GUNN shows that Brad Bird's long-held dream was worth waiting for. Metropia is a dazzling retro-futuristic playground, and the filmmaker fills it with the kind of inventive, joyful action few filmmakers can still pull off, carried by Michael Giacchino's swinging score. Tom Waits steals every scene he's in, while Sam Rockwell and Scarle",
-     "url": "https://www.themoviedb.org/review/6b1c1457dabba9977af8d527"
-    },
-    {
-     "author": "agent42",
-     "rating": null,
-     "text": "Loved it - a breath of fresh air, from that future past. Worth waiting for, The director's dream was absolutely a treat to watch",
-     "url": "https://www.themoviedb.org/review/6b26d652cce197f4364b316e"
-    },
-    {
-     "author": "Nick",
-     "rating": 8.0,
-     "text": "I’m gonna need Brad Bird to explain why he thought I could follow a murder mystery while I was busy looking at literally everything in the background. I absolutely loved the whole retro-futuristic look of Metropia, and Sam Rockwell and Tom Waits are such a fun pairing. I do think the mystery gets a little too complicated for its own good, and I felt those two hours toward the end, but I’d happily watch these two work another case.",
-     "url": "https://www.themoviedb.org/review/6b28dcf32f044bed8a74438d"
-    }
-   ],
-   "imdb_rating": 7.5,
-   "imdb_votes": 3300.0,
-   "rt": 90.0,
-   "metascore": 72.0,
-   "box_office_usd": null,
-   "trade": [],
-   "input_hash": "b843c6b3e5aa",
-   "ai": {
-    "key": null,
-    "audience_sentiment": "Positive",
-    "audience_score": 80,
-    "critics_vs_audience": "Aligned",
-    "gap_note": null,
-    "praises": [
-     "dazzling retro‑futuristic world",
-     "breath of fresh air",
-     "fun pairing of leads"
+     "balanced drama around police reform"
     ],
     "complaints": [
-     "mystery gets overly complicated"
+     "naive and flawed",
+     "overly idealistic procedural"
     ],
     "buzz": "Medium",
     "box_office_verdict": "not stated",
-    "summary": "Generally praised for its visual style and fun tone, with minor plot‑complexity concerns",
+    "summary": "A fun, character‑driven procedural that many viewers find entertaining despite some idealistic flaws.",
     "unverified_dropped": [
      "key"
     ],
-    "analysed_at": "2026-12-25T12:38:04+00:00"
+    "analysed_at": "2026-12-27T12:07:54+00:00"
    }
+  },
+  {
+   "key": "tv-2224",
+   "kind": "tv",
+   "tmdb_id": 2224,
+   "title": "The Daily Show",
+   "studio": "Paramount Pictures",
+   "parent": "WBD / Skydance",
+   "group": "Tracked companies",
+   "companies": [
+    "Comedy Central",
+    "Comedy Central",
+    "MTV Entertainment Studios",
+    "Ark Angel",
+    "Busboy Productions"
+   ],
+   "release_date": "2026-12-10",
+   "first_air_date": "1996-07-22",
+   "upcoming": false,
+   "poster": "https://image.tmdb.org/t/p/w342/ixcfyK7it6FjRM36Te4OdblAq4X.jpg",
+   "overview": "The World's Fakest News Team tackle the biggest stories in news, politics and pop culture.",
+   "popularity": 198.2,
+   "tmdb_vote": 6.439,
+   "tmdb_votes": 694,
+   "imdb_id": "tt0115147",
+   "tmdb_url": "https://www.themoviedb.org/tv/2224",
+   "tmdb_reviews": [],
+   "imdb_rating": 8.3,
+   "imdb_votes": 49905.0,
+   "rt": null,
+   "metascore": null,
+   "box_office_usd": null,
+   "trade": [],
+   "input_hash": "4319a32dc343"
   },
   {
    "key": "tv-107113",
@@ -701,9 +629,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
    "overview": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
-   "popularity": 179.6,
-   "tmdb_vote": 8.388,
-   "tmdb_votes": 2406,
+   "popularity": 186.9,
+   "tmdb_vote": 8.387,
+   "tmdb_votes": 2408,
    "imdb_id": "tt11691774",
    "tmdb_url": "https://www.themoviedb.org/tv/107113",
    "tmdb_reviews": [
@@ -732,7 +660,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "40570a98337f",
+   "input_hash": "d89105e28d19",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
@@ -778,9 +706,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
    "overview": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
-   "popularity": 167.1,
+   "popularity": 173.9,
    "tmdb_vote": 8.316,
-   "tmdb_votes": 3036,
+   "tmdb_votes": 3040,
    "imdb_id": "tt16358384",
    "tmdb_url": "https://www.themoviedb.org/tv/153312",
    "tmdb_reviews": [
@@ -809,7 +737,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "bb21cd34b2bd",
+   "input_hash": "893eabd33886",
    "ai": {
     "key": null,
     "audience_sentiment": "Positive",
@@ -835,38 +763,154 @@
    }
   },
   {
-   "key": "tv-4656",
-   "kind": "tv",
-   "tmdb_id": 4656,
-   "title": "Raw",
-   "studio": "USA Network",
-   "parent": "Versant",
+   "key": "movie-940009",
+   "kind": "movie",
+   "tmdb_id": 940009,
+   "title": "Ray Gunn",
+   "studio": "Skydance",
+   "parent": "WBD / Skydance",
    "group": "Tracked companies",
    "companies": [
-    "USA Network",
-    "Spike",
-    "Netflix",
-    "The New TNN",
-    "WWE Home Video"
+    "Skydance Animation",
+    "Skydance Animation East",
+    "Skydance Animation",
+    "A113 Productions"
    ],
-   "release_date": "2026-12-21",
-   "first_air_date": "1993-01-11",
+   "release_date": "2026-12-02",
+   "first_air_date": null,
    "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/fstEe6RsyNyPUnMwNcL20iNl0nE.jpg",
-   "overview": "A regularly scheduled, live, year-round program featuring some of the biggest WWE Superstars.",
-   "popularity": 156.3,
-   "tmdb_vote": 6.7,
-   "tmdb_votes": 394,
-   "imdb_id": "tt0185103",
-   "tmdb_url": "https://www.themoviedb.org/tv/4656",
-   "tmdb_reviews": [],
-   "imdb_rating": 7.7,
-   "imdb_votes": 11088.0,
+   "poster": "https://image.tmdb.org/t/p/w342/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+   "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+   "popularity": 168.2,
+   "tmdb_vote": 7.881,
+   "tmdb_votes": 432,
+   "imdb_id": "tt18270542",
+   "tmdb_url": "https://www.themoviedb.org/movie/940009",
+   "tmdb_reviews": [
+    {
+     "author": "Manuel São Bento",
+     "rating": 8.0,
+     "text": "Check out my full review @ https://www.manuelsbento.com/ray-gunn-2026-brad-bird-builds-a-dazzling-retro-futuristic-world-for-kids-and-adults-alike/ Rating: B+ RAY GUNN shows that Brad Bird's long-held dream was worth waiting for. Metropia is a dazzling retro-futuristic playground, and the filmmaker fills it with the kind of inventive, joyful action few filmmakers can still pull off, carried by Michael Giacchino's swinging score. Tom Waits steals every scene he's in, while Sam Rockwell and Scarle",
+     "url": "https://www.themoviedb.org/review/6b1c1457dabba9977af8d527"
+    },
+    {
+     "author": "agent42",
+     "rating": null,
+     "text": "Loved it - a breath of fresh air, from that future past. Worth waiting for, The director's dream was absolutely a treat to watch",
+     "url": "https://www.themoviedb.org/review/6b26d652cce197f4364b316e"
+    },
+    {
+     "author": "Nick",
+     "rating": 8.0,
+     "text": "I’m gonna need Brad Bird to explain why he thought I could follow a murder mystery while I was busy looking at literally everything in the background. I absolutely loved the whole retro-futuristic look of Metropia, and Sam Rockwell and Tom Waits are such a fun pairing. I do think the mystery gets a little too complicated for its own good, and I felt those two hours toward the end, but I’d happily watch these two work another case.",
+     "url": "https://www.themoviedb.org/review/6b28dcf32f044bed8a74438d"
+    }
+   ],
+   "imdb_rating": 7.5,
+   "imdb_votes": 3300.0,
+   "rt": 90.0,
+   "metascore": 72.0,
+   "box_office_usd": null,
+   "trade": [],
+   "input_hash": "dbac5283903b",
+   "ai": {
+    "key": null,
+    "audience_sentiment": "Positive",
+    "audience_score": 80,
+    "critics_vs_audience": "Aligned",
+    "gap_note": null,
+    "praises": [
+     "dazzling retro‑futuristic world",
+     "breath of fresh air",
+     "fun pairing of leads"
+    ],
+    "complaints": [
+     "mystery gets overly complicated"
+    ],
+    "buzz": "Medium",
+    "box_office_verdict": "not stated",
+    "summary": "Generally praised for its visual style and fun tone, with minor plot‑complexity concerns",
+    "unverified_dropped": [
+     "key"
+    ],
+    "analysed_at": "2026-12-25T12:38:04+00:00"
+   }
+  },
+  {
+   "key": "tv-259909",
+   "kind": "tv",
+   "tmdb_id": 259909,
+   "title": "Dexter: Resurrection",
+   "studio": "Paramount Pictures",
+   "parent": "WBD / Skydance",
+   "group": "Tracked companies",
+   "companies": [
+    "Paramount+ with Showtime",
+    "Clyde Phillips Productions",
+    "Sal Centric",
+    "Counterpart Studios",
+    "Showtime Studios"
+   ],
+   "release_date": "2026-12-20",
+   "first_air_date": "2025-07-13",
+   "upcoming": false,
+   "poster": "https://image.tmdb.org/t/p/w342/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
+   "overview": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
+   "popularity": 144.9,
+   "tmdb_vote": 8.567,
+   "tmdb_votes": 856,
+   "imdb_id": "tt33043892",
+   "tmdb_url": "https://www.themoviedb.org/tv/259909",
+   "tmdb_reviews": [
+    {
+     "author": "MovieGuys",
+     "rating": 4.0,
+     "text": "\"Dexter Resurrection\" is yet another attempt to reanimate the corpse, of a once great series, with predictable consequences. Firstly, this series doesn't even appear to be about Dexter. From the get go its focus is his wholly unlikable son, who has taken a job as a bell hop in New York. An employment decision that makes little sense, given his flat, anti social, lone wolf personality, well established in the first spin off. What makes even less sense, is Dexter simply being let off the hook by a",
+     "url": "https://www.themoviedb.org/review/6871e99e71b75ad374a97928"
+    },
+    {
+     "author": "bear.1138",
+     "rating": 8.0,
+     "text": "I’ve enjoyed all of the Dexter reboots, but this one easily takes the crown as my favorite. It recaptures that same tense, darkly compelling feeling I got from the original series. While the previous revivals each had their own strengths (with adding backstories and explanations for the original's ending), Resurrection hits the spot between nostalgia and fresh storytelling. The pacing, the atmosphere, and the sharp writing pull you right back into Dexter’s world without missing a beat. If you’ve",
+     "url": "https://www.themoviedb.org/review/6b0e52031b7c48550de89fcd"
+    },
+    {
+     "author": "Zephillix",
+     "rating": 10.0,
+     "text": "Honestly, i'd say this is better than the original series. Would definitely recommend (but make sure to watch New Blood, the original show and even Original Sin if you're up for it first before doing this one).",
+     "url": "https://www.themoviedb.org/review/6b11c9f9ece3a1a31e572dfe"
+    }
+   ],
+   "imdb_rating": 9.0,
+   "imdb_votes": 171222.0,
    "rt": null,
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "16f629b6f35a"
+   "input_hash": "fb8694a2aaad",
+   "ai": {
+    "key": null,
+    "audience_sentiment": "Mixed",
+    "audience_score": 30,
+    "critics_vs_audience": "Unclear",
+    "gap_note": null,
+    "praises": [
+     "tense and darkly compelling",
+     "nostalgic yet fresh storytelling",
+     "recaptures original feel"
+    ],
+    "complaints": [
+     "focus on unlikable son",
+     "predictable reanimation premise"
+    ],
+    "buzz": "Medium",
+    "box_office_verdict": "not stated",
+    "summary": "A divisive revival that pleases some fans with its mood while others criticize its new direction.",
+    "unverified_dropped": [
+     "key"
+    ],
+    "analysed_at": "2026-12-27T12:07:54+00:00"
+   }
   },
   {
    "key": "movie-1170608",
@@ -885,9 +929,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
    "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of hi",
-   "popularity": 329.9,
-   "tmdb_vote": 7.4,
-   "tmdb_votes": 762,
+   "popularity": 324.5,
+   "tmdb_vote": 7.423,
+   "tmdb_votes": 827,
    "imdb_id": "tt31378509",
    "tmdb_url": "https://www.themoviedb.org/movie/1170608",
    "tmdb_reviews": [
@@ -922,7 +966,7 @@
    "metascore": 67.0,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "ed89fb92f63a",
+   "input_hash": "e4ce5d2f95d4",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
@@ -948,36 +992,29 @@
    }
   },
   {
-   "key": "tv-22980",
-   "kind": "tv",
-   "tmdb_id": 22980,
-   "title": "Watch What Happens Live with Andy Cohen",
-   "studio": "Sony Pictures",
-   "parent": "Sony",
+   "key": "movie-1620334",
+   "kind": "movie",
+   "tmdb_id": 1620334,
+   "title": "Revenge",
+   "studio": "ZPR Media Film & TV",
+   "parent": "ZPR Media Film & TV",
    "group": "Rest of industry",
    "companies": [
-    "Bravo",
-    "Embassy Row",
-    "Sony Pictures Television"
+    "ZPR Media Film & TV"
    ],
-   "release_date": "2026-12-21",
-   "first_air_date": "2009-07-16",
+   "release_date": "2026-12-23",
+   "first_air_date": null,
    "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/onSD9UXfJwrMXWhq7UY7hGF2S1h.jpg",
-   "overview": "Bravo network executive Andy Cohen discusses pop culture topics with celebrities and reality show personalities.",
-   "popularity": 293.8,
-   "tmdb_vote": 4.869,
-   "tmdb_votes": 107,
-   "imdb_id": "tt2057880",
-   "tmdb_url": "https://www.themoviedb.org/tv/22980",
+   "poster": "https://image.tmdb.org/t/p/w342/gZr9x7N980CwcOrTYyY90Y8vokf.jpg",
+   "overview": "When a wife joins forces with her husband's ex-lover, their revenge turns into a messy but moving journey toward friendship and self-acceptance.",
+   "popularity": 297.1,
+   "tmdb_vote": 5.0,
+   "tmdb_votes": 7,
+   "imdb_id": "tt39384188",
+   "tmdb_url": "https://www.themoviedb.org/movie/1620334",
    "tmdb_reviews": [],
-   "imdb_rating": 5.6,
-   "imdb_votes": 1020.0,
-   "rt": null,
-   "metascore": null,
-   "box_office_usd": null,
    "trade": [],
-   "input_hash": "fafd2747fb80"
+   "input_hash": "ed3fa4dd4bbf"
   },
   {
    "key": "tv-2734",
@@ -999,9 +1036,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg",
    "overview": "In the criminal justice system, sexually-based offenses are considered especially heinous. In New York City, the dedicated detectives who investigate these vicious felonies are members of an elite squad known as the Special Victims Unit. These are their stories.",
-   "popularity": 288.7,
-   "tmdb_vote": 7.959,
-   "tmdb_votes": 4455,
+   "popularity": 296.9,
+   "tmdb_vote": 7.96,
+   "tmdb_votes": 4457,
    "imdb_id": "tt0203259",
    "tmdb_url": "https://www.themoviedb.org/tv/2734",
    "tmdb_reviews": [
@@ -1024,7 +1061,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "0465205dc6ac",
+   "input_hash": "023568ab9ae4",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
@@ -1049,29 +1086,36 @@
    }
   },
   {
-   "key": "movie-1620334",
-   "kind": "movie",
-   "tmdb_id": 1620334,
-   "title": "Revenge",
-   "studio": "ZPR Media Film & TV",
-   "parent": "ZPR Media Film & TV",
+   "key": "tv-22980",
+   "kind": "tv",
+   "tmdb_id": 22980,
+   "title": "Watch What Happens Live with Andy Cohen",
+   "studio": "Sony Pictures",
+   "parent": "Sony",
    "group": "Rest of industry",
    "companies": [
-    "ZPR Media Film & TV"
+    "Bravo",
+    "Embassy Row",
+    "Sony Pictures Television"
    ],
-   "release_date": "2026-12-23",
-   "first_air_date": null,
+   "release_date": "2026-12-21",
+   "first_air_date": "2009-07-16",
    "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/gZr9x7N980CwcOrTYyY90Y8vokf.jpg",
-   "overview": "When a wife joins forces with her husband's ex-lover, their revenge turns into a messy but moving journey toward friendship and self-acceptance.",
-   "popularity": 248.7,
-   "tmdb_vote": 4.7,
-   "tmdb_votes": 6,
-   "imdb_id": "tt39384188",
-   "tmdb_url": "https://www.themoviedb.org/movie/1620334",
+   "poster": "https://image.tmdb.org/t/p/w342/onSD9UXfJwrMXWhq7UY7hGF2S1h.jpg",
+   "overview": "Bravo network executive Andy Cohen discusses pop culture topics with celebrities and reality show personalities.",
+   "popularity": 257.4,
+   "tmdb_vote": 4.869,
+   "tmdb_votes": 107,
+   "imdb_id": "tt2057880",
+   "tmdb_url": "https://www.themoviedb.org/tv/22980",
    "tmdb_reviews": [],
+   "imdb_rating": 5.6,
+   "imdb_votes": 1020.0,
+   "rt": null,
+   "metascore": null,
+   "box_office_usd": null,
    "trade": [],
-   "input_hash": "d17804037806"
+   "input_hash": "fafd2747fb80"
   },
   {
    "key": "tv-549",
@@ -1093,9 +1137,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/hmd2tEtjolLWpNLCTvXS2PO5VCi.jpg",
    "overview": "In cases ripped from the headlines, police investigate serious and often deadly crimes, weighing the evidence and questioning the suspects until someone is taken into custody. The district attorney's office then builds a case to convict the perpetrator by proving the person guilty beyond a reasonabl",
-   "popularity": 237.5,
-   "tmdb_vote": 7.277,
-   "tmdb_votes": 754,
+   "popularity": 257.2,
+   "tmdb_vote": 7.278,
+   "tmdb_votes": 755,
    "imdb_id": "tt0098844",
    "tmdb_url": "https://www.themoviedb.org/tv/549",
    "tmdb_reviews": [],
@@ -1105,7 +1149,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "d90ef2ea0766",
+   "input_hash": "a138be19127b",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
@@ -1142,7 +1186,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/1N4o5PmmqhlVDrcdJ2RlCFWbLGX.jpg",
    "overview": "After Jay Leno's second retirement from the program, Jimmy Fallon stepped in as his permanent replacement. After 42 years in Los Angeles the program was brought back to New York.",
-   "popularity": 237.0,
+   "popularity": 223.9,
    "tmdb_vote": 5.8,
    "tmdb_votes": 416,
    "imdb_id": "tt3444938",
@@ -1201,9 +1245,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
    "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows ",
-   "popularity": 196.9,
-   "tmdb_vote": 7.4,
-   "tmdb_votes": 266,
+   "popularity": 221.3,
+   "tmdb_vote": 7.384,
+   "tmdb_votes": 335,
    "imdb_id": "tt36408401",
    "tmdb_url": "https://www.themoviedb.org/movie/1457866",
    "tmdb_reviews": [
@@ -1225,8 +1269,16 @@
    "rt": 77.0,
    "metascore": 68.0,
    "box_office_usd": 7040977.0,
-   "trade": [],
-   "input_hash": "35a2694d28b8",
+   "trade": [
+    {
+     "title": "Elizabeth Debicki on Slapping Brad Pitt in ‘The Further Mis-Adventures of Cliff Booth,’ the NSFW Moment She Improvised and Bonding With David Fincher Over ’70s Cinema Heroines",
+     "link": "https://variety.com/2026/film/features/elizabeth-debicki-brad-pitt-slap-cliff-booth-romance-ending-1236984605/",
+     "source": "Variety",
+     "published": "2026-12-26",
+     "snippet": "Two-thirds of the way through David Fincher’s “The Further Mis-Adventures of Cliff Booth,” Variety makes a cameo. Elizabeth Debicki’s ultrachic movie critic-turned-talent agent Karen Crosby attends a movie premiere at the historic Fox Westwood Village Theatre, and she’s captured in the background of a dozen images snapped for our magazine’s party pages. Shutter flash: there’s […]"
+    }
+   ],
+   "input_hash": "d52a7aabc83a",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
@@ -1251,6 +1303,81 @@
    }
   },
   {
+   "key": "movie-1145110",
+   "kind": "movie",
+   "tmdb_id": 1145110,
+   "title": "King",
+   "studio": "Red Chillies Entertainment",
+   "parent": "Red Chillies Entertainment",
+   "group": "Rest of industry",
+   "companies": [
+    "Red Chillies Entertainment",
+    "Marflix Pictures"
+   ],
+   "release_date": "2026-12-23",
+   "first_air_date": null,
+   "upcoming": false,
+   "poster": "https://image.tmdb.org/t/p/w342/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
+   "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
+   "popularity": 180.8,
+   "tmdb_vote": 5.8,
+   "tmdb_votes": 18,
+   "imdb_id": "tt28228084",
+   "tmdb_url": "https://www.themoviedb.org/movie/1145110",
+   "tmdb_reviews": [
+    {
+     "author": "Harish Napa Janakiraman",
+     "rating": 5.0,
+     "text": "This sprawling action thriller arrives with massive anticipation, reuniting Shah Rukh Khan and director Siddharth Anand in a revenge drama about a jailed assassin and his young protégé. Unfortunately, the end result feels like a complete disappointment. The screenplay by Sujoy Ghosh, Siddharth Anand, and Suresh Nair is severely flawed, turning a straightforward story of betrayal and vengeance into a tedious, tiring slog across a bloated 197 minute runtime. Instead of building genuine emotional s",
+     "url": "https://www.themoviedb.org/review/6b2cbbb4a848dced382ae2cc"
+    },
+    {
+     "author": "muzamilbaloch",
+     "rating": 10.0,
+     "text": "All time blockbuster. Very nice and family movie,must watch again again you'll enjoy a lot. King and her daughter played outstanding roles to blockbuster this movie and full of action and emotions movie. Love to watch ❤️",
+     "url": "https://www.themoviedb.org/review/6b2e4bed9b9404a9de11dcef"
+    }
+   ],
+   "imdb_rating": null,
+   "imdb_votes": null,
+   "rt": null,
+   "metascore": null,
+   "box_office_usd": null,
+   "trade": [
+    {
+     "title": "‘King’ Review: Siddharth Anand Once Again Delivers on Nonstop Action-Slop",
+     "link": "https://www.indiewire.com/criticism/movies/siddharth-anand-king-review-nonstop-action-slop-1235239454/",
+     "source": "IndieWire",
+     "published": "2026-12-25",
+     "snippet": "Hindi cinema icon Shah Rukh Khan continues his downward slide into monotonous action with a nearly four-hour slog."
+    }
+   ],
+   "input_hash": "9062752fc515",
+   "ai": {
+    "key": null,
+    "audience_sentiment": "Mixed",
+    "audience_score": 0,
+    "critics_vs_audience": "Unclear",
+    "gap_note": null,
+    "praises": [
+     "high anticipation",
+     "action sequences praised by some"
+    ],
+    "complaints": [
+     "flawed screenplay",
+     "overlong runtime",
+     "legal issues affecting release"
+    ],
+    "buzz": "Medium",
+    "box_office_verdict": "not stated",
+    "summary": "Audience split between excitement for the star duo and disappointment in execution.",
+    "unverified_dropped": [
+     "key"
+    ],
+    "analysed_at": "2026-12-26T11:57:14+00:00"
+   }
+  },
+  {
    "key": "tv-61818",
    "kind": "tv",
    "tmdb_id": 61818,
@@ -1269,7 +1396,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/u0ttHM5ZQCvnfL0lkueEgS4h2nI.jpg",
    "overview": "Seth Meyers, who is \"Saturday Night Live's\" longest serving anchor on the show's wildly popular \"Weekend Update,\" takes over as host of NBC's \"Late Night\" — home to A-list celebrity guests, memorable comedy and the best in musical talent. As the Emmy Award-winning head writer for \"SNL,\" Meyers has e",
-   "popularity": 189.3,
+   "popularity": 176.0,
    "tmdb_vote": 5.1,
    "tmdb_votes": 146,
    "imdb_id": "tt3513388",
@@ -1311,88 +1438,6 @@
    }
   },
   {
-   "key": "movie-1145110",
-   "kind": "movie",
-   "tmdb_id": 1145110,
-   "title": "King",
-   "studio": "Red Chillies Entertainment",
-   "parent": "Red Chillies Entertainment",
-   "group": "Rest of industry",
-   "companies": [
-    "Red Chillies Entertainment",
-    "Marflix Pictures"
-   ],
-   "release_date": "2026-12-23",
-   "first_air_date": null,
-   "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/jEE1mxDSEhTOK3E7U5jKldXAzY5.jpg",
-   "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
-   "popularity": 169.4,
-   "tmdb_vote": 7.0,
-   "tmdb_votes": 13,
-   "imdb_id": "tt28228084",
-   "tmdb_url": "https://www.themoviedb.org/movie/1145110",
-   "tmdb_reviews": [
-    {
-     "author": "Harish Napa Janakiraman",
-     "rating": 5.0,
-     "text": "This sprawling action thriller arrives with massive anticipation, reuniting Shah Rukh Khan and director Siddharth Anand in a revenge drama about a jailed assassin and his young protégé. Unfortunately, the end result feels like a complete disappointment. The screenplay by Sujoy Ghosh, Siddharth Anand, and Suresh Nair is severely flawed, turning a straightforward story of betrayal and vengeance into a tedious, tiring slog across a bloated 197 minute runtime. Instead of building genuine emotional s",
-     "url": "https://www.themoviedb.org/review/6b2cbbb4a848dced382ae2cc"
-    },
-    {
-     "author": "muzamilbaloch",
-     "rating": 10.0,
-     "text": "All time blockbuster. Very nice and family movie,must watch again again you'll enjoy a lot. King and her daughter played outstanding roles to blockbuster this movie and full of action and emotions movie. Love to watch ❤️",
-     "url": "https://www.themoviedb.org/review/6b2e4bed9b9404a9de11dcef"
-    }
-   ],
-   "imdb_rating": null,
-   "imdb_votes": null,
-   "rt": null,
-   "metascore": null,
-   "box_office_usd": null,
-   "trade": [
-    {
-     "title": "Shah Rukh Khan’s ‘King’ to Lose Sequence Following Legal Notice, Runtime Also Reduced",
-     "link": "https://variety.com/2026/film/news/shah-rukh-khan-king-lose-sequence-shorter-runtime-1236984527/",
-     "source": "Variety",
-     "published": "2026-12-26",
-     "snippet": "Bollywood star Shah Rukh Khan’s action thriller “King” is losing a sequence two days after opening in theaters, with Indian media reports identifying it as a fight set around the Hindu festival of Durga Puja that had drawn religious objections. Director Siddharth Anand announced the change on X on Saturday. He did not name the […]"
-    },
-    {
-     "title": "‘King’ Review: Siddharth Anand Once Again Delivers on Nonstop Action-Slop",
-     "link": "https://www.indiewire.com/criticism/movies/siddharth-anand-king-review-nonstop-action-slop-1235239454/",
-     "source": "IndieWire",
-     "published": "2026-12-25",
-     "snippet": "Hindi cinema icon Shah Rukh Khan continues his downward slide into monotonous action with a nearly four-hour slog."
-    }
-   ],
-   "input_hash": "a287bca2ac92",
-   "ai": {
-    "key": null,
-    "audience_sentiment": "Mixed",
-    "audience_score": 0,
-    "critics_vs_audience": "Unclear",
-    "gap_note": null,
-    "praises": [
-     "high anticipation",
-     "action sequences praised by some"
-    ],
-    "complaints": [
-     "flawed screenplay",
-     "overlong runtime",
-     "legal issues affecting release"
-    ],
-    "buzz": "Medium",
-    "box_office_verdict": "not stated",
-    "summary": "Audience split between excitement for the star duo and disappointment in execution.",
-    "unverified_dropped": [
-     "key"
-    ],
-    "analysed_at": "2026-12-26T11:57:14+00:00"
-   }
-  },
-  {
    "key": "tv-764",
    "kind": "tv",
    "tmdb_id": 764,
@@ -1411,7 +1456,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/pz7tsWxe0TTdfJnWPjZAEnrSl5M.jpg",
    "overview": "The peacefulness of the Midsomer community is shattered by violent crimes, suspects are placed under suspicion, and it is up to a veteran DCI and his young sergeant to calmly and diligently eliminate the innocent and ruthlessly pursue the guilty. ",
-   "popularity": 154.5,
+   "popularity": 168.4,
    "tmdb_vote": 7.424,
    "tmdb_votes": 394,
    "imdb_id": "tt0118401",
@@ -1461,32 +1506,36 @@
    }
   },
   {
-   "key": "movie-1623160",
+   "key": "movie-1260649",
    "kind": "movie",
-   "tmdb_id": 1623160,
-   "title": "Proxies",
-   "studio": "Juanita Films",
-   "parent": "Juanita Films",
+   "tmdb_id": 1260649,
+   "title": "Jumanji: Open World",
+   "studio": "Sony Pictures",
+   "parent": "Sony",
    "group": "Rest of industry",
    "companies": [
-    "Juanita Films"
+    "Matt Tolmach Productions",
+    "Seven Bucks Productions",
+    "Columbia Pictures",
+    "The Detective Agency",
+    "TSG Entertainment"
    ],
-   "release_date": "2026-12-11",
+   "release_date": "2026-12-23",
    "first_air_date": null,
    "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
-   "overview": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
-   "popularity": 152.3,
-   "tmdb_vote": 7.801,
-   "tmdb_votes": 382,
-   "imdb_id": "tt38973703",
-   "tmdb_url": "https://www.themoviedb.org/movie/1623160",
+   "poster": "https://image.tmdb.org/t/p/w342/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
+   "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
+   "popularity": 164.1,
+   "tmdb_vote": 7.13,
+   "tmdb_votes": 69,
+   "imdb_id": "tt26735127",
+   "tmdb_url": "https://www.themoviedb.org/movie/1260649",
    "tmdb_reviews": [
     {
-     "author": "Dean",
-     "rating": 10.0,
-     "text": "**An Absolute Masterpiece** Every once in a while, a thriller comes along that doesn't just keep you guessing—it completely hijacks your brain and refuses to let go long after the credits roll. *Proxies* (2026) is that rare, mind-blowing film. If you're a fan of Harlan Coben's signature brand of tightly wound mystery, hidden secrets, and jaw-dropping plot reversals, this hits every single note—and somehow elevates the entire formula to an even higher level. Where lesser thrillers rely on cheap s",
-     "url": "https://www.themoviedb.org/review/6b27fdb347c0c7f14f8a9932"
+     "author": "ReviewedbyMe",
+     "rating": 4.0,
+     "text": "This Review Contains Spoilers: I was leaning towards 5/10 until they teased a returning character near the end at was just Nick Jonas' avatar playing a character from earlier in the film and Jonas' acting and accent were horrific. The jokes landed and were really funny, the plot was fine but by the numbers and it really was rushed, in the first 3 minutes the open world things start not really giving you time to adjust to returning to this world. Also I feel like NOT killing Spencer / the Rock wa",
+     "url": "https://www.themoviedb.org/review/6b2c00e0567fcd0d86b46359"
     }
    ],
    "imdb_rating": null,
@@ -1494,26 +1543,46 @@
    "rt": null,
    "metascore": null,
    "box_office_usd": null,
-   "trade": [],
-   "input_hash": "7d002024d539",
+   "trade": [
+    {
+     "title": "‘Jumanji: Open World’ Roars to $25M Christmas Opening Day Record as ‘Doomsday’ Stays on Top",
+     "link": "https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-2-1236784018/",
+     "source": "The Hollywood Reporter",
+     "published": "2026-12-26",
+     "snippet": "'Werwulf,' 'Mr. Irrelevant' and 'Artificial' also opened in theaters over the festive frame."
+    },
+    {
+     "title": "Box Office: ‘Jumanji: Open World’ Earns $5.6 Million in Previews, Robert Eggers’ ‘Werwulf’ Grosses $2.3 Million",
+     "link": "https://www.indiewire.com/news/box-office/box-office-jumanji-open-world-previews-robert-eggers-werwulf-1235239430/",
+     "source": "IndieWire",
+     "published": "2026-12-25",
+     "snippet": "It's shaping up to be a very competitive holiday season, with “Mr. Irrelevant\" also hitting theaters and \"Artificial\" opening in limited release."
+    }
+   ],
+   "input_hash": "fd2823aecc16",
    "ai": {
     "key": null,
-    "audience_sentiment": "Positive",
-    "audience_score": 90,
-    "critics_vs_audience": "Aligned",
-    "gap_note": null,
+    "audience_sentiment": "Mixed",
+    "audience_score": 20,
+    "critics_vs_audience": "Audience higher",
+    "gap_note": "critics negative, box‑office strong",
     "praises": [
-     "mind‑blowing thriller",
-     "tight mystery with plot twists"
+     "funny jokes",
+     "solid plot",
+     "record $25M holiday opening"
     ],
-    "complaints": [],
-    "buzz": "Medium",
-    "box_office_verdict": "not stated",
-    "summary": "Viewers hail it as a masterful, gripping mystery.",
+    "complaints": [
+     "rushed pacing",
+     "poor accent acting",
+     "spoiler‑heavy early scenes"
+    ],
+    "buzz": "High",
+    "box_office_verdict": "hit",
+    "summary": "Critically lukewarm but a commercial hit, praised for humor and strong holiday box‑office performance.",
     "unverified_dropped": [
      "key"
     ],
-    "analysed_at": "2026-12-24T12:49:12+00:00"
+    "analysed_at": "2026-12-27T12:07:54+00:00"
    }
   },
   {
@@ -1533,9 +1602,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
    "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
-   "popularity": 148.7,
-   "tmdb_vote": 8.044,
-   "tmdb_votes": 6334,
+   "popularity": 157.0,
+   "tmdb_vote": 8.046,
+   "tmdb_votes": 6363,
    "imdb_id": "tt33764258",
    "tmdb_url": "https://www.themoviedb.org/movie/1368337",
    "tmdb_reviews": [
@@ -1570,7 +1639,7 @@
    "metascore": 88.0,
    "box_office_usd": 625595435.0,
    "trade": [],
-   "input_hash": "65a18b82565d",
+   "input_hash": "4308325373da",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
