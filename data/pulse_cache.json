@@ -50,7 +50,7 @@
    "rt": 90.0,
    "metascore": 66.0,
    "box_office_usd": 954994964.0,
-   "_at": "2026-12-25"
+   "_at": "2026-12-29"
   },
   "tt9288030": {
    "imdb_rating": 8.0,
@@ -525,12 +525,12 @@
    "_at": "2026-11-29"
   },
   "tt32558705": {
-   "imdb_rating": 7.6,
-   "imdb_votes": 22802.0,
+   "imdb_rating": 7.3,
+   "imdb_votes": 78717.0,
    "rt": 67.0,
-   "metascore": 56.0,
-   "box_office_usd": 120000000.0,
-   "_at": "2026-12-07"
+   "metascore": 55.0,
+   "box_office_usd": 312733944.0,
+   "_at": "2026-12-29"
   },
   "tt4406178": {
    "imdb_rating": 8.1,
@@ -650,7 +650,7 @@
    "rt": null,
    "metascore": null,
    "box_office_usd": null,
-   "_at": "2026-12-25"
+   "_at": "2026-12-29"
   },
   "tt38973703": {
    "imdb_rating": null,
@@ -690,7 +690,7 @@
    "rt": 77.0,
    "metascore": 68.0,
    "box_office_usd": 7040977.0,
-   "_at": "2026-12-25"
+   "_at": "2026-12-29"
   },
   "tt13918446": {
    "imdb_rating": null,
@@ -723,6 +723,22 @@
    "metascore": null,
    "box_office_usd": null,
    "_at": "2026-12-28"
+  },
+  "tt8962124": {
+   "imdb_rating": 6.8,
+   "imdb_votes": 145198.0,
+   "rt": null,
+   "metascore": null,
+   "box_office_usd": null,
+   "_at": "2026-12-29"
+  },
+  "tt38773219": {
+   "imdb_rating": 7.2,
+   "imdb_votes": 24178.0,
+   "rt": 55.0,
+   "metascore": 46.0,
+   "box_office_usd": 61545118.0,
+   "_at": "2026-12-29"
   }
  }
 }
