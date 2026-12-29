@@ -289,59 +289,107 @@
   "it_signals": [
    {
     "type": "AI & tech investment",
-    "detail": "Legal department reorganization puts AI adoption on the agenda",
-    "source_id": 3,
+    "detail": "Skydance makes AI a top priority with new executive roles",
+    "source_id": 16,
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9IaU4yb2dnelIwUXZBWWZ4ZFI5REhidG1wREY3VlR0bzhJcGxaYUNIeDZRNlRKZHFDMGRPNllyaGxHNU1nQVhiOVd4WFF4M1l4N05BQ2VYdw?oc=5",
+    "source": "Cosmic Book News",
+    "published": "2026-12-23"
+   },
+   {
+    "type": "AI & tech investment",
+    "detail": "Legal department reorg puts AI adoption on agenda",
+    "source_id": 26,
     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObzlwbWVjblotVGZzVUlwT2t3MWFPQUc2cXM4SXFSd0d1YnFjQzlOcHExSkI0NlhhZDRNVW1TOXlKQ0VzVUw1SlQ4WGNyaWlGYlFxckFYSFBNbmxPYVM1TG9paHZkaF9MUjNBcHEwSHhxNjBsSzNCbmdFSDlPdHRsb0lzNC1KYVEwMUVWb3hfbHNfempIMDhJUTRaVWNoX2p0MTBDSjFWbzNISGtHajFiWHJSN05kNVZ3SEhvVEZTR3Z3RW8?oc=5",
     "source": "The Hollywood Reporter",
     "published": "2026-12-21"
    },
    {
     "type": "AI & tech investment",
-    "detail": "Leadership team unveiled with focus on using AI to work faster",
-    "source_id": 4,
+    "detail": "Makan Delrahim says AI incorporation is a top priority for legal team",
+    "source_id": 30,
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZnc3WmpWUzg0eGhvakI0SVpiZWRXczZyampwNm02U0J0bGtJeEtCOHlJQzZZcDBMVUZ2aE5QYS1tRmRFclJxa3piaE9IR0o5NWMwWm8zUkZEN1h6S1VUbk5ielZ5Sm5OYXI5Vi1xdy1ycmR4NkJ4RnJaLUxYTnZ1a19KTG9hVFQ5cTFWRVcwVnBUenMxS09JZw?oc=5",
+    "source": "Variety",
+    "published": "2026-12-21"
+   },
+   {
+    "type": "AI & tech investment",
+    "detail": "Variety reports AI focus in new legal leadership team",
+    "source_id": 31,
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX2pob0dlMmMxLXZQcW43SW1SbG1kLVdyTW1kZ1J5Y29IemJfMHFheTAzTXNuZElCZHA0VlJBdTM1WHBTcWpuak5WU1liRi0xZW11c0Z4UG9DNjA2YlQ3d2d1dkl4b1N5ODczZ0M1WGgxallmZ2JDZW9mSU9OSk9TTkxQUEdvRTV5N0RPZ0VzWTFUbGRfd0FIRGUtZGpUaFdDZ3dPNkJkamJpLVRCLVE?oc=5",
     "source": "Business Insider",
     "published": "2026-12-21"
    },
    {
-    "type": "Cost-cutting / restructuring",
-    "detail": "Layoffs planned for February 2027",
-    "source_id": 10,
+    "type": "Layoffs",
+    "detail": "Skydance plans February layoffs and pushes merit pay to March",
+    "source_id": 33,
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBUMmVnenNsZWF5UWctNjJuSktEWjFEQjR3cG5fZEFES1pUT2hJX0pFeXo0WS04MHpRWThKZ2szU0U4XzlzMFpDVUNMZ3F0eGc3RzRfNUg1Qno0NXVWOXFfNWgwdTNrbzVvekxBdVZ3RTJZZG9GVXc?oc=5",
+    "source": "BigGo Finance",
+    "published": "2026-12-19"
+   },
+   {
+    "type": "Layoffs",
+    "detail": "Report of layoffs expected in February",
+    "source_id": 35,
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOXZfLVFHR2RqTDdLVU5nSFk2WDhUR3Q3VUFKNFBQdmJnYlBCb19QWHliZ18tdUtYZjA5d29wNzhWM0lyUXEtNHZSZFZmeVB1bjFKNzU3ZmVnOVlaRm1aa00yWVRkS2JaTkpTQUU3Tl9Pc1JJanJVQlNlODdQODJ0SExRZDg5ZC1kbERDV01ZOWc4aFBjc3hzM3MzdWx0ZFMxVlJSa18wVmJDM1ZocWJvLTFn?oc=5",
     "source": "TradingView",
     "published": "2026-12-18"
    },
    {
-    "type": "Cost-cutting / restructuring",
-    "detail": "Salary raises and bonuses delayed to March",
-    "source_id": 11,
+    "type": "Layoffs",
+    "detail": "Company moves merit pay to March and plans February layoffs",
+    "source_id": 41,
     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNanVIUC1MVVdyUmIyQVF1VGIyc2pXN2h5Wm5wZS1pVXFqV1NXYkUzb3VEbDByWlh5WWZtX1d3WE02LUhOWWtHOW9rX1hSdFRETkNJa1VvT3BOMDJWZkd2TWRHMlFWbnRXU0daeV9hcUxQVGFTUnNYMXFmNGFKckMyX3JXOUd0UExJSGlKU25jeXZFNFN4cm9WUFdjWnh5Tks5?oc=5",
     "source": "Traders Union",
     "published": "2026-12-18"
    },
    {
     "type": "Cost-cutting / restructuring",
-    "detail": "Layoffs and delayed raises reported in multiple outlets",
-    "source_id": 5,
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdjBsNm9WYm90SDFRSkh3aGEwTVB5bWF0ZGoxaFZ4ZmRYWTJHOThzaUI4anJ0ZUU0eWdaMElNeW1jOGV3YXJwclRpbXZObkhKZmphVlJMYUd4eUs4NGFQdEZ3QkZsblAyRC1YUy00VGYtanBrSjhyRkJVbVJ1SGtPMlJYamN0aTVtZzRTM1ZBc0dSa09yTlc1TWRndmh2ekM3MG1jbGpsTjlhOUh3WEdIaGpRVUZlcnowMlNFeWpBcHVuTk1GSVQ2YUNB?oc=5",
-    "source": "New York Post",
-    "published": "2026-12-21"
+    "detail": "$6 B cuts include canceling South Park episode",
+    "source_id": 44,
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOa0dTcXFxOEhxbUp4bFYxdDUxMUhMUWVvY2l3TTlkU19YcTBsUnlpVkpXclJ4T29pQzZCVVlteTNWYzV5bVR5VTl5dEt3aVlNbkZGY3VhemFsR3hYdlZqbHRSSy1YdWlhRTYwZ2ZFLUxFZzdwa1hpeTZxLWUxUWJXdVRqZDE4cTBDYUVYaUFlc1AtVnkxQVVBdGJCOFUtT25fRUJoSDBn?oc=5",
+    "source": "The Hollywood Reporter",
+    "published": "2026-12-16"
+   },
+   {
+    "type": "Digital / platform rebuild",
+    "detail": "Discovery channels integrated into streaming service",
+    "source_id": 37,
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNEF4QThnQmgyc2JmaFM3QlhUYmQ3cEhoakdkQW1WOWJqQ01JTFFvV3VsNkVKeWlud2hscjhsaF91U09ud0F2QUpRZkZob2NZQWw5a1dfVWdNd1F5ZDkwRzNXbHBOSTl5ckJ5YmhscnUtV1N1YklDYmItbm5lYVFpR0NOWEw1ek9jWDJONUFTLUFXNGM1NmhDc3l5S2ZrbU0wS0xEbnZUYmF4N3c1RTA5d1FhdmFvWEhHTjNmUTJwWQ?oc=5",
+    "source": "Broadband TV News",
+    "published": "2026-12-18"
+   },
+   {
+    "type": "Vendor / outsourcing",
+    "detail": "Deal with Xbox for Halo feature and Warcraft series",
+    "source_id": 38,
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNjY1TndBb0JHOXBEWS15VThabjNTeDQzOGJrYU5fT2l5OWE5TkNndDBycnlZc05Qd0pxcEVNVXJHck5jejd2U0k3dHlHa1pTZGx0VDRDSFVQS3N0bWhxN1R1YmpvUElnZGZlV3IwQXVYdTkycVhjeEdQdXNMS1hTOEJMa0R3UFhCSlVyUkpqTFEtMGNKZFFCOEhSTF8?oc=5",
+    "source": "Deadline",
+    "published": "2026-12-18"
    },
    {
     "type": "Other",
-    "detail": "Expected $200 M earnings impact from Warner Bros. acquisition",
-    "source_id": 8,
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5kQjJmZ1R5MHpENVROeEJKQS0yZlg0aTBHYk9JWkxhUWlRLXRGNXVxOExqU196Q2xrcFNuQ0thTko0S3RzeFVUMVI5b1Jmd083?oc=5",
-    "source": "Digg",
-    "published": "2026-12-19"
+    "detail": "Cartoon Network's Tooncast shut down after takeover",
+    "source_id": 32,
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSW9RVklWWUFGMzdqWGF5SXpzZUxySXA2NWN2MFlQdVMyWUxLMUNNcnFFMHpBZkRpRVVyN24xSVVIWXF5TzNkUUY5UXlTVUhyVk1Ebjlab0FWN084UTBXdzlhM1lpNEtiLWxfUU1EU1NxWTRDT09QLWJKVWgyNGY1UA?oc=5",
+    "source": "The Direct",
+    "published": "2026-12-20"
+   },
+   {
+    "type": "Other",
+    "detail": "Skydance claims 14.4% TV viewing share in Oct 2026 post‑acquisition",
+    "source_id": 43,
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNHhvWXlBSGdlZDZ5TjhGTjJQZ0oyb1pzV2lVYUNfYVdFZlFNVVJzUTZMUC1lSXNseDlfLVZRYXVSN2dNZmZDaTNxZEJoY25OZXgzUGlNaWZpc1lqelV4SWtRclRfb1E1MkNndEE3S2hHT1ZjUEZOYmdOYTJ6TENKVkNrYmVDSFg2amd2OVVOaFNGWFM5Y1pucDExaEoxU3JKWW5uTHhIWmV4U25nSGlWSGtOMWZWNnkxa20yYk1FTDFTQzMyd1F3elMwUHdSYWlUV1JtUEF4VkgxUHN6N21RX0NlM0hsQQ?oc=5",
+    "source": "Ministry of Sport",
+    "published": "2026-12-17"
    }
   ],
   "it_spend_outlook": "Tightening",
-  "it_spend_reason": "Cost‑cutting measures and earnings hit suggest reduced IT budgeting",
+  "it_spend_reason": "Broad cost‑cut program and layoffs suggest reduced IT budgeting",
   "talking_points": [
-   "How can AI tools accelerate Skydance's legal and compliance processes during integration?",
-   "What opportunities exist for supporting the upcoming layoffs and restructuring with workforce management solutions?",
-   "Can we help mitigate the $200 M earnings impact through cost‑effective cloud or automation initiatives?"
+   "How can we help Skydance accelerate AI integration while managing budget constraints?",
+   "What support do you need for the streaming platform expansion after adding Discovery channels?",
+   "Can we assist in modernizing legacy systems impacted by the Tooncast shutdown and studio consolidations?"
   ],
   "unverified_dropped": [],
   "sources": [
@@ -367,8 +415,15 @@
    "published": "2026-11-09"
   },
   "release_key": "0002041610-26-000062",
-  "signals_at": "2026-12-22T18:11:36+00:00",
+  "signals_at": "2026-12-29T19:02:54+00:00",
   "signal_sources": [
+   {
+    "title": "Skydance Makes AI A ‘Top Priority’ With New Executive Roles (Report)",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9IaU4yb2dnelIwUXZBWWZ4ZFI5REhidG1wREY3VlR0bzhJcGxaYUNIeDZRNlRKZHFDMGRPNllyaGxHNU1nQVhiOVd4WFF4M1l4N05BQ2VYdw?oc=5",
+    "source": "Cosmic Book News",
+    "published": "2026-12-23T12:32:55+00:00",
+    "official": false
+   },
    {
     "title": "Skydance Reorganizes Legal Department, Puts AI Adoption on Agenda",
     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObzlwbWVjblotVGZzVUlwT2t3MWFPQUc2cXM4SXFSd0d1YnFjQzlOcHExSkI0NlhhZDRNVW1TOXlKQ0VzVUw1SlQ4WGNyaWlGYlFxckFYSFBNbmxPYVM1TG9paHZkaF9MUjNBcHEwSHhxNjBsSzNCbmdFSDlPdHRsb0lzNC1KYVEwMUVWb3hfbHNfempIMDhJUTRaVWNoX2p0MTBDSjFWbzNISGtHajFiWHJSN05kNVZ3SEhvVEZTR3Z3RW8?oc=5",
@@ -377,24 +432,24 @@
     "official": false
    },
    {
+    "title": "Skydance’s Makan Delrahim Sets Legal Leadership Team, Says a ‘Top Priority’ Will Be ‘Incorporating AI Into Our Work’",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZnc3WmpWUzg0eGhvakI0SVpiZWRXczZyampwNm02U0J0bGtJeEtCOHlJQzZZcDBMVUZ2aE5QYS1tRmRFclJxa3piaE9IR0o5NWMwWm8zUkZEN1h6S1VUbk5ielZ5Sm5OYXI5Vi1xdy1ycmR4NkJ4RnJaLUxYTnZ1a19KTG9hVFQ5cTFWRVcwVnBUenMxS09JZw?oc=5",
+    "source": "Variety",
+    "published": "2026-12-21T08:00:00+00:00",
+    "official": false
+   },
+   {
     "title": "Skydance unveils who will lead its new legal team with a focus on using AI to work faster",
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX2pob0dlMmMxLXZQcW43SW1SbG1kLVdyTW1kZ1J5Y29IemJfMHFheTAzTXNuZElCZHA0VlJBdTM1WHBTcWpuak5WU1liRi0xZW11c0Z4UG9DNjA2YlQ3d2d1dkl4b1N5ODczZ0M1WGgxallmZ2JDZW9mSU9OSk9TTkxQUEdvRTV5N0RPZ0VzWTFUbGRfd0FIRGUtZGpUaFdDZ3dPNkJkamJpLVRCLVE?oc=5",
     "source": "Business Insider",
-    "published": "2026-12-21T17:08:00+00:00",
+    "published": "2026-12-21T08:00:00+00:00",
     "official": false
    },
    {
-    "title": "David Ellison’s Skydance plans layoffs, pushes back raises and bonuses: report",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdjBsNm9WYm90SDFRSkh3aGEwTVB5bWF0ZGoxaFZ4ZmRYWTJHOThzaUI4anJ0ZUU0eWdaMElNeW1jOGV3YXJwclRpbXZObkhKZmphVlJMYUd4eUs4NGFQdEZ3QkZsblAyRC1YUy00VGYtanBrSjhyRkJVbVJ1SGtPMlJYamN0aTVtZzRTM1ZBc0dSa09yTlc1TWRndmh2ekM3MG1jbGpsTjlhOUh3WEdIaGpRVUZlcnowMlNFeWpBcHVuTk1GSVQ2YUNB?oc=5",
-    "source": "New York Post",
-    "published": "2026-12-21T16:28:00+00:00",
-    "official": false
-   },
-   {
-    "title": "Skydance expects a $200M earnings hit after Warner Bros. deal, CultureCrave reports",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5kQjJmZ1R5MHpENVROeEJKQS0yZlg0aTBHYk9JWkxhUWlRLXRGNXVxOExqU196Q2xrcFNuQ0thTko0S3RzeFVUMVI5b1Jmd083?oc=5",
-    "source": "Digg",
-    "published": "2026-12-19T08:08:15+00:00",
+    "title": "Skydance Pushes Pay Raises and Bonuses to March, Lays Off Workers Starting February",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBUMmVnenNsZWF5UWctNjJuSktEWjFEQjR3cG5fZEFES1pUT2hJX0pFeXo0WS04MHpRWThKZ2szU0U4XzlzMFpDVUNMZ3F0eGc3RzRfNUg1Qno0NXVWOXFfNWgwdTNrbzVvekxBdVZ3RTJZZG9GVXc?oc=5",
+    "source": "BigGo Finance",
+    "published": "2026-12-19T11:40:01+00:00",
     "official": false
    },
    {
@@ -408,7 +463,42 @@
     "title": "Skydance moves merit pay to March and plans February layoffs",
     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNanVIUC1MVVdyUmIyQVF1VGIyc2pXN2h5Wm5wZS1pVXFqV1NXYkUzb3VEbDByWlh5WWZtX1d3WE02LUhOWWtHOW9rX1hSdFRETkNJa1VvT3BOMDJWZkd2TWRHMlFWbnRXU0daeV9hcUxQVGFTUnNYMXFmNGFKckMyX3JXOUd0UExJSGlKU25jeXZFNFN4cm9WUFdjWnh5Tks5?oc=5",
     "source": "Traders Union",
-    "published": "2026-12-18T18:44:19+00:00",
+    "published": "2026-12-18T08:00:00+00:00",
+    "official": false
+   },
+   {
+    "title": "‘South Park’ Fires ‘America,’ Reverts to Original Name as “Part of Skydance’s $6B Cuts”",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOa0dTcXFxOEhxbUp4bFYxdDUxMUhMUWVvY2l3TTlkU19YcTBsUnlpVkpXclJ4T29pQzZCVVlteTNWYzV5bVR5VTl5dEt3aVlNbkZGY3VhemFsR3hYdlZqbHRSSy1YdWlhRTYwZ2ZFLUxFZzdwa1hpeTZxLWUxUWJXdVRqZDE4cTBDYUVYaUFlc1AtVnkxQVVBdGJCOFUtT25fRUJoSDBn?oc=5",
+    "source": "The Hollywood Reporter",
+    "published": "2026-12-16T08:00:00+00:00",
+    "official": false
+   },
+   {
+    "title": "5 brings Discovery channels into streaming service following Skydance takeover",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNEF4QThnQmgyc2JmaFM3QlhUYmQ3cEhoakdkQW1WOWJqQ01JTFFvV3VsNkVKeWlud2hscjhsaF91U09ud0F2QUpRZkZob2NZQWw5a1dfVWdNd1F5ZDkwRzNXbHBOSTl5ckJ5YmhscnUtV1N1YklDYmItbm5lYVFpR0NOWEw1ek9jWDJONUFTLUFXNGM1NmhDc3l5S2ZrbU0wS0xEbnZUYmF4N3c1RTA5d1FhdmFvWEhHTjNmUTJwWQ?oc=5",
+    "source": "Broadband TV News",
+    "published": "2026-12-18T08:00:00+00:00",
+    "official": false
+   },
+   {
+    "title": "Skydance Sets ‘Halo’ Feature & ‘Warcraft’ Series In Deal With Xbox; Kilter Films To Produce TV Show",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNjY1TndBb0JHOXBEWS15VThabjNTeDQzOGJrYU5fT2l5OWE5TkNndDBycnlZc05Qd0pxcEVNVXJHck5jejd2U0k3dHlHa1pTZGx0VDRDSFVQS3N0bWhxN1R1YmpvUElnZGZlV3IwQXVYdTkycVhjeEdQdXNMS1hTOEJMa0R3UFhCSlVyUkpqTFEtMGNKZFFCOEhSTF8?oc=5",
+    "source": "Deadline",
+    "published": "2026-12-18T08:00:00+00:00",
+    "official": false
+   },
+   {
+    "title": "Cartoon Network's Tooncast Is Shutting Down Following Skydance's Warner Bros. Takeover",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSW9RVklWWUFGMzdqWGF5SXpzZUxySXA2NWN2MFlQdVMyWUxLMUNNcnFFMHpBZkRpRVVyN24xSVVIWXF5TzNkUUY5UXlTVUhyVk1Ebjlab0FWN084UTBXdzlhM1lpNEtiLWxfUU1EU1NxWTRDT09QLWJKVWgyNGY1UA?oc=5",
+    "source": "The Direct",
+    "published": "2026-12-20T01:13:46+00:00",
+    "official": false
+   },
+   {
+    "title": "Skydance Claims 14.4% TV Viewing Share in October 2026 After $110 Billion Acquisition of Warner Bros. Discovery and Paramount",
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNHhvWXlBSGdlZDZ5TjhGTjJQZ0oyb1pzV2lVYUNfYVdFZlFNVVJzUTZMUC1lSXNseDlfLVZRYXVSN2dNZmZDaTNxZEJoY25OZXgzUGlNaWZpc1lqelV4SWtRclRfb1E1MkNndEE3S2hHT1ZjUEZOYmdOYTJ6TENKVkNrYmVDSFg2amd2OVVOaFNGWFM5Y1pucDExaEoxU3JKWW5uTHhIWmV4U25nSGlWSGtOMWZWNnkxa20yYk1FTDFTQzMyd1F3elMwUHdSYWlUV1JtUEF4VkgxUHN6N21RX0NlM0hsQQ?oc=5",
+    "source": "Ministry of Sport",
+    "published": "2026-12-17T08:00:00+00:00",
     "official": false
    }
   ]
@@ -904,30 +994,13 @@
   ],
   "sentiment": "Positive",
   "sentiment_reason": "Revenue growth across all segments and progress on major projects",
-  "it_signals": [
-   {
-    "type": "Digital / platform rebuild",
-    "detail": "Check out the new Bally’s Sportsbook app",
-    "source_id": 10,
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE01MklFSXBzX0xkQnlOaVpfb09iVF9zRTNIM2dnajNrRTBFOWJhVjF3QTdXcVJWVFFfY2k4QlFhbzE1VUZGcGduR1QwM1BQbFc3TGhlZTJrbEp3ZmpaVDV0RUlrUjZmQmloTlRnRzF1NzczTElLbE5QcUpNMWLSAYIBQVVfeXFMT19FdW1aMEd1bEhKQUhEQi1hOUZMWU9oSXlRbGtNZzFpdENLc0RlNy1Wd3lROGFqc2pjSC1WWm1ZUjNWd0FpYmxiY0ZSRmhJSHJ0SUJiV29IWGZEeUMyaE1WbG1XWldsTXR1aUdKMGdkcEY2VVZ6WGw5QnRyUE11RzlRQQ?oc=5",
-    "source": "WPRI.com",
-    "published": "2026-12-17"
-   },
-   {
-    "type": "Cloud & data",
-    "detail": "Nevada data centers mentioned in context of company operations",
-    "source_id": 24,
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMEdsUEVuUVpxRENIVVpKR3YxTHJTQ250T2NMRkNqYnhnRTYtRlBoRlJoM3lNaXdmS1J0LVJaOEtLM1gtaElFX2x3X2VmQWF0TFRGVXpkamtKeUxvR25La2RZeE5XUVkxV056NExENmJWdWtZazUzQ0xtaFo1N2RFMXNTc1VPZksxWjd2RVpnYkdhN1hCNDhMbkMxTV9YQ3NLUjRCMkpWaEpZQy02RWdBYWI1aw?oc=5",
-    "source": "Nevada Public Radio",
-    "published": "2026-12-14"
-   }
-  ],
+  "it_signals": [],
   "it_spend_outlook": "Unclear",
-  "it_spend_reason": "Conflicting signals from new app investment and legal/financing challenges",
+  "it_spend_reason": "No explicit information on technology or IT spending plans in the sources",
   "talking_points": [
-   "How can our platform support rapid rollout and scaling of Bally’s new sportsbook app?",
-   "Can we assist with data‑center or cloud services to mitigate any infrastructure gaps highlighted by the Nevada data‑center mention?",
-   "What technology safeguards are needed to protect project timelines amid the ongoing legal disputes?"
+   "Discuss how Bally's legal exposure could impact its capital allocation for technology projects",
+   "Explore opportunities to support Bally's with digital compliance or data management solutions amid the lawsuit",
+   "Assess whether Bally's recent board appointments signal a shift toward new technology partnerships"
   ],
   "unverified_dropped": [],
   "sources": [
@@ -953,20 +1026,27 @@
    "published": "2026-11-16"
   },
   "release_key": "0001747079-26-000106",
-  "signals_at": "2026-12-22T18:12:02+00:00",
+  "signals_at": "2026-12-29T19:03:20+00:00",
   "signal_sources": [
    {
-    "title": "Check out the new Bally’s Sportsbook app",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE01MklFSXBzX0xkQnlOaVpfb09iVF9zRTNIM2dnajNrRTBFOWJhVjF3QTdXcVJWVFFfY2k4QlFhbzE1VUZGcGduR1QwM1BQbFc3TGhlZTJrbEp3ZmpaVDV0RUlrUjZmQmloTlRnRzF1NzczTElLbE5QcUpNMWLSAYIBQVVfeXFMT19FdW1aMEd1bEhKQUhEQi1hOUZMWU9oSXlRbGtNZzFpdENLc0RlNy1Wd3lROGFqc2pjSC1WWm1ZUjNWd0FpYmxiY0ZSRmhJSHJ0SUJiV29IWGZEeUMyaE1WbG1XWldsTXR1aUdKMGdkcEY2VVZ6WGw5QnRyUE11RzlRQQ?oc=5",
-    "source": "WPRI.com",
-    "published": "2026-12-17T13:41:37+00:00",
+    "title": "Bally’s Initiates Lawsuit Against Athletics",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPU09yYld5RVh2V0tTQnppWGJlQkswUWI0dkwzTEhLQUk2cU1pTGloWHE1bzdudHdXMkdJTVMySlZTQkxoZ29WaXdpckxlQW9Nb3J2RWtDMTBPbk9ObUVGblI2RlVVQmh2ZW5zOG8wRjF4ejBNM0RCdnI3NHliekMzZHJ4dw?oc=5",
+    "source": "NVBEX",
+    "published": "2026-12-12T08:00:00+00:00",
     "official": false
    },
    {
-    "title": "Nevada data centers, Bally’s stadium lawsuit and Huntridge Theatre delays",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMEdsUEVuUVpxRENIVVpKR3YxTHJTQ250T2NMRkNqYnhnRTYtRlBoRlJoM3lNaXdmS1J0LVJaOEtLM1gtaElFX2x3X2VmQWF0TFRGVXpkamtKeUxvR25La2RZeE5XUVkxV056NExENmJWdWtZazUzQ0xtaFo1N2RFMXNTc1VPZksxWjd2RVpnYkdhN1hCNDhMbkMxTV9YQ3NLUjRCMkpWaEpZQy02RWdBYWI1aw?oc=5",
-    "source": "Nevada Public Radio",
-    "published": "2026-12-14T19:46:00+00:00",
+    "title": "Bally’s Chairman Blasts A’s For Redacting Stadium Lawsuit, Contending Public Should Know Assertions Because Of $380 Million Stadium Subsidy",
+    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPMnJzeGUxSUlnMmVjYmpIbTB1ekpBbVZLclVRR2dLUmNxeVBSNVNCVGNPdU13N2xaTl9ad1ZHQVdJVEkwMDJYNldKa0htM0dSMU0tVXdRZ2RYSDV1M2E3ZV9Yd1VYVmVzSlpfc1hzLXJlaDVBYU9lR2ZFQmdFOHB3V3ZiWkZ1QTdaQUloRTBNMzJoS2tHV0VaeVV4akd5aDhmWWR2b2RydXAxekY3SjlPaTZxTEluTmVfNF8tX1I1dFBjakpIWG8wZmFFbUl1X0U1em9CZldfNnhzT1ZXS0Ixb2d6R2taX29PczdkUWlaNGhfMnhMcHlwSVI3akN3SGM2TTJ4RU9QSnl2cGfSAZACQVVfeXFMTjBzbmlBSGFkTjVRa25XeHdJendkMHJzTnhzT1VlWWJXQ09uYmJXbVJDXzkzTWFoMWFzZnhMUFhvVW5OblBudlRJaXB0RnU5QlRnME1wOHV1Vm10RllkOEg3TmU0V2ljcEtzb0RSeGZpbDB0RGRFS1ZzSlBOR0RHVFlqTzhQWEw3MWhXWHYzTzZ3SHJxMDlseC1jUG9aWlJObEljWS10UXhxeE9GV3pyeW4tWlkyRDRCNEx3UVlfOFJjVHZ5NjdwSDlUMGdTLWpWZ1ZTdHZDRTJyTkx6Q1U3VjF3VHJTejlhVGpSemFGdTF3VVk4VWhhZmF0NTczRmhTOXl0NExnVE1OUUoxbWZaVzU?oc=5",
+    "source": "LVSportsBiz",
+    "published": "2026-12-12T08:00:00+00:00",
+    "official": false
+   },
+   {
+    "title": "Bally's Corporation gains 12% as it looks to extend its two day gains (BALY)",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSm1oUVdyUzZ2MmFyQlY5SmdfeVVDRlNiOW9EWXpsR2RmYkpORWs2eFE1NzJZUUVyQjduZUU2cEZ4ZWpXUWgtWjExcGR6RkFfbTlleUFsQndYNHg1dlBVNE1zbUx4TDE4MWt2Q0dqQUVBaExHTGlRSjdTSW1wdTdHUnVoZ2JTWnVWcXRIUjA0dTloeG5RYmVyZTgzVm1SOU9hVDY1S0tOcTI?oc=5",
+    "source": "Seeking Alpha",
+    "published": "2026-12-28T15:35:51+00:00",
     "official": false
    }
   ]
