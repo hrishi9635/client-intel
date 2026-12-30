@@ -635,67 +635,63 @@
   ]
  },
  "Cox": {
-  "headline": "Cox Enterprises pushes a $90 million AI and cloud push, backing Bending Spoons and expanding data‑to‑AI assistant links",
+  "headline": "Cox Enterprises accelerates AI investments, spending $90 M on Bending Spoons and launching dealer AI data links",
   "highlights": [
-   "Cox Enterprises invests $90 million in Bending Spoons, valuing the stake at $1.1 billion",
-   "Cox Automotive tests new ways to connect dealer data to AI assistants",
-   "Cox Automotive moves workloads to Amazon Web Services"
+   "Cox Enterprises announced a $90 million investment in Bending Spoons, bringing its total AI‑related spend to over $1.1 billion",
+   "Cox Automotive unveiled new dealer data links for Claude and ChatGPT to power AI assistants",
+   "Cox Automotive is testing new ways to connect data to dealers' AI assistants",
+   "Dealer sentiment index fell to its lowest level since 2020"
   ],
   "risks": [
-   "Dealer sentiment at a six‑year low could curb automotive revenue",
-   "Large investment in a mobile gaming firm may not translate to immediate IT returns"
+   "Unpaid overtime class‑action lawsuit could affect Cox Communications operations",
+   "Declining dealer sentiment may pressure automotive revenue"
   ],
   "sentiment": "Neutral",
-  "sentiment_reason": "Mixed operational news with strong tech spend but weak dealer sentiment",
+  "sentiment_reason": "Strong AI investment balanced by legal and dealer sentiment concerns",
   "segments": [
    {
     "name": "Cox Automotive",
-    "trend": "Down",
-    "note": "Dealer sentiment index at six‑year low"
-   },
-   {
-    "name": "Cox Media",
-    "trend": "Flat",
-    "note": "Leadership changes only"
+    "trend": "Mixed",
+    "note": "AI initiatives expanding while dealer sentiment weakens"
    },
    {
     "name": "Cox Communications",
     "trend": "Flat",
-    "note": "No specific news"
+    "note": "No major operational changes reported"
    }
   ],
   "it_signals": [
    {
     "type": "AI & tech investment",
-    "detail": "$90 million investment in Bending Spoons to boost AI‑enabled products",
+    "detail": "$90 million bet on Bending Spoons, total AI spend now $1.1 billion",
     "source_id": 6,
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNV3hjQjNJajZJZWlXbjFoUzl3Nk5iOHpHNXdjQUlySHVlMk1TREVwQkIzQk1WNzFFNktpS2VEeEZKUzhDUHF5YW5ka292WmRKRjh0ZzBUZmxmWlR1OU11Smw4YTQtb2NEZ3kzLUVjSUdhcEhoeHRCU1ZiNU1MeXBqck5NSVB3dXhaR0xoWUR5eFJVbG5ldHJzZVdEY0tIN1BEX3VlV19Udw?oc=5",
     "source": "citybiz",
     "published": "2026-12-14"
    },
    {
-    "type": "Digital / platform rebuild",
+    "type": "AI & tech investment",
+    "detail": "Dealer data links for Claude and ChatGPT launched",
+    "source_id": 9,
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObXFIbHl6Wk4zTm9IajZCTE9ReGpvUXZ3Wk0xNkNTM2xaS0ItWF9JRmo4NXIxWjVNREpCTWU3M2gxZXhBbm94ZThjYVZMYXBqN0NFOFptMFY2RXBTVVB5LXFfbDBtaTh4RmZRTVlvcXFOSVNyWEJDNllEMTFhRE5FZGxFUm9FUDBjdzJXdXJR?oc=5",
+    "source": "Unite.AI",
+    "published": "2026-12-10"
+   },
+   {
+    "type": "AI & tech investment",
     "detail": "Testing new ways to connect data to dealers' AI assistants",
     "source_id": 11,
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNd0hZUEdKWU5lOUl4TTljdEFJMGY2WU1kcWtkQkMxWFdMSWRiNU5YdWFtN0xvcDZlbHBZWC1xbUNpS1A5bzJrS2p2WWM5TXJXdTctek1yRGhsNTVGY0hlSTdEck9nTWYyZV9vQ1V5dklPSkxSWldrQnlMdW80d0xncTRKMnI3enFJOGVVSjJ4TzdVYVZ3REVweUNJdnNIQQ?oc=5",
     "source": "Yahoo Finance",
     "published": "2026-12-10"
-   },
-   {
-    "type": "Cloud & data",
-    "detail": "Cox Automotive migrating workloads to AWS",
-    "source_id": 17,
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE12NFFVN3B5eXJIcEM5V3VqbmxPWUZldXBXQmsweERoOXJVTi1STUQweDB3eUMwN2I1Z1lzXzMtaF9iUUpqOFFEWDdkN0lIUXVqeENDMjI5UmdIR09QcVhiWTVDMldVMzMzN1I3bElWUEVCQ19QT2pJLXRTNTU?oc=5",
-    "source": "Amazon Web Services (AWS)",
-    "published": "2026-11-28"
    }
   ],
   "it_spend_outlook": "Expanding",
-  "it_spend_reason": "Significant new AI and cloud investments indicate higher future IT spending",
+  "it_spend_reason": "Significant new AI investment and platform development announcements",
   "talking_points": [
-   "Discuss how the $90 M Bending Spoons stake could create partnership opportunities for our AI platforms",
-   "Explore collaboration on Cox Automotive’s AI‑assistant data integration projects",
-   "Assess potential support for Cox’s AWS migration and related cloud services"
+   "Discuss how Cox’s $90 M AI investment could create partnership opportunities for AI platform providers",
+   "Explore support for Cox Automotive’s dealer AI data integration projects",
+   "Assess potential impact of dealer sentiment dip on future technology spend"
   ],
   "unverified_dropped": [],
   "sources": [
@@ -707,25 +703,39 @@
     "official": false
    },
    {
-    "title": "Cox Automotive Tests New Ways to Connect Data to Dealers' AI Assistants",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNd0hZUEdKWU5lOUl4TTljdEFJMGY2WU1kcWtkQkMxWFdMSWRiNU5YdWFtN0xvcDZlbHBZWC1xbUNpS1A5bzJrS2p2WWM5TXJXdTctek1yRGhsNTVGY0hlSTdEck9nTWYyZV9vQ1V5dklPSkxSWldrQnlMdW80d0xncTRKMnI3enFJOGVVSjJ4TzdVYVZ3REVweUNJdnNIQQ?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-10T18:04:00+00:00",
+    "title": "Cox Automotive Unveils Dealer Data Links for Claude and ChatGPT",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObXFIbHl6Wk4zTm9IajZCTE9ReGpvUXZ3Wk0xNkNTM2xaS0ItWF9JRmo4NXIxWjVNREpCTWU3M2gxZXhBbm94ZThjYVZMYXBqN0NFOFptMFY2RXBTVVB5LXFfbDBtaTh4RmZRTVlvcXFOSVNyWEJDNllEMTFhRE5FZGxFUm9FUDBjdzJXdXJR?oc=5",
+    "source": "Unite.AI",
+    "published": "2026-12-10T18:41:02+00:00",
     "official": false
    },
    {
-    "title": "Cox Automotive on AWS",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE12NFFVN3B5eXJIcEM5V3VqbmxPWUZldXBXQmsweERoOXJVTi1STUQweDB3eUMwN2I1Z1lzXzMtaF9iUUpqOFFEWDdkN0lIUXVqeENDMjI5UmdIR09QcVhiWTVDMldVMzMzN1I3bElWUEVCQ19QT2pJLXRTNTU?oc=5",
-    "source": "Amazon Web Services (AWS)",
-    "published": "2026-11-28T17:51:50+00:00",
+    "title": "Cox Automotive Tests New Ways to Connect Data to Dealers' AI Assistants",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNd0hZUEdKWU5lOUl4TTljdEFJMGY2WU1kcWtkQkMxWFdMSWRiNU5YdWFtN0xvcDZlbHBZWC1xbUNpS1A5bzJrS2p2WWM5TXJXdTctek1yRGhsNTVGY0hlSTdEck9nTWYyZV9vQ1V5dklPSkxSWldrQnlMdW80d0xncTRKMnI3enFJOGVVSjJ4TzdVYVZ3REVweUNJdnNIQQ?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-10T08:00:00+00:00",
+    "official": false
+   },
+   {
+    "title": "Independent Dealers Drag Cox Automotive Sentiment Index to Lowest Level Since 2020",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3aFVpSHVZc3RLVGtkamtycFYxT0Y2LVRrWlgtcFp6RDVvY3A1Mm9tUVRkTVZDd3ZZcmxGdm10UmV1UGZJVzN3Y3BUQ0szRENDT0JUMHRja2g2dERyb0ZN?oc=5",
+    "source": "Cox Automotive Inc.",
+    "published": "2026-12-15T08:00:00+00:00",
+    "official": false
+   },
+   {
+    "title": "Cox Communications Unpaid Overtime Class Action Lawsuit",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOT3Y4azh1UGhSR3FVQUMtNHpOQXRJRXA2ZlhzNkVRRVh6SHVyNzhoS2JwMmVrSlpTOXlpTjhiSjBVQkNYdlZvVW1PSm4wUFNhemF3U0dpY3E2cmh5blZyS1hiaG9ibjRIZ1FBbmdOV2lVVlBuMjZ3ZlplYnRfcnpidHNad2Fua19XUF83dVFaMjJNaVF0dHY3MW14T0hJRExNeVhmZ213Sms0cnBNOHBySVNZWGZQNHIxajVfWEpB?oc=5",
+    "source": "Top Class Actions",
+    "published": "2026-12-28T20:26:04+00:00",
     "official": false
    }
   ],
   "company": "Cox",
   "mode": "signals",
-  "analysed_at": "2026-12-17T01:54:32+00:00",
+  "analysed_at": "2026-12-30T02:05:39+00:00",
   "guidance_change": null,
-  "signals_at": "2026-12-17T01:54:32+00:00"
+  "signals_at": "2026-12-30T02:05:39+00:00"
  },
  "LA Times": {
   "headline": "Los Angeles Times partners with Apple to supply content for Siri AI",
