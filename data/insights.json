@@ -50,59 +50,83 @@
   "it_signals": [
    {
     "type": "AI & tech investment",
-    "detail": "Patent for AI‑powered cameras to identify line bottlenecks",
-    "source_id": 3,
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPemUyNldKb2dpRzdGdTVZZV93cGtZaVlBX1pCbUU0Mk9nc0JCSTF5Y2RTaUtLWDVfcndFNXFudVMtQ3VEUndOazIzTndzUmVRTm5Jc25ybkZtcG9mTDQ2NVg5N01lZVp4dUdmLUxSTUw2ZFpLRkUyQl9qTHU2Qm1EMUdpSUZqcS1wVjQ2VHBfSEk5dXlFcW10SVJnWFNDdlYtRmdfeDZXdk1udTQ?oc=5",
-    "source": "Disney Food Blog",
-    "published": "2026-12-23"
+    "detail": "Disney leaned hard into AI and robots in 2026",
+    "source_id": 7,
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZbXQ1RUZsOTdqbEJlQnlZY0VMc2psZF9RUWZ4T2poX3lUdEV6T1hLX25TR0NZYl9kc2tvTVN0Y2hqMXpleEFFMWRwWUNLWTlVdjNodVEwVmRNWkp1RTdjRlNJd1B4VzhWQXc?oc=5",
+    "source": "CNET",
+    "published": "2026-12-30"
    },
    {
     "type": "AI & tech investment",
-    "detail": "Granted patent for AI to monitor park entry and boarding delays",
+    "detail": "Robots and a new patent hint at future AI applications in parks",
+    "source_id": 16,
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdi1wS2ZVSlVUX05XajB6U094alB3M1VnMDlHZmdDTjVVT01uVzZOTVp6MVphakdRYWFhNXJiWnpBelhxbjhaS09SMUszZVA1RnUyTFVna2d5a1NwdWZSODBMTzVkVFlQbzNYX21oVEhDSGJhaldHdTAwTUpfTlBSbXkyZjY3Uk1GZGstSjhuTFJOczNEMVF1SXByT3d1NmxSLXhhZWZGa1N1R29LMWNfMkhnaFpnNWdJR3J5YUZXd090aEZZQVRMdmd4UnB3NlhMcmNFbG9KWTZ2VTFQajFaTUg3YXNpUQ?oc=5",
+    "source": "TechRadar",
+    "published": "2026-12-29"
+   },
+   {
+    "type": "AI & tech investment",
+    "detail": "Patent granted for AI virtual sensor system to detect ride issues",
     "source_id": 22,
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPekhGWm9oRDJJdkpJTVk0WDZ4VmZYVC1Fd21ybWxkb1lVZUZmUXd3UnlJUy1JODhRMW56eWNIcTN6dHNFd1VVaFctY3h4M0k2SGtxSkRoT2dWTFo3dUxwdHc2NmxvNG53Nlc2MDhqOUVxUUlyTkVtMExBcmNoUFRkNEVEOG1hdXJZSElDRWJhM2J0M3hRNzVTTjJFekh5RVJiN3REVHBxanlkZGF4?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY1B0VE1wYmZaQjAtbTEyS25hVTRQdUV0RDZxYnBGR0pmSW5WYUVEb3lCZ2lwZ2t3LXpYVl80Q2xLN0Y1T2x0NmpBdzFCSFZtZGRySk50bGVQOUtGMXVTWFJBWVlKZTNkYTkwWFRBMDRQUkdaYUxPSFkxbTNEV0JrVU9kNFRoS1FHMGpNM3FUdy1jdERRZjlTMlJZV0wtYWpaRkttM1BQZ25HYnM2Wkp2UFp6MnZTVGhRVVBlcS1SUVg?oc=5",
     "source": "WDW News Today",
-    "published": "2026-12-22"
+    "published": "2026-12-29"
    },
    {
     "type": "AI & tech investment",
-    "detail": "AI line‑management system detailed in multiple patent filings",
-    "source_id": 25,
-    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWVV1bk1LemxKN0dNbVlXM2lhV2l5WDRyVG0xaFczZ0ZwYk1MWGpJa1pJVDlnWGNCYlZ4TUlPMG41ZmtTUWFXYWRIaktReHh0QXVwQm43SU1ULUhiTXBvWUJJZFh3bWJtaEQyblNqckd3ODRreDgza0oyZmNlTW5PQkJSd3p4R0RGME1qTHpSZnNaSEs5dFVyUVUzenNjOWprSmVKTDZtZ3hLcS1McHVvODNOMk1memxQMHZtVmtuZk1MTk1XNjRta3l4Z2Zva0lHWWM5clBLdkVFNWloSTZF?oc=5",
-    "source": "wdwmagic",
-    "published": "2026-12-22"
+    "detail": "Patent for 'Virtual Sensors' to track ride vehicles and improve uptime",
+    "source_id": 24,
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNalNkYVhEbGEzWVVFOG1oTkJtSURtSk1qdDdCNkoxaTBGLWVaRnVtOVk4QUN6ZmlWOFRobWlNcXo4TWkzd3ZqbXd4akJVVlBkZU5UNlhEdk9XNmZqanQ2U0dIN05PSjlqMVZyRnBSLWd3VUotZ1h0SHFlTmRrUTdlZTM2cHk0blJFM2pmYl9YQTdxSnl0X1Jrb0MxazN6SFBFZGQxYlNXYUluMEh4Zm44YW1xdDY3U2Zvakl6VGZ4NjY3NXJuc3hZ?oc=5",
+    "source": "BlogMickey.com",
+    "published": "2026-12-29"
    },
    {
-    "type": "AI & tech investment",
-    "detail": "Secured perpetual access to Character.ai chatbot technology",
-    "source_id": 38,
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMk9ST1JKUW5qams5bVAxcjhhallPdjN2b2t3b2pTN2dkOGJ2eGduYWlDaXpsT2dFcTR3Q3dIM2M1TjhvZlgyY3R1MjlwZDYyWUZYajNBTVVCVnZWVFZYdk9mNnBINWNqSGRIbW5kZWxHREtPbHY2WE9PTDlzUy04RlJXUXJQbVhISzF0b1huYW8zTVVWamtGV0c4bkduS2poeWJJZ2doQXJOS0ZwZXFhZkY2Mm1XLVpIUUtNRVJ1LUdod9IBxwFBVV95cUxPd1NnV1p4VDc1d05mMDN5b3BPTENzdExHTVRxMEFpVFpoWHZSYkhDNU05NGVNRmxleDB4bjdKWmtsV052WDM4bnVKYTNXdHpCVGxVZkdjWEptWjh3R3dnR0V3N1ZaQnlwelZQRFlBUEJGYUtoa3pmNGZiajRETXFPM0U0STJNRWdjMV9NVlVuMC1qNm9OMThvckUzVFNsNmtfZ3MzWkh4VHVubUIybE4wam9RR0w4bkwzaUpzOEFrU3FSRUNRU19j?oc=5",
-    "source": "Simply Wall St",
-    "published": "2026-12-20"
+    "type": "Digital / platform rebuild",
+    "detail": "Potential changes to the Disney World app under discussion",
+    "source_id": 19,
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdTFPY1dpaFFfZWlJdURyWk9sT0hmSGg4ZWhTMjBMcmh4RTUxc0hndThzX0RWeERQTmF5cUJkZW1QQ29LOFJJRm9Hd3B4U3ZUdzVCYU45RUFHMlI3YW10Mk0xV0prYmtlSkNtTFhRQUVnMFRjbXBnNWNzU2pKZnp0a2RwRnRSUQ?oc=5",
+    "source": "AllEars.Net",
+    "published": "2026-12-29"
    },
    {
-    "type": "Other",
-    "detail": "Closed $20 million Character.ai license deal",
-    "source_id": 39,
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcDlaVE1kTTUxMDVjSzhfWlRWWXZ6cndvUjBEZ3E3Y25GRHpTX1F4cWJIOTNhZlpUMThMMXVkcWw2b0diVlNOM2tibjRXUGc1bEVXSHFHVTBhZk54VVN0YURMZ2NiQWJKd2hueW96M25yZzdGQ05XWGswbWgtcTlSV3lGU0FDYTB1X1lTNzdPUzdxMTNpaGc?oc=5",
-    "source": "Startup Fortune",
-    "published": "2026-12-20"
+    "type": "Digital / platform rebuild",
+    "detail": "Possible app updates being investigated",
+    "source_id": 20,
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVEU4QjA5YkpxLVdKRTBKYWFlUlJhSTVVTzEtdkZtUmFYV240Wjd2bXktOHRRbFNpZEo2Q212ZUVjdjU2dUNvSEl5SUhLc2hIUHQ2VnJ4MWdkZEFiQnFETXgyR1FRWC1lT3o4eTU3YmNlTS1odVB0TzVnZTNJOF96b0lLd2dYbUczek9RTExUVmpPam5iWkRXdEh2ZDByZWpmbWxJ?oc=5",
+    "source": "Disney Food Blog",
+    "published": "2026-12-29"
    },
    {
-    "type": "Other",
-    "detail": "Paid $1.5 million extra to finalize Character.ai agreement",
-    "source_id": 36,
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPV1RWaDVPanhTSkZTbFo3T0pOQTFHMWp0LS10QnVzWUhIdWxUY3g5bGNtcUozMklJdzgwQWdBbjIycTY1akhOVEx5SThLRlMwUl9YejFoZlQ0YzlwNTVHODVNSFRxYW1scjk2QWRMYkllanlvdVpidjlHTldqcWdUVGd1NGs?oc=5",
-    "source": "PPC Land",
-    "published": "2026-12-20"
+    "type": "Digital / platform rebuild",
+    "detail": "New app tool testing to help guests reduce phone use and screen time",
+    "source_id": 43,
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRkcxT3NsQVNLdnhtLTFzZFNpVWpFb3liSTNUWUFIc29SZHgwRWxyRGRETU9pa1pxakZCTklCRWlMMUJKS29KbXR4ZDc1Zmx1bTBLWGw1Um1LcjVrWGgyS292cFZkQ2FDRG00SDVGZUMzSWg0TTItTWo2WjNBNzJGaGpmTmJOMENEUEF0V2xzV0VjS3BlREtLQk02eGp6bXdxV1Y5RWc4bUVlWmVrVnJLWVlsX3lCZVdxeVM0?oc=5",
+    "source": "Disney Tourist Blog",
+    "published": "2026-12-28"
+   },
+   {
+    "type": "Cost-cutting / restructuring",
+    "detail": "Health insurance benefits for employees' working spouses will be cut starting 2027",
+    "source_id": 40,
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQN3JqSURXWjdqR2lKdG9RYkduQUpTUDNlcFJTa2oxVmxwSWFrV2M0MFozNjRjUThSNDZyZVJZYS1zdWpZQlNPNVJ5dDB0cWhNRGtJejlYNmxvbk11eE5YbUl6VVg4ZjJ6ajNhcTR3NFpwQlV3YTVXa1lUc1hYeV9MLXJ5SEZYV08tTTlwdmlpVVY5anlWQXRFcHp4Rm14bGdvX0lZ?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-28"
+   },
+   {
+    "type": "Cost-cutting / restructuring",
+    "detail": "Disney and Albertsons cut health benefits for employees’ spouses",
+    "source_id": 5,
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZTJRSkxXdlhkVk9IQ28wbzFncE53Q0Excnhwajc4NWY4R3pfRmM1ckdoUk9mVkRyc3BWTHlVNHJVUXBWakVFSFhLZWkzdDhwajlkTk45dnpUTVI5VmVfaWpuX1ZSLVFuanBwUDNJeVlDNXBYRXYxRWVLMVVKSVRVbUpZYXdvbzJQbHAzdU8wODhndXRlUzl4bmFDelZCT2NQZU9NeTUtZmQyZVdrdkZFQW8zSlVVMWM?oc=5",
+    "source": "The American Bazaar",
+    "published": "2026-12-30"
    }
   ],
   "it_spend_outlook": "Expanding",
-  "it_spend_reason": "New AI patents and a multi‑million Character.ai license indicate increased technology spending",
+  "it_spend_reason": "AI patents and robot deployments indicate increased technology budgeting",
   "talking_points": [
-   "How Disney plans to integrate AI line‑management across its parks and whether they need external AI platform partners",
-   "Opportunities to support the Character.ai integration with cloud infrastructure and data analytics",
-   "Potential for Disney to extend AI tools to streaming and content personalization"
+   "How Disney's AI sensor patents could create new vendor partnership opportunities",
+   "Implications of the spousal health‑benefit cuts for employee engagement and potential outsourcing",
+   "Opportunities to support the new guest‑experience app tools with cloud and data analytics"
   ],
   "unverified_dropped": [],
   "sources": [
@@ -149,90 +173,69 @@
    "published": "2026-11-17"
   },
   "release_key": "0001744489-26-000065",
-  "signals_at": "2026-12-23T18:08:23+00:00",
+  "signals_at": "2026-12-30T18:42:11+00:00",
   "signal_sources": [
    {
-    "title": "Disney Files New Patent to Use AI to Find Out Why Lines Are Slow",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPemUyNldKb2dpRzdGdTVZZV93cGtZaVlBX1pCbUU0Mk9nc0JCSTF5Y2RTaUtLWDVfcndFNXFudVMtQ3VEUndOazIzTndzUmVRTm5Jc25ybkZtcG9mTDQ2NVg5N01lZVp4dUdmLUxSTUw2ZFpLRkUyQl9qTHU2Qm1EMUdpSUZqcS1wVjQ2VHBfSEk5dXlFcW10SVJnWFNDdlYtRmdfeDZXdk1udTQ?oc=5",
-    "source": "Disney Food Blog",
-    "published": "2026-12-23T15:51:32+00:00",
+    "title": "Disney Leaned Hard Into AI and Robots in 2026. What Comes Next?",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZbXQ1RUZsOTdqbEJlQnlZY0VMc2psZF9RUWZ4T2poX3lUdEV6T1hLX25TR0NZYl9kc2tvTVN0Y2hqMXpleEFFMWRwWUNLWTlVdjNodVEwVmRNWkp1RTdjRlNJd1B4VzhWQXc?oc=5",
+    "source": "CNET",
+    "published": "2026-12-30T13:30:08+00:00",
     "official": false
    },
    {
-    "title": "Disney Granted Patent for AI to Help With Long Lines, Slow Boarding, and Park Entry",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPekhGWm9oRDJJdkpJTVk0WDZ4VmZYVC1Fd21ybWxkb1lVZUZmUXd3UnlJUy1JODhRMW56eWNIcTN6dHNFd1VVaFctY3h4M0k2SGtxSkRoT2dWTFo3dUxwdHc2NmxvNG53Nlc2MDhqOUVxUUlyTkVtMExBcmNoUFRkNEVEOG1hdXJZSElDRWJhM2J0M3hRNzVTTjJFekh5RVJiN3REVHBxanlkZGF4?oc=5",
+    "title": "I’ve spent 2026 getting up close with Disney’s incredible robots — and a new patent hints at what’s next",
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdi1wS2ZVSlVUX05XajB6U094alB3M1VnMDlHZmdDTjVVT01uVzZOTVp6MVphakdRYWFhNXJiWnpBelhxbjhaS09SMUszZVA1RnUyTFVna2d5a1NwdWZSODBMTzVkVFlQbzNYX21oVEhDSGJhaldHdTAwTUpfTlBSbXkyZjY3Uk1GZGstSjhuTFJOczNEMVF1SXByT3d1NmxSLXhhZWZGa1N1R29LMWNfMkhnaFpnNWdJR3J5YUZXd090aEZZQVRMdmd4UnB3NlhMcmNFbG9KWTZ2VTFQajFaTUg3YXNpUQ?oc=5",
+    "source": "TechRadar",
+    "published": "2026-12-29T23:00:00+00:00",
+    "official": false
+   },
+   {
+    "title": "Disney Granted Patent for AI Virtual Sensor System That Could Detect Ride Issues & Reduce Downtime",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY1B0VE1wYmZaQjAtbTEyS25hVTRQdUV0RDZxYnBGR0pmSW5WYUVEb3lCZ2lwZ2t3LXpYVl80Q2xLN0Y1T2x0NmpBdzFCSFZtZGRySk50bGVQOUtGMXVTWFJBWVlKZTNkYTkwWFRBMDRQUkdaYUxPSFkxbTNEV0JrVU9kNFRoS1FHMGpNM3FUdy1jdERRZjlTMlJZV0wtYWpaRkttM1BQZ25HYnM2Wkp2UFp6MnZTVGhRVVBlcS1SUVg?oc=5",
     "source": "WDW News Today",
-    "published": "2026-12-22T14:38:22+00:00",
+    "published": "2026-12-29T13:44:31+00:00",
     "official": false
    },
    {
-    "title": "New Disney Patent Uses AI and Cameras to Find Out What Slows Down Lines",
-    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWVV1bk1LemxKN0dNbVlXM2lhV2l5WDRyVG0xaFczZ0ZwYk1MWGpJa1pJVDlnWGNCYlZ4TUlPMG41ZmtTUWFXYWRIaktReHh0QXVwQm43SU1ULUhiTXBvWUJJZFh3bWJtaEQyblNqckd3ODRreDgza0oyZmNlTW5PQkJSd3p4R0RGME1qTHpSZnNaSEs5dFVyUVUzenNjOWprSmVKTDZtZ3hLcS1McHVvODNOMk1memxQMHZtVmtuZk1MTk1XNjRta3l4Z2Zva0lHWWM5clBLdkVFNWloSTZF?oc=5",
-    "source": "wdwmagic",
-    "published": "2026-12-22T13:02:00+00:00",
+    "title": "Disney Granted Patent for 'Virtual Sensors' to Track Ride Vehicles & AI Learning for Improved Uptime",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNalNkYVhEbGEzWVVFOG1oTkJtSURtSk1qdDdCNkoxaTBGLWVaRnVtOVk4QUN6ZmlWOFRobWlNcXo4TWkzd3ZqbXd4akJVVlBkZU5UNlhEdk9XNmZqanQ2U0dIN05PSjlqMVZyRnBSLWd3VUotZ1h0SHFlTmRrUTdlZTM2cHk0blJFM2pmYl9YQTdxSnl0X1Jrb0MxazN6SFBFZGQxYlNXYUluMEh4Zm44YW1xdDY3U2Zvakl6VGZ4NjY3NXJuc3hZ?oc=5",
+    "source": "BlogMickey.com",
+    "published": "2026-12-29T12:46:38+00:00",
     "official": false
    },
    {
-    "title": "Disney pays $1.5m more to close its Character.ai deal at once",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPV1RWaDVPanhTSkZTbFo3T0pOQTFHMWp0LS10QnVzWUhIdWxUY3g5bGNtcUozMklJdzgwQWdBbjIycTY1akhOVEx5SThLRlMwUl9YejFoZlQ0YzlwNTVHODVNSFRxYW1scjk2QWRMYkllanlvdVpidjlHTldqcWdUVGd1NGs?oc=5",
-    "source": "PPC Land",
-    "published": "2026-12-20T22:36:25+00:00",
+    "title": "CHANGES Could Be Coming to the Disney World App",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdTFPY1dpaFFfZWlJdURyWk9sT0hmSGg4ZWhTMjBMcmh4RTUxc0hndThzX0RWeERQTmF5cUJkZW1QQ29LOFJJRm9Hd3B4U3ZUdzVCYU45RUFHMlI3YW10Mk0xV0prYmtlSkNtTFhRQUVnMFRjbXBnNWNzU2pKZnp0a2RwRnRSUQ?oc=5",
+    "source": "AllEars.Net",
+    "published": "2026-12-29T18:47:36+00:00",
     "official": false
    },
    {
-    "title": "Walt Disney (DIS) Secures Perpetual Access To Chatbot Technology",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMk9ST1JKUW5qams5bVAxcjhhallPdjN2b2t3b2pTN2dkOGJ2eGduYWlDaXpsT2dFcTR3Q3dIM2M1TjhvZlgyY3R1MjlwZDYyWUZYajNBTVVCVnZWVFZYdk9mNnBINWNqSGRIbW5kZWxHREtPbHY2WE9PTDlzUy04RlJXUXJQbVhISzF0b1huYW8zTVVWamtGV0c4bkduS2poeWJJZ2doQXJOS0ZwZXFhZkY2Mm1XLVpIUUtNRVJ1LUdod9IBxwFBVV95cUxPd1NnV1p4VDc1d05mMDN5b3BPTENzdExHTVRxMEFpVFpoWHZSYkhDNU05NGVNRmxleDB4bjdKWmtsV052WDM4bnVKYTNXdHpCVGxVZkdjWEptWjh3R3dnR0V3N1ZaQnlwelZQRFlBUEJGYUtoa3pmNGZiajRETXFPM0U0STJNRWdjMV9NVlVuMC1qNm9OMThvckUzVFNsNmtfZ3MzWkh4VHVubUIybE4wam9RR0w4bkwzaUpzOEFrU3FSRUNRU19j?oc=5",
-    "source": "Simply Wall St",
-    "published": "2026-12-20T16:10:33+00:00",
+    "title": "Is Disney World About To Change Its App? Here’s What We Know.",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVEU4QjA5YkpxLVdKRTBKYWFlUlJhSTVVTzEtdkZtUmFYV240Wjd2bXktOHRRbFNpZEo2Q212ZUVjdjU2dUNvSEl5SUhLc2hIUHQ2VnJ4MWdkZEFiQnFETXgyR1FRWC1lT3o4eTU3YmNlTS1odVB0TzVnZTNJOF96b0lLd2dYbUczek9RTExUVmpPam5iWkRXdEh2ZDByZWpmbWxJ?oc=5",
+    "source": "Disney Food Blog",
+    "published": "2026-12-29T16:06:45+00:00",
     "official": false
    },
    {
-    "title": "Disney wins court approval for a $20 million Character.AI license",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcDlaVE1kTTUxMDVjSzhfWlRWWXZ6cndvUjBEZ3E3Y25GRHpTX1F4cWJIOTNhZlpUMThMMXVkcWw2b0diVlNOM2tibjRXUGc1bEVXSHFHVTBhZk54VVN0YURMZ2NiQWJKd2hueW96M25yZzdGQ05XWGswbWgtcTlSV3lGU0FDYTB1X1lTNzdPUzdxMTNpaGc?oc=5",
-    "source": "Startup Fortune",
-    "published": "2026-12-20T08:18:57+00:00",
+    "title": "New Disney Parks App Tool to Help Guests Reduce Phone Use & Screen Time Starts Testing",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRkcxT3NsQVNLdnhtLTFzZFNpVWpFb3liSTNUWUFIc29SZHgwRWxyRGRETU9pa1pxakZCTklCRWlMMUJKS29KbXR4ZDc1Zmx1bTBLWGw1Um1LcjVrWGgyS292cFZkQ2FDRG00SDVGZUMzSWg0TTItTWo2WjNBNzJGaGpmTmJOMENEUEF0V2xzV0VjS3BlREtLQk02eGp6bXdxV1Y5RWc4bUVlWmVrVnJLWVlsX3lCZVdxeVM0?oc=5",
+    "source": "Disney Tourist Blog",
+    "published": "2026-12-28T14:32:52+00:00",
     "official": false
    },
    {
-    "title": "Morgan Stanley Calls Disney Stock “AI-Safe” as Avengers: Doomsday Makes $1 Billion in 6 Days",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeWk0TzJfcjhKMXhhRE1oMUs4RWJfUjNnLXZoUTZveDBhZUJTOHFrblg3SndpYWpNN0ktbUVZR0h6UlctWFpIZ1o4TUlSMkc1RTFrTDlOaDZYc2tya2pGZjV6UlIwV3I2UzV2NHc1MUg5V19WdEtFVHpTOXNGZk9EY21ZSEd2LVVwUUUzcHItb25SRHpkRUg5LU1xNTVlZGc?oc=5",
+    "title": "Disney Is Cutting Health Insurance Benefits for Employees’ Working Spouses Starting in 2027",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQN3JqSURXWjdqR2lKdG9RYkduQUpTUDNlcFJTa2oxVmxwSWFrV2M0MFozNjRjUThSNDZyZVJZYS1zdWpZQlNPNVJ5dDB0cWhNRGtJejlYNmxvbk11eE5YbUl6VVg4ZjJ6ajNhcTR3NFpwQlV3YTVXa1lUc1hYeV9MLXJ5SEZYV08tTTlwdmlpVVY5anlWQXRFcHp4Rm14bGdvX0lZ?oc=5",
     "source": "Yahoo Finance",
-    "published": "2026-12-23T16:12:12+00:00",
+    "published": "2026-12-28T16:37:56+00:00",
     "official": false
    },
    {
-    "title": "Disney classified as an 'AI-safe' stock by Morgan Stanley",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOXFUbmNua0JiM3dCemh3SW5QSlVaQ2dLMERTNVhzVWZGWmtIb1JxekxBREM1YVZ6VTMwVFROYVNWeTJyZjFmWlZFeXpYeDhRNDViWURJUXVhOG1nQnFXZmhOeHgzam0tWFA5anpkLTlSSF9PT3VDNGhWYU8zVkV0R25VV3kxZ0dQNS1qUEx4TkxMb3BpWXNSbVpyajhZZDd1RmUzUQ?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-22T21:35:55+00:00",
-    "official": false
-   },
-   {
-    "title": "Morgan Stanley calls Disney a rare “AI-safe” stock. Is it worth buying?",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdzY1TE9pQVFLSUZIZ09yYWhRY0NNRFJJc2lSV1NxQ1dhMFFTRWVuRzBJSkNRS19LTFdUcThpMjlnWkxMNkVPdzl4YklDQ25HSHpqYmxIenpoUVZRblhBNy1ra2FuZGV0ZHpHMjczNXJjLTJWWW53N3FYQlo2b0lZakpGYXN4dGZibEw1UWJUMEtrTlFKVUt0YnZxaW1mQWIw?oc=5",
-    "source": "Oninvest",
-    "published": "2026-12-22T19:00:34+00:00",
-    "official": false
-   },
-   {
-    "title": "Morgan Stanley has labeled Disney shares a \"safe haven\" amid AI risks and expects them to rise in 2027",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYXpLamRYeWk1b1NMcjVFc193UXpyZ0hiSHktUnRVTFpEb0pYLWRweWdfM3VQdEozak5KVkcxQnIzS0p4TE5VVTJlZGRxOEQyX0p1NlRKWEZkcVg1cHVOSFEySzVGNWJIaGNJZkFzaHVjdURST3dTeDdyX1h5VlEzWnZXWnNaTlhCMmZULXVVZnlKbzJXcjBPRnFHa3lWeU1jRWd4YjlfdmtlNnJUUWJTRU9TcVhFVGQ2RWpWY1RWS081TGV6RUNaSjBXLXM?oc=5",
-    "source": "Oninvest",
-    "published": "2026-12-22T19:00:34+00:00",
-    "official": false
-   },
-   {
-    "title": "Disney Stock Is One of Wall Street’s Rare ‘AI-Safe’ Bets",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1yMlZhOFhEdEc2MnAtaEdYTk85VUZTaWlYbDRrZWtTbjA0RHZTWmM1SlJreDBtY0U2dk00czdmOEk2QkY0TzNXck1mR3hqLU5jSEN3TEFmelI2LUxFYnZVTlZWTlBTVDVqNnl6aHZmLUxRUFlS?oc=5",
-    "source": "Barron's",
-    "published": "2026-12-22T15:34:00+00:00",
-    "official": false
-   },
-   {
-    "title": "Disney's new boss is borrowing Big Tech's playbook",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTmlUdFNjWWZNSUVwMjQycXg3Ni1iWHRrOWV0NWVHZ01POEVBN0hyR3hIUlYzYm1taTJYcXBqMGVRR01lTjFTZDVhRHhjSXFvNzJ3TURUY29aOEJZWTFOZktnUngtUFZOWnEzNEI1RFptSnF3eGFMVXhQc1JQM3VqMWZ1eHF1bE5id2VKMUdkT01kaERZNGhHVEZYTThrSzBVZ0V6Q2RqY3lNejc3a01BM0FuWQ?oc=5",
-    "source": "Business Insider",
-    "published": "2026-12-22T10:00:00+00:00",
+    "title": "Walt Disney, Albertsons cut health benefits for employees’ spouses",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZTJRSkxXdlhkVk9IQ28wbzFncE53Q0Excnhwajc4NWY4R3pfRmM1ckdoUk9mVkRyc3BWTHlVNHJVUXBWakVFSFhLZWkzdDhwajlkTk45dnpUTVI5VmVfaWpuX1ZSLVFuanBwUDNJeVlDNXBYRXYxRWVLMVVKSVRVbUpZYXdvbzJQbHAzdU8wODhndXRlUzl4bmFDelZCT2NQZU9NeTUtZmQyZVdrdkZFQW8zSlVVMWM?oc=5",
+    "source": "The American Bazaar",
+    "published": "2026-12-30T14:21:57+00:00",
     "official": false
    }
   ]
@@ -555,35 +558,19 @@
   "it_signals": [
    {
     "type": "M&A / spin-off",
-    "detail": "Access Industries affiliate to acquire 33.33% voting stake from Brian Roberts",
-    "source_id": 5,
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX0Y3cDBqOVhXQjRsdWdVUXZTWHppLU8zMnZSLUNWclZxVVIzVEFBelBhb0hsN0c1dWlWdjZFNWdGZ1BnUlNrWlFrTEYwdk1PSzBXR09ZUnNVQkstSzd3bmZta1RYUy0wbHJReE00QlFQSUhqMFo0Rks5SUxXQnFwS0dZenM2QnM3cHRaRndxa08xeGxZdFBiWGRUekJaMVh2dldjTXlfdkNUZw?oc=5",
-    "source": "Pulse 2.0",
+    "detail": "AI Media Investments, an affiliate of Access Industries, entered a definitive agreement to acquire all Class B common shares from BRCC",
+    "source_id": 20,
+    "link": "https://pulse2.com/access-industries-affiliate-to-acquire-33-3-voting-power-in-versant-from-brian-roberts/",
+    "source": "pulse2.com",
     "published": "2026-12-23"
-   },
-   {
-    "type": "M&A / spin-off",
-    "detail": "AI Media Investments (Blavatnik affiliate) agreed to buy the stake",
-    "source_id": 21,
-    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMGZOUWpBS2ZzLTVhQms3SmE2YThSYlBGUnY2bzE1eHZDb2xrOWlJZFQyckkzX1hoY3l0RnhKZUhmOHdQUTVxLUpjQk9tMms1TFptRTdUelVWMnp6WUxDQmdBVC01UF8tZnFibEVVSXVkTkJLSE1IZGJLcHk2VmZuQVpyX3M4aTh4emlCV0FWdnJFNUVEQkVPZVltTFVqaVhlckVBalBkMnJ4MXRDcVlCMWllNnBRVlF0c1ZUc3BqQVoyQlFkdHQzVWVsWHF5ZEsySEZUZmRkOU9ZUGNwUnpRUA?oc=5",
-    "source": "marketscreener.com",
-    "published": "2026-12-22"
-   },
-   {
-    "type": "M&A / spin-off",
-    "detail": "Deal confirmed by Comcast co‑CEO Brian Roberts",
-    "source_id": 37,
-    "link": "https://www.advanced-television.com/2026/12/23/roberts-sells-versant-stake-to-blavatnik/",
-    "source": "advanced-television.com",
-    "published": "2026-12-22"
    }
   ],
   "it_spend_outlook": "Unclear",
-  "it_spend_reason": "Ownership change does not disclose any new technology or cost‑cutting plans",
+  "it_spend_reason": "Ownership transition does not disclose any new technology or cost initiatives",
   "talking_points": [
-   "How might the new shareholder influence Versant’s technology roadmap for its cable and digital platforms?",
-   "Are there opportunities for third‑party vendors to support any potential integration or data‑center initiatives post‑sale?",
-   "What governance or cost‑structure changes could arise from the shift in voting control?"
+   "Discuss how the new majority stakeholder might influence Versant’s technology roadmap and vendor relationships",
+   "Explore opportunities to support any potential digital platform upgrades or cloud migrations under the new ownership",
+   "Assess whether the ownership change could trigger cost‑cutting or restructuring that impacts IT spend"
   ],
   "unverified_dropped": [],
   "sources": [
@@ -609,27 +596,34 @@
    "published": "2026-11-03"
   },
   "release_key": "0002067876-26-000050",
-  "signals_at": "2026-12-23T18:08:49+00:00",
+  "signals_at": "2026-12-30T18:42:37+00:00",
   "signal_sources": [
    {
     "title": "Access Industries Affiliate To Acquire 33.3% Voting Power In Versant From Brian Roberts",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX0Y3cDBqOVhXQjRsdWdVUXZTWHppLU8zMnZSLUNWclZxVVIzVEFBelBhb0hsN0c1dWlWdjZFNWdGZ1BnUlNrWlFrTEYwdk1PSzBXR09ZUnNVQkstSzd3bmZta1RYUy0wbHJReE00QlFQSUhqMFo0Rks5SUxXQnFwS0dZenM2QnM3cHRaRndxa08xeGxZdFBiWGRUekJaMVh2dldjTXlfdkNUZw?oc=5",
-    "source": "Pulse 2.0",
-    "published": "2026-12-23T13:11:49+00:00",
+    "link": "https://pulse2.com/access-industries-affiliate-to-acquire-33-3-voting-power-in-versant-from-brian-roberts/",
+    "source": "pulse2.com",
+    "published": "2026-12-23T05:12:00+00:00",
     "official": false
    },
    {
-    "title": "AI Media Investments, LLC agreed to acquire 33.33% stake in Versant Media Group, Inc. from Brian L. Roberts.",
-    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMGZOUWpBS2ZzLTVhQms3SmE2YThSYlBGUnY2bzE1eHZDb2xrOWlJZFQyckkzX1hoY3l0RnhKZUhmOHdQUTVxLUpjQk9tMms1TFptRTdUelVWMnp6WUxDQmdBVC01UF8tZnFibEVVSXVkTkJLSE1IZGJLcHk2VmZuQVpyX3M4aTh4emlCV0FWdnJFNUVEQkVPZVltTFVqaVhlckVBalBkMnJ4MXRDcVlCMWllNnBRVlF0c1ZUc3BqQVoyQlFkdHQzVWVsWHF5ZEsySEZUZmRkOU9ZUGNwUnpRUA?oc=5",
-    "source": "marketscreener.com",
-    "published": "2026-12-22T19:20:54+00:00",
+    "title": "Len Blavatnik acquires major stake in CNBC parent Versant Media Group: Reports",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRjdVWmxQUmJBdTFON1RFZzNWckpSbU9Bc0dSZnhZY2FtbkllVkZJU0R0NDMwUDdOQnhoMUVUZ2dlaG04UE1QNFV6LUk2Znc2VEhnXzVxaHNTSV8tS3pQb01NZWRSaW43SXRublR4RUFTX0J3N0FMSEdWN3pNZzI5YXByc3ppV1JEZWZoQ0U0TVhVRk53NFdGenRBNHR4UUZhQ19WbzdGZjdqSUdXWDFMeWhlY2JaMFRlZDBLUXZEU0hmWlNTQnhKQWhiNVo1blY5c1VQSg?oc=5",
+    "source": "Exchange4Media",
+    "published": "2026-12-25T02:21:50+00:00",
     "official": false
    },
    {
-    "title": "Roberts sells Versant stake to Blavatnik",
-    "link": "https://www.advanced-television.com/2026/12/23/roberts-sells-versant-stake-to-blavatnik/",
-    "source": "advanced-television.com",
-    "published": "2026-12-22T16:01:00+00:00",
+    "title": "Comcast Co-CEO offloads Versant Media shares to Leonard Blavatnik",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTFlrcEhFT21MdGZEOWZqc3pGVThiUnhPUmJUTTFUcVZUMXlRbW42TW5hUXVhODgwcWFzbmN3NlNpVHE4c1V6eHdFQzZFdU9WQ1lGYnVDa2ZQV3Y1M08wT0UzcFdpMmFUU0FPWXlVTlprVFJoTmJaQXdJV3JRa1JpRDAtRFFoMDhoUjZpUHJOSzdzelRHNEN4WUNHTVFPSV9RMnBKN0t6ZDh6c2xN?oc=5",
+    "source": "Telecompaper",
+    "published": "2026-12-24T10:31:11+00:00",
+    "official": false
+   },
+   {
+    "title": "Comcast co-CEO Brian Roberts selling Versant stake to Len Blavatnik",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNGdvd1VFNldwb0NCNEgwZlJ3SkZIMmhSU2lublBFaFNOa2I1SUtqR2h0T3FCZ1RaN0xfUkhPU0ZRNHlSR0N4S2hjeVZfS2hpTFBBVmZ0VExyMEVTUmtrOXpRUkpEX25LNGVMV1oxUktKaV9TcjFFN2wtb3liQllaUENqRDNCeGQzd3BIWVJVVnNhbXFOVzcwZzYyNXI?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-22T22:30:29+00:00",
     "official": false
    }
   ]
@@ -839,51 +833,43 @@
   "it_signals": [
    {
     "type": "Digital / platform rebuild",
-    "detail": "Builds its digital push from the inside out, emphasizing internal tech development",
-    "source_id": 1,
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbXJielJTRE5sMlJhN0NyZFA1ZW5zT3dhTTJwbnhrRmZ6UmpWb2VEeXlJc2xHOTZqbWE4bmxCdXVsMUs5MXBmZFdhY0xTMm9RQ0ZVZElHaUI2c1YtUkp1dVFOVnAxVEtKa1VNVGgzdEV4Um1vcVBfdF9iT2x0d1FMSHBYNUQ0VGdnM214VmdxMm9PeEJPZmg2X2F6eGVVUkM4TlRxZEtadHN4T2kyWlhUUDRSNnN2eUp5?oc=5",
-    "source": "Kalkine Media",
-    "published": "2026-12-23"
+    "detail": "Suitcase Man slot launched online",
+    "source_id": 26,
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOUx4RTd5RDlzOVItZkptd2NBeGxFU29MM1dGenFsM21vSkFkOHVuOW5PVHd1N0tvLXpaSEVOM1l1UmZhTmFMWk5CcUxQODkyblBEZDN0X2p1NUxLV0o2ZHY3cGpTU3RRdmdNeWxBTS1VYjBMeElTemJhUU9iVVZnci16R1Y5Q1ptbzVCLTlXaUg2TWJaWFRLbzdjYlo2Q1IyLUJqVGNRVFNxbTlDWWRV?oc=5",
+    "source": "Gambling News",
+    "published": "2026-12-22"
    },
    {
     "type": "Digital / platform rebuild",
-    "detail": "Launch of Suitcase Man online slot",
-    "source_id": 2,
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZkRvc3RkVnJ0Y2g2RmJEaExsa25JNVkyMUV4Szdtd2hGUkRIUGEzdjJ4bjZsaXJjaFU1Qjg2SDE5Z1hjbEotalNBUkwtdjlpNnZLODJ3cDkwcFVsM0RyOVBPV2M0X0ZGai1YTEVHb0I1MExfb2FSclJqNi1FT3I3VU92WUNFOEF4VGMtUnFjbHJJRWdN?oc=5",
-    "source": "InterGame Online",
-    "published": "2026-12-23"
+    "detail": "Caesars Jackpots launched in Michigan",
+    "source_id": 27,
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQS3hhaHhvRWp4bjZDai1wVmlGOWUtWmIyUUhzclNvRHNabzgzU3Q1R3ZjdjNwRzhmTHVNbE5ER3F6Ylk5bVVPaGhjNk01UC1QdU5ER0ZiSzZ5NDNXN1YtX2pxam15bmFvb2NJZVFjSm9yNG15aGxsYzRNQURrQlNGb092dFdPa0wyRWdacWlRdlVKWlY1NkEyNFdvY3ZDMDJibHdqQzlaLUZ6TG83QU5HdnV4TzlYRVU0UWpGLWVqOTFxZw?oc=5",
+    "source": "Gaming Intelligence",
+    "published": "2026-12-22"
    },
    {
     "type": "Digital / platform rebuild",
-    "detail": "Mythic Flight introduced in New Jersey online casinos",
-    "source_id": 34,
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZVFkSkhoTWZEcG9RR0xHXzBfUWgteE8xSGhfbmNGY3Yxa2JRN0JIdy1YMWYwRFlvVzJLOU1HR21tUnp5cVBHc0ctZzg0V1ZiZjJBRG9RX1JTWU1ZcWpkUmcycU9KQkl4ZGlxZ2EtU2ZJWjlpSi00YTkyNnp4WlkyYU1xTWNpLTJjZkVSZXNWd0hUbEQ4QVE?oc=5",
-    "source": "GamingToday",
-    "published": "2026-12-18"
-   },
-   {
-    "type": "Digital / platform rebuild",
-    "detail": "First crash‑style online casino game unveiled",
-    "source_id": 31,
+    "detail": "First crash‑style online casino game introduced",
+    "source_id": 33,
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNDNUVlVodTFab1ZtbUpZQlhGQUJ5VkZOVm0xbVBDR0NvOGhqaE5CTUhlWFJVblFSLTNqdHptVjZDckdXaXJ3SlRrSFpKc083dF9vVGFtUW9ubks2M0hLVXBpcl85M0NiOEdvLTlxb2hrenJqVFd2ZTdWbzBKNWo1Y2NNSmd3ZXJwWkpKSFdna1lnV29UVXhHTHJLeXpjMGpyNUwtcWVvVkp4ZHpPc3NPLU1vajJQbHJ2Y0NwZ2NxWVZzWXlKMVh2c0FJYw?oc=5",
     "source": "Gaming Intelligence",
     "published": "2026-12-18"
    },
    {
     "type": "Digital / platform rebuild",
-    "detail": "Caesars Jackpots progressive jackpot launched in Michigan",
-    "source_id": 7,
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQS3hhaHhvRWp4bjZDai1wVmlGOWUtWmIyUUhzclNvRHNabzgzU3Q1R3ZjdjNwRzhmTHVNbE5ER3F6Ylk5bVVPaGhjNk01UC1QdU5ER0ZiSzZ5NDNXN1YtX2pxam15bmFvb2NJZVFjSm9yNG15aGxsYzRNQURrQlNGb092dFdPa0wyRWdacWlRdlVKWlY1NkEyNFdvY3ZDMDJibHdqQzlaLUZ6TG83QU5HdnV4TzlYRVU0UWpGLWVqOTFxZw?oc=5",
-    "source": "Gaming Intelligence",
-    "published": "2026-12-22"
+    "detail": "Kong: Skull Island added to three Michigan casino apps",
+    "source_id": 44,
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMWwxV19UcUUydVoyOU96elRuYWV4Y0hhYjVTM2JHMU9XUTltdUlQNkNwYjdNT1ktMnhCSkdRelpCYlF1TmtfR2pSR3BvUk5IY2QycWRGVXVCVFJwMjVVcFkyRVVOc2pCdWJxdHRscmd1Tm5lYW5sczZhcmNNYWNaRndLTU9ON1Vzc3BBLUtQYTR5RGFSRkRocWtHQVhOS05QOEFDRw?oc=5",
+    "source": "PlayMichigan",
+    "published": "2026-12-15"
    }
   ],
   "it_spend_outlook": "Expanding",
-  "it_spend_reason": "Multiple new iGaming products and an internal digital push indicate increased technology investment",
+  "it_spend_reason": "Investment in new digital games and platform extensions",
   "talking_points": [
-   "How can we support Caesars’ rapid rollout of new online casino games and progressive jackpot platforms?",
-   "What cloud or data solutions could help streamline their multi‑state iGaming operations?",
-   "Can we assist in mitigating labor‑related risks while maintaining digital growth momentum?"
+   "How can your tech solutions support rapid rollout of new iGaming titles?",
+   "Are you evaluating cloud or data services to scale Michigan market operations?",
+   "What security or compliance challenges arise with frequent game launches?"
   ],
   "unverified_dropped": [],
   "sources": [
@@ -909,20 +895,13 @@
    "published": "2026-10-27"
   },
   "release_key": "0001590895-26-000032",
-  "signals_at": "2026-12-23T18:09:15+00:00",
+  "signals_at": "2026-12-30T18:43:03+00:00",
   "signal_sources": [
    {
-    "title": "Caesars Entertainment (NASDAQ:CZR) Builds Its Digital Push From The Inside Out",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbXJielJTRE5sMlJhN0NyZFA1ZW5zT3dhTTJwbnhrRmZ6UmpWb2VEeXlJc2xHOTZqbWE4bmxCdXVsMUs5MXBmZFdhY0xTMm9RQ0ZVZElHaUI2c1YtUkp1dVFOVnAxVEtKa1VNVGgzdEV4Um1vcVBfdF9iT2x0d1FMSHBYNUQ0VGdnM214VmdxMm9PeEJPZmg2X2F6eGVVUkM4TlRxZEtadHN4T2kyWlhUUDRSNnN2eUp5?oc=5",
-    "source": "Kalkine Media",
-    "published": "2026-12-23T16:33:00+00:00",
-    "official": false
-   },
-   {
-    "title": "Caesars launches online slot Suitcase Man",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZkRvc3RkVnJ0Y2g2RmJEaExsa25JNVkyMUV4Szdtd2hGUkRIUGEzdjJ4bjZsaXJjaFU1Qjg2SDE5Z1hjbEotalNBUkwtdjlpNnZLODJ3cDkwcFVsM0RyOVBPV2M0X0ZGai1YTEVHb0I1MExfb2FSclJqNi1FT3I3VU92WUNFOEF4VGMtUnFjbHJJRWdN?oc=5",
-    "source": "InterGame Online",
-    "published": "2026-12-23T09:40:27+00:00",
+    "title": "Caesars Launches the Suitcase Man Slot, Inspired by a Legendary Vegas Player",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOUx4RTd5RDlzOVItZkptd2NBeGxFU29MM1dGenFsM21vSkFkOHVuOW5PVHd1N0tvLXpaSEVOM1l1UmZhTmFMWk5CcUxQODkyblBEZDN0X2p1NUxLV0o2ZHY3cGpTU3RRdmdNeWxBTS1VYjBMeElTemJhUU9iVVZnci16R1Y5Q1ptbzVCLTlXaUg2TWJaWFRLbzdjYlo2Q1IyLUJqVGNRVFNxbTlDWWRV?oc=5",
+    "source": "Gambling News",
+    "published": "2026-12-22T16:34:26+00:00",
     "official": false
    },
    {
@@ -933,13 +912,6 @@
     "official": false
    },
    {
-    "title": "Horseshoe casino workers vote 95.4% to authorize strike against Caesars before holiday rush",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQazMzcGp3aHF3RV9LSHJwN0l6a24zamdyeDVLb1BJLTlUYlBJcS0zcWxja2Z5Ry1pVU0xS203emFSUDBSUjZnY216WDd2d29UV2JEbkZSUW94Y011M1RsZ1JDc1FyTThKOVhwbkNROTFIYmQzaTUyeXJhSnpYOHMwcTBodXEyWHBqWWhNRkRRYnhXSkJnWmI1NFlFb1BBWDk5dDdUUGoxbFFWN1JlTk9fOFpn?oc=5",
-    "source": "Fight Back! News",
-    "published": "2026-12-21T22:40:41+00:00",
-    "official": false
-   },
-   {
     "title": "Caesars Entertainment unveils first crash-style online casino game",
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNDNUVlVodTFab1ZtbUpZQlhGQUJ5VkZOVm0xbVBDR0NvOGhqaE5CTUhlWFJVblFSLTNqdHptVjZDckdXaXJ3SlRrSFpKc083dF9vVGFtUW9ubks2M0hLVXBpcl85M0NiOEdvLTlxb2hrenJqVFd2ZTdWbzBKNWo1Y2NNSmd3ZXJwWkpKSFdna1lnV29UVXhHTHJLeXpjMGpyNUwtcWVvVkp4ZHpPc3NPLU1vajJQbHJ2Y0NwZ2NxWVZzWXlKMVh2c0FJYw?oc=5",
     "source": "Gaming Intelligence",
@@ -947,10 +919,17 @@
     "official": false
    },
    {
-    "title": "Caesars Debuts Mythic Flight in New Jersey Online Casinos",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZVFkSkhoTWZEcG9RR0xHXzBfUWgteE8xSGhfbmNGY3Yxa2JRN0JIdy1YMWYwRFlvVzJLOU1HR21tUnp5cVBHc0ctZzg0V1ZiZjJBRG9RX1JTWU1ZcWpkUmcycU9KQkl4ZGlxZ2EtU2ZJWjlpSi00YTkyNnp4WlkyYU1xTWNpLTJjZkVSZXNWd0hUbEQ4QVE?oc=5",
-    "source": "GamingToday",
-    "published": "2026-12-18T01:45:36+00:00",
+    "title": "Caesars Brings Kong: Skull Island to 3 Michigan Casino Apps",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMWwxV19UcUUydVoyOU96elRuYWV4Y0hhYjVTM2JHMU9XUTltdUlQNkNwYjdNT1ktMnhCSkdRelpCYlF1TmtfR2pSR3BvUk5IY2QycWRGVXVCVFJwMjVVcFkyRVVOc2pCdWJxdHRscmd1Tm5lYW5sczZhcmNNYWNaRndLTU9ON1Vzc3BBLUtQYTR5RGFSRkRocWtHQVhOS05QOEFDRw?oc=5",
+    "source": "PlayMichigan",
+    "published": "2026-12-15T08:00:00+00:00",
+    "official": false
+   },
+   {
+    "title": "Caesars Entertainment CEO Thomas Reeg Sells 35,000 Shares on December 11, 2026",
+    "link": "https://kalkinemedia.com/us/news/announcements/caesars-entertainment-ceo-thomas-reeg-sells-35000-shares-on-december-11-2026",
+    "source": "kalkinemedia.com",
+    "published": "2026-12-18T14:57:00+00:00",
     "official": false
    }
   ]
@@ -1310,115 +1289,35 @@
   "it_signals": [
    {
     "type": "Digital / platform rebuild",
-    "detail": "WestLotto central gaming system upgrade under contract extension",
-    "source_id": 3,
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdDBuTUg0eTZJMm1iT3gyTG5BM0NabmZFaHRrb2xIeXlDT0I3a3FiY2pSQ3dyOU9zRFVSb0ZFZ0dITXFQUHdGbS01Yjhud2w1eUFwbF9wOUQ3eDlBWnF0bGRTUlhXUnhQT3dPdC1LVEpJcDhjQUNxWFhsMzFUTzF2NlF0alJ0MzNHa0Rlb2IzOWdPX2k1aEVfT3EzRVRaa3otR1BRZEFUYkwzZ3hSTG80a2dLN19MSGw5NkhPanJTQ2U?oc=5",
-    "source": "Gaming Intelligence",
-    "published": "2026-12-21"
-   },
-   {
-    "type": "Digital / platform rebuild",
-    "detail": "WestLotto system upgrade announced in press release",
-    "source_id": 5,
+    "detail": "Upgrade of WestLotto's central gaming system under contract extension",
+    "source_id": 10,
     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPX3lLMndabWlILV9Zc3BYdjl6eXNTNzlEOUl2aUJHTXZWcFlSOE8ySU1LNWFvWTNMS0VCUEZZZ0pTeE9oMC1abi0ydU14RklLZ3ptdkFCRkhxb2xBZDV1VTdrbldTU1FwOWZpRTdoSzlFNGppNVM3ZXdRbEZuVHl0NVlhaW9vZ3dadUxKc0l4VjVoc0xMMExGMHRuMkJ1dTZGdVpIOWQtNVc3WnVWU3NhRlg2N1F2cFExQW1sRWptTDVGeXpiZS1YLURhLXFyd1h2MjlmOWU4VVhQcFFBNDJMc2J1ZDU?oc=5",
     "source": "PressGiochi",
     "published": "2026-12-18"
    },
    {
     "type": "Digital / platform rebuild",
-    "detail": "WestLotto upgrade detailed in ValueWalk report",
-    "source_id": 6,
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBic3MzcVUxXzdyZ2JFeENtR0tSNFpSamx4MkFzTXYyMTF5RHpGLXhEX2VyRUtjREM1N2hJVE0zZ1ZXN3JBYW5WWG9xLTYxX2xvWWpBdkpFTFcydlZmbFZIc0liTnl6SHgyelRBRTlCRGozVGY3Y2RWaw?oc=5",
-    "source": "ValueWalk",
-    "published": "2026-12-18"
-   },
-   {
-    "type": "Digital / platform rebuild",
-    "detail": "Aurora system upgrade for WestLotto contract extension",
-    "source_id": 10,
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObmdoeTlqTFlzeExOdWVlNUowaWRtVmNNcG1iWjFHSWNpaGx3bFR0Uk5DUm1IZ0xkTHE3YUlCSWNDRy1lZDdUNU5PUlFheFNOY3h2Mkh0X0F2RUY3bVdYbDVMRkdJWFptazRwS185M0hFaHdLSk9mei1Dbi1mLS1FR0ZTS2oxOXVvM1FNWl83Ylo3SGlTeGc?oc=5",
-    "source": "Securities.io",
-    "published": "2026-12-17"
-   },
-   {
-    "type": "Digital / platform rebuild",
-    "detail": "Morningstar report on WestLotto central lottery system upgrade",
-    "source_id": 11,
-    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxONjNxWlB0WmJYWnBBNTZUSzFoZ1o3UzM4RWVNZHlwOEVuNDBMWlpGSnk2NXc3dGJPaXVPVHFFclFhZWRDc0ZIZFlsWThRc3pzSWF2dU1WUWMxX0g0R0NNX1RMaW51bk8yclFQbDNrV1EzcHJDWDU5Mk51amEwUC1VS1lrUmM3M18xQjc1QlVZXzdzRWhCT0duemhxNWNoTlBfOFJ3bzJNUi1mdm1yMXJRTkxyVVZsdi1TUGhDVl93cG9VNGhuQnltN3o5bEtFVFpQNDVZb0hJT2VnWWEwZGNpT29oT3NRdVNacmVZZEpEQlNyamM?oc=5",
-    "source": "Morningstar",
-    "published": "2026-12-17"
-   },
-   {
-    "type": "Digital / platform rebuild",
-    "detail": "TradingView note on WestLotto contract through 2033",
-    "source_id": 12,
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZ2hENEVoeDU0a2hpWXN1Wmx1YkpZVHRLRGhkZVZRQTMwR1Vma0pvOEctdFUwNmNXZjBOeGExYjg4aTRjTjNfRFRpeWFvM29mMU9wUXFqeWxTRjl1S1ZQb1hYQ3NBOUVFWVNaRmdfU3F3eXo4aE5uMVlaZlBmVnVLNWJ1VFNpdHJ3aU5falA4dXRENTdpSTJORWRyY29ZWXo2bEFqRml1dktOa21IWUNIWlY3WDRLZ3lPV0JtaDh4VzZPd2RSdEt0QVlmelNyYjQ?oc=5",
-    "source": "TradingView",
-    "published": "2026-12-17"
+    "detail": "Texas Lottery technology contract through 2038 for operational services",
+    "source_id": 26,
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaUtlb2tWUVZlQVhXUkM0RnFXX3B2Q2VlNkd1eDFRLXJnN1R1Ql9TRDROamtCbUJ6aXROZ3E1ZDNZN1ZWZENtRzJiWjF4OS1TeW1MX2dUc0g0dGNRM1JHRXNORE9YbEtTOUx5dEhub1FPa2JCWnVDUVFIblpSeGVDS2w5MzNVR2NjRm5LQVFETmFiUEJHMHRuT0pHREZmWlJYanQ4Ny1yUHJBQUg2d0hQSWxBN19Qdw?oc=5",
+    "source": "StreetInsider",
+    "published": "2026-12-11"
    },
    {
     "type": "AI & tech investment",
-    "detail": "Brightstar showcased AI and retail solutions at NASPL 2026",
-    "source_id": 4,
+    "detail": "Showcased AI and retail solutions at NASPL 2026",
+    "source_id": 21,
     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUzUwQVZUdmRGaDB5VmU2UkU5RkxLTnRMQS13UGIwUFVVUjRNZmRNRlh4bGJpZE0zNGF0cnE4Q2VyV01VaS0wTGhaeEZFSmI0QmJGYmFhTmhUWk9mQ0R0Q3hzTzZpcC1UWUx6Q3JoektONi1uYjMtc3JqVHZmT3o1b1V5dlJmZHJyWlJqUkN1WXMxZjcyelNJR0JabFJYRGFCM0toTW1HYS0xdExoZF9vaHQ1X0RuN1k?oc=5",
     "source": "scanx.trade",
-    "published": "2026-12-19"
-   },
-   {
-    "type": "Digital / platform rebuild",
-    "detail": "Texas Lottery operational services contract awarded through 2038",
-    "source_id": 22,
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9DcjdEdXFqNGFDUTRlQ3BmY0tjYmhtTmdHczJ1V1JCZkFQbW00WVBpeGhQcXV0dG9KMk83Vmo5YlI1d3NLMVBBSGd2ZkpfelNpZUhoRFhkY0tBZEFibEdFcUVsMm9lLVNJNm9PMQ?oc=5",
-    "source": "Limapagi",
-    "published": "2026-12-12"
-   },
-   {
-    "type": "Digital / platform rebuild",
-    "detail": "GuruFocus report on Texas Lottery tech contract through 2038",
-    "source_id": 23,
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYlYyR2NVR3FvMjZjRGZDa0pVSnZ1Mmd2N2hGX3QxSmtJZnd6UWhRTUNMWVJQWnR2aDZPbWNsVFhCT3dicWFxV0pjbEZaNEJyMllzeGdOUmZOakNoZ1RLbkx2dnlZTjhnZW45MVNhc0hyZ2toSTNpU0dQS3ZGdWJreHNaV2NLd3hQY09xbXNqSFY0NUIySF9IMHJ5XzFpZDZsb3ROSTM2aDhNZlFVN2N4MUI4T1g?oc=5",
-    "source": "GuruFocus",
-    "published": "2026-12-11"
-   },
-   {
-    "type": "Digital / platform rebuild",
-    "detail": "Securities.io note on Texas Lottery services deal through 2038",
-    "source_id": 24,
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdERHX1VCZXM3QmotOWFJLVlsRlN2YlU5WHBTQmgwOWh6SGl5VzlQVzAxRWRDRGdJRlJYVnJtSDdJSWZyOWhWNmZiZG1CUHhMRHo0OG1XcF9nMU9tLTc0a09qbHNHaGl6bFRKTnF3blhya2wtZ1dJcS1JQXZrLTAtRWFjMlpJMnB0djdaQ0hiWTdDemM?oc=5",
-    "source": "Securities.io",
-    "published": "2026-12-11"
-   },
-   {
-    "type": "Digital / platform rebuild",
-    "detail": "Investing.com coverage of Texas Lottery tech contract through 2038",
-    "source_id": 25,
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZTYzR3FzQmlKTGpmQVdSWm4xUGhIUUE5X3pOR1FicUthMlpabkt0ek50aC1oeHdyVjRlZjVNUDRWMHo2b2tDekktdG5WVUkyU3hwYzh0TF9wYVFyclpqZGZwV3NwcldtNEhOcUhFSUxkMXg5SE1zeTc2SXNvMTRPS25BM0pvR2pQckxBZHdJaTlNUkhlU1BXX1M4X0E4OXd1X1A1anR1X3EwcnhicjduOGUwVQ?oc=5",
-    "source": "Investing.com",
-    "published": "2026-12-11"
-   },
-   {
-    "type": "Digital / platform rebuild",
-    "detail": "TradingView announcement of Texas Lottery contract through 2038",
-    "source_id": 26,
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbHhKa2tRWmhsSFZ1Nkd4b0YzWVVVaURPMEplLXlwZ1lpdjNyTUFJR0xJYUhhWEwyRFFJdzVqcFJaUXVYaV9zN1Y0RG9Xbk5JVG9zTE1lV3VUS3FRdTNwNmtXdm1wc1NkZ3JQWUlfVEJXY3V3Yks2QTZ6WTRFUk1jUFFSZVRnZnhtNXZlVVVGZUt1d0NEcUtRdzZnNVNYc2I2c1BDSGRrSmVmMHd5UFRpNlFKUnEtN1JIQ2RmSmN2LWtVR0QxSlZhbHJmUQ?oc=5",
-    "source": "TradingView",
-    "published": "2026-12-11"
-   },
-   {
-    "type": "Digital / platform rebuild",
-    "detail": "GuruFocus report on 10‑year Texas Lottery contract starting 2028",
-    "source_id": 28,
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSnRfbEJoWnZPeE1pb3l1R3NMM3NBay1ad18wWGR1YldocVVWWjduR3VkV1k5WlJJSHpTeVpaWUlYVXpzOG5Zc1dsNGE3X2tkdEcydzJJOVB6RlVaVU0xRS0zZF9oNzlBcjdNVklUTXcwSkFkNENWckU3X0V5NFZXM2hlVUt5clBPbXJhUldUWW45WG94dVdCMHBYVjkteVpwcW55ZndlMDlaVnl1Tzd4Qw?oc=5",
-    "source": "GuruFocus",
-    "published": "2026-12-11"
+    "published": "2026-12-16"
    }
   ],
   "it_spend_outlook": "Expanding",
-  "it_spend_reason": "Multiple multi‑year system upgrade contracts and AI showcase indicate increased technology investment",
+  "it_spend_reason": "Multi‑year contracts and system upgrades suggest increased technology spending",
   "talking_points": [
-   "Discuss how Brightstar’s long‑term system upgrade contracts could create opportunities for cloud or data‑analytics partners",
-   "Explore collaboration on AI‑driven retail solutions demonstrated at NASPL",
-   "Assess the impact of the upcoming CEO transition on technology strategy and vendor relationships"
+   "Discuss how the WestLotto system upgrade aligns with our platform modernization services",
+   "Explore opportunities to support Texas Lottery's long‑term tech roadmap",
+   "Leverage Brightstar's AI showcase to propose advanced analytics or fraud‑prevention solutions"
   ],
   "unverified_dropped": [],
   "sources": [
@@ -1465,22 +1364,8 @@
    "published": "2026-11-10"
   },
   "release_key": "0001628280-26-072492",
-  "signals_at": "2026-12-23T18:09:42+00:00",
+  "signals_at": "2026-12-30T18:43:29+00:00",
   "signal_sources": [
-   {
-    "title": "Brightstar Lottery extends WestLotto contract in Germany",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdDBuTUg0eTZJMm1iT3gyTG5BM0NabmZFaHRrb2xIeXlDT0I3a3FiY2pSQ3dyOU9zRFVSb0ZFZ0dITXFQUHdGbS01Yjhud2w1eUFwbF9wOUQ3eDlBWnF0bGRTUlhXUnhQT3dPdC1LVEpJcDhjQUNxWFhsMzFUTzF2NlF0alJ0MzNHa0Rlb2IzOWdPX2k1aEVfT3EzRVRaa3otR1BRZEFUYkwzZ3hSTG80a2dLN19MSGw5NkhPanJTQ2U?oc=5",
-    "source": "Gaming Intelligence",
-    "published": "2026-12-21T11:24:12+00:00",
-    "official": false
-   },
-   {
-    "title": "Brightstar Lottery showcases AI, retail solutions at NASPL 2026",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUzUwQVZUdmRGaDB5VmU2UkU5RkxLTnRMQS13UGIwUFVVUjRNZmRNRlh4bGJpZE0zNGF0cnE4Q2VyV01VaS0wTGhaeEZFSmI0QmJGYmFhTmhUWk9mQ0R0Q3hzTzZpcC1UWUx6Q3JoektONi1uYjMtc3JqVHZmT3o1b1V5dlJmZHJyWlJqUkN1WXMxZjcyelNJR0JabFJYRGFCM0toTW1HYS0xdExoZF9vaHQ1X0RuN1k?oc=5",
-    "source": "scanx.trade",
-    "published": "2026-12-19T02:04:13+00:00",
-    "official": false
-   },
    {
     "title": "Brightstar Lottery to Upgrade WestLotto's Central Gaming System in Germany with Contract Extension",
     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPX3lLMndabWlILV9Zc3BYdjl6eXNTNzlEOUl2aUJHTXZWcFlSOE8ySU1LNWFvWTNMS0VCUEZZZ0pTeE9oMC1abi0ydU14RklLZ3ptdkFCRkhxb2xBZDV1VTdrbldTU1FwOWZpRTdoSzlFNGppNVM3ZXdRbEZuVHl0NVlhaW9vZ3dadUxKc0l4VjVoc0xMMExGMHRuMkJ1dTZGdVpIOWQtNVc3WnVWU3NhRlg2N1F2cFExQW1sRWptTDVGeXpiZS1YLURhLXFyd1h2MjlmOWU4VVhQcFFBNDJMc2J1ZDU?oc=5",
@@ -1489,73 +1374,17 @@
     "official": false
    },
    {
-    "title": "Brightstar to upgrade WestLotto’s central lottery system under extension running to 2033",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBic3MzcVUxXzdyZ2JFeENtR0tSNFpSamx4MkFzTXYyMTF5RHpGLXhEX2VyRUtjREM1N2hJVE0zZ1ZXN3JBYW5WWG9xLTYxX2xvWWpBdkpFTFcydlZmbFZIc0liTnl6SHgyelRBRTlCRGozVGY3Y2RWaw?oc=5",
-    "source": "ValueWalk",
-    "published": "2026-12-18T10:40:04+00:00",
-    "official": false
-   },
-   {
-    "title": "Brightstar Extends WestLotto Contract With Aurora System Upgrade",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObmdoeTlqTFlzeExOdWVlNUowaWRtVmNNcG1iWjFHSWNpaGx3bFR0Uk5DUm1IZ0xkTHE3YUlCSWNDRy1lZDdUNU5PUlFheFNOY3h2Mkh0X0F2RUY3bVdYbDVMRkdJWFptazRwS185M0hFaHdLSk9mei1Dbi1mLS1FR0ZTS2oxOXVvM1FNWl83Ylo3SGlTeGc?oc=5",
-    "source": "Securities.io",
-    "published": "2026-12-17T12:29:01+00:00",
-    "official": false
-   },
-   {
-    "title": "Brightstar Lottery to Upgrade WestLotto Central Lottery System in Germany Through Contract Extension",
-    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxONjNxWlB0WmJYWnBBNTZUSzFoZ1o3UzM4RWVNZHlwOEVuNDBMWlpGSnk2NXc3dGJPaXVPVHFFclFhZWRDc0ZIZFlsWThRc3pzSWF2dU1WUWMxX0g0R0NNX1RMaW51bk8yclFQbDNrV1EzcHJDWDU5Mk51amEwUC1VS1lrUmM3M18xQjc1QlVZXzdzRWhCT0duemhxNWNoTlBfOFJ3bzJNUi1mdm1yMXJRTkxyVVZsdi1TUGhDVl93cG9VNGhuQnltN3o5bEtFVFpQNDVZb0hJT2VnWWEwZGNpT29oT3NRdVNacmVZZEpEQlNyamM?oc=5",
-    "source": "Morningstar",
-    "published": "2026-12-17T11:45:00+00:00",
-    "official": false
-   },
-   {
-    "title": "Brightstar Lottery (BRSL) Extends WestLotto Contract Through at Least 2033",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZ2hENEVoeDU0a2hpWXN1Wmx1YkpZVHRLRGhkZVZRQTMwR1Vma0pvOEctdFUwNmNXZjBOeGExYjg4aTRjTjNfRFRpeWFvM29mMU9wUXFqeWxTRjl1S1ZQb1hYQ3NBOUVFWVNaRmdfU3F3eXo4aE5uMVlaZlBmVnVLNWJ1VFNpdHJ3aU5falA4dXRENTdpSTJORWRyY29ZWXo2bEFqRml1dktOa21IWUNIWlY3WDRLZ3lPV0JtaDh4VzZPd2RSdEt0QVlmelNyYjQ?oc=5",
-    "source": "TradingView",
-    "published": "2026-12-17T11:45:00+00:00",
-    "official": false
-   },
-   {
-    "title": "Brightstar Secures Texas Lottery Contract Through 2038",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9DcjdEdXFqNGFDUTRlQ3BmY0tjYmhtTmdHczJ1V1JCZkFQbW00WVBpeGhQcXV0dG9KMk83Vmo5YlI1d3NLMVBBSGd2ZkpfelNpZUhoRFhkY0tBZEFibEdFcUVsMm9lLVNJNm9PMQ?oc=5",
-    "source": "Limapagi",
-    "published": "2026-12-12T11:06:59+00:00",
-    "official": false
-   },
-   {
-    "title": "Brightstar Lottery (BRSL) Wins Texas Lottery Operations Contract Through 2038",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYlYyR2NVR3FvMjZjRGZDa0pVSnZ1Mmd2N2hGX3QxSmtJZnd6UWhRTUNMWVJQWnR2aDZPbWNsVFhCT3dicWFxV0pjbEZaNEJyMllzeGdOUmZOakNoZ1RLbkx2dnlZTjhnZW45MVNhc0hyZ2toSTNpU0dQS3ZGdWJreHNaV2NLd3hQY09xbXNqSFY0NUIySF9IMHJ5XzFpZDZsb3ROSTM2aDhNZlFVN2N4MUI4T1g?oc=5",
-    "source": "GuruFocus",
-    "published": "2026-12-11T22:10:00+00:00",
-    "official": false
-   },
-   {
-    "title": "Brightstar Unit Signs Texas Lottery Services Deal Through 2038",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdERHX1VCZXM3QmotOWFJLVlsRlN2YlU5WHBTQmgwOWh6SGl5VzlQVzAxRWRDRGdJRlJYVnJtSDdJSWZyOWhWNmZiZG1CUHhMRHo0OG1XcF9nMU9tLTc0a09qbHNHaGl6bFRKTnF3blhya2wtZ1dJcS1JQXZrLTAtRWFjMlpJMnB0djdaQ0hiWTdDemM?oc=5",
-    "source": "Securities.io",
-    "published": "2026-12-11T21:59:02+00:00",
+    "title": "Brightstar Lottery showcases AI, retail solutions at NASPL 2026",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUzUwQVZUdmRGaDB5VmU2UkU5RkxLTnRMQS13UGIwUFVVUjRNZmRNRlh4bGJpZE0zNGF0cnE4Q2VyV01VaS0wTGhaeEZFSmI0QmJGYmFhTmhUWk9mQ0R0Q3hzTzZpcC1UWUx6Q3JoektONi1uYjMtc3JqVHZmT3o1b1V5dlJmZHJyWlJqUkN1WXMxZjcyelNJR0JabFJYRGFCM0toTW1HYS0xdExoZF9vaHQ1X0RuN1k?oc=5",
+    "source": "scanx.trade",
+    "published": "2026-12-16T06:28:30+00:00",
     "official": false
    },
    {
     "title": "Brightstar wins Texas Lottery tech contract through 2038",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZTYzR3FzQmlKTGpmQVdSWm4xUGhIUUE5X3pOR1FicUthMlpabkt0ek50aC1oeHdyVjRlZjVNUDRWMHo2b2tDekktdG5WVUkyU3hwYzh0TF9wYVFyclpqZGZwV3NwcldtNEhOcUhFSUxkMXg5SE1zeTc2SXNvMTRPS25BM0pvR2pQckxBZHdJaTlNUkhlU1BXX1M4X0E4OXd1X1A1anR1X3EwcnhicjduOGUwVQ?oc=5",
-    "source": "Investing.com",
-    "published": "2026-12-11T21:51:09+00:00",
-    "official": false
-   },
-   {
-    "title": "Brightstar Lottery PLC (BRSL) Signs Texas Lottery Contract Through 2038",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbHhKa2tRWmhsSFZ1Nkd4b0YzWVVVaURPMEplLXlwZ1lpdjNyTUFJR0xJYUhhWEwyRFFJdzVqcFJaUXVYaV9zN1Y0RG9Xbk5JVG9zTE1lV3VUS3FRdTNwNmtXdm1wc1NkZ3JQWUlfVEJXY3V3Yks2QTZ6WTRFUk1jUFFSZVRnZnhtNXZlVVVGZUt1d0NEcUtRdzZnNVNYc2I2c1BDSGRrSmVmMHd5UFRpNlFKUnEtN1JIQ2RmSmN2LWtVR0QxSlZhbHJmUQ?oc=5",
-    "source": "TradingView",
-    "published": "2026-12-11T21:31:00+00:00",
-    "official": false
-   },
-   {
-    "title": "Brightstar Lottery (BRSL) Wins 10-Year Texas Lottery Contract Starting 2028",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSnRfbEJoWnZPeE1pb3l1R3NMM3NBay1ad18wWGR1YldocVVWWjduR3VkV1k5WlJJSHpTeVpaWUlYVXpzOG5Zc1dsNGE3X2tkdEcydzJJOVB6RlVaVU0xRS0zZF9oNzlBcjdNVklUTXcwSkFkNENWckU3X0V5NFZXM2hlVUt5clBPbXJhUldUWW45WG94dVdCMHBYVjkteVpwcW55ZndlMDlaVnl1Tzd4Qw?oc=5",
-    "source": "GuruFocus",
-    "published": "2026-12-11T08:00:00+00:00",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaUtlb2tWUVZlQVhXUkM0RnFXX3B2Q2VlNkd1eDFRLXJnN1R1Ql9TRDROamtCbUJ6aXROZ3E1ZDNZN1ZWZENtRzJiWjF4OS1TeW1MX2dUc0g0dGNRM1JHRXNORE9YbEtTOUx5dEhub1FPa2JCWnVDUVFIblpSeGVDS2w5MzNVR2NjRm5LQVFETmFiUEJHMHRuT0pHREZmWlJYanQ4Ny1yUHJBQUg2d0hQSWxBN19Qdw?oc=5",
+    "source": "StreetInsider",
+    "published": "2026-12-11T21:32:27+00:00",
     "official": false
    }
   ]
