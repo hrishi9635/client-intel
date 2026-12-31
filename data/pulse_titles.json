@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T13:10:53+00:00",
+ "updated": "2026-12-31T13:31:00+00:00",
  "titles": [
   {
    "key": "movie-1003596",
@@ -19,9 +19,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/hMotqODyfCeyKCgZSrjAskZ10zt.jpg",
    "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-   "popularity": 922.7,
+   "popularity": 919.2,
    "tmdb_vote": 6.5,
-   "tmdb_votes": 1660,
+   "tmdb_votes": 1716,
    "imdb_id": "tt21357150",
    "tmdb_url": "https://www.themoviedb.org/movie/1003596",
    "tmdb_reviews": [
@@ -55,30 +55,8 @@
    "rt": null,
    "metascore": 38.0,
    "box_office_usd": null,
-   "trade": [
-    {
-     "title": "Original Doctor Doom Actor Who Appears in ‘Avengers: Doomsday’ Urges Fans to Sign Petition Calling for the Release of 1994’s Shelved ‘Fantastic Four’ Movie",
-     "link": "https://variety.com/2026/film/news/doctor-doom-avengers-doomsday-release-fantastic-four-movie-1236985846/",
-     "source": "Variety",
-     "published": "2026-12-30",
-     "snippet": "Before there was Robert Downey Jr., there was Joseph Culp — the original Victor Von Doom. Only his portrayal of the supervillain never officially made it to the big screen, since “The Fantastic Four,” the unreleased 1994 film in which he starred, was shelved. Now, more than 30 years later, Culp is petitioning for the […]"
-    },
-    {
-     "title": "Marvel, ‘Avengers: Doomsday,’ and the Big Business of Fan Disappointment",
-     "link": "https://www.indiewire.com/features/commentary/marvel-avengers-doomsday-fan-disappointment-1235239855/",
-     "source": "IndieWire",
-     "published": "2026-12-29",
-     "snippet": "Marvel's latest blockbuster is a reminder that Hollywood can count on our devotion — even when it has stopped earning it."
-    },
-    {
-     "title": "‘Avengers: Doomsday’ Overtakes ‘The Odyssey’ to Become Second-Biggest Domestic Release of 2026",
-     "link": "https://www.indiewire.com/news/box-office/avengers-doomsday-passes-the-odyssey-box-office-1235239631/",
-     "source": "IndieWire",
-     "published": "2026-12-28",
-     "snippet": "The Marvel mash-up needed just 10 days to pass up Christopher Nolan's epic in North America."
-    }
-   ],
-   "input_hash": "89075e8da1b8",
+   "trade": [],
+   "input_hash": "680daf5c90a0",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
@@ -124,9 +102,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
    "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great ris",
-   "popularity": 659.4,
+   "popularity": 638.7,
    "tmdb_vote": 7.9,
-   "tmdb_votes": 381,
+   "tmdb_votes": 408,
    "imdb_id": "tt13918446",
    "tmdb_url": "https://www.themoviedb.org/tv/224377",
    "tmdb_reviews": [
@@ -150,20 +128,6 @@
    "box_office_usd": null,
    "trade": [
     {
-     "title": "Janet McTeer, Who Plays Professor McGonagall in ‘Harry Potter’ Series, Says She ‘Can’t Out-Maggie’ Maggie Smith, Who Played Her in Films",
-     "link": "https://variety.com/2026/film/global/janet-mcteer-mcgonagall-hbo-harry-potter-maggie-smith-1236985970/",
-     "source": "Variety",
-     "published": "2026-12-30",
-     "snippet": "Janet McTeer, who plays Professor Minerva McGonagall in HBO’s new “Harry Potter” TV series, is being candid about the challenge of stepping into the shoes of the late great Maggie Smith, who played the head of Gryffindor House in the “Harry Potter” films. “I can’t out-Maggie Maggie, I can only do Janet,” McTeer said in […]"
-    },
-    {
-     "title": "‘Pose’ Star Angelica Ross Slams Gay ‘Harry Potter’ Fans Supporting J.K. Rowling: They ‘Proudly Stand on Necks and Shoulders of Trans People’",
-     "link": "https://variety.com/2026/tv/news/angelica-ross-slams-gay-harry-potter-fans-supporting-series-1236985911/",
-     "source": "Variety",
-     "published": "2026-12-30",
-     "snippet": "“Pose” star Angelica Ross took to social media Tuesday to denounce gay “Harry Potter” fans who are tuning in to HBO’s recently released series. “The gays watching ‘Harry Potter’ are the same gays whose advocacy ends at marriage equality,” Ross wrote on Threads. “They proudly stand on necks and shoulders of trans people. They dangle […]"
-    },
-    {
      "title": "‘Harry Potter’ Series Shatters Ratings Records for HBO Max — but Will Those Numbers Keep Their Magic?",
      "link": "https://www.indiewire.com/news/breaking-news/harry-potter-series-shatters-ratings-records-hbo-max-1235239958/",
      "source": "IndieWire",
@@ -171,29 +135,26 @@
      "snippet": "\"Harry Potter and the Philosopher's Stone\" in its Christmas premiere drew 46.8 million cross-platform viewers, way outpacing \"House of the Dragon.\""
     }
    ],
-   "input_hash": "9f472e88b75b",
+   "input_hash": "5a3985cbf478",
    "ai": {
     "key": null,
-    "audience_sentiment": "Mixed",
-    "audience_score": 70,
+    "audience_sentiment": "Positive",
+    "audience_score": 80,
     "critics_vs_audience": "Unclear",
     "gap_note": null,
     "praises": [
-     "strong pacing",
-     "on‑point casting",
-     "vivid world‑building"
+     "pacing allows story to breathe",
+     "casting on point",
+     "vivid whimsical world"
     ],
-    "complaints": [
-     "J.K. Rowling controversy",
-     "split critical reception"
-    ],
+    "complaints": [],
     "buzz": "High",
-    "box_office_verdict": "not stated",
-    "summary": "Fans praise the pacing and casting but note controversy around the source material.",
+    "box_office_verdict": "hit",
+    "summary": "The reboot is praised for its pacing, casting and vivid world, drawing massive viewership.",
     "unverified_dropped": [
      "key"
     ],
-    "analysed_at": "2026-12-28T14:51:40+00:00"
+    "analysed_at": "2026-12-31T13:29:42+00:00"
    }
   },
   {
@@ -211,14 +172,14 @@
     "Another Hoffman Story Productions",
     "20th Television"
    ],
-   "release_date": "2026-12-22",
+   "release_date": "2026-12-29",
    "first_air_date": "2021-08-31",
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
    "overview": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
-   "popularity": 256.2,
+   "popularity": 264.3,
    "tmdb_vote": 8.388,
-   "tmdb_votes": 2414,
+   "tmdb_votes": 2417,
    "imdb_id": "tt11691774",
    "tmdb_url": "https://www.themoviedb.org/tv/107113",
    "tmdb_reviews": [
@@ -247,30 +208,30 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "b88d39c8c270",
+   "input_hash": "c52f05c8c6f9",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
-    "audience_score": 30,
+    "audience_score": 0,
     "critics_vs_audience": "Unclear",
     "gap_note": null,
     "praises": [
-     "masterpiece comedy",
-     "best series ever",
-     "light and upbeat"
+     "masterpiece comedy writing",
+     "detailed plots",
+     "best series for some viewers"
     ],
     "complaints": [
      "slow and badly written",
-     "hype not deserved",
-     "dropped early"
+     "hype not justified",
+     "drop early in season"
     ],
-    "buzz": "High",
+    "buzz": "Medium",
     "box_office_verdict": "not stated",
-    "summary": "Divisive reactions range from high praise for its comedic craft to criticism of pacing and writing.",
+    "summary": "Reactions are split, with some hailing it as a comedy masterpiece while others find it slow and overrated.",
     "unverified_dropped": [
      "key"
     ],
-    "analysed_at": "2026-12-28T14:52:06+00:00"
+    "analysed_at": "2026-12-31T13:29:42+00:00"
    }
   },
   {
@@ -292,9 +253,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
    "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to",
-   "popularity": 254.0,
-   "tmdb_vote": 8.4,
-   "tmdb_votes": 7981,
+   "popularity": 263.5,
+   "tmdb_vote": 8.395,
+   "tmdb_votes": 8010,
    "imdb_id": "tt22084616",
    "tmdb_url": "https://www.themoviedb.org/movie/969681",
    "tmdb_reviews": [
@@ -328,16 +289,8 @@
    "rt": 90.0,
    "metascore": 66.0,
    "box_office_usd": 954994964.0,
-   "trade": [
-    {
-     "title": "French Box Office Rebounds In 2026 As Admissions Hit 190M; ‘Spider-Man: Brand New Day’ & ‘The ‘Odyssey’ Top Chart",
-     "link": "https://deadline.com/2026/12/french-box-office-rebounds-2026-admissions-190m-1237260065/",
-     "source": "Deadline",
-     "published": "2026-12-30",
-     "snippet": "French cinema admissions rose 18.9% in 2026 to hit 189.8M, against 159.7M in 2025, for a rough gross of €1.4B ($1.49B). France’s National Cinema Centre (CNC), which announced the figures up to December 28 on Wednesday, said the result also represented a 2.5% rise on 2024 entries and the best annual box office for France […]"
-    }
-   ],
-   "input_hash": "35fa4df21af1",
+   "trade": [],
+   "input_hash": "05f97a16a525",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
@@ -383,9 +336,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/70kTz0OmjjZe7zHvIDrq2iKW7PJ.jpg",
    "overview": "Starting over isn't easy, especially for small-town guy John Nolan who, after a life-altering incident, is pursuing his dream of being an LAPD officer. As the force's oldest rookie, he's met with skepticism from some higher-ups who see him as just a walking midlife crisis.",
-   "popularity": 251.8,
+   "popularity": 259.7,
    "tmdb_vote": 8.53,
-   "tmdb_votes": 3705,
+   "tmdb_votes": 3707,
    "imdb_id": "tt7587890",
    "tmdb_url": "https://www.themoviedb.org/tv/79744",
    "tmdb_reviews": [
@@ -420,7 +373,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "1a6429dc06e1",
+   "input_hash": "6185430581f2",
    "ai": {
     "key": null,
     "audience_sentiment": "Positive",
@@ -465,7 +418,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/y4fGncqELtnvRQuwSpuH8LncZqU.jpg",
    "overview": "From murder and espionage to terrorism and stolen submarines, a team of special agents investigates any crime that has any connection to Navy and Marine Corps personnel, regardless of rank or position.",
-   "popularity": 249.8,
+   "popularity": 243.3,
    "tmdb_vote": 7.6,
    "tmdb_votes": 2649,
    "imdb_id": "tt0364845",
@@ -526,9 +479,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
    "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to",
-   "popularity": 229.0,
+   "popularity": 223.5,
    "tmdb_vote": 8.03,
-   "tmdb_votes": 11296,
+   "tmdb_votes": 11299,
    "imdb_id": "tt0096697",
    "tmdb_url": "https://www.themoviedb.org/tv/456",
    "tmdb_reviews": [
@@ -563,7 +516,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "a752ed829269",
+   "input_hash": "c9282b5d7e0e",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
@@ -609,9 +562,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/gO8Fo47KV1opiutRDdBS5jclTQB.jpg",
    "overview": "Follows the personal and professional lives of a group of doctors at Seattle's Grey Sloan Memorial Hospital.",
-   "popularity": 228.1,
+   "popularity": 218.0,
    "tmdb_vote": 8.2,
-   "tmdb_votes": 11188,
+   "tmdb_votes": 11189,
    "imdb_id": "tt0413573",
    "tmdb_url": "https://www.themoviedb.org/tv/1416",
    "tmdb_reviews": [
@@ -640,28 +593,26 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "7e256e2f577d",
+   "input_hash": "9696fcd6079b",
    "ai": {
     "key": null,
     "audience_sentiment": "Negative",
-    "audience_score": -60,
+    "audience_score": -80,
     "critics_vs_audience": "Unclear",
     "gap_note": null,
-    "praises": [
-     "early seasons were good"
-    ],
+    "praises": [],
     "complaints": [
-     "repetitive drama",
-     "over‑reliance on sexual tension",
-     "declining quality"
+     "worst show ever",
+     "overreliance on sexual tension",
+     "decline after early seasons"
     ],
-    "buzz": "Medium",
+    "buzz": "Low",
     "box_office_verdict": "not stated",
-    "summary": "Viewers criticize the recent decline despite earlier strengths.",
+    "summary": "Viewers criticize the latest season as the worst, citing stale drama and excessive sexual tension.",
     "unverified_dropped": [
      "key"
     ],
-    "analysed_at": "2026-12-28T14:51:40+00:00"
+    "analysed_at": "2026-12-31T13:29:42+00:00"
    }
   },
   {
@@ -684,9 +635,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/wPfMtuCyACsDMMSw4YACpmVWhC0.jpg",
    "overview": "New passions. New fashions. New Emily? A plucky American marketing whiz spreads her wings in life and love after landing her dream job in Paris.",
-   "popularity": 205.8,
-   "tmdb_vote": 7.516,
-   "tmdb_votes": 1648,
+   "popularity": 196.6,
+   "tmdb_vote": 7.517,
+   "tmdb_votes": 1652,
    "imdb_id": "tt8962124",
    "tmdb_url": "https://www.themoviedb.org/tv/82596",
    "tmdb_reviews": [
@@ -708,8 +659,16 @@
    "rt": null,
    "metascore": null,
    "box_office_usd": null,
-   "trade": [],
-   "input_hash": "bf7bfa3806bf",
+   "trade": [
+    {
+     "title": "From ‘Midnight in Paris’ to ‘Emily in Paris,’ How Production Designer Anne Seibel Helped Create Hollywood’s Fantasy of the French Capital",
+     "link": "https://variety.com/2026/tv/global/emily-in-paris-production-designer-anne-seibel-darren-star-1236985276/",
+     "source": "Variety",
+     "published": "2026-12-31",
+     "snippet": "Anyone who’s ever watched a Hollywood movie or TV show and wanted to move to Paris immediately can probably blame Anne Seibel. The French production designer is something of a fairy godmother to American filmmakers dreaming of the city. She helped create the Paris in which Carry Bradshaw reunited with Mr. Big in “Sex and […]"
+    }
+   ],
+   "input_hash": "9c76d9346876",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
@@ -736,6 +695,40 @@
    }
   },
   {
+   "key": "tv-4656",
+   "kind": "tv",
+   "tmdb_id": 4656,
+   "title": "Raw",
+   "studio": "USA Network",
+   "parent": "Versant",
+   "group": "Tracked companies",
+   "companies": [
+    "USA Network",
+    "Spike",
+    "Netflix",
+    "The New TNN",
+    "WWE Home Video"
+   ],
+   "release_date": "2026-12-21",
+   "first_air_date": "1993-01-11",
+   "upcoming": false,
+   "poster": "https://image.tmdb.org/t/p/w342/fstEe6RsyNyPUnMwNcL20iNl0nE.jpg",
+   "overview": "A regularly scheduled, live, year-round program featuring some of the biggest WWE Superstars.",
+   "popularity": 174.4,
+   "tmdb_vote": 6.67,
+   "tmdb_votes": 396,
+   "imdb_id": "tt0185103",
+   "tmdb_url": "https://www.themoviedb.org/tv/4656",
+   "tmdb_reviews": [],
+   "imdb_rating": 7.7,
+   "imdb_votes": 11088.0,
+   "rt": null,
+   "metascore": null,
+   "box_office_usd": null,
+   "trade": [],
+   "input_hash": "485c77ac5ab3"
+  },
+  {
    "key": "tv-153312",
    "kind": "tv",
    "tmdb_id": 153312,
@@ -755,9 +748,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
    "overview": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
-   "popularity": 173.1,
+   "popularity": 171.4,
    "tmdb_vote": 8.315,
-   "tmdb_votes": 3049,
+   "tmdb_votes": 3051,
    "imdb_id": "tt16358384",
    "tmdb_url": "https://www.themoviedb.org/tv/153312",
    "tmdb_reviews": [
@@ -786,30 +779,30 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "45fe1b25b1a7",
+   "input_hash": "7e5c2b505ae5",
    "ai": {
     "key": null,
-    "audience_sentiment": "Positive",
-    "audience_score": 70,
+    "audience_sentiment": "Mixed",
+    "audience_score": 65,
     "critics_vs_audience": "Unclear",
     "gap_note": null,
     "praises": [
      "fun after work",
-     "charisma and rhythm",
-     "fresh setting outside NYC/LA"
+     "unusual setting",
+     "charismatic pacing"
     ],
     "complaints": [
      "not original",
-     "not deep",
-     "nothing terribly innovative"
+     "plot predictable",
+     "not deep"
     ],
     "buzz": "Medium",
     "box_office_verdict": "not stated",
-    "summary": "Viewers enjoy its entertaining vibe and unique locale despite noting a lack of originality.",
+    "summary": "Viewers find Tulsa King entertaining but note its lack of originality.",
     "unverified_dropped": [
      "key"
     ],
-    "analysed_at": "2026-12-28T14:52:06+00:00"
+    "analysed_at": "2026-12-31T13:30:08+00:00"
    }
   },
   {
@@ -832,9 +825,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
    "overview": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
-   "popularity": 165.1,
-   "tmdb_vote": 7.5,
-   "tmdb_votes": 464,
+   "popularity": 162.0,
+   "tmdb_vote": 7.459,
+   "tmdb_votes": 484,
    "imdb_id": "tt38773219",
    "tmdb_url": "https://www.themoviedb.org/movie/1567605",
    "tmdb_reviews": [
@@ -869,7 +862,7 @@
    "metascore": 46.0,
    "box_office_usd": 61545118.0,
    "trade": [],
-   "input_hash": "0776e3b6f44d",
+   "input_hash": "acab44a8caa6",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
@@ -895,40 +888,6 @@
    }
   },
   {
-   "key": "tv-2224",
-   "kind": "tv",
-   "tmdb_id": 2224,
-   "title": "The Daily Show",
-   "studio": "Paramount Pictures",
-   "parent": "WBD / Skydance",
-   "group": "Tracked companies",
-   "companies": [
-    "Comedy Central",
-    "Comedy Central",
-    "MTV Entertainment Studios",
-    "Ark Angel",
-    "Busboy Productions"
-   ],
-   "release_date": "2026-12-10",
-   "first_air_date": "1996-07-22",
-   "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/ixcfyK7it6FjRM36Te4OdblAq4X.jpg",
-   "overview": "The World's Fakest News Team tackle the biggest stories in news, politics and pop culture.",
-   "popularity": 162.5,
-   "tmdb_vote": 6.432,
-   "tmdb_votes": 695,
-   "imdb_id": "tt0115147",
-   "tmdb_url": "https://www.themoviedb.org/tv/2224",
-   "tmdb_reviews": [],
-   "imdb_rating": 8.3,
-   "imdb_votes": 49905.0,
-   "rt": null,
-   "metascore": null,
-   "box_office_usd": null,
-   "trade": [],
-   "input_hash": "9ae0dbb29066"
-  },
-  {
    "key": "movie-1620334",
    "kind": "movie",
    "tmdb_id": 1620334,
@@ -944,14 +903,14 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/gZr9x7N980CwcOrTYyY90Y8vokf.jpg",
    "overview": "When a wife joins forces with her husband's ex-lover, their revenge turns into a messy but moving journey toward friendship and self-acceptance.",
-   "popularity": 345.9,
-   "tmdb_vote": 5.4,
-   "tmdb_votes": 18,
+   "popularity": 348.1,
+   "tmdb_vote": 5.632,
+   "tmdb_votes": 19,
    "imdb_id": "tt39384188",
    "tmdb_url": "https://www.themoviedb.org/movie/1620334",
    "tmdb_reviews": [],
    "trade": [],
-   "input_hash": "596ec58d7273"
+   "input_hash": "d1846e378b7f"
   },
   {
    "key": "movie-1170608",
@@ -970,9 +929,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
    "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of hi",
-   "popularity": 299.5,
-   "tmdb_vote": 7.406,
-   "tmdb_votes": 1020,
+   "popularity": 314.3,
+   "tmdb_vote": 7.409,
+   "tmdb_votes": 1084,
    "imdb_id": "tt31378509",
    "tmdb_url": "https://www.themoviedb.org/movie/1170608",
    "tmdb_reviews": [
@@ -1006,51 +965,31 @@
    "rt": null,
    "metascore": 67.0,
    "box_office_usd": null,
-   "trade": [
-    {
-     "title": "China’s Film Censors Grant ‘Dune: Part Three’ Last-Minute Reprieve Amid Dalai Lama Controversy",
-     "link": "https://www.hollywoodreporter.com/movies/movie-news/dune-part-three-china-screenings-dalai-lama-denis-timothee-1236787313/",
-     "source": "The Hollywood Reporter",
-     "published": "2026-12-30",
-     "snippet": "Denis Villeneuve's film will open as planned in China as the country's box office — down 34 percent this year — has Beijing regulators keen for struggling local cinemas to benefit from the tentpole’s ticket sales, a source tells THR."
-    },
-    {
-     "title": "Timothée Chalamet Says ‘People Are Yearning for Great Movies Made Real,’ in Promotional Behind-the-Scenes Video for ‘Dune: Part Three’ (EXCLUSIVE)",
-     "link": "https://variety.com/2026/film/global/timothee-chalamet-dune-part-three-behind-the-scenes-video-1236985448/",
-     "source": "Variety",
-     "published": "2026-12-30",
-     "snippet": "“People are yearning for great movies made real,” says Timothée Chalamet in a promotional behind-the-scenes video for “Dune: Part Three,” a comment reminiscent of the actor’s recent rant against artificial intelligence as he closed out his latest “Saturday Night Live” hosting gig. Chalamet, who returns as the warrior prince and chosen one Paul Atreides in […]"
-    },
-    {
-     "title": "‘Dune: Part Three’ to Open in China on Schedule Despite Dalai Lama Row",
-     "link": "https://variety.com/2026/film/news/dune-part-three-china-release-dalai-lama-1236985946/",
-     "source": "Variety",
-     "published": "2026-12-30",
-     "snippet": "“Dune: Part Three” will open in mainland China on Dec. 31 as planned, an official notice has confirmed, ending nearly two weeks of uncertainty after advance screenings and the film’s Beijing premiere were canceled amid a row over costume designer Jacqueline West’s remarks linking star Timothee Chalamet’s robes to the Dalai Lama. The notice, issued […]"
-    }
-   ],
-   "input_hash": "3762ae3e9098",
+   "trade": [],
+   "input_hash": "d1c39da50f29",
    "ai": {
     "key": null,
-    "audience_sentiment": "Positive",
-    "audience_score": 70,
+    "audience_sentiment": "Mixed",
+    "audience_score": 60,
     "critics_vs_audience": "Aligned",
     "gap_note": null,
     "praises": [
      "visual scale",
-     "meticulous world building",
-     "grand closing chapter"
+     "world‑building",
+     "ambitious finale"
     ],
     "complaints": [
-     "weakest installment of the trilogy"
+     "weakest installment",
+     "confusing plot",
+     "overly long"
     ],
-    "buzz": "High",
+    "buzz": "Medium",
     "box_office_verdict": "not stated",
-    "summary": "Praised for its visuals and epic scope, though some see it as the weakest entry.",
+    "summary": "Dune: Part Three is praised for spectacle yet seen as the weakest entry of the trilogy.",
     "unverified_dropped": [
      "key"
     ],
-    "analysed_at": "2026-12-28T14:52:32+00:00"
+    "analysed_at": "2026-12-31T13:30:08+00:00"
    }
   },
   {
@@ -1073,8 +1012,8 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg",
    "overview": "In the criminal justice system, sexually-based offenses are considered especially heinous. In New York City, the dedicated detectives who investigate these vicious felonies are members of an elite squad known as the Special Victims Unit. These are their stories.",
-   "popularity": 294.3,
-   "tmdb_vote": 7.961,
+   "popularity": 288.7,
+   "tmdb_vote": 8.0,
    "tmdb_votes": 4461,
    "imdb_id": "tt0203259",
    "tmdb_url": "https://www.themoviedb.org/tv/2734",
@@ -1098,77 +1037,29 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "d4ebbd063032",
+   "input_hash": "e1dbb95a3f4d",
    "ai": {
     "key": null,
-    "audience_sentiment": "Mixed",
-    "audience_score": 20,
+    "audience_sentiment": "Positive",
+    "audience_score": 80,
     "critics_vs_audience": "Unclear",
     "gap_note": null,
     "praises": [
+     "long-running success",
      "compelling storylines",
      "fresh cast changes"
     ],
     "complaints": [
-     "justice system portrayed as abusive"
+     "justice system portrayal",
+     "inconsistent quality"
     ],
-    "buzz": "Medium",
+    "buzz": "High",
     "box_office_verdict": "not stated",
-    "summary": "Fans note strong storytelling but criticize the show's take on justice.",
+    "summary": "Law & Order: SVU remains a staple with strong fan support despite some criticism of its themes.",
     "unverified_dropped": [
      "key"
     ],
-    "analysed_at": "2026-12-28T14:52:32+00:00"
-   }
-  },
-  {
-   "key": "tv-549",
-   "kind": "tv",
-   "tmdb_id": 549,
-   "title": "Law & Order",
-   "studio": "NBC & Peacock",
-   "parent": "Comcast (NBCUniversal)",
-   "group": "Rest of industry",
-   "companies": [
-    "NBC",
-    "Wolf Entertainment",
-    "Universal Television",
-    "Universal Media Studios",
-    "Studios USA"
-   ],
-   "release_date": "2026-12-03",
-   "first_air_date": "1990-09-13",
-   "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/hmd2tEtjolLWpNLCTvXS2PO5VCi.jpg",
-   "overview": "In cases ripped from the headlines, police investigate serious and often deadly crimes, weighing the evidence and questioning the suspects until someone is taken into custody. The district attorney's office then builds a case to convict the perpetrator by proving the person guilty beyond a reasonabl",
-   "popularity": 269.1,
-   "tmdb_vote": 7.282,
-   "tmdb_votes": 756,
-   "imdb_id": "tt0098844",
-   "tmdb_url": "https://www.themoviedb.org/tv/549",
-   "tmdb_reviews": [],
-   "imdb_rating": 7.8,
-   "imdb_votes": 52301.0,
-   "rt": null,
-   "metascore": null,
-   "box_office_usd": null,
-   "trade": [],
-   "input_hash": "edc5ea80403b",
-   "ai": {
-    "key": null,
-    "audience_sentiment": "Mixed",
-    "audience_score": 0,
-    "critics_vs_audience": "Unclear",
-    "gap_note": null,
-    "praises": [],
-    "complaints": [],
-    "buzz": "Low",
-    "box_office_verdict": "not stated",
-    "summary": "Upcoming mid‑season return generates modest buzz.",
-    "unverified_dropped": [
-     "key"
-    ],
-    "analysed_at": "2026-12-05T14:43:21+00:00"
+    "analysed_at": "2026-12-31T13:30:08+00:00"
    }
   },
   {
@@ -1190,9 +1081,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
    "overview": "24 years before The Hunger Games, Haymitch Abernathy enters the 50th Hunger Games, also known as the Second Quarter Quell, setting in motion a rebellion that will change Panem forever.",
-   "popularity": 265.6,
-   "tmdb_vote": 7.6,
-   "tmdb_votes": 939,
+   "popularity": 279.3,
+   "tmdb_vote": 7.595,
+   "tmdb_votes": 996,
    "imdb_id": "tt32558705",
    "tmdb_url": "https://www.themoviedb.org/movie/1300968",
    "tmdb_reviews": [
@@ -1227,7 +1118,7 @@
    "metascore": 55.0,
    "box_office_usd": 312733944.0,
    "trade": [],
-   "input_hash": "7bf36f12472f",
+   "input_hash": "426d10b44619",
    "ai": {
     "key": null,
     "audience_sentiment": "Positive",
@@ -1252,118 +1143,54 @@
    }
   },
   {
-   "key": "movie-1457866",
-   "kind": "movie",
-   "tmdb_id": 1457866,
-   "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-   "studio": "Netflix",
-   "parent": "Netflix",
-   "group": "Rest of industry",
-   "companies": [
-    "Netflix",
-    "Plan B Entertainment",
-    "Columbia Pictures"
-   ],
-   "release_date": "2026-11-24",
-   "first_air_date": null,
-   "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
-   "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows ",
-   "popularity": 232.1,
-   "tmdb_vote": 7.3,
-   "tmdb_votes": 507,
-   "imdb_id": "tt36408401",
-   "tmdb_url": "https://www.themoviedb.org/movie/1457866",
-   "tmdb_reviews": [
-    {
-     "author": "CinemaSerf",
-     "rating": 6.0,
-     "text": "\"Cliff\" (Brad Pitt) has seen his best days as an Hollywood stuntman ebb away and so now he makes a living as a small-time enforcer, cinema projectionist and barman whilst living with his elderly dad (Peter Weller). Unexpectedly, he gets a call from his agent sending him to see \"Crosby\" (Elizabeth Debicki) who wants him to do some work with action star \"Charlie Peters\" (Scott Caan). Now she's pretty vague about just what the work might be, and this actor has a reputation for doing all of his own ",
-     "url": "https://www.themoviedb.org/review/6b0ad2ef8b988bde25615c78"
-    },
-    {
-     "author": "rokusan",
-     "rating": 8.0,
-     "text": "Funny and entertaining. Is the script any good? As fara as I can say it is. It contains action, surprises and the laid back vibe that goes with the age of the story. Sad to say that the poster is the spitting image of Sam Rockwell.",
-     "url": "https://www.themoviedb.org/review/6b2ebb7d3fefd89bd0c889d6"
-    }
-   ],
-   "imdb_rating": 7.7,
-   "imdb_votes": 8527.0,
-   "rt": 77.0,
-   "metascore": 68.0,
-   "box_office_usd": 7040977.0,
-   "trade": [],
-   "input_hash": "c7ea121a11cf",
-   "ai": {
-    "key": null,
-    "audience_sentiment": "Mixed",
-    "audience_score": 40,
-    "critics_vs_audience": "Aligned",
-    "gap_note": null,
-    "praises": [
-     "funny and entertaining",
-     "action surprises",
-     "laid‑back vibe"
-    ],
-    "complaints": [
-     "poster resembles Sam Rockwell",
-     "protagonist past glory fading"
-    ],
-    "buzz": "Medium",
-    "box_office_verdict": "not stated",
-    "summary": "Entertaining with humor and action, but marketing and character nostalgia draw criticism.",
-    "unverified_dropped": [
-     "key"
-    ],
-    "analysed_at": "2026-12-28T14:52:32+00:00"
-   }
-  },
-  {
-   "key": "tv-764",
+   "key": "tv-549",
    "kind": "tv",
-   "tmdb_id": 764,
-   "title": "Midsomer Murders",
-   "studio": "ITV1",
-   "parent": "ITV1",
+   "tmdb_id": 549,
+   "title": "Law & Order",
+   "studio": "NBC & Peacock",
+   "parent": "Comcast (NBCUniversal)",
    "group": "Rest of industry",
    "companies": [
-    "ITV1",
-    "Bentley Productions",
-    "ITV",
-    "BBC"
+    "NBC",
+    "Wolf Entertainment",
+    "Universal Television",
+    "Universal Media Studios",
+    "Studios USA"
    ],
-   "release_date": "2026-11-08",
-   "first_air_date": "1997-03-23",
+   "release_date": "2026-12-03",
+   "first_air_date": "1990-09-13",
    "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/pz7tsWxe0TTdfJnWPjZAEnrSl5M.jpg",
-   "overview": "The peacefulness of the Midsomer community is shattered by violent crimes, suspects are placed under suspicion, and it is up to a veteran DCI and his young sergeant to calmly and diligently eliminate the innocent and ruthlessly pursue the guilty. ",
-   "popularity": 217.8,
-   "tmdb_vote": 7.425,
-   "tmdb_votes": 395,
-   "imdb_id": "tt0118401",
-   "tmdb_url": "https://www.themoviedb.org/tv/764",
-   "tmdb_reviews": [
-    {
-     "author": "Peter McGinn",
-     "rating": 7.0,
-     "text": "We have now watched every season of Midsomer Murders so far, and that is a lot. So you know we like the program. It took a few shows for us to get a sense that the it is a pastiche of police shows. I don’t mean that it is a comedy or makes fun of the genre; just that it turns it on its head a little. For one thing, it seems there are always about three murders per episode, and they are not 90 minute shows. They aren’t serial killings; it just seems like for one reason or another, circumstances c",
-     "url": "https://www.themoviedb.org/review/5ec27d349979d200202e4443"
-    },
-    {
-     "author": "GenerationofSwine",
-     "rating": 1.0,
-     "text": "Spoiler Alert: Do you want to know who the killer is? Look for a Cross, a Star of David, someone praying, a member of the clergy and you are good. The character that is not an atheist is the killer... unless the character is a Muslim, then they will be heroic. And they are pretty pathological about it. in a different age it would be bigotry, not the new episodes are made in an era where people are proud of their bigotry. But for you the viewer it's like watching a Woke show in America... you kno",
-     "url": "https://www.themoviedb.org/review/67030d7a925fdf925b7d5a9f"
-    }
-   ],
-   "imdb_rating": 7.9,
-   "imdb_votes": 45049.0,
+   "poster": "https://image.tmdb.org/t/p/w342/hmd2tEtjolLWpNLCTvXS2PO5VCi.jpg",
+   "overview": "In cases ripped from the headlines, police investigate serious and often deadly crimes, weighing the evidence and questioning the suspects until someone is taken into custody. The district attorney's office then builds a case to convict the perpetrator by proving the person guilty beyond a reasonabl",
+   "popularity": 256.2,
+   "tmdb_vote": 7.282,
+   "tmdb_votes": 756,
+   "imdb_id": "tt0098844",
+   "tmdb_url": "https://www.themoviedb.org/tv/549",
+   "tmdb_reviews": [],
+   "imdb_rating": 7.8,
+   "imdb_votes": 52301.0,
    "rt": null,
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "a2e5b16b0d2a"
+   "input_hash": "edc5ea80403b",
+   "ai": {
+    "key": null,
+    "audience_sentiment": "Mixed",
+    "audience_score": 0,
+    "critics_vs_audience": "Unclear",
+    "gap_note": null,
+    "praises": [],
+    "complaints": [],
+    "buzz": "Low",
+    "box_office_verdict": "not stated",
+    "summary": "Upcoming mid‑season return generates modest buzz.",
+    "unverified_dropped": [
+     "key"
+    ],
+    "analysed_at": "2026-12-05T14:43:21+00:00"
+   }
   },
   {
    "key": "movie-1260649",
@@ -1385,9 +1212,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
    "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
-   "popularity": 215.5,
-   "tmdb_vote": 6.908,
-   "tmdb_votes": 130,
+   "popularity": 221.8,
+   "tmdb_vote": 6.952,
+   "tmdb_votes": 145,
    "imdb_id": "tt26735127",
    "tmdb_url": "https://www.themoviedb.org/movie/1260649",
    "tmdb_reviews": [
@@ -1398,21 +1225,13 @@
      "url": "https://www.themoviedb.org/review/6b2c00e0567fcd0d86b46359"
     }
    ],
-   "imdb_rating": null,
-   "imdb_votes": null,
+   "imdb_rating": 6.2,
+   "imdb_votes": 6558.0,
    "rt": null,
-   "metascore": null,
-   "box_office_usd": null,
-   "trade": [
-    {
-     "title": "‘Jumanji: Open World’ Tops U.K., Ireland Holiday Box Office",
-     "link": "https://variety.com/2026/film/box-office/jumanji-open-world-uk-ireland-holiday-box-office-1236985976/",
-     "source": "Variety",
-     "published": "2026-12-30",
-     "snippet": "Sony’s action-adventure sequel “Jumanji: Open World” debuted at No. 1 at the U.K. and Ireland box office over the Christmas holiday frame with £5.8 million ($7.3 million). Disney’s superhero tentpole “Avengers: Doomsday” moved to second place in its sophomore weekend, adding $6.4 million to propel its gross to $82.2 million. Warner Bros.’ sci-fi epic “Dune: […]"
-    }
-   ],
-   "input_hash": "12ff7c42457d",
+   "metascore": 43.0,
+   "box_office_usd": 55612087.0,
+   "trade": [],
+   "input_hash": "0d0de8106834",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
@@ -1438,6 +1257,204 @@
    }
   },
   {
+   "key": "movie-1457866",
+   "kind": "movie",
+   "tmdb_id": 1457866,
+   "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+   "studio": "Netflix",
+   "parent": "Netflix",
+   "group": "Rest of industry",
+   "companies": [
+    "Netflix",
+    "Plan B Entertainment",
+    "Columbia Pictures"
+   ],
+   "release_date": "2026-11-24",
+   "first_air_date": null,
+   "upcoming": false,
+   "poster": "https://image.tmdb.org/t/p/w342/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+   "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows ",
+   "popularity": 219.2,
+   "tmdb_vote": 7.245,
+   "tmdb_votes": 547,
+   "imdb_id": "tt36408401",
+   "tmdb_url": "https://www.themoviedb.org/movie/1457866",
+   "tmdb_reviews": [
+    {
+     "author": "CinemaSerf",
+     "rating": 6.0,
+     "text": "\"Cliff\" (Brad Pitt) has seen his best days as an Hollywood stuntman ebb away and so now he makes a living as a small-time enforcer, cinema projectionist and barman whilst living with his elderly dad (Peter Weller). Unexpectedly, he gets a call from his agent sending him to see \"Crosby\" (Elizabeth Debicki) who wants him to do some work with action star \"Charlie Peters\" (Scott Caan). Now she's pretty vague about just what the work might be, and this actor has a reputation for doing all of his own ",
+     "url": "https://www.themoviedb.org/review/6b0ad2ef8b988bde25615c78"
+    },
+    {
+     "author": "rokusan",
+     "rating": 8.0,
+     "text": "Funny and entertaining. Is the script any good? As fara as I can say it is. It contains action, surprises and the laid back vibe that goes with the age of the story. Sad to say that the poster is the spitting image of Sam Rockwell.",
+     "url": "https://www.themoviedb.org/review/6b2ebb7d3fefd89bd0c889d6"
+    }
+   ],
+   "imdb_rating": 7.7,
+   "imdb_votes": 8527.0,
+   "rt": 77.0,
+   "metascore": 68.0,
+   "box_office_usd": 7040977.0,
+   "trade": [],
+   "input_hash": "9a5083c970c3",
+   "ai": {
+    "key": null,
+    "audience_sentiment": "Mixed",
+    "audience_score": 40,
+    "critics_vs_audience": "Audience higher",
+    "gap_note": "Audience slightly ahead",
+    "praises": [
+     "Funny and entertaining",
+     "action and surprises",
+     "laid‑back vibe"
+    ],
+    "complaints": [
+     "poster resembles Sam Rockwell",
+     "plot description is bland"
+    ],
+    "buzz": "Medium",
+    "box_office_verdict": "not stated",
+    "summary": "A mixed‑feel action comedy that many viewers find entertaining despite a modest plot.",
+    "unverified_dropped": [
+     "key"
+    ],
+    "analysed_at": "2026-12-31T13:30:34+00:00"
+   }
+  },
+  {
+   "key": "tv-764",
+   "kind": "tv",
+   "tmdb_id": 764,
+   "title": "Midsomer Murders",
+   "studio": "ITV1",
+   "parent": "ITV1",
+   "group": "Rest of industry",
+   "companies": [
+    "ITV1",
+    "Bentley Productions",
+    "ITV",
+    "BBC"
+   ],
+   "release_date": "2026-11-08",
+   "first_air_date": "1997-03-23",
+   "upcoming": false,
+   "poster": "https://image.tmdb.org/t/p/w342/pz7tsWxe0TTdfJnWPjZAEnrSl5M.jpg",
+   "overview": "The peacefulness of the Midsomer community is shattered by violent crimes, suspects are placed under suspicion, and it is up to a veteran DCI and his young sergeant to calmly and diligently eliminate the innocent and ruthlessly pursue the guilty. ",
+   "popularity": 206.8,
+   "tmdb_vote": 7.4,
+   "tmdb_votes": 396,
+   "imdb_id": "tt0118401",
+   "tmdb_url": "https://www.themoviedb.org/tv/764",
+   "tmdb_reviews": [
+    {
+     "author": "Peter McGinn",
+     "rating": 7.0,
+     "text": "We have now watched every season of Midsomer Murders so far, and that is a lot. So you know we like the program. It took a few shows for us to get a sense that the it is a pastiche of police shows. I don’t mean that it is a comedy or makes fun of the genre; just that it turns it on its head a little. For one thing, it seems there are always about three murders per episode, and they are not 90 minute shows. They aren’t serial killings; it just seems like for one reason or another, circumstances c",
+     "url": "https://www.themoviedb.org/review/5ec27d349979d200202e4443"
+    },
+    {
+     "author": "GenerationofSwine",
+     "rating": 1.0,
+     "text": "Spoiler Alert: Do you want to know who the killer is? Look for a Cross, a Star of David, someone praying, a member of the clergy and you are good. The character that is not an atheist is the killer... unless the character is a Muslim, then they will be heroic. And they are pretty pathological about it. in a different age it would be bigotry, not the new episodes are made in an era where people are proud of their bigotry. But for you the viewer it's like watching a Woke show in America... you kno",
+     "url": "https://www.themoviedb.org/review/67030d7a925fdf925b7d5a9f"
+    }
+   ],
+   "imdb_rating": 7.9,
+   "imdb_votes": 45049.0,
+   "rt": null,
+   "metascore": null,
+   "box_office_usd": null,
+   "trade": [],
+   "input_hash": "83954408c6db",
+   "ai": {
+    "key": null,
+    "audience_sentiment": "Mixed",
+    "audience_score": -20,
+    "critics_vs_audience": "Unclear",
+    "gap_note": null,
+    "praises": [
+     "consistent murders per episode",
+     "genre‑twist pastiche"
+    ],
+    "complaints": [
+     "bigoted undertones",
+     "very low rating review"
+    ],
+    "buzz": "Low",
+    "box_office_verdict": "not stated",
+    "summary": "Long‑running mystery series shows both loyal fans and criticism over recent content.",
+    "unverified_dropped": [
+     "key"
+    ],
+    "analysed_at": "2026-12-31T13:30:34+00:00"
+   }
+  },
+  {
+   "key": "movie-1562642",
+   "kind": "movie",
+   "tmdb_id": 1562642,
+   "title": "Ghost Soldier",
+   "studio": "Sony Pictures",
+   "parent": "Sony",
+   "group": "Rest of industry",
+   "companies": [
+    "Columbia Pictures",
+    "Mandalay Pictures",
+    "Project X Entertainment",
+    "TSG Entertainment",
+    "Vinik Productions"
+   ],
+   "release_date": "2026-11-04",
+   "first_air_date": null,
+   "upcoming": false,
+   "poster": "https://image.tmdb.org/t/p/w342/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
+   "overview": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Force",
+   "popularity": 197.1,
+   "tmdb_vote": 7.564,
+   "tmdb_votes": 210,
+   "imdb_id": "tt38686316",
+   "tmdb_url": "https://www.themoviedb.org/movie/1562642",
+   "tmdb_reviews": [
+    {
+     "author": "CinemaSerf",
+     "rating": 6.0,
+     "text": "OK, so this won't be my most original of observations, but was Jason Statham just too busy? This is exactly the type of vehicle that you'd expect him to prop up - the one-man-army with a conscience and a military background type of thing, only this time we have the adequate but unremarkable Jim Caviezel instead. This one is all about the growing value of water rights that unlike \"Chisum\" (1970) isn't about watering cattle, but about cooling data centres. For some reason it's Bahrain that gets se",
+     "url": "https://www.themoviedb.org/review/6b10c6271af9276a10296aaf"
+    }
+   ],
+   "imdb_rating": null,
+   "imdb_votes": null,
+   "rt": 40.0,
+   "metascore": null,
+   "box_office_usd": null,
+   "trade": [],
+   "input_hash": "434533bd132f",
+   "ai": {
+    "key": null,
+    "audience_sentiment": "Negative",
+    "audience_score": 20,
+    "critics_vs_audience": "Audience higher",
+    "gap_note": "Audience more favorable",
+    "praises": [
+     "action‑vehicle premise"
+    ],
+    "complaints": [
+     "unoriginal storyline",
+     "unremarkable performance"
+    ],
+    "buzz": "Low",
+    "box_office_verdict": "not stated",
+    "summary": "A standard action film that fails to stand out, receiving lukewarm audience response.",
+    "unverified_dropped": [
+     "key"
+    ],
+    "analysed_at": "2026-12-31T13:30:34+00:00"
+   }
+  },
+  {
    "key": "movie-1145110",
    "kind": "movie",
    "tmdb_id": 1145110,
@@ -1454,7 +1471,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
    "overview": "A ruthless assassin known as King finds his life taking an unexpected turn when he crosses paths with Mahek, a young woman seeking vengeance for the brutal murder of her family. As he takes her under his wing and helps her prepare for a dangerous pursuit of justice, the two find themselves drawn int",
-   "popularity": 200.1,
+   "popularity": 186.7,
    "tmdb_vote": 5.7,
    "tmdb_votes": 21,
    "imdb_id": "tt28228084",
@@ -1484,29 +1501,53 @@
    "rt": null,
    "metascore": null,
    "box_office_usd": null,
-   "trade": [],
-   "input_hash": "e25f006e1dd0",
+   "trade": [
+    {
+     "title": "‘The King’s Warden,’ ‘The Odyssey’ Lead 2026 Korea Box Office Rebound",
+     "link": "https://variety.com/2026/film/box-office/the-kings-warden-the-odyssey-2026-korea-box-office-rebound-1236986853/",
+     "source": "Variety",
+     "published": "2026-12-31",
+     "snippet": "South Korea’s theatrical market staged a sharp recovery in 2026, propelled by the return of 10-million-admission blockbusters and a run of local genre hits, even as the year closed on a softer December. According to data from KOBIS, the tracking service operated by the Korean Film Council, total attendance reached about 118.6 million admissions through […]"
+    },
+    {
+     "title": "Shah Rukh Khan’s ‘King’ Producers Apologize Over Durga Puja Fight Scene: ‘There Was Never Any Intention’ to Hurt Religious Belief",
+     "link": "https://variety.com/2026/film/news/shah-rukh-khan-king-makers-apologize-durga-puja-fight-scene-1236986792/",
+     "source": "Variety",
+     "published": "2026-12-31",
+     "snippet": "The producers of Shah Rukh Khan’s “King” have issued a public apology for a fight sequence set during the Hindu festival of Durga Puja, which was cut from the Bollywood star’s action thriller after a religious backlash. “We received several heartfelt messages from many viewers of our film, ‘King,’ about a dance and action sequence,” […]"
+    },
+    {
+     "title": "King’s New Year Honors List: Netflix UK Chief Anne Mensah And ‘Wallace & Gromit’ Creator Nick Park Feted",
+     "link": "https://deadline.com/2026/12/king-new-year-honors-netflix-anne-mensah-nick-park-1237260071/",
+     "source": "Deadline",
+     "published": "2026-12-30",
+     "snippet": "After helping usher seasons of The Crown to the screen, Anne Mensah has a personal date at the palace. Netflix’s vice president of UK content has been awarded a CBE in King Charles III’s New Year honors list for her “services to television and the creative industries.” Since joining Netflix in 2019, Mensah has become […]"
+    }
+   ],
+   "input_hash": "0b04a336f3a0",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
-    "audience_score": 0,
+    "audience_score": 57,
     "critics_vs_audience": "Unclear",
     "gap_note": null,
     "praises": [
-     "outstanding roles",
-     "full of action"
+     "reuniting Shah Rukh Khan and director",
+     "action and emotions",
+     "family appeal"
     ],
     "complaints": [
      "flawed screenplay",
-     "monotonous action"
+     "repetitive plot",
+     "overlong runtime"
     ],
-    "buzz": "High",
+    "buzz": "Medium",
     "box_office_verdict": "not stated",
-    "summary": "Reception is split, with praise for performances and action but criticism of the screenplay and pacing.",
+    "summary": "Highly anticipated action thriller that delivered mixed reactions.",
     "unverified_dropped": [
      "key"
     ],
-    "analysed_at": "2026-12-28T14:52:58+00:00"
+    "analysed_at": "2026-12-31T13:31:00+00:00"
    }
   },
   {
@@ -1528,7 +1569,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/1N4o5PmmqhlVDrcdJ2RlCFWbLGX.jpg",
    "overview": "After Jay Leno's second retirement from the program, Jimmy Fallon stepped in as his permanent replacement. After 42 years in Los Angeles the program was brought back to New York.",
-   "popularity": 198.4,
+   "popularity": 181.8,
    "tmdb_vote": 5.8,
    "tmdb_votes": 416,
    "imdb_id": "tt3444938",
@@ -1587,7 +1628,7 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/onSD9UXfJwrMXWhq7UY7hGF2S1h.jpg",
    "overview": "Bravo network executive Andy Cohen discusses pop culture topics with celebrities and reality show personalities.",
-   "popularity": 197.8,
+   "popularity": 179.7,
    "tmdb_vote": 4.9,
    "tmdb_votes": 107,
    "imdb_id": "tt2057880",
@@ -1600,66 +1641,6 @@
    "box_office_usd": null,
    "trade": [],
    "input_hash": "55c1e70442c9"
-  },
-  {
-   "key": "movie-1562642",
-   "kind": "movie",
-   "tmdb_id": 1562642,
-   "title": "Ghost Soldier",
-   "studio": "Sony Pictures",
-   "parent": "Sony",
-   "group": "Rest of industry",
-   "companies": [
-    "Columbia Pictures",
-    "Mandalay Pictures",
-    "Project X Entertainment",
-    "TSG Entertainment",
-    "Vinik Productions"
-   ],
-   "release_date": "2026-11-04",
-   "first_air_date": null,
-   "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
-   "overview": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Force",
-   "popularity": 195.9,
-   "tmdb_vote": 7.569,
-   "tmdb_votes": 197,
-   "imdb_id": "tt38686316",
-   "tmdb_url": "https://www.themoviedb.org/movie/1562642",
-   "tmdb_reviews": [
-    {
-     "author": "CinemaSerf",
-     "rating": 6.0,
-     "text": "OK, so this won't be my most original of observations, but was Jason Statham just too busy? This is exactly the type of vehicle that you'd expect him to prop up - the one-man-army with a conscience and a military background type of thing, only this time we have the adequate but unremarkable Jim Caviezel instead. This one is all about the growing value of water rights that unlike \"Chisum\" (1970) isn't about watering cattle, but about cooling data centres. For some reason it's Bahrain that gets se",
-     "url": "https://www.themoviedb.org/review/6b10c6271af9276a10296aaf"
-    }
-   ],
-   "imdb_rating": null,
-   "imdb_votes": null,
-   "rt": 40.0,
-   "metascore": null,
-   "box_office_usd": null,
-   "trade": [],
-   "input_hash": "ffeb9669e945",
-   "ai": {
-    "key": null,
-    "audience_sentiment": "Negative",
-    "audience_score": -30,
-    "critics_vs_audience": "Unclear",
-    "gap_note": null,
-    "praises": [],
-    "complaints": [
-     "unoriginal",
-     "unremarkable"
-    ],
-    "buzz": "Medium",
-    "box_office_verdict": "not stated",
-    "summary": "The film is seen as unoriginal and unremarkable.",
-    "unverified_dropped": [
-     "key"
-    ],
-    "analysed_at": "2026-12-28T14:52:58+00:00"
-   }
   }
  ]
 }
