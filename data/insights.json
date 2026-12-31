@@ -732,56 +732,23 @@
   "signals_at": "2026-12-30T02:05:39+00:00"
  },
  "LA Times": {
-  "headline": "Los Angeles Times partners with Apple to supply content for Siri AI",
-  "highlights": [
-   "Apple signed a deal with LA Times to power Siri's AI responses",
-   "Collaboration expands the newspaper's digital reach",
-   "Content integration announced in late November 2026"
-  ],
-  "risks": [
-   "Reliance on a single tech partner for AI distribution",
-   "Potential audience data privacy concerns"
-  ],
-  "sentiment": "Positive",
-  "sentiment_reason": "New partnership expands digital distribution",
-  "segments": [
-   {
-    "name": "digital subscriptions",
-    "trend": "Up",
-    "note": "AI integration may drive new subscriber growth"
-   }
-  ],
-  "it_signals": [
-   {
-    "type": "Vendor / outsourcing",
-    "detail": "Apple will use LA Times content for Siri AI",
-    "source_id": 4,
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObXdIUmYwTDgxc0lCMWZLUXRsem4tUkJmSVN3VWJ3VUJ6WjVvb1duQ2pGM1RDQmV6ZERlRVlsRUVsaWZpYm5IZlJIWng3RlZQRGJFOTdhWVBEQzd1THFfdHBOU1pVZDdvaTBaUmxnRkNpc29hMHNHZGNTeGdORXJxeWt0ZzFYQjVyQ3JNMjR1TGk3dmFSTjN2X1JrdE40TElTcjNsbGR5d2o2dw?oc=5",
-    "source": "Variety",
-    "published": "2026-11-30"
-   }
-  ],
-  "it_spend_outlook": "Stable",
-  "it_spend_reason": "No new spending announcements beyond the existing partnership",
-  "talking_points": [
-   "Discuss how AI content feeds can enhance subscriber engagement",
-   "Explore opportunities for additional data or analytics services with Apple"
-  ],
+  "headline": "No significant IT‑related developments reported for the Los Angeles Times",
+  "highlights": [],
+  "risks": [],
+  "sentiment": "Neutral",
+  "sentiment_reason": "No relevant information provided",
+  "segments": [],
+  "it_signals": [],
+  "it_spend_outlook": "Unclear",
+  "it_spend_reason": "No data on technology spending",
+  "talking_points": [],
   "unverified_dropped": [],
-  "sources": [
-   {
-    "title": "Apple Strikes Deals With News Outlets to Power Siri AI, Including CNN, Condé Nast and LA Times",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObXdIUmYwTDgxc0lCMWZLUXRsem4tUkJmSVN3VWJ3VUJ6WjVvb1duQ2pGM1RDQmV6ZERlRVlsRUVsaWZpYm5IZlJIWng3RlZQRGJFOTdhWVBEQzd1THFfdHBOU1pVZDdvaTBaUmxnRkNpc29hMHNHZGNTeGdORXJxeWt0ZzFYQjVyQ3JNMjR1TGk3dmFSTjN2X1JrdE40TElTcjNsbGR5d2o2dw?oc=5",
-    "source": "Variety",
-    "published": "2026-11-30T08:00:00+00:00",
-    "official": false
-   }
-  ],
+  "sources": [],
   "company": "LA Times",
   "mode": "signals",
-  "analysed_at": "2026-12-15T11:37:14+00:00",
+  "analysed_at": "2026-12-31T18:58:44+00:00",
   "guidance_change": null,
-  "signals_at": "2026-12-15T11:37:14+00:00"
+  "signals_at": "2026-12-31T18:58:44+00:00"
  },
  "Caesars": {
   "results_found": true,
@@ -1073,52 +1040,36 @@
   "sentiment_reason": "Results in line with expectations, modest revenue decline.",
   "it_signals": [
    {
+    "type": "Cost-cutting / restructuring",
+    "detail": "Emphasis on debt reduction and recurring revenue (source 11)",
+    "source_id": 11,
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdjdBSFdTSHZUcG9id1lBYndmdGtMWDJLUlJ3b1p0TWthLU9lZHhpNEFHNk9EM1ZCR0l3bGpFc3BDWWJaN0tMbFdQMGVyektSazVyemJBcjUyVUwwNUNiTHdfc254TE1oNkR1S2NTSk9qTnhWT0ZjZ2dCZ1V5UWZQSWpPczZmZ2djb0loQTh6Q3Z2WXhwWlN0eG5GczkycjlBS0dkZENYc2ppM2VnN3BMRzhReS10bGFjWlVvU2g3WDN6WmZiamJ1OUdB?oc=5",
+    "source": "Kalkine",
+    "published": "2026-12-30"
+   },
+   {
     "type": "Digital / platform rebuild",
-    "detail": "SciPlay leadership change to evolve digital gaming strategy",
-    "source_id": 19,
+    "detail": "SciPlay leadership change to drive digital gaming strategy (source 31)",
+    "source_id": 31,
     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQd21fUm9XbUxxS1ltVEl0Z1VqZkl4ZFFXUjB3XzFxRVNQcUZFdWFlMC1aYzc4ZXlQN1hVV09TMXVWVFJ0Q09ja3hhYjhfd3dadEZBYVI0UmF6SC02b3ZUUHhwRWJlcThFNWF1bU5hWFp3REFFRlZpSG9fOXZlTHR3Q3FyUUZCVHNIZXp5S0hwMzJnOHh5QWlWSHcwN0xMYTBSb3pKeVVjYjJnTXdBQmUyaGZzc1Q3UUZrU2ZGVnVaT0paUTRzQkdiY1BB?oc=5",
     "source": "Kalkine",
     "published": "2026-12-17"
    },
    {
-    "type": "Digital / platform rebuild",
-    "detail": "Extends cross‑platform gaming content ahead of 2027 product launches",
-    "source_id": 12,
+    "type": "Other",
+    "detail": "Cross‑platform gaming content expansion ahead of 2027 launches (source 24)",
+    "source_id": 24,
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeDI0WkhYVzY4bVdWVDN1YkE1azJERTl6dFA0bXBHTF9nMThQM1F3Q1RCZjVlYnYwR1FaelZncEdfa1N4NEVBeWRadHJJS2VrcEc0NlZodjZXaEpxeTNibXRKaFFnUlZlYmdvQThKcHlQRFpEbG9HQnVsMEdZWllJSnpkd19kRDgwNk5jeGlSTTZaQUhpQ29RVEo0Q1hGWkVmWm45WWY5NlZpb18tRFNsTHd5eFBtVVQ0Ym5pOEo4UFJZQkEzeElGcVFyZw?oc=5",
     "source": "Kalkine",
     "published": "2026-12-22"
-   },
-   {
-    "type": "Other",
-    "detail": "Tests in‑game video content to enhance player experience",
-    "source_id": 30,
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZ3pWUjlYOEVOb1ZfV09kZmhsUV84dlBoaXpoRVk4cWNjblBSV1BPS3B1RHhsUVc2ZGR1ZnkzWklGdGNoWk1nLTZWSWg3Y1ZQa3VMYjNkVXdtQXMzOTY4cEhVUG44dUdVRDU1WGJ0ODBOdFVVbkRBV1Y5QjM0dTVqaUZ4TlFRakYyd01NdzBwSklaYlVNakE0V2lIejZXMF9zN1V1VFJsWVlveF93T2VPaXgySDgyU3RvTHN2Uw?oc=5",
-    "source": "Kalkine",
-    "published": "2026-12-09"
-   },
-   {
-    "type": "Cost-cutting / restructuring",
-    "detail": "Debt reduction progress highlighted in Q3 update",
-    "source_id": 22,
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZEJ0NjVlZDI0MmNIZlZXSm15aTdoajBaRmVrck5lWU1Belo4MjNvQ1FPNm5zVFZVeXNUMUFBTUQ5WWhwM1V2dTlGQ0NpLUhJcngxZG0weDE3SXhPSC1oRk9ETU1mTUNOM3RzUFpoOVRDNTB3Q0dPQm9BUW9aSUpfN3hxeDlULXZ5eDNsS1pyOWphSlJjWThIel9wOHpINGNHYzRCWkVad180OS1MRUZTMmhDZXFDUQ?oc=5",
-    "source": "Kalkine",
-    "published": "2026-12-15"
-   },
-   {
-    "type": "Cost-cutting / restructuring",
-    "detail": "New chapter for SciPlay includes tighter cost focus",
-    "source_id": 36,
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRjdjNVZraGU4cHMxelBOOFU5UDRib1dNV24zbzRTenFYU051N3d2TG5nUGE0b2xhNWFVVDJjc1pWT3I3a0NrejFsSG1fWHNnYXo3b1poZ1pSY190R2dyQlFJako3TGZPcDlKVW04bHFGVnhzRzFBQkg4RkI5RkVHbHNTdE05UUJ0QXhZMENPbk1QQU1KWVBtNXZQZ0dmX1FjdkpDVFNR?oc=5",
-    "source": "Kalkine",
-    "published": "2026-12-04"
    }
   ],
-  "it_spend_outlook": "Stable",
-  "it_spend_reason": "Ongoing platform and content initiatives are balanced by debt‑reduction efforts",
+  "it_spend_outlook": "Tightening",
+  "it_spend_reason": "Company is focusing on cost discipline and debt reduction",
   "talking_points": [
-   "How will the new SciPlay leadership impact your digital gaming roadmap?",
-   "Can Light & Wonder’s cross‑platform content rollout create integration opportunities for your tech stack?",
-   "What role might in‑game video and AI‑driven experiences play in future product development?"
+   "How can our technology solutions help Light & Wonder accelerate its cross‑platform content rollout?",
+   "What support might they need for the digital transformation of SciPlay under its new leadership?",
+   "Can we assist in optimizing cost structures as they pursue debt reduction and recurring‑revenue models?"
   ],
   "unverified_dropped": [
    "metrics.operating_margin_pct",
@@ -1183,20 +1134,27 @@
    "published": "2026-11-04"
   },
   "release_key": "0000750004-26-000045",
-  "signals_at": "2026-12-24T17:55:45+00:00",
+  "signals_at": "2026-12-31T18:59:11+00:00",
   "signal_sources": [
    {
-    "title": "Light & Wonder Inc. (ASX:LNW): What Does SciPlay's Leadership Appointment Mean for Its Digital Gaming Strategy?",
-    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMWVaSDVCRnVKUkowNDNkaDBXLUp5UHhlemFKZ2Q3cTQwdzdUdW45Z0szNjhWTTVKeVpNSFFEVEJPOEwxWVNCX291aU94dVRHOWtoWHhkWjh4N01NQWNXUngyd0t1NjVGTkd6bTN6b1FnSWFTd0dTRF9nVF85VDZEZDFSeFR4RDBqRmdsTXRPczQ2NUVkZ2ROTVBrS09kN0RrdHZscG1LWi01UVhHUDVCQUs5a0x2TlQyUS16dlpyUDB2QmZ2S0RpYl9UWUE0cVZidXZVS3JVQXg?oc=5",
+    "title": "Light & Wonder (ASX:LNW) Prioritises Recurring Revenue and Debt Reduction Amid Mixed Gaming Demand",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdjdBSFdTSHZUcG9id1lBYndmdGtMWDJLUlJ3b1p0TWthLU9lZHhpNEFHNk9EM1ZCR0l3bGpFc3BDWWJaN0tMbFdQMGVyektSazVyemJBcjUyVUwwNUNiTHdfc254TE1oNkR1S2NTSk9qTnhWT0ZjZ2dCZ1V5UWZQSWpPczZmZ2djb0loQTh6Q3Z2WXhwWlN0eG5GczkycjlBS0dkZENYc2ppM2VnN3BMRzhReS10bGFjWlVvU2g3WDN6WmZiamJ1OUdB?oc=5",
     "source": "Kalkine",
-    "published": "2026-12-24T11:16:00+00:00",
+    "published": "2026-12-30T06:16:00+00:00",
     "official": false
    },
    {
-    "title": "Light & Wonder Inc. (ASX:LNW) Extends Cross-Platform Gaming Content Ahead of 2027 Product Launches",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeDI0WkhYVzY4bVdWVDN1YkE1azJERTl6dFA0bXBHTF9nMThQM1F3Q1RCZjVlYnYwR1FaelZncEdfa1N4NEVBeWRadHJJS2VrcEc0NlZodjZXaEpxeTNibXRKaFFnUlZlYmdvQThKcHlQRFpEbG9HQnVsMEdZWllJSnpkd19kRDgwNk5jeGlSTTZaQUhpQ29RVEo0Q1hGWkVmWm45WWY5NlZpb18tRFNsTHd5eFBtVVQ0Ym5pOEo4UFJZQkEzeElGcVFyZw?oc=5",
+    "title": "Light & Wonder (ASX:LNW): Gaming Content Growth and Debt Reduction in Q3 2026",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUVJGaEV6a3huTFVMZ2xUaDNwRzJkOGF2LXZCNWxocEFwcDdCa3BNbU94V1RfM2xKZTBsQ2tQcXA1aG1DRTZXUmV0bjRUeWRSS0o5WlUzTThwdzI2WlFCVk9EQXdDZTFqSHlmcW4xR3NELUp0blhlNkotTm9odTVtUm1TcTZtZWlSS2xqZldDbVY1RXpqaTZXaGttU3pkdGZmNzVPUEZRaTJZN1NPdi1N?oc=5",
     "source": "Kalkine",
-    "published": "2026-12-22T07:21:00+00:00",
+    "published": "2026-12-29T10:09:00+00:00",
+    "official": false
+   },
+   {
+    "title": "Light & Wonder Inc (ASX:LNW): Can Recurring Gaming Revenue Offset Social Casino Weakness?",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSGdnVFBnWU9CNUhRTHhybmc5R2dzdlEtamMteUJKYTYwb3F2ajhKdUlKQjA1ZXVIX19fS1hacC1BTUduVU4ydWd6dDIzT21zS28zQmpIWkFmbEY2d1RBZVg4T1FEY0R6TFRHVDhnUTVOOTBvUDdSRUl4em1RYmFKczYzdHNVUm9Held1TzNlY1ZKUVJaZmtiUGRqNTZJZTBMSVhjRHIyZjNVbWF4U25UcnAxdm1rUWRLcW14YXFB?oc=5",
+    "source": "Kalkine",
+    "published": "2026-12-23T06:00:00+00:00",
     "official": false
    },
    {
@@ -1207,10 +1165,10 @@
     "official": false
    },
    {
-    "title": "Light & Wonder (ASX:LNW): Casino Content Moves Across Physical and Digital Platforms",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdW1INUpsRkxaWnp4MjQ2cGhpYnRRS0NvOXZvLTZhZi1DRXlGM19WSHJMWnpkLTVXMTgzX0VLTVVSQmhyREZqdFh0VV9qcXFMZmxYQUtXSDc2T3dQRi1NT253SlEwbFRobTJjaTRmaG9hb2c4VEExd181dTNsQ3lHWk1ZWHI0bmNiMUVadUdnRUE5c21Ndk9mUlJvaENLMzFTOWRrellqQkM1T2VwdUNjWnV5NXFZZw?oc=5",
-    "source": "Kalkine",
-    "published": "2026-12-18T09:08:00+00:00",
+    "title": "Light And Wonder (ASX:LNW) Shares Still Look Cheap On A 23% Slide",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNM3djVVo2WFBzNWJTRTAxc3JyZXF6NTR0OWVZY21fbnRVQUlKQWwtUWRHWk9uTmw3aHdHWldiZy1QcHdNeFZXRkNaWUVRc3dQcXlsazl5YkhSdTVwNU9FR0FuV1FYazlfWGp1cXZDVE1fLU5GR0tTT0l2RGF6czkyNDRLZ0VLRnpaYjdjc011azdLUzU1TlMw?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-17T08:00:00+00:00",
     "official": false
    },
    {
@@ -1221,13 +1179,6 @@
     "official": false
    },
    {
-    "title": "Light & Wonder (ASX:LNW): What Does the Latest Quarter Reveal About Debt Reduction?",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZEJ0NjVlZDI0MmNIZlZXSm15aTdoajBaRmVrck5lWU1Belo4MjNvQ1FPNm5zVFZVeXNUMUFBTUQ5WWhwM1V2dTlGQ0NpLUhJcngxZG0weDE3SXhPSC1oRk9ETU1mTUNOM3RzUFpoOVRDNTB3Q0dPQm9BUW9aSUpfN3hxeDlULXZ5eDNsS1pyOWphSlJjWThIel9wOHpINGNHYzRCWkVad180OS1MRUZTMmhDZXFDUQ?oc=5",
-    "source": "Kalkine",
-    "published": "2026-12-15T10:25:00+00:00",
-    "official": false
-   },
-   {
     "title": "Light & Wonder (ASX:LNW) Grows Quarterly Profit by 17% as iGaming Wagers Set a Record",
     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWktHODhRLThpWjZYYUYtNFVVVktoXzVzOFhDMmJMbThmZTlRdHo1YVNDWUViNDhmcGctbUNuNzJueWhKRTM4eTJtbTU3QjYzUTlyR1F5R2RhdWxYX0NjSFlDSkNpRkdjMWZicTJqaTJYMF94YnNZWm9EMWZjdWkyM0pnNkt2TUhuZkpINWJmN1BMZTFwUGFZV3U2QjVXRFRVb3QwSFY1ajlUdzJieGhCYXpodVE1am8?oc=5",
     "source": "Kalkine",
@@ -1235,17 +1186,24 @@
     "official": false
    },
    {
-    "title": "Light & Wonder (ASX:LNW) Tests In-Game Video Content as SciPlay Faces Revenue Pressure",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZ3pWUjlYOEVOb1ZfV09kZmhsUV84dlBoaXpoRVk4cWNjblBSV1BPS3B1RHhsUVc2ZGR1ZnkzWklGdGNoWk1nLTZWSWg3Y1ZQa3VMYjNkVXdtQXMzOTY4cEhVUG44dUdVRDU1WGJ0ODBOdFVVbkRBV1Y5QjM0dTVqaUZ4TlFRakYyd01NdzBwSklaYlVNakE0V2lIejZXMF9zN1V1VFJsWVlveF93T2VPaXgySDgyU3RvTHN2Uw?oc=5",
+    "title": "Light & Wonder (ASX:LNW): How Are Premium Gaming Installations Changing Its Earnings Mix?",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOS2NlQ00zbXVreklGWW1TNTE3QjViZGJZZ3F2MDNwVHRHVm1FT0RfenNzSkFkWFZSYUZVQ2RhdGNVWnBuMUtLRVoyM0FEblhRb1JiRHJ2R0ZFaXQxSVJTbGRKU3Uxb1ZoOHZhTjZ2SVVEbjI3SXk3bHFfajh0MU1RVW1vdklnMEdrcTNJZjRVV0x2N1ZFTzUyRDFRTENaOVJ3VjZFOXBHRnh2aERxdzRMeGpjUXUwUzRiSjMwVDdB?oc=5",
     "source": "Kalkine",
-    "published": "2026-12-09T08:00:00+00:00",
+    "published": "2026-12-02T08:00:00+00:00",
     "official": false
    },
    {
-    "title": "Light & Wonder (ASX:LNW): Debt Reduction and a New Chapter for SciPlay",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRjdjNVZraGU4cHMxelBOOFU5UDRib1dNV24zbzRTenFYU051N3d2TG5nUGE0b2xhNWFVVDJjc1pWT3I3a0NrejFsSG1fWHNnYXo3b1poZ1pSY190R2dyQlFJako3TGZPcDlKVW04bHFGVnhzRzFBQkg4RkI5RkVHbHNTdE05UUJ0QXhZMENPbk1QQU1KWVBtNXZQZ0dmX1FjdkpDVFNR?oc=5",
+    "title": "Light & Wonder Launches PERFECT 8 Slot Family at Manila’s Newport World Resorts",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdnh3eEhtM2E2emJBazVXODViSnRqeW5wenF1SHBQN21IdnJkaWFDcU9LbFFaWmZPenBpbW5PcmtGckw4elUxaDFSSVluMGV5ZjVfVUVjWkU2akk3S2pBMDVYWGxvRzhhbzctOG03djhYMERidmU1VVF0WDZDLWNmcl9DOXBtWmZTZnJmZ01RNURTUkxTdzg5ZXJ6MTh2aWFORDRmRHkyOTNoVXRFeEl6T2ZCX2VxNnEtWEVUUGhBQXAxRFRx?oc=5",
+    "source": "VegasSlotsOnline",
+    "published": "2026-12-31T05:00:00+00:00",
+    "official": false
+   },
+   {
+    "title": "Light & Wonder Inc. (ASX:LNW) Extends Cross-Platform Gaming Content Ahead of 2027 Product Launches",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeDI0WkhYVzY4bVdWVDN1YkE1azJERTl6dFA0bXBHTF9nMThQM1F3Q1RCZjVlYnYwR1FaelZncEdfa1N4NEVBeWRadHJJS2VrcEc0NlZodjZXaEpxeTNibXRKaFFnUlZlYmdvQThKcHlQRFpEbG9HQnVsMEdZWllJSnpkd19kRDgwNk5jeGlSTTZaQUhpQ29RVEo0Q1hGWkVmWm45WWY5NlZpb18tRFNsTHd5eFBtVVQ0Ym5pOEo4UFJZQkEzeElGcVFyZw?oc=5",
     "source": "Kalkine",
-    "published": "2026-12-04T08:00:00+00:00",
+    "published": "2026-12-22T07:21:00+00:00",
     "official": false
    }
   ]
