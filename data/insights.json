@@ -1713,36 +1713,28 @@
   "sentiment_reason": "Revenue acceleration and strategic acquisitions signal growth momentum.",
   "it_signals": [
    {
-    "type": "AI & tech investment",
-    "detail": "Hosted Gulf roundtable on AI‑ready graduates",
-    "source_id": 28,
-    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQYjY4SlhLUlpPSDdUbDZRTkNhTWV4MUNWXzhtUkFtQUhpOGlYclBSb2FRZTRKcGpES3Uxd3NkcDBYNjJoYjVYYlh4VnQ0N2dvZEVmVTVGamZ6aVhxS1A4d1V5OHZUdTRhay03OWpsTWF0Sk0tdmE5bjJFLV9WckVtcFFfcVJvSV9vTFJtdU1oX2dhczNJc1Z5WkFLeDBDakd1RmtEOVBZNDJBdThCdXdHZ1dtcmhXMU41LWtMa2VwcWJvaGdNYTFObHdWYlMtX01BQ2I5ZWxHNWdvZDJTUnNsYXFIUS1GdW5lbV9VSWdtOFd4TVR2dFg4OVlpT2VpR1E?oc=5",
-    "source": "Zawya",
-    "published": "2026-12-09"
+    "type": "M&A / spin-off",
+    "detail": "Workera acquisition expands Pearson’s enterprise assessment reach",
+    "source_id": 19,
+    "link": "https://kalkinemedia.com/uk/stocks/artificial-intelligence/ftse-100-publisher-pearson-lsepson-surges-this-year-as-ai-skills-demand-lifts-assessments",
+    "source": "kalkinemedia.com",
+    "published": "2026-12-23"
    },
    {
     "type": "AI & tech investment",
-    "detail": "Collaboration with SSC Nasscom to bridge India AI skills gap",
-    "source_id": 36,
+    "detail": "Partnered with SSC Nasscom on FutureSkills Prime to address India’s AI skills gap",
+    "source_id": 37,
     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdDdBU0thSFY0NlB5SUFrS2Q4dDJyTkFpSC1xQnRnVzU1YmpxM2M4ek5yYlZRajh4OVZ1NXZHd0lhNW8yY1BhQlJIVVFwcGRwd0x4VGp4MkdfQzExSnNYajJxd0xUSElHOE1xaTdVRGlUX2N0NVBDRHYtb0pCbDhnWXBrWWZhZDM5aWh2bzJQN3dyMWhRUWJTWWtkY0tyZHFiSzRaUGp1UGFiczBlWWR2dG5hUzVBd042VWNCQlJ6ZzFobzJBRnc?oc=5",
     "source": "India Education Diary",
     "published": "2026-12-03"
-   },
-   {
-    "type": "M&A / spin-off",
-    "detail": "Announced 36 acquisitions in December 2026",
-    "source_id": 40,
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQm9mTDBIenlPVnZmUDcyQjh2RXI3bmhRR0FHTXhRTVdxY2pHTUpzanZ5V2VsS2JCWU5fbEVCT1piVGxxWWRLQU5DNW9XWkQ4Vkc5QU5ROWktVFNNS3dpXzdXdkVxc1Y1UkpHcm14amo1c0JVLXdibmxoTlFPT3JqZXQwclJCQjJZVzBZRE1IblpKV18xQmVrdG9oTlZQelpTNXA1V1ZR?oc=5",
-    "source": "Tracxn",
-    "published": "2026-12-01"
    }
   ],
   "it_spend_outlook": "Expanding",
-  "it_spend_reason": "Increased AI projects and a wave of acquisitions signal higher technology investment",
+  "it_spend_reason": "Investments in AI assessments and new acquisition indicate higher tech spend",
   "talking_points": [
-   "Discuss how Pearson’s AI partnerships could create demand for advanced analytics platforms",
-   "Explore support needs for integrating the 36 new acquisitions into a unified IT environment",
-   "Assess opportunities to assist with scaling Pearson’s virtual learning infrastructure"
+   "How is Pearson leveraging AI to enhance its assessment platforms?",
+   "What integration support does Pearson need for the Workera acquisition?",
+   "Can we help Pearson scale its AI‑skills training initiatives in emerging markets?"
   ],
   "unverified_dropped": [],
   "sources": [
@@ -1768,20 +1760,13 @@
    "published": "2026-10-22"
   },
   "release_key": "0001654954-26-009084",
-  "signals_at": "2026-12-25T06:45:35+00:00",
+  "signals_at": "2027-01-01T07:29:11+00:00",
   "signal_sources": [
    {
-    "title": "Pearson awarded statewide assessment contract with Pennsylvania Department of Education",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMEJJSW5kdnRvZmNjTFdJcjFQcDJrZzBObjNtdDBaTjY4TUV6dUE2cVp3VlRhWlV3R3RjZlRjeHNiRGlkZWw2RmZmZ1Q2S3U2bk5ZY2lkdUQwX1llZzhCZl9Kdkw2TkNxNWRLYkFCLXlLb0g0Z1JMQjF6NUlnVVY0X01kSHBrNnBtOExpOVV1STVSMnZSOVZBTFBST01Gb3paQlIwQ2E4MVVJaW8wc1hfeDk0bmVReVc3TDlBLTI4dw?oc=5",
-    "source": "Pearson plc",
-    "published": "2026-12-21T15:29:03+00:00",
-    "official": false
-   },
-   {
-    "title": "Gulf university leaders set five priorities for AI-ready graduates at Pearson’s first regional roundtable",
-    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQYjY4SlhLUlpPSDdUbDZRTkNhTWV4MUNWXzhtUkFtQUhpOGlYclBSb2FRZTRKcGpES3Uxd3NkcDBYNjJoYjVYYlh4VnQ0N2dvZEVmVTVGamZ6aVhxS1A4d1V5OHZUdTRhay03OWpsTWF0Sk0tdmE5bjJFLV9WckVtcFFfcVJvSV9vTFJtdU1oX2dhczNJc1Z5WkFLeDBDakd1RmtEOVBZNDJBdThCdXdHZ1dtcmhXMU41LWtMa2VwcWJvaGdNYTFObHdWYlMtX01BQ2I5ZWxHNWdvZDJTUnNsYXFIUS1GdW5lbV9VSWdtOFd4TVR2dFg4OVlpT2VpR1E?oc=5",
-    "source": "Zawya",
-    "published": "2026-12-09T08:00:00+00:00",
+    "title": "FTSE 100 Publisher Pearson (LSE:PSON) Surges This Year As AI Skills Demand Lifts Assessments",
+    "link": "https://kalkinemedia.com/uk/stocks/artificial-intelligence/ftse-100-publisher-pearson-lsepson-surges-this-year-as-ai-skills-demand-lifts-assessments",
+    "source": "kalkinemedia.com",
+    "published": "2026-12-23T02:30:00+00:00",
     "official": false
    },
    {
@@ -1790,94 +1775,83 @@
     "source": "India Education Diary",
     "published": "2026-12-03T08:00:00+00:00",
     "official": false
-   },
-   {
-    "title": "Pearson PLC (LSE:PSON) Edges Higher as Accelerating Revenue, Virtual Learning Growth and New Acquisitions Shape Sentiment",
-    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQem10a3hpa1puaU1pRUNtTUp1Z0pnbVVFMzNOYnZWTUgxZWQ1d3BsXzZBN0c0M0xYQmh1MTRVNG1uUzctaXpuWU9sZUdHa3lOUndEVkF4dC16aFZ0cGl3TmZ5c3RiZmlBZ2lEQURhbTliTUIzTGloNWJ4eXI2b1FCWDR4bjVWV0lYVlFmUVp4UTdwVVNHMUNpYlZDcE5QSnlKZ1RwX2kyc0k5UDN4Ry0zajFLSXY1YUFjOWE0Q3VMSmU1NmFfaTJJT0FQVTZKdEhURUl0dmFCblpPTEs4NlZ5d0dXSXFOTnpF?oc=5",
-    "source": "kalkine.co.uk",
-    "published": "2026-12-02T08:00:00+00:00",
-    "official": false
-   },
-   {
-    "title": "List of 36 Acquisitions by Pearson (Dec 2026)",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQm9mTDBIenlPVnZmUDcyQjh2RXI3bmhRR0FHTXhRTVdxY2pHTUpzanZ5V2VsS2JCWU5fbEVCT1piVGxxWWRLQU5DNW9XWkQ4Vkc5QU5ROWktVFNNS3dpXzdXdkVxc1Y1UkpHcm14amo1c0JVLXdibmxoTlFPT3JqZXQwclJCQjJZVzBZRE1IblpKV18xQmVrdG9oTlZQelpTNXA1V1ZR?oc=5",
-    "source": "Tracxn",
-    "published": "2026-12-01T08:00:00+00:00",
-    "official": false
    }
   ]
  },
  "NYU": {
-  "headline": "NYU launches multiple AI initiatives, including a new AI institute and AI‑focused academic programs",
+  "headline": "NYU expands AI, quantum and advanced communications research collaborations",
   "highlights": [
-   "NYU Steinhardt opened an AI master's program built around testing learning tools (source 5)",
-   "NYU Tandon published a guide for setting AI rules for each assignment (source 21)",
-   "NYU announced a Faculty‑led Artificial Intelligence Institute to accelerate research (source 43)",
-   "Space42, UAE Space Agency and NYU Abu Dhabi teamed up on iMawrth, an AI twin of Mars (source 35)"
+   "NYU Tandon released a guide on AI rules for coursework (source 30)",
+   "NYU professor warned AI valuations are unsustainable (source 31)",
+   "NYU Abu Dhabi partnered in a 350 Gbps sub‑terahertz demo with Etisalat and others (source 32)",
+   "NYU cryptographers helped send a quantum‑resistant Bitcoin transaction (source 33)",
+   "NYU scholar highlighted data‑center construction trends in a policy piece (source 44)"
   ],
   "risks": [
-   "Potential need for additional computing infrastructure and data management resources",
-   "Unclear long‑term funding for rapid AI program expansion"
+   "Funding for high‑cost research projects may fluctuate",
+   "Regulatory scrutiny of AI and quantum technologies could affect timelines",
+   "Reliance on external tech partners may create execution risk"
   ],
-  "sentiment": "Positive",
-  "sentiment_reason": "Strong focus on AI research and education signals growth opportunities",
+  "sentiment": "Neutral",
+  "sentiment_reason": "Multiple research initiatives are positive but no clear financial impact disclosed",
   "segments": [
    {
-    "name": "research & innovation",
+    "name": "research funding",
     "trend": "Up",
-    "note": "Multiple new AI programs and partnerships announced"
+    "note": "Several high‑profile collaborations and grants announced"
    }
   ],
   "it_signals": [
    {
     "type": "AI & tech investment",
-    "detail": "Steinhardt opened an AI master's program centered on testing learning tools",
-    "source_id": 5,
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8tdi15bnFRUTZybzdwaTdrclZQSEJxQmJNN0EtekZNYm9KaC11UVdDUWRETEVKYmdtakRNY3pnM3Vzb09hUUZLcmJFRXdud01qWGY4akVqd3ZPcE51Y1NHZlIwMnJwb0hHRWNKZ3pKal9sMEwyVmpwd0YzTQ?oc=5",
-    "source": "EdTech Innovation Hub",
-    "published": "2026-12-16"
-   },
-   {
-    "type": "AI & tech investment",
-    "detail": "Tandon published a guide for setting AI rules for each assignment",
-    "source_id": 21,
+    "detail": "NYU Tandon published a guide setting AI usage rules for assignments",
+    "source_id": 30,
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbmJXMDZSaXFtcVlsakV6Z2prV1V2MUhHbDllWkFRT3pQczZXSDkwYnVEVlpxMG9scGNfMVlYS0k2YmExaDFqOXBMdHBBbzVxQV9wdm5Vb01WNE1SMnkzZ1FJZGZIWGZxX0ZROFFDVGZOWFA1VEN3TzJmN1F4a3lzU09GYl92dmw3cTB5S1NNa1d1VkowUjRnWm5HNkMyQTZaT3YyOElPcVMxcm8?oc=5",
     "source": "EdTech Innovation Hub",
     "published": "2026-12-07"
    },
    {
-    "type": "AI & tech investment",
-    "detail": "Faculty‑led Artificial Intelligence Institute launched to accelerate AI research",
-    "source_id": 43,
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ1A5ZmtUNkdiTlNEVEZtUmNGb29EMDU1S1oyN29hSjV0OGhyZl9HUk9USjVOeElJaUg2aWxLd1NxeTlpV0NlQy1HQnc1TlVOQ05UOGdLZ1dXa3RXMnVveDJXb1Ixa2YydGNDV0tOeGlEd25sbFd1dGpwUmNFNjRVdEstWTEwUTdOaG42bGloRzU2ZWJEaDdLYkZKYnk3ZEtocmpsOGFaZWdiaTVya0dqdGFrOTFsSk9hQzQxQmVpeTM2bVFnOUZ5MUNLOWc?oc=5",
-    "source": "New York University",
-    "published": "2026-12-01"
+    "type": "Other",
+    "detail": "Faculty warned AI valuations are unsustainable, indicating caution in AI spend",
+    "source_id": 31,
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOUVLaGRCQTFyWGpadUxCWUpIcThCWXNCWlNoMUdtWkJCamtmbEtQRjJuZmZzempWUTZlaUlTajlSckFzVnUzb1ltVXZ6WEtwenpOZ2FjYmFhbm9QcHlFV0xvVUJzcHRiUXp5cTM0UE5XcnVSZk5zWEQwUHNSaGRDTzdxbWw0YlBBQkZFRmZPbVEzMUtmdHZodmFBc2R1aDh6aTN2NnRDQS1uZnB4Y1pFQ3BQQQ?oc=5",
+    "source": "Anadolu Ajansı",
+    "published": "2026-12-07"
    },
    {
-    "type": "AI & tech investment",
-    "detail": "Collaboration on iMawrth, an AI twin of Mars, with Space42 and UAE Space Agency",
-    "source_id": 35,
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV3RaLUxneFdnZzNfYnREdHd1X3VTT280cGpQNHR1bWZTMkpoUHk3bW90b3ppWUt6NHVLeEFMWkc0dzNEdUNSUlJCamdONGdvNFJHa2lISmlpcG9Uc0hxU1hlNWZkVi15TDExcXV0MFd4eUhoZGlpdG9pTWJPX3hEYUVmU0dCdlR2OThldVVGWjJUVnpkdTQ2bXJnLUltZkthTnY4NWt5OUhBTE0?oc=5",
-    "source": "أراجيك - Arageek",
-    "published": "2026-12-03"
+    "type": "Other",
+    "detail": "NYU Abu Dhabi participated in a 350 Gbps sub‑terahertz beyond‑6G demonstration with industry partners",
+    "source_id": 32,
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYTE5bzFPRHYtaGtZMHNhcmFWcXlhcnZvMmwtZC13dXF1RV9TR0F3a2E0VVhSNksxUGVyTmZNNVlHV3EtVHNySDVrc0lKOUp2ZWR2bzc5UGVwc3BTY3A4OWJpa1FJaUpSVnJEN2xKX2ZFQVpsMlNDTWFzd1FxSl94ZmJTbUlVaThNdVU4VUllR0FRb0E2eWxQRjBBdw?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-07"
+   },
+   {
+    "type": "Other",
+    "detail": "NYU cryptographers collaborated on a quantum‑resistant Bitcoin transaction",
+    "source_id": 33,
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYjZDb2RGSGVKVmVXZVlwazM3SnplMHc0SF9yaFp3N1VTaEtKU212OUl2VG1jd3hRYk1KTXJ2OEhKMmRRSGhLTTA2WTBVRmNzWnBXUkc4N0dGWUpEU3hMRmVacmI2R29OdkdnVjZHclQ4Z2ZnNlN0TGk1U1RWTGZzU0REdUpKWFpxLWtmNkNicWJibWozcEcxSFN6cjNPaHQzZ25IMVpKQnBoblVGOEJXNVRaeWdJRmxwakVlalJneVBGNWdmM2VjMnRsMGdTQkdNWEZqSGMzX3NPaVV3NDJ3emFxdFdndw?oc=5",
+    "source": "TradingView",
+    "published": "2026-12-05"
+   },
+   {
+    "type": "Other",
+    "detail": "NYU scholar discussed the impact of data‑center construction trends on the U.S. and China",
+    "source_id": 44,
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBnaGtXOTM1SUFXZ2pfdENMOHFZbXFrOGdyU3ZSbWVzOXkzWVhhU2M2dUpLV2E0a0FXcl9Yc2hrR2dQdkxxamlUZ256OA?oc=5",
+    "source": "매일경제",
+    "published": "2026-12-02"
    }
   ],
-  "it_spend_outlook": "Expanding",
-  "it_spend_reason": "New AI programs and research partnerships will likely increase technology and infrastructure spending",
+  "it_spend_outlook": "Unclear",
+  "it_spend_reason": "Research‑focused initiatives are announced but no budget figures are provided",
   "talking_points": [
-   "How can your solutions support NYU’s expanding AI research infrastructure?",
-   "What cloud or data platforms is NYU considering for its new AI institute and master’s program?",
-   "Can we help NYU manage the scaling and security needs of its AI‑driven initiatives?"
+   "How can NYU’s AI research guide inform your institution’s policy on AI tool usage?",
+   "What opportunities exist for technology vendors to support NYU’s sub‑terahertz and quantum communication projects?",
+   "Can your solutions help NYU mitigate funding volatility while advancing high‑impact research?"
   ],
   "unverified_dropped": [],
   "sources": [
-   {
-    "title": "NYU Steinhardt opens AI master’s built around testing learning tools",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8tdi15bnFRUTZybzdwaTdrclZQSEJxQmJNN0EtekZNYm9KaC11UVdDUWRETEVKYmdtakRNY3pnM3Vzb09hUUZLcmJFRXdud01qWGY4akVqd3ZPcE51Y1NHZlIwMnJwb0hHRWNKZ3pKal9sMEwyVmpwd0YzTQ?oc=5",
-    "source": "EdTech Innovation Hub",
-    "published": "2026-12-16T01:17:16+00:00",
-    "official": false
-   },
    {
     "title": "NYU Tandon publishes guide to setting AI rules for each assignment",
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbmJXMDZSaXFtcVlsakV6Z2prV1V2MUhHbDllWkFRT3pQczZXSDkwYnVEVlpxMG9scGNfMVlYS0k2YmExaDFqOXBMdHBBbzVxQV9wdm5Vb01WNE1SMnkzZ1FJZGZIWGZxX0ZROFFDVGZOWFA1VEN3TzJmN1F4a3lzU09GYl92dmw3cTB5S1NNa1d1VkowUjRnWm5HNkMyQTZaT3YyOElPcVMxcm8?oc=5",
@@ -1886,25 +1860,39 @@
     "official": false
    },
    {
-    "title": "Space42, UAE Space Agency and NYU Abu Dhabi Team Up on iMawrth, an AI Twin of Mars",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV3RaLUxneFdnZzNfYnREdHd1X3VTT280cGpQNHR1bWZTMkpoUHk3bW90b3ppWUt6NHVLeEFMWkc0dzNEdUNSUlJCamdONGdvNFJHa2lISmlpcG9Uc0hxU1hlNWZkVi15TDExcXV0MFd4eUhoZGlpdG9pTWJPX3hEYUVmU0dCdlR2OThldVVGWjJUVnpkdTQ2bXJnLUltZkthTnY4NWt5OUhBTE0?oc=5",
-    "source": "أراجيك - Arageek",
-    "published": "2026-12-03T20:36:43+00:00",
+    "title": "NYU professor warns AI valuations unsustainable, predicts no AGI in 2027",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOUVLaGRCQTFyWGpadUxCWUpIcThCWXNCWlNoMUdtWkJCamtmbEtQRjJuZmZzempWUTZlaUlTajlSckFzVnUzb1ltVXZ6WEtwenpOZ2FjYmFhbm9QcHlFV0xvVUJzcHRiUXp5cTM0UE5XcnVSZk5zWEQwUHNSaGRDTzdxbWw0YlBBQkZFRmZPbVEzMUtmdHZodmFBc2R1aDh6aTN2NnRDQS1uZnB4Y1pFQ3BQQQ?oc=5",
+    "source": "Anadolu Ajansı",
+    "published": "2026-12-07T08:00:00+00:00",
     "official": false
    },
    {
-    "title": "NYU Launches Faculty-led Artificial Intelligence Institute to Accelerate Research and Lead in Development of AI",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ1A5ZmtUNkdiTlNEVEZtUmNGb29EMDU1S1oyN29hSjV0OGhyZl9HUk9USjVOeElJaUg2aWxLd1NxeTlpV0NlQy1HQnc1TlVOQ05UOGdLZ1dXa3RXMnVveDJXb1Ixa2YydGNDV0tOeGlEd25sbFd1dGpwUmNFNjRVdEstWTEwUTdOaG42bGloRzU2ZWJEaDdLYkZKYnk3ZEtocmpsOGFaZWdiaTVya0dqdGFrOTFsSk9hQzQxQmVpeTM2bVFnOUZ5MUNLOWc?oc=5",
-    "source": "New York University",
-    "published": "2026-12-01T08:00:00+00:00",
+    "title": "etisalat UAE reaches a new milestone with 350 Gbps sub-terahertz beyond-6G demonstration, doubling last year's achievement, with Khalifa University, NYU Abu Dhabi, Keysight Technologies, and Virginia Diodes",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYTE5bzFPRHYtaGtZMHNhcmFWcXlhcnZvMmwtZC13dXF1RV9TR0F3a2E0VVhSNksxUGVyTmZNNVlHV3EtVHNySDVrc0lKOUp2ZWR2bzc5UGVwc3BTY3A4OWJpa1FJaUpSVnJEN2xKX2ZFQVpsMlNDTWFzd1FxSl94ZmJTbUlVaThNdVU4VUllR0FRb0E2eWxQRjBBdw?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-07T08:00:00+00:00",
+    "official": false
+   },
+   {
+    "title": "Yale and NYU cryptographers send a quantum-resistant Bitcoin transaction from a laptop",
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYjZDb2RGSGVKVmVXZVlwazM3SnplMHc0SF9yaFp3N1VTaEtKU212OUl2VG1jd3hRYk1KTXJ2OEhKMmRRSGhLTTA2WTBVRmNzWnBXUkc4N0dGWUpEU3hMRmVacmI2R29OdkdnVjZHclQ4Z2ZnNlN0TGk1U1RWTGZzU0REdUpKWFpxLWtmNkNicWJibWozcEcxSFN6cjNPaHQzZ25IMVpKQnBoblVGOEJXNVRaeWdJRmxwakVlalJneVBGNWdmM2VjMnRsMGdTQkdNWEZqSGMzX3NPaVV3NDJ3emFxdFdndw?oc=5",
+    "source": "TradingView",
+    "published": "2026-12-05T08:00:00+00:00",
+    "official": false
+   },
+   {
+    "title": "If the U.S. Pauses Data Center Construction, Does China Win? ... NYU Scholar Points to ‘This Place’ as a Beneficiary [MK Biz Review]",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBnaGtXOTM1SUFXZ2pfdENMOHFZbXFrOGdyU3ZSbWVzOXkzWVhhU2M2dUpLV2E0a0FXcl9Yc2hrR2dQdkxxamlUZ256OA?oc=5",
+    "source": "매일경제",
+    "published": "2026-12-02T08:00:00+00:00",
     "official": false
    }
   ],
   "company": "NYU",
   "mode": "signals",
-  "analysed_at": "2026-12-24T20:08:34+00:00",
+  "analysed_at": "2027-01-01T07:29:37+00:00",
   "guidance_change": null,
-  "signals_at": "2026-12-24T20:08:34+00:00"
+  "signals_at": "2027-01-01T07:29:37+00:00"
  },
  "SLU": {
   "headline": "Saint Louis University reverses planned cuts to African American and Gender Studies departments",
