@@ -1544,19 +1544,27 @@
   "it_signals": [
    {
     "type": "M&A / spin-off",
-    "detail": "Completed acquisition of Cottage Door Press for $69.9M",
-    "source_id": 15,
+    "detail": "Completed acquisition of Cottage Door Press",
+    "source_id": 12,
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUHhmNkRkaTFTdXZES3N4bXVEV0NoNnByUDBXZTlNM1FJb1B3VHBDSkROYUtLSWdvU05TTnd2YldxUnd3dVM0WFlxcmdYeDlHaXhMV1FfbFN3UFFIUWt4TmZVSmE1OGI0dy1PY3dZUjVXMnVPVmhxd3ZHTkZxZzg3TVV6R1hpX2lCTlNSNENRb0pOcll1akY3dEM3QmppVHRwWVVuVzJ0YW5OdmlyMlhBQUwzM3BscF9GOTJEYWxPenFKeElFMlJzdUtLd2QxWnJsZHpXa3ZNcw?oc=5",
+    "source": "TradingView",
+    "published": "2026-12-21"
+   },
+   {
+    "type": "M&A / spin-off",
+    "detail": "Completed acquisition of Cottage Door Press",
+    "source_id": 18,
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVnVWbnpmSkNQcjFtSWdSTmxPYmFPY2N2SUpSMWYyaWt4cGVYWC1IcEdqYnZBbkVUSnd3UDFwLTFJT0I2WmdRRUhmbGU1dlJLMm5KM1lYY2Z6MDBPVExDN2RaRGFDanY5cEJHdk9VdWQ0WjNjRktBNFlMT2FsemRVU1VET0pXeEQ5bHgxaEFGRkVjMExZVFdUdTB2MA?oc=5",
     "source": "Nasdaq",
-    "published": "2026-12-19"
+    "published": "2026-12-18"
    }
   ],
-  "it_spend_outlook": "Unclear",
-  "it_spend_reason": "No explicit guidance on technology or IT budgeting in the disclosed materials",
+  "it_spend_outlook": "Stable",
+  "it_spend_reason": "No explicit changes to technology spending were disclosed; focus remains on integration and ongoing operations",
   "talking_points": [
-   "Discuss how the Cottage Door acquisition might create opportunities for digital content platforms",
-   "Explore Scholastic’s roadmap for integrating new publishing assets with existing tech infrastructure",
-   "Gauge interest in supporting the upcoming leadership transition with technology modernization initiatives"
+   "Discuss how the Cottage Door integration could create opportunities for digital content platforms",
+   "Explore support for Scholastic’s upcoming technology roadmap under new CEO leadership",
+   "Assess potential needs for cloud or data solutions to streamline the expanded publishing portfolio"
   ],
   "unverified_dropped": [],
   "sources": [
@@ -1610,8 +1618,22 @@
    "published": "2026-12-17"
   },
   "release_key": "0000866729-26-000029",
-  "signals_at": "2026-12-25T01:34:04+00:00",
+  "signals_at": "2027-01-01T02:01:25+00:00",
   "signal_sources": [
+   {
+    "title": "Weekly Recap: Scholastic Q2 revenue rose and completed Cottage Door acquisition",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUHhmNkRkaTFTdXZES3N4bXVEV0NoNnByUDBXZTlNM1FJb1B3VHBDSkROYUtLSWdvU05TTnd2YldxUnd3dVM0WFlxcmdYeDlHaXhMV1FfbFN3UFFIUWt4TmZVSmE1OGI0dy1PY3dZUjVXMnVPVmhxd3ZHTkZxZzg3TVV6R1hpX2lCTlNSNENRb0pOcll1akY3dEM3QmppVHRwWVVuVzJ0YW5OdmlyMlhBQUwzM3BscF9GOTJEYWxPenFKeElFMlJzdUtLd2QxWnJsZHpXa3ZNcw?oc=5",
+    "source": "TradingView",
+    "published": "2026-12-21T08:00:00+00:00",
+    "official": false
+   },
+   {
+    "title": "Scholastic Corporation Completed the Acquisition of Cottage Door Press",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVnVWbnpmSkNQcjFtSWdSTmxPYmFPY2N2SUpSMWYyaWt4cGVYWC1IcEdqYnZBbkVUSnd3UDFwLTFJT0I2WmdRRUhmbGU1dlJLMm5KM1lYY2Z6MDBPVExDN2RaRGFDanY5cEJHdk9VdWQ0WjNjRktBNFlMT2FsemRVU1VET0pXeEQ5bHgxaEFGRkVjMExZVFdUdTB2MA?oc=5",
+    "source": "Nasdaq",
+    "published": "2026-12-18T08:00:00+00:00",
+    "official": false
+   },
    {
     "title": "Scholastic Q2 Fiscal 2027 Results: Revenue Up 4%, Guidance Reaffirmed, CEO Succession Set",
     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNUUJHMzhjSThsSjEwVWhqSjBGTmVtWlIwQ3Fpa0FRRFpEZjJISXRzUVNBVnpFcDdWdFZQaDRqeEh1WDdrbnktclRJc0t4VFAyTHllSTBEVnBQMjlkNlZwRklqdUU5S3dZVGxNNUdXOWZseUxXUnJnMndWOExEZnAzWlpVOGtzci1QMlJ4RW5hSWJBUG4wbHRCSzR4TWp1aTM0b2Y2VVRQRWkxbndPSU91aWlXeGxDX2NXUWtHdkpxcURHNzJYWHhycHN1NmFIMHA0ak1KbmpyTXE3dnpqZXpuY0VqSHhQOTA0bXYwUURpRVY5Y3EwamE1Nl83RQ?oc=5",
@@ -1620,31 +1642,17 @@
     "official": false
    },
    {
-    "title": "Scholastic Q2 Revenue Rises to $572.9M, Net Income $62.7M; Six-Month Loss Narrows",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORkc4WU5BZTRXaEM0NVRCZHRVTmdMSjk3ZUJoYzVveEpCWkJRN01oaGpuZzU3c1J5eThIbHEteWFhd3NCRzd1RkQwTFA4ZlRUTDdMNVBRbUhWZ0RHWkl6RFhxNWZqZ1JnRTg4N3RlY2lxTm5ZM3Q1SkphZ3pCUW1fVmwyeTByc0VKUkVtMWdQczgwVk5JQzZMcmVlLUhmMVBxX2ZvdW8ySWlxRm8xSmxtM2ZnZzk5bkpjV1E?oc=5",
-    "source": "Minichart",
-    "published": "2026-12-21T10:16:00+00:00",
+    "title": "Scholastic Posts Q2 FY2027 Net Income of $62.7M",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa2o4MGtVSmNmRVdaVnVBeTVJVzkwX1JsRjBQaWZzVHEtSnpQOWRnYkdaY01pSmhWTlB2NzhnSVh5bGpPcG9Lb1RWUWVvV1F2Q0tZM1B4WTJKaDVyejViSzFJUlBrb2E1T25Ea21PMWs4ck9WVTJJeVdFa1E3YWxMeHI1WjA0MHVtRVVBXw?oc=5",
+    "source": "kalkine.com",
+    "published": "2026-12-18T08:00:00+00:00",
     "official": false
    },
    {
-    "title": "Scholastic Corporation Completed the Acquisition of Cottage Door Press",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVnVWbnpmSkNQcjFtSWdSTmxPYmFPY2N2SUpSMWYyaWt4cGVYWC1IcEdqYnZBbkVUSnd3UDFwLTFJT0I2WmdRRUhmbGU1dlJLMm5KM1lYY2Z6MDBPVExDN2RaRGFDanY5cEJHdk9VdWQ0WjNjRktBNFlMT2FsemRVU1VET0pXeEQ5bHgxaEFGRkVjMExZVFdUdTB2MA?oc=5",
-    "source": "Nasdaq",
-    "published": "2026-12-19T04:38:00+00:00",
-    "official": false
-   },
-   {
-    "title": "Scholastic Completes $69.9 Million Acquisition of Cottage Door Press",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRHhSc0Y3TWJCWkxPUFo4YXlVdHVMYjQ5LW42VTlUYXJVV1hnUG0ta1BuRTlEbGtueHlZUm5MODhtdWd0OGVSMHQwUVphcHpURUV3YzJRTkRTZ1B4Tm5oN29hNjRJUGNqSm5WRzZMNVZhRV95dGdsZllMT0JNaHEwc0RQYThWbV9YdzhORVJkWW50WkROblhCSkxEM3VnTTBLRVRlMkhDMVdTenBxaDR5WE1mX1NuUkp2elczT2ozQW93b1U3RG14aQ?oc=5",
-    "source": "TradingView",
-    "published": "2026-12-18T22:18:40+00:00",
-    "official": false
-   },
-   {
-    "title": "Scholastic Q2 Revenue Rises 4% to $572.9 Million",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPU0xMWjF2QW42ZlhZU3VzSFZ0d2ZMVVV5OTNIMGd2NWRYOVJOU282NlJZaTYzYjMwQU4xRlZxLS1OQndZOE1EbnRmcXZpa2FzYzh6VEZNc1dKU1I4OGxEa3gydm5tSjZSaEp6bU9lVjJjQUFFRlZDcTU1MktTYUw1emw1Tm1ZN29XOWVz?oc=5",
-    "source": "Quiver Quantitative",
-    "published": "2026-12-17T21:11:00+00:00",
+    "title": "Scholastic Sales Rise 4% in Q2, Profits Up 12%",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPeU1qWHItZ0d4eTByaDAtOG51bEVTQm1OY1VjTHdBWUpvZ21KTWpfdXJhTy1JUlZuU00wTXpRa1BPelYwbUFPX3dNUVdrbmhfRjNCbnQ1aG1FRzdMa01tZXFtMDJCb2N2V3dJTTFjOTh2VWI1d0w2M0RvdmNLTWNkQk85VXhGTmhxMGtldm1tQkJEVDlsVHdwZVk3eWI3dzlUTmNqUzRlcGM4S0NRWUJfSHBmYjUtaVMtU1BYVTlVTDhnYnZRTFFGRkdMSFAxZVViaFZN?oc=5",
+    "source": "Publishers Weekly",
+    "published": "2026-12-18T15:41:05+00:00",
     "official": false
    }
   ]
