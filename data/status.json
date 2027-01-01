@@ -11,7 +11,7 @@
    "published": "2026-11-17"
   },
   "xbrl_accession": "0001744489-26-000066",
-  "next_results": "2027-02-01"
+  "next_results": null
  },
  "WBD / Skydance": {
   "release": {
@@ -25,7 +25,7 @@
    "published": "2026-11-09"
   },
   "xbrl_accession": "0002041610-26-000067",
-  "next_results": "2027-02-24"
+  "next_results": null
  },
  "Versant": {
   "release": {
@@ -39,7 +39,7 @@
    "published": "2026-11-03"
   },
   "xbrl_accession": "0002067876-26-000052",
-  "next_results": "2027-03-02"
+  "next_results": null
  },
  "Cox": {},
  "LA Times": {},
@@ -55,7 +55,7 @@
    "published": "2026-10-27"
   },
   "xbrl_accession": "0001590895-26-000033",
-  "next_results": "2027-02-16"
+  "next_results": null
  },
  "Bally's": {
   "release": {
@@ -69,7 +69,7 @@
    "published": "2026-11-16"
   },
   "xbrl_accession": "0001747079-26-000108",
-  "next_results": "2027-03-15"
+  "next_results": null
  },
  "Light & Wonder": {
   "release": {
@@ -97,7 +97,7 @@
    "published": "2026-11-10"
   },
   "xbrl_accession": null,
-  "next_results": "2027-03-02"
+  "next_results": null
  },
  "Wolters Kluwer": {
   "release": {
@@ -108,7 +108,7 @@
    "accession": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRkRYUkEzSzRaMktpcmpiNEh5WlZQU2RMcjFBNUN2OXk1Z2Z4S1dJclk2TDFnbm9VS3lUVmFiRm9ic0tqa3FlSlhRQjViYl9zcjJpLXlrcjhleXkzRnFBSjJLLXRuekQybi00eE93V2RBV0J1MUl6MEF5a2ZlVTBlN2J5UDBEeVZkNkhUUmkzR2dHX0E5V1BKVUR0VnVHWmJsSktuM2ZnaFZfVm1ybEJLYjFCZjI3Z2VSU0hvUkstNnByMXl1Y0NHWkRneUkxYkpfQ3p0Ml80T1U?oc=5",
    "published": "2026-08-05T07:00:00+00:00"
   },
-  "next_results": "2027-02-24"
+  "next_results": null
  },
  "Scholastic": {
   "release": {
@@ -122,7 +122,7 @@
    "published": "2026-12-17"
   },
   "xbrl_accession": "0000866729-26-000032",
-  "next_results": "2027-03-18"
+  "next_results": null
  },
  "Pearson": {
   "xbrl_accession": null,
@@ -136,7 +136,7 @@
    "index": "https://www.sec.gov/Archives/edgar/data/938323/000165495426009084",
    "published": "2026-10-22"
   },
-  "next_results": "2027-02-25"
+  "next_results": null
  },
  "NYU": {},
  "SLU": {},
