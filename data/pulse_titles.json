@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:59:43+00:00",
+ "updated": "2027-01-02T12:38:53+00:00",
  "titles": [
   {
    "key": "movie-1003596",
@@ -19,9 +19,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
    "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-   "popularity": 864.1,
+   "popularity": 1109.7,
    "tmdb_vote": 6.5,
-   "tmdb_votes": 1766,
+   "tmdb_votes": 1869,
    "imdb_id": "tt21357150",
    "tmdb_url": "https://www.themoviedb.org/movie/1003596",
    "tmdb_reviews": [
@@ -55,8 +55,16 @@
    "rt": null,
    "metascore": 38.0,
    "box_office_usd": null,
-   "trade": [],
-   "input_hash": "277b84529a94",
+   "trade": [
+    {
+     "title": "‘Spider-Man,’ ‘The Odyssey’ and ‘Avengers: Doomsday’ Drive 2026 U.K., Ireland Box Office to $1.78 Billion, Fourth-Best Year on Record",
+     "link": "https://variety.com/2027/film/box-office/spiderman-odyssey-avengers-2026-uk-ireland-box-office-1236987599/",
+     "source": "Variety",
+     "published": "2027-01-02",
+     "snippet": "“Spider-Man: Brand New Day,” “The Odyssey” and “Avengers: Doomsday” carried the U.K. and Ireland box office to £1.33 billion ($1.78 billion) in 2026, up 24% on the previous year and the fourth-highest annual total the territory has recorded in sterling terms, according to Rentrak. The result is the market’s best since 2019. It landed 3% […]"
+    }
+   ],
+   "input_hash": "62c8300ac13f",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
@@ -102,9 +110,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/zqhAvZvEQ51ocWegraztkwAEucN.jpg",
    "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great ris",
-   "popularity": 668.1,
-   "tmdb_vote": 7.883,
-   "tmdb_votes": 418,
+   "popularity": 616.4,
+   "tmdb_vote": 7.8,
+   "tmdb_votes": 437,
    "imdb_id": "tt13918446",
    "tmdb_url": "https://www.themoviedb.org/tv/224377",
    "tmdb_reviews": [
@@ -126,23 +134,8 @@
    "rt": null,
    "metascore": null,
    "box_office_usd": null,
-   "trade": [
-    {
-     "title": "Critic Pulls ‘Harry Potter’ Rotten Tomatoes Review Following Backlash for Not Watching Show",
-     "link": "https://www.hollywoodreporter.com/tv/tv-news/critic-pulls-harry-potter-rotten-tomatoes-review-jk-rowling-1236788378/",
-     "source": "The Hollywood Reporter",
-     "published": "2027-01-01",
-     "snippet": "According to screenshots, Jessie Earl wrote of the HBO series, \"Should not be watched, not only for being a vapid simulacrum that lacks a reason for existing outside the financial, but for the real-life harm that it is complicit in enabling.\""
-    },
-    {
-     "title": "Critic Removes Negative ‘Harry Potter’ Review From Rotten Tomatoes After Being Slammed for Not Watching the Show",
-     "link": "https://variety.com/2026/tv/news/critic-removes-negative-harry-potter-review-rotten-tomatoes-1236987272/",
-     "source": "Variety",
-     "published": "2026-12-31",
-     "snippet": "YouTuber and critic Jessie Earl, known as Jessie Gender on X and YouTube, has removed her negative review of HBO’s new “Harry Potter” series from Rotten Tomatoes after social media users complained that she admitted she had not watched the show. “I have personally pulled down my review from RT. While I stand by my […]"
-    }
-   ],
-   "input_hash": "91bf2c5653bf",
+   "trade": [],
+   "input_hash": "6714b743b15b",
    "ai": {
     "key": null,
     "audience_sentiment": "Positive",
@@ -183,9 +176,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
    "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to",
-   "popularity": 265.8,
-   "tmdb_vote": 8.4,
-   "tmdb_votes": 8048,
+   "popularity": 280.6,
+   "tmdb_vote": 8.389,
+   "tmdb_votes": 8086,
    "imdb_id": "tt22084616",
    "tmdb_url": "https://www.themoviedb.org/movie/969681",
    "tmdb_reviews": [
@@ -220,7 +213,7 @@
    "metascore": 66.0,
    "box_office_usd": 954994964.0,
    "trade": [],
-   "input_hash": "a0fd2a5c4022",
+   "input_hash": "56c2764a40cc",
    "ai": {
     "key": null,
     "audience_sentiment": "Positive",
@@ -266,9 +259,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/70kTz0OmjjZe7zHvIDrq2iKW7PJ.jpg",
    "overview": "Starting over isn't easy, especially for small-town guy John Nolan who, after a life-altering incident, is pursuing his dream of being an LAPD officer. As the force's oldest rookie, he's met with skepticism from some higher-ups who see him as just a walking midlife crisis.",
-   "popularity": 262.5,
-   "tmdb_vote": 8.5,
-   "tmdb_votes": 3711,
+   "popularity": 265.9,
+   "tmdb_vote": 8.53,
+   "tmdb_votes": 3717,
    "imdb_id": "tt7587890",
    "tmdb_url": "https://www.themoviedb.org/tv/79744",
    "tmdb_reviews": [
@@ -303,7 +296,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "82f1bb8f2c32",
+   "input_hash": "8a8532461ff8",
    "ai": {
     "key": null,
     "audience_sentiment": "Positive",
@@ -347,9 +340,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
    "overview": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
-   "popularity": 248.5,
-   "tmdb_vote": 8.4,
-   "tmdb_votes": 2421,
+   "popularity": 258.1,
+   "tmdb_vote": 8.388,
+   "tmdb_votes": 2427,
    "imdb_id": "tt11691774",
    "tmdb_url": "https://www.themoviedb.org/tv/107113",
    "tmdb_reviews": [
@@ -378,7 +371,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "da7dba01ab62",
+   "input_hash": "6e58461d137d",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
@@ -423,9 +416,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/y4fGncqELtnvRQuwSpuH8LncZqU.jpg",
    "overview": "From murder and espionage to terrorism and stolen submarines, a team of special agents investigates any crime that has any connection to Navy and Marine Corps personnel, regardless of rank or position.",
-   "popularity": 227.1,
-   "tmdb_vote": 7.595,
-   "tmdb_votes": 2650,
+   "popularity": 213.3,
+   "tmdb_vote": 7.6,
+   "tmdb_votes": 2654,
    "imdb_id": "tt0364845",
    "tmdb_url": "https://www.themoviedb.org/tv/4614",
    "tmdb_reviews": [
@@ -442,7 +435,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "b654c4e91426",
+   "input_hash": "6be694068879",
    "ai": {
     "key": null,
     "audience_sentiment": "Negative",
@@ -484,9 +477,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/gO8Fo47KV1opiutRDdBS5jclTQB.jpg",
    "overview": "Follows the personal and professional lives of a group of doctors at Seattle's Grey Sloan Memorial Hospital.",
-   "popularity": 206.0,
+   "popularity": 197.9,
    "tmdb_vote": 8.196,
-   "tmdb_votes": 11190,
+   "tmdb_votes": 11191,
    "imdb_id": "tt0413573",
    "tmdb_url": "https://www.themoviedb.org/tv/1416",
    "tmdb_reviews": [
@@ -515,7 +508,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "45a619509a0d",
+   "input_hash": "f9c1576247c2",
    "ai": {
     "key": null,
     "audience_sentiment": "Negative",
@@ -557,9 +550,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
    "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to",
-   "popularity": 205.4,
+   "popularity": 188.0,
    "tmdb_vote": 8.03,
-   "tmdb_votes": 11301,
+   "tmdb_votes": 11308,
    "imdb_id": "tt0096697",
    "tmdb_url": "https://www.themoviedb.org/tv/456",
    "tmdb_reviews": [
@@ -594,7 +587,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "683510da23de",
+   "input_hash": "ae87cff943b9",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
@@ -621,6 +614,85 @@
    }
   },
   {
+   "key": "movie-1248832",
+   "kind": "movie",
+   "tmdb_id": 1248832,
+   "title": "Digger",
+   "studio": "Warner Bros. Pictures",
+   "parent": "WBD / Skydance",
+   "group": "Tracked companies",
+   "companies": [
+    "Warner Bros. Pictures",
+    "Legendary Pictures",
+    "Domain Entertainment"
+   ],
+   "release_date": "2026-09-28",
+   "first_air_date": null,
+   "upcoming": false,
+   "poster": "https://image.tmdb.org/t/p/w342/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
+   "overview": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
+   "popularity": 170.9,
+   "tmdb_vote": 7.321,
+   "tmdb_votes": 765,
+   "imdb_id": "tt31450459",
+   "tmdb_url": "https://www.themoviedb.org/movie/1248832",
+   "tmdb_reviews": [
+    {
+     "author": "ayanhp1234632",
+     "rating": null,
+     "text": "I got early access to this movie and this movie was absolute banger i don't care what people say this is one of the best Tom cruise movies ever Absolute Cinema🙌🏻",
+     "url": "https://www.themoviedb.org/review/6abcd409b236c6f417d18f84"
+    },
+    {
+     "author": "Brent Marchant",
+     "rating": 6.0,
+     "text": "Some movies seem destined for mixed reactions. That may be somewhat apparent before their release, but it invariably surfaces once in distribution. And it would seem to be very much the case with the latest and long-awaited release from writer-director Alejandro G. Iñárritu, a project that has been heavily promoted for some time. To complicate matters, “Digger” is a film that could easily fall prey to spoilers if too much is revealed in advance (a point decisively driven home in a caution posted",
+     "url": "https://www.themoviedb.org/review/6abf996349e4886648081a14"
+    },
+    {
+     "author": "Manuel São Bento",
+     "rating": 7.0,
+     "text": "Check out my full review @ https://www.manuelsbento.com/digger-2026-tom-cruise-and-alejandro-g-inarritu-make-noise-worth-arguing-about/ Rating: B DIGGER hammers its numerous capitalistic themes with zero subtlety, and yes, it's loud, repetitive, and not as funny as the comedy of catastrophic proportions it thinks it is. But I quite enjoyed riding this crazy rollercoaster of a movie. Tom Cruise's over-the-top performance is purposefully captivating, Riz Ahmed is the supporting standout, and the V",
+     "url": "https://www.themoviedb.org/review/6abff30bee56fd7493b09a3b"
+    },
+    {
+     "author": "CinemaSerf",
+     "rating": 7.0,
+     "text": "\"Digger\" (Tom Cruise) is an oil gazzillionaire who cares little for safety or the environment as he determines to milk the planet of as many of it's resources as he can before someone tells him to stop. It's his multi-billion dollar operation in the Arctic that is causing consternation after a massive methane explosion releases a part of the ice shelf and sets it en-route to the low countries of Europe where catastrophe looms. Quickly in cahoots with the president (John Goodman) and finally havi",
+     "url": "https://www.themoviedb.org/review/6ac3356ad3d0453a2dcd94a8"
+    }
+   ],
+   "imdb_rating": 7.4,
+   "imdb_votes": 55789.0,
+   "rt": 53.0,
+   "metascore": 46.0,
+   "box_office_usd": 18250116.0,
+   "trade": [],
+   "input_hash": "5d5b19157d9b",
+   "ai": {
+    "key": null,
+    "audience_sentiment": "Mixed",
+    "audience_score": 20,
+    "critics_vs_audience": "Unclear",
+    "gap_note": null,
+    "praises": [
+     "capitalistic themes",
+     "loud rollercoaster"
+    ],
+    "complaints": [
+     "zero subtlety",
+     "not funny"
+    ],
+    "buzz": "Medium",
+    "box_office_verdict": "not stated",
+    "summary": "A polarizing, loud film with strong themes but uneven humor.",
+    "unverified_dropped": [
+     "key"
+    ],
+    "analysed_at": "2027-01-01T13:58:52+00:00"
+   }
+  },
+  {
    "key": "tv-82596",
    "kind": "tv",
    "tmdb_id": 82596,
@@ -640,9 +712,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/wPfMtuCyACsDMMSw4YACpmVWhC0.jpg",
    "overview": "New passions. New fashions. New Emily? A plucky American marketing whiz spreads her wings in life and love after landing her dream job in Paris.",
-   "popularity": 179.5,
+   "popularity": 170.2,
    "tmdb_vote": 7.5,
-   "tmdb_votes": 1652,
+   "tmdb_votes": 1656,
    "imdb_id": "tt8962124",
    "tmdb_url": "https://www.themoviedb.org/tv/82596",
    "tmdb_reviews": [
@@ -657,6 +729,12 @@
      "rating": null,
      "text": "A refreshing series that explores the stereotypes that exist between Americans and the French—and vice versa. There are plenty of romantic twists and turns, and the lead actress evolves over the seasons—she becomes increasingly assertive and finds her place.",
      "url": "https://www.themoviedb.org/review/69dd092e475a52590fd937c8"
+    },
+    {
+     "author": "rssp55",
+     "rating": 9.0,
+     "text": "For the first four seasons, EiP has been my 'feel good' show. It's fun, different, and just basically enjoyable. I love the humor, eccentric characters, and particularly, the costumes. That said, seasons 5 and 6 lack the charm of the earlier season, and I'm not going to lie, someone needs to talk to Lily Collins about her weight. She's always been thin, but buying into the Hollywood obsession with weight loss and super-thinness has made her look very, very different and I honestly worry a little",
+     "url": "https://www.themoviedb.org/review/6b37e2e8a90e8a94bbab0b61"
     }
    ],
    "imdb_rating": 6.8,
@@ -665,7 +743,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "4b688603ad18",
+   "input_hash": "7d1d6cadc8dc",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
@@ -711,9 +789,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
    "overview": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
-   "popularity": 161.3,
+   "popularity": 159.5,
    "tmdb_vote": 8.316,
-   "tmdb_votes": 3054,
+   "tmdb_votes": 3057,
    "imdb_id": "tt16358384",
    "tmdb_url": "https://www.themoviedb.org/tv/153312",
    "tmdb_reviews": [
@@ -742,7 +820,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "5fa666f385ac",
+   "input_hash": "68e7db9efc21",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
@@ -769,85 +847,6 @@
    }
   },
   {
-   "key": "movie-1248832",
-   "kind": "movie",
-   "tmdb_id": 1248832,
-   "title": "Digger",
-   "studio": "Warner Bros. Pictures",
-   "parent": "WBD / Skydance",
-   "group": "Tracked companies",
-   "companies": [
-    "Warner Bros. Pictures",
-    "Legendary Pictures",
-    "Domain Entertainment"
-   ],
-   "release_date": "2026-09-28",
-   "first_air_date": null,
-   "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
-   "overview": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
-   "popularity": 161.2,
-   "tmdb_vote": 7.359,
-   "tmdb_votes": 731,
-   "imdb_id": "tt31450459",
-   "tmdb_url": "https://www.themoviedb.org/movie/1248832",
-   "tmdb_reviews": [
-    {
-     "author": "ayanhp1234632",
-     "rating": null,
-     "text": "I got early access to this movie and this movie was absolute banger i don't care what people say this is one of the best Tom cruise movies ever Absolute Cinema🙌🏻",
-     "url": "https://www.themoviedb.org/review/6abcd409b236c6f417d18f84"
-    },
-    {
-     "author": "Brent Marchant",
-     "rating": 6.0,
-     "text": "Some movies seem destined for mixed reactions. That may be somewhat apparent before their release, but it invariably surfaces once in distribution. And it would seem to be very much the case with the latest and long-awaited release from writer-director Alejandro G. Iñárritu, a project that has been heavily promoted for some time. To complicate matters, “Digger” is a film that could easily fall prey to spoilers if too much is revealed in advance (a point decisively driven home in a caution posted",
-     "url": "https://www.themoviedb.org/review/6abf996349e4886648081a14"
-    },
-    {
-     "author": "Manuel São Bento",
-     "rating": 7.0,
-     "text": "Check out my full review @ https://www.manuelsbento.com/digger-2026-tom-cruise-and-alejandro-g-inarritu-make-noise-worth-arguing-about/ Rating: B DIGGER hammers its numerous capitalistic themes with zero subtlety, and yes, it's loud, repetitive, and not as funny as the comedy of catastrophic proportions it thinks it is. But I quite enjoyed riding this crazy rollercoaster of a movie. Tom Cruise's over-the-top performance is purposefully captivating, Riz Ahmed is the supporting standout, and the V",
-     "url": "https://www.themoviedb.org/review/6abff30bee56fd7493b09a3b"
-    },
-    {
-     "author": "CinemaSerf",
-     "rating": 7.0,
-     "text": "\"Digger\" (Tom Cruise) is an oil gazzillionaire who cares little for safety or the environment as he determines to milk the planet of as many of it's resources as he can before someone tells him to stop. It's his multi-billion dollar operation in the Arctic that is causing consternation after a massive methane explosion releases a part of the ice shelf and sets it en-route to the low countries of Europe where catastrophe looms. Quickly in cahoots with the president (John Goodman) and finally havi",
-     "url": "https://www.themoviedb.org/review/6ac3356ad3d0453a2dcd94a8"
-    }
-   ],
-   "imdb_rating": 7.4,
-   "imdb_votes": 55789.0,
-   "rt": 53.0,
-   "metascore": 46.0,
-   "box_office_usd": 18250116.0,
-   "trade": [],
-   "input_hash": "35bf72b31e2c",
-   "ai": {
-    "key": null,
-    "audience_sentiment": "Mixed",
-    "audience_score": 20,
-    "critics_vs_audience": "Unclear",
-    "gap_note": null,
-    "praises": [
-     "capitalistic themes",
-     "loud rollercoaster"
-    ],
-    "complaints": [
-     "zero subtlety",
-     "not funny"
-    ],
-    "buzz": "Medium",
-    "box_office_verdict": "not stated",
-    "summary": "A polarizing, loud film with strong themes but uneven humor.",
-    "unverified_dropped": [
-     "key"
-    ],
-    "analysed_at": "2027-01-01T13:58:52+00:00"
-   }
-  },
-  {
    "key": "movie-1567605",
    "kind": "movie",
    "tmdb_id": 1567605,
@@ -867,9 +866,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
    "overview": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
-   "popularity": 155.0,
-   "tmdb_vote": 7.456,
-   "tmdb_votes": 517,
+   "popularity": 157.5,
+   "tmdb_vote": 7.451,
+   "tmdb_votes": 541,
    "imdb_id": "tt38773219",
    "tmdb_url": "https://www.themoviedb.org/movie/1567605",
    "tmdb_reviews": [
@@ -904,7 +903,7 @@
    "metascore": 46.0,
    "box_office_usd": 61545118.0,
    "trade": [],
-   "input_hash": "95bfb58dd095",
+   "input_hash": "047bd3d9df7e",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
@@ -945,9 +944,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
    "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of hi",
-   "popularity": 386.5,
-   "tmdb_vote": 7.407,
-   "tmdb_votes": 1119,
+   "popularity": 428.4,
+   "tmdb_vote": 7.398,
+   "tmdb_votes": 1174,
    "imdb_id": "tt31378509",
    "tmdb_url": "https://www.themoviedb.org/movie/1170608",
    "tmdb_reviews": [
@@ -982,7 +981,7 @@
    "metascore": 67.0,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "2aafd0592e19",
+   "input_hash": "53f4498c20fd",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
@@ -1024,14 +1023,14 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/gZr9x7N980CwcOrTYyY90Y8vokf.jpg",
    "overview": "When a wife joins forces with her husband's ex-lover, their revenge turns into a messy but moving journey toward friendship and self-acceptance.",
-   "popularity": 293.4,
-   "tmdb_vote": 5.6,
-   "tmdb_votes": 19,
+   "popularity": 368.3,
+   "tmdb_vote": 5.652,
+   "tmdb_votes": 23,
    "imdb_id": "tt39384188",
    "tmdb_url": "https://www.themoviedb.org/movie/1620334",
    "tmdb_reviews": [],
    "trade": [],
-   "input_hash": "9c712e95494c"
+   "input_hash": "a0a6ea910c93"
   },
   {
    "key": "movie-1300968",
@@ -1052,9 +1051,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
    "overview": "24 years before The Hunger Games, Haymitch Abernathy enters the 50th Hunger Games, also known as the Second Quarter Quell, setting in motion a rebellion that will change Panem forever.",
-   "popularity": 273.1,
-   "tmdb_vote": 7.592,
-   "tmdb_votes": 1013,
+   "popularity": 291.4,
+   "tmdb_vote": 7.561,
+   "tmdb_votes": 1054,
    "imdb_id": "tt32558705",
    "tmdb_url": "https://www.themoviedb.org/movie/1300968",
    "tmdb_reviews": [
@@ -1089,7 +1088,7 @@
    "metascore": 55.0,
    "box_office_usd": 312733944.0,
    "trade": [],
-   "input_hash": "45198d8d3959",
+   "input_hash": "e5c2543f9447",
    "ai": {
     "key": null,
     "audience_sentiment": "Positive",
@@ -1112,6 +1111,56 @@
    }
   },
   {
+   "key": "tv-549",
+   "kind": "tv",
+   "tmdb_id": 549,
+   "title": "Law & Order",
+   "studio": "NBC & Peacock",
+   "parent": "Comcast (NBCUniversal)",
+   "group": "Rest of industry",
+   "companies": [
+    "NBC",
+    "Wolf Entertainment",
+    "Universal Television",
+    "Universal Media Studios",
+    "Studios USA"
+   ],
+   "release_date": "2026-12-03",
+   "first_air_date": "1990-09-13",
+   "upcoming": false,
+   "poster": "https://image.tmdb.org/t/p/w342/hmd2tEtjolLWpNLCTvXS2PO5VCi.jpg",
+   "overview": "In cases ripped from the headlines, police investigate serious and often deadly crimes, weighing the evidence and questioning the suspects until someone is taken into custody. The district attorney's office then builds a case to convict the perpetrator by proving the person guilty beyond a reasonabl",
+   "popularity": 272.7,
+   "tmdb_vote": 7.283,
+   "tmdb_votes": 757,
+   "imdb_id": "tt0098844",
+   "tmdb_url": "https://www.themoviedb.org/tv/549",
+   "tmdb_reviews": [],
+   "imdb_rating": 7.8,
+   "imdb_votes": 52301.0,
+   "rt": null,
+   "metascore": null,
+   "box_office_usd": null,
+   "trade": [],
+   "input_hash": "8eb43a9076f9",
+   "ai": {
+    "key": null,
+    "audience_sentiment": "Mixed",
+    "audience_score": 0,
+    "critics_vs_audience": "Unclear",
+    "gap_note": null,
+    "praises": [],
+    "complaints": [],
+    "buzz": "Low",
+    "box_office_verdict": "not stated",
+    "summary": "Upcoming mid‑season return generates modest buzz.",
+    "unverified_dropped": [
+     "key"
+    ],
+    "analysed_at": "2026-12-05T14:43:21+00:00"
+   }
+  },
+  {
    "key": "tv-2734",
    "kind": "tv",
    "tmdb_id": 2734,
@@ -1131,9 +1180,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg",
    "overview": "In the criminal justice system, sexually-based offenses are considered especially heinous. In New York City, the dedicated detectives who investigate these vicious felonies are members of an elite squad known as the Special Victims Unit. These are their stories.",
-   "popularity": 271.7,
-   "tmdb_vote": 7.961,
-   "tmdb_votes": 4462,
+   "popularity": 256.1,
+   "tmdb_vote": 8.0,
+   "tmdb_votes": 4464,
    "imdb_id": "tt0203259",
    "tmdb_url": "https://www.themoviedb.org/tv/2734",
    "tmdb_reviews": [
@@ -1156,7 +1205,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "e7e3dff2146a",
+   "input_hash": "613138bac963",
    "ai": {
     "key": null,
     "audience_sentiment": "Positive",
@@ -1182,56 +1231,6 @@
    }
   },
   {
-   "key": "tv-549",
-   "kind": "tv",
-   "tmdb_id": 549,
-   "title": "Law & Order",
-   "studio": "NBC & Peacock",
-   "parent": "Comcast (NBCUniversal)",
-   "group": "Rest of industry",
-   "companies": [
-    "NBC",
-    "Wolf Entertainment",
-    "Universal Television",
-    "Universal Media Studios",
-    "Studios USA"
-   ],
-   "release_date": "2026-12-03",
-   "first_air_date": "1990-09-13",
-   "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/hmd2tEtjolLWpNLCTvXS2PO5VCi.jpg",
-   "overview": "In cases ripped from the headlines, police investigate serious and often deadly crimes, weighing the evidence and questioning the suspects until someone is taken into custody. The district attorney's office then builds a case to convict the perpetrator by proving the person guilty beyond a reasonabl",
-   "popularity": 239.2,
-   "tmdb_vote": 7.282,
-   "tmdb_votes": 756,
-   "imdb_id": "tt0098844",
-   "tmdb_url": "https://www.themoviedb.org/tv/549",
-   "tmdb_reviews": [],
-   "imdb_rating": 7.8,
-   "imdb_votes": 52301.0,
-   "rt": null,
-   "metascore": null,
-   "box_office_usd": null,
-   "trade": [],
-   "input_hash": "edc5ea80403b",
-   "ai": {
-    "key": null,
-    "audience_sentiment": "Mixed",
-    "audience_score": 0,
-    "critics_vs_audience": "Unclear",
-    "gap_note": null,
-    "praises": [],
-    "complaints": [],
-    "buzz": "Low",
-    "box_office_verdict": "not stated",
-    "summary": "Upcoming mid‑season return generates modest buzz.",
-    "unverified_dropped": [
-     "key"
-    ],
-    "analysed_at": "2026-12-05T14:43:21+00:00"
-   }
-  },
-  {
    "key": "movie-1260649",
    "kind": "movie",
    "tmdb_id": 1260649,
@@ -1251,9 +1250,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
    "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
-   "popularity": 233.5,
-   "tmdb_vote": 6.903,
-   "tmdb_votes": 160,
+   "popularity": 243.8,
+   "tmdb_vote": 6.9,
+   "tmdb_votes": 175,
    "imdb_id": "tt26735127",
    "tmdb_url": "https://www.themoviedb.org/movie/1260649",
    "tmdb_reviews": [
@@ -1276,7 +1275,7 @@
    "metascore": 43.0,
    "box_office_usd": 55612087.0,
    "trade": [],
-   "input_hash": "138dbde53972",
+   "input_hash": "4e711e295b55",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
@@ -1319,9 +1318,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/pz7tsWxe0TTdfJnWPjZAEnrSl5M.jpg",
    "overview": "The peacefulness of the Midsomer community is shattered by violent crimes, suspects are placed under suspicion, and it is up to a veteran DCI and his young sergeant to calmly and diligently eliminate the innocent and ruthlessly pursue the guilty. ",
-   "popularity": 211.5,
+   "popularity": 209.6,
    "tmdb_vote": 7.4,
-   "tmdb_votes": 396,
+   "tmdb_votes": 397,
    "imdb_id": "tt0118401",
    "tmdb_url": "https://www.themoviedb.org/tv/764",
    "tmdb_reviews": [
@@ -1344,7 +1343,7 @@
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "83954408c6db",
+   "input_hash": "e68167d5b7ef",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
@@ -1369,6 +1368,63 @@
    }
   },
   {
+   "key": "movie-1623160",
+   "kind": "movie",
+   "tmdb_id": 1623160,
+   "title": "Proxies",
+   "studio": "Juanita Films",
+   "parent": "Juanita Films",
+   "group": "Rest of industry",
+   "companies": [
+    "Juanita Films"
+   ],
+   "release_date": "2026-12-11",
+   "first_air_date": null,
+   "upcoming": false,
+   "poster": "https://image.tmdb.org/t/p/w342/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
+   "overview": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
+   "popularity": 198.9,
+   "tmdb_vote": 7.758,
+   "tmdb_votes": 537,
+   "imdb_id": "tt38973703",
+   "tmdb_url": "https://www.themoviedb.org/movie/1623160",
+   "tmdb_reviews": [
+    {
+     "author": "Dean",
+     "rating": 10.0,
+     "text": "**An Absolute Masterpiece** Every once in a while, a thriller comes along that doesn't just keep you guessing—it completely hijacks your brain and refuses to let go long after the credits roll. *Proxies* (2026) is that rare, mind-blowing film. If you're a fan of Harlan Coben's signature brand of tightly wound mystery, hidden secrets, and jaw-dropping plot reversals, this hits every single note—and somehow elevates the entire formula to an even higher level. Where lesser thrillers rely on cheap s",
+     "url": "https://www.themoviedb.org/review/6b27fdb347c0c7f14f8a9932"
+    }
+   ],
+   "imdb_rating": null,
+   "imdb_votes": null,
+   "rt": null,
+   "metascore": null,
+   "box_office_usd": null,
+   "trade": [],
+   "input_hash": "683674e1afe5",
+   "ai": {
+    "key": null,
+    "audience_sentiment": "Positive",
+    "audience_score": 80,
+    "critics_vs_audience": "Unclear",
+    "gap_note": null,
+    "praises": [
+     "mind‑blowing thriller",
+     "tight mystery",
+     "jaw‑dropping twists"
+    ],
+    "complaints": [],
+    "buzz": "High",
+    "box_office_verdict": "not stated",
+    "summary": "Highly praised thriller that keeps viewers guessing.",
+    "unverified_dropped": [
+     "key"
+    ],
+    "analysed_at": "2027-01-01T13:59:18+00:00"
+   }
+  },
+  {
    "key": "movie-1457866",
    "kind": "movie",
    "tmdb_id": 1457866,
@@ -1386,9 +1442,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
    "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows ",
-   "popularity": 196.9,
-   "tmdb_vote": 7.256,
-   "tmdb_votes": 578,
+   "popularity": 187.8,
+   "tmdb_vote": 7.249,
+   "tmdb_votes": 612,
    "imdb_id": "tt36408401",
    "tmdb_url": "https://www.themoviedb.org/movie/1457866",
    "tmdb_reviews": [
@@ -1411,7 +1467,7 @@
    "metascore": 68.0,
    "box_office_usd": 7040977.0,
    "trade": [],
-   "input_hash": "13f2978d89fd",
+   "input_hash": "006ea093bbb6",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
@@ -1437,68 +1493,6 @@
    }
   },
   {
-   "key": "movie-1562642",
-   "kind": "movie",
-   "tmdb_id": 1562642,
-   "title": "Ghost Soldier",
-   "studio": "Sony Pictures",
-   "parent": "Sony",
-   "group": "Rest of industry",
-   "companies": [
-    "Columbia Pictures",
-    "Mandalay Pictures",
-    "Project X Entertainment",
-    "TSG Entertainment",
-    "Vinik Productions"
-   ],
-   "release_date": "2026-11-04",
-   "first_air_date": null,
-   "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
-   "overview": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Force",
-   "popularity": 185.5,
-   "tmdb_vote": 7.5,
-   "tmdb_votes": 218,
-   "imdb_id": "tt38686316",
-   "tmdb_url": "https://www.themoviedb.org/movie/1562642",
-   "tmdb_reviews": [
-    {
-     "author": "CinemaSerf",
-     "rating": 6.0,
-     "text": "OK, so this won't be my most original of observations, but was Jason Statham just too busy? This is exactly the type of vehicle that you'd expect him to prop up - the one-man-army with a conscience and a military background type of thing, only this time we have the adequate but unremarkable Jim Caviezel instead. This one is all about the growing value of water rights that unlike \"Chisum\" (1970) isn't about watering cattle, but about cooling data centres. For some reason it's Bahrain that gets se",
-     "url": "https://www.themoviedb.org/review/6b10c6271af9276a10296aaf"
-    }
-   ],
-   "imdb_rating": null,
-   "imdb_votes": null,
-   "rt": 40.0,
-   "metascore": null,
-   "box_office_usd": null,
-   "trade": [],
-   "input_hash": "7d363e34a03d",
-   "ai": {
-    "key": null,
-    "audience_sentiment": "Negative",
-    "audience_score": 20,
-    "critics_vs_audience": "Audience higher",
-    "gap_note": "Audience more favorable",
-    "praises": [
-     "action‑vehicle premise"
-    ],
-    "complaints": [
-     "unoriginal storyline",
-     "unremarkable performance"
-    ],
-    "buzz": "Low",
-    "box_office_verdict": "not stated",
-    "summary": "A standard action film that fails to stand out, receiving lukewarm audience response.",
-    "unverified_dropped": [
-     "key"
-    ],
-    "analysed_at": "2026-12-31T13:30:34+00:00"
-   }
-  },
-  {
    "key": "movie-1368337",
    "kind": "movie",
    "tmdb_id": 1368337,
@@ -1515,9 +1509,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
    "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
-   "popularity": 184.0,
-   "tmdb_vote": 8.046,
-   "tmdb_votes": 6501,
+   "popularity": 186.6,
+   "tmdb_vote": 8.045,
+   "tmdb_votes": 6537,
    "imdb_id": "tt33764258",
    "tmdb_url": "https://www.themoviedb.org/movie/1368337",
    "tmdb_reviews": [
@@ -1551,8 +1545,23 @@
    "rt": 94.0,
    "metascore": 88.0,
    "box_office_usd": 625595435.0,
-   "trade": [],
-   "input_hash": "0e62a5bc7c56",
+   "trade": [
+    {
+     "title": "‘Spider-Man,’ ‘The Odyssey’ and ‘Avengers: Doomsday’ Drive 2026 U.K., Ireland Box Office to $1.78 Billion, Fourth-Best Year on Record",
+     "link": "https://variety.com/2027/film/box-office/spiderman-odyssey-avengers-2026-uk-ireland-box-office-1236987599/",
+     "source": "Variety",
+     "published": "2027-01-02",
+     "snippet": "“Spider-Man: Brand New Day,” “The Odyssey” and “Avengers: Doomsday” carried the U.K. and Ireland box office to £1.33 billion ($1.78 billion) in 2026, up 24% on the previous year and the fourth-highest annual total the territory has recorded in sterling terms, according to Rentrak. The result is the market’s best since 2019. It landed 3% […]"
+    },
+    {
+     "title": "Anne Hathaway on ‘The Odyssey’ Awards Buzz, What She Knows About ‘Devil Wears Prada 3’ and Adding Taylor Swift to Her Wish List of Directors",
+     "link": "https://variety.com/2027/film/features/anne-hathaway-the-odyssey-devil-wears-prada-3-taylor-swift-1236987303/",
+     "source": "Variety",
+     "published": "2027-01-01",
+     "snippet": "In case you missed it, Anne Hathaway had a massive 2026 at the movies. The Oscar winner’s individual box office gross surged to nearly $3 billion thanks to five movies: “The Odyssey,” “The Devil Wears Prada 2,” “Mother Mary,” “The End of Oak Street” and “Verity.” Plus, three of those five releases (“The Odyssey,” “Prada” […]"
+    }
+   ],
+   "input_hash": "f3bc06f144eb",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
@@ -1577,60 +1586,65 @@
    }
   },
   {
-   "key": "movie-1623160",
+   "key": "movie-1562642",
    "kind": "movie",
-   "tmdb_id": 1623160,
-   "title": "Proxies",
-   "studio": "Juanita Films",
-   "parent": "Juanita Films",
+   "tmdb_id": 1562642,
+   "title": "Ghost Soldier",
+   "studio": "Sony Pictures",
+   "parent": "Sony",
    "group": "Rest of industry",
    "companies": [
-    "Juanita Films"
+    "Columbia Pictures",
+    "Mandalay Pictures",
+    "Project X Entertainment",
+    "TSG Entertainment",
+    "Vinik Productions"
    ],
-   "release_date": "2026-12-11",
+   "release_date": "2026-11-04",
    "first_air_date": null,
    "upcoming": false,
-   "poster": "https://image.tmdb.org/t/p/w342/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
-   "overview": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
-   "popularity": 182.1,
-   "tmdb_vote": 7.767,
-   "tmdb_votes": 507,
-   "imdb_id": "tt38973703",
-   "tmdb_url": "https://www.themoviedb.org/movie/1623160",
+   "poster": "https://image.tmdb.org/t/p/w342/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
+   "overview": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Force",
+   "popularity": 184.7,
+   "tmdb_vote": 7.433,
+   "tmdb_votes": 233,
+   "imdb_id": "tt38686316",
+   "tmdb_url": "https://www.themoviedb.org/movie/1562642",
    "tmdb_reviews": [
     {
-     "author": "Dean",
-     "rating": 10.0,
-     "text": "**An Absolute Masterpiece** Every once in a while, a thriller comes along that doesn't just keep you guessing—it completely hijacks your brain and refuses to let go long after the credits roll. *Proxies* (2026) is that rare, mind-blowing film. If you're a fan of Harlan Coben's signature brand of tightly wound mystery, hidden secrets, and jaw-dropping plot reversals, this hits every single note—and somehow elevates the entire formula to an even higher level. Where lesser thrillers rely on cheap s",
-     "url": "https://www.themoviedb.org/review/6b27fdb347c0c7f14f8a9932"
+     "author": "CinemaSerf",
+     "rating": 6.0,
+     "text": "OK, so this won't be my most original of observations, but was Jason Statham just too busy? This is exactly the type of vehicle that you'd expect him to prop up - the one-man-army with a conscience and a military background type of thing, only this time we have the adequate but unremarkable Jim Caviezel instead. This one is all about the growing value of water rights that unlike \"Chisum\" (1970) isn't about watering cattle, but about cooling data centres. For some reason it's Bahrain that gets se",
+     "url": "https://www.themoviedb.org/review/6b10c6271af9276a10296aaf"
     }
    ],
    "imdb_rating": null,
    "imdb_votes": null,
-   "rt": null,
+   "rt": 40.0,
    "metascore": null,
    "box_office_usd": null,
    "trade": [],
-   "input_hash": "26f900716513",
+   "input_hash": "5d2026ccb6c9",
    "ai": {
     "key": null,
-    "audience_sentiment": "Positive",
-    "audience_score": 80,
-    "critics_vs_audience": "Unclear",
-    "gap_note": null,
+    "audience_sentiment": "Negative",
+    "audience_score": 20,
+    "critics_vs_audience": "Audience higher",
+    "gap_note": "Audience more favorable",
     "praises": [
-     "mind‑blowing thriller",
-     "tight mystery",
-     "jaw‑dropping twists"
+     "action‑vehicle premise"
     ],
-    "complaints": [],
-    "buzz": "High",
+    "complaints": [
+     "unoriginal storyline",
+     "unremarkable performance"
+    ],
+    "buzz": "Low",
     "box_office_verdict": "not stated",
-    "summary": "Highly praised thriller that keeps viewers guessing.",
+    "summary": "A standard action film that fails to stand out, receiving lukewarm audience response.",
     "unverified_dropped": [
      "key"
     ],
-    "analysed_at": "2027-01-01T13:59:18+00:00"
+    "analysed_at": "2026-12-31T13:30:34+00:00"
    }
   },
   {
@@ -1649,9 +1663,9 @@
    "upcoming": false,
    "poster": "https://image.tmdb.org/t/p/w342/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
    "overview": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can for",
-   "popularity": 170.6,
-   "tmdb_vote": 8.1,
-   "tmdb_votes": 9587,
+   "popularity": 176.3,
+   "tmdb_vote": 8.146,
+   "tmdb_votes": 9607,
    "imdb_id": "tt15239678",
    "tmdb_url": "https://www.themoviedb.org/movie/693134",
    "tmdb_reviews": [
@@ -1686,7 +1700,7 @@
    "metascore": 79.0,
    "box_office_usd": 282144358.0,
    "trade": [],
-   "input_hash": "78d601f5a4ea",
+   "input_hash": "c009c22eadbe",
    "ai": {
     "key": null,
     "audience_sentiment": "Mixed",
